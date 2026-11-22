@@ -1,0 +1,19 @@
+# Local-only data: never committed (CLAUDE.md legal rule)
+disc/
+work/
+build/
+release/
+local.toml
+CLAUDE.local.md
+.claude/settings.local.json
+*.iso
+*.cso
+*.chd
+*.elf
+*.prx
+*.bin
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/

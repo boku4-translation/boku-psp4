@@ -1,0 +1,3 @@
+#!/bin/sh
+# Legal/size gate. See CLAUDE.md "Legal rule". Bypassing with --no-verify is forbidden.
+exec uv run --quiet boku4 audit --staged

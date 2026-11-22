@@ -1,0 +1,5 @@
+#!/bin/sh
+# Publishing ban (DECISIONS D-001): nothing leaves this machine until owner sign-off (S17).
+# At release the OWNER removes this hook as a step in _private/publish-checklist.md.
+echo "pre-push: publishing is banned until owner sign-off (DECISIONS D-001)" >&2
+exit 1

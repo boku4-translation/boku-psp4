@@ -1,0 +1,2 @@
+# Binary files allowed past `boku4 audit --staged` (fnmatch globs on repo paths).
+# Only files we made ourselves. Each entry needs a reason.

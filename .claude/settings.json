@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run *)",
+      "Bash(uv sync*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git tag*)",
+      "PowerShell(uv run *)",
+      "PowerShell(uv sync*)",
+      "PowerShell(git status*)",
+      "PowerShell(git diff*)",
+      "PowerShell(git log*)",
+      "PowerShell(git add *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git tag*)"
+    ],
+    "deny": [
+      "Bash(git push*)",
+      "Bash(git remote*)",
+      "Bash(gh *)",
+      "Bash(gh)",
+      "PowerShell(git push*)",
+      "PowerShell(git remote*)",
+      "PowerShell(gh *)",
+      "PowerShell(gh)"
+    ]
+  }
+}

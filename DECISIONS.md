@@ -1,0 +1,28 @@
+# Decisions
+
+Owner rulings, recorded as **locks**. A lock is changed only by a new entry from the owner that supersedes it. Claude proposes and the owner rules.
+
+## D-001: Project charter (locked, 2026-11-22)
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-001.1 | Scope | Full PS1-level scope, staged: (1) text and menus, (2) textures, (3) voice and movie subtitles. |
+| D-001.2 | Version control | Local git only, with no remote. Nothing public until the owner's written sign-off (S17). No outside contact until release. |
+| D-001.3 | Style | Natural, light-touch English. Keep names, drop most honorifics, use short in-line glosses for cultural items, keep Boku's childlike voice. |
+| D-001.4 | Fit rule | Engineer first (proportional font, extra pages, bigger boxes). Light condensing only, with a logged entry for owner review. |
+| D-001.5 | Title screen | Keep the Japanese logo and add a small English subtitle line. |
+| D-001.6 | Languages | Language-ready (`translation/<lang>/`, `--lang`, accented Latin glyphs). Only English is translated. |
+| D-001.7 | Licenses | MIT for code and asm. CC BY-SA 4.0 for translation, our textures and docs. GPL tools only run as separate programs and are never copied in. |
+| D-001.8 | Patcher | A custom app for Windows, macOS and Linux. It verifies the ISO, decrypts locally, applies our data, and outputs ISO or CSO (built in), or CHD only if `chdman` is found. xdelta later, only if it can avoid shipping Sony's code. |
+| D-001.9 | Testing | Minimal hands-on play: automate through PPSSPP. The owner spot-checks at milestones. |
+| D-001.10 | Models | Opus orchestrates every session. Opus sub-agents do reverse engineering, asm, translation and an independent review pass. Sonnet sub-agents do mechanical work. |
+| D-001.11 | Hardware | NVIDIA GPU available (Whisper large-v3 runs locally). PPSSPP is installed in S00. |
+
+## D-002: Commit identity (locked, 2026-11-22)
+Commits use the pseudonym `boku4-tl <boku4-tl@users.noreply.github.com>`, set in the repo's local git config only. The owner's personal identity is never committed.
+
+## D-003: WSL2 deferred (open, 2026-11-22)
+The owner deferred the WSL2 install (it needs admin rights). `doctor` reports WSL2 and mutmut as PENDING. The mutmut smoke test moves to T1 at the latest. If WSL2 is never installed, the fallback is cosmic-ray on native Windows, and S16's Linux build needs another route. That would need a new ruling.
+
+## D-004: Emulator pin (locked, 2026-11-22)
+PPSSPP **v1.20.4** (Windows x64, portable), the latest official release on 2026-11-22. It meets D-001.11's "1.19+". `doctor` pins it and warns on any other version.

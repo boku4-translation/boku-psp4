@@ -1,0 +1,21 @@
+[project]
+name = "boku4"
+version = "0.0.0"
+description = "Fan translation toolkit and patcher for Boku no Natsuyasumi 4 (PSP)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+boku4 = "boku4.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.10"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
