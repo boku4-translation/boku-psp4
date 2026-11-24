@@ -4,12 +4,11 @@ from __future__ import annotations
 
 import argparse
 import sys
+from pathlib import Path
 
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
-    "import": ("S01", "verify the ISO and import disc files into disc/"),
     "extract": ("S04", "extract text tables from the imported disc"),
-    "build": ("S01", "build a patched ISO (S01: --null round-trip)"),
     "smoke": ("S03", "boot a build in PPSSPP and screenshot the first dialogue"),
     "lint": ("S07", "lint translation tables"),
     "render": ("S07", "render translated lines with the VWF mirror"),
@@ -47,13 +46,65 @@ def _audit(args: argparse.Namespace) -> int:
     return audit.run_staged()
 
 
+def _import(args: argparse.Namespace) -> int:
+    from boku4 import config, importer
+
+    return importer.run(Path(args.iso) if args.iso else config.iso(), config.DISC)
+
+
+def _build(args: argparse.Namespace) -> int:
+    from boku4 import build, config, importer
+
+    if args.mode is None:
+        print("boku4 build: choose --null or --recompress (--lang arrives in S07)", file=sys.stderr)
+        return 2
+    src = config.iso()
+    out = Path(args.out) if args.out else config.BUILD / f"boku4-{args.mode}.iso"
+    digest = build.build(src, out, args.mode, level=args.level)
+    if args.mode == "null":
+        same = digest == importer.ISO_SHA256
+        print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
+        return 0 if same else 1
+    return 0
+
+
+def _emu(args: argparse.Namespace) -> int:
+    from boku4 import config, emu
+
+    iso = Path(args.iso) if args.iso else config.BUILD / "boku4-null.iso"
+    return emu.shot(iso, Path(args.out), args.wait, Path(args.compare) if args.compare else None,
+                    args.threshold)
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="boku4", description=__doc__)
     sub = p.add_subparsers(dest="verb", required=True, metavar="<verb>")
 
-    d = sub.add_parser("doctor", help="check tools, local.toml and the ISO")
+    d = sub.add_parser("doctor", help="check tools, local.toml, the ISO and disc/")
     d.add_argument("-v", "--verbose", action="store_true")
     d.set_defaults(func=_doctor)
+
+    i = sub.add_parser("import", help="verify the ISO and unpack it into disc/")
+    i.add_argument("--iso", help="ISO path (default: disc.iso in local.toml)")
+    i.set_defaults(func=_import)
+
+    b = sub.add_parser("build", help="build an ISO into build/")
+    mode = b.add_mutually_exclusive_group()
+    mode.add_argument("--null", dest="mode", action="store_const", const="null",
+                      help="repack without changes; must be byte-identical")
+    mode.add_argument("--recompress", dest="mode", action="store_const", const="recompress",
+                      help="recompress every gzip/gzx member (writer stress test)")
+    b.add_argument("--level", type=int, default=9, help="zlib level for --recompress (1 = grow members)")
+    b.add_argument("--out", help="output ISO (default: build/boku4-<mode>.iso)")
+    b.set_defaults(func=_build)
+
+    e = sub.add_parser("emu", help="boot an ISO in PPSSPP, wait, capture the window, quit")
+    e.add_argument("iso", nargs="?", help="ISO to boot (default: build/boku4-null.iso)")
+    e.add_argument("--wait", type=float, default=30.0, help="seconds after launch before the capture")
+    e.add_argument("--out", default="work/emu-shot.png", help="PNG to write")
+    e.add_argument("--compare", help="reference PNG thumbnail (.thumb) from an earlier capture")
+    e.add_argument("--threshold", type=float, default=12.0, help="max mean luma difference (0-255)")
+    e.set_defaults(func=_emu)
 
     a = sub.add_parser("audit", help="legal/size audit (pre-commit hook)")
     a.add_argument("target", nargs="?", choices=["payload"], help="payload audit (S15)")
@@ -69,7 +120,15 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except Exception as e:  # config problems etc.: one line, not a traceback
+        from boku4.config import ConfigError
+
+        if isinstance(e, ConfigError):
+            print(f"boku4 {args.verb}: {e}", file=sys.stderr)
+            return 1
+        raise
 
 
 if __name__ == "__main__":

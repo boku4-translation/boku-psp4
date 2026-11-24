@@ -4,7 +4,7 @@ Rejects (exit 1):
   - CJK text in any staged text file not listed in audit-cjk-allow.txt
   - binary files not listed in audit-allow.txt
   - files over 1 MB
-  - runs of >= 64 bytes that match the local disc (S01; skipped with a warning until disc/ exists)
+  - runs of >= 64 bytes that match the local disc (needs `boku4 import`; warns and skips without it)
 Warns:
   - a staged diff that adds more than 3 `def test_` functions
 """
@@ -88,6 +88,90 @@ def count_added_tests(diff: str) -> int:
     return len(TEST_DEF_RE.findall(diff))
 
 
+# ---------------------------------------------------------------- disc match
+# The index holds a 64-bit fingerprint of every 32-byte block of disc data,
+# aligned to the start of each file (raw and every decompressed layer).
+# Any shared run of >= 63 bytes fully contains one such aligned block, so
+# checking every 32-byte window of a staged file catches every 64-byte run.
+# Constant or 8-byte-periodic blocks (padding, fills) are left out.
+
+_K = (0x9E3779B97F4A7C15, 0xC2B2AE3D27D4EB4F, 0x165667B19E3779F9, 0x27D4EB2F165667C5)
+
+
+def _mix(w0, w1, w2, w3):
+    import numpy as np
+
+    k = [np.uint64(x) for x in _K]
+    fps = w0 * k[0] + w1 * k[1] + w2 * k[2] + w3 * k[3]  # wraps mod 2**64
+    boring = (w0 == w1) & (w1 == w2) & (w2 == w3)
+    return fps, boring
+
+
+def block_fingerprints(data: bytes):
+    import numpy as np
+
+    n = len(data) // 32
+    w = np.frombuffer(data, dtype="<u8", count=n * 4).reshape(n, 4)
+    fps, boring = _mix(w[:, 0], w[:, 1], w[:, 2], w[:, 3])
+    return fps[~boring]
+
+
+def window_fingerprints(data: bytes):
+    """(fingerprints, start offsets) of every 32-byte window of `data`."""
+    import numpy as np
+
+    out_f, out_o = [], []
+    for phase in range(8):
+        m = (len(data) - phase) // 8
+        if m < 4:
+            continue
+        w = np.frombuffer(data, dtype="<u8", count=m, offset=phase)
+        fps, boring = _mix(w[:-3], w[1:-2], w[2:-1], w[3:])
+        offs = phase + 8 * np.arange(len(fps))
+        out_f.append(fps[~boring])
+        out_o.append(offs[~boring])
+    if not out_f:
+        return np.zeros(0, np.uint64), np.zeros(0, np.int64)
+    return np.concatenate(out_f), np.concatenate(out_o)
+
+
+class Fingerprinter:
+    def __init__(self):
+        self.parts = []
+
+    def add(self, data: bytes) -> None:
+        import numpy as np
+
+        if len(data) >= 32:
+            self.parts.append(np.unique(block_fingerprints(data)))
+
+    def save(self, path: Path) -> int:
+        import numpy as np
+
+        allfp = np.unique(np.concatenate(self.parts)) if self.parts else np.zeros(0, np.uint64)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        np.save(path, allfp)
+        return len(allfp)
+
+
+def load_fingerprints(path: Path):
+    import numpy as np
+
+    return np.load(path, mmap_mode="r")
+
+
+def first_disc_match(data: bytes, index) -> int | None:
+    import numpy as np
+
+    if len(data) < 32 or len(index) == 0:
+        return None
+    fps, offs = window_fingerprints(data)
+    pos = np.searchsorted(index, fps)
+    pos[pos >= len(index)] = len(index) - 1
+    hits = np.asarray(index)[pos] == fps
+    return int(offs[hits].min()) if hits.any() else None
+
+
 def _git(repo: Path, *args: str) -> bytes:
     return subprocess.run(["git", "-C", str(repo), *args], check=True, capture_output=True).stdout
 
@@ -96,16 +180,22 @@ def audit_staged(repo: Path) -> list[Finding]:
     bin_allow = load_patterns(repo / "audit-allow.txt")
     cjk_allow = load_patterns(repo / "audit-cjk-allow.txt")
     names = _git(repo, "diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR").split(b"\x00")
-    findings: list[Finding] = []
+    fp_path = repo / "disc" / "fingerprints.npy"
+    index = load_fingerprints(fp_path) if fp_path.is_file() else None
+    if index is None:
+        findings = [Finding("disc/", "WARN",
+                            f"disc/ not imported (`boku4 import`): {DISC_RUN}-byte disc-match check skipped")]
+    else:
+        findings = []
     for raw in filter(None, names):
         path = raw.decode("utf-8")
         data = _git(repo, "show", f":{path}")
         findings.extend(check_blob(path, data, bin_allow, cjk_allow))
-
-    if not (repo / "disc").is_dir():
-        findings.append(Finding("disc/", "WARN",
-                                f"disc/ not imported yet: {DISC_RUN}-byte disc-match check skipped (S01)"))
-    # TODO(S01): index disc/ and reject staged blobs sharing a >= 64-byte run with it.
+        if index is not None:
+            hit = first_disc_match(data, index)
+            if hit is not None:
+                findings.append(Finding(path, "REJECT",
+                                        f"bytes at offset {hit} match original disc data (legal rule)"))
 
     diff = _git(repo, "diff", "--cached", "-U0", "--", "*.py").decode("utf-8", "replace")
     n = count_added_tests(diff)

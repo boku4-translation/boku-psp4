@@ -11,7 +11,7 @@ dependencies = []
 boku4 = "boku4.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "numpy>=2.3"]
 
 [build-system]
 requires = ["uv_build>=0.9,<0.10"]

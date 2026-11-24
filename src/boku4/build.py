@@ -1,0 +1,98 @@
+"""`boku4 build`: produce a playable ISO from the user's original.
+
+Modes:
+  --null        repack every container level we own (ISO, cdimg0.img, cdimg.idx)
+                without changing any member. Gate: output == input, byte for byte.
+  --recompress  additionally decompress and recompress every gzip/gzx member and
+                rewrite every OFS3 archive that contains one, at every nesting level.
+                Exercises all writers; the output must still boot (S01 gate).
+Later sprints add --lang (S07).
+"""
+
+from __future__ import annotations
+
+import hashlib
+import os
+import time
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+from boku4 import containers as C
+from boku4 import dfi, iso
+
+IDX_PATH = "PSP_GAME/USRDIR/cdimg.idx"
+IMG_PATH = "PSP_GAME/USRDIR/cdimg0.img"
+
+
+def recompress(b: bytes, level: int = 9) -> bytes:
+    """Rebuild a member with every compressed layer recompressed by our writers."""
+    k = C.kind(b)
+    if k == "gzip":
+        m = C.parse_gzip(b)
+        m.data = recompress(m.data, level)
+        return C.build_gzip(m, level)
+    if k == "gzx":
+        m = C.parse_gzx(b)
+        m.data = recompress(m.data, level)
+        return C.build_gzx(m, level)
+    if k == "ofs3":
+        a = C.Ofs3(b)
+        reps = {}
+        for i, e in enumerate(a.entries):
+            if e.size:
+                child = a.child(i)
+                new = recompress(child, level)
+                if new != child:
+                    reps[i] = new
+        try:
+            return a.rewrite(reps)
+        except ValueError:
+            return b  # overlapping children (one archive on the disc): leave it alone
+    return b
+
+
+def _recompress_member(args: tuple[str, bytes, int]) -> tuple[str, bytes]:
+    path, b, level = args
+    return path, recompress(b, level)
+
+
+def sha256_file(p: Path) -> str:
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        while chunk := f.read(1 << 22):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, log=print) -> str:
+    """Build `out_iso` from `src_iso`; returns its SHA-256."""
+    t0 = time.monotonic()
+    out_iso.parent.mkdir(parents=True, exist_ok=True)
+    img_tmp = out_iso.with_suffix(".cdimg0.tmp")
+    with iso.IsoImage.open(src_iso) as image:
+        index = dfi.DfiIndex(image.read_file(image.find(IDX_PATH)))
+        img_base = image.find(IMG_PATH).lba * iso.SECTOR
+
+        def original(f: dfi.DfiFile) -> bytes:
+            return dfi.read_member(image.f, f, img_base) if f.size else b""
+
+        replaced: dict[str, bytes] = {}
+        if mode == "recompress":
+            todo = [(f.path, original(f), level) for f in index.files
+                    if f.size and C.kind(original(f)) in ("gzip", "gzx", "ofs3")]
+            log(f"recompressing {len(todo)} container members...")
+            with ProcessPoolExecutor(max_workers=max(1, (os.cpu_count() or 2) - 1)) as pool:
+                for path, new in pool.map(_recompress_member, todo, chunksize=4):
+                    replaced[path] = new
+            changed = sum(replaced[p] != b for p, b, _ in todo)
+            log(f"  {changed} members changed ({time.monotonic() - t0:.0f}s)")
+        elif mode != "null":
+            raise ValueError(f"unknown build mode {mode}")
+
+        with open(img_tmp, "wb") as out:
+            dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))
+    iso.rewrite(src_iso, out_iso, {IDX_PATH: index.to_bytes(), IMG_PATH: img_tmp})
+    img_tmp.unlink()
+    digest = sha256_file(out_iso)
+    log(f"wrote {out_iso} ({out_iso.stat().st_size} bytes, {time.monotonic() - t0:.0f}s) sha256 {digest}")
+    return digest

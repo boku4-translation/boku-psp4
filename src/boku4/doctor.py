@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import os
 import re
 import shutil
 import subprocess
@@ -17,15 +16,15 @@ import tomllib
 from dataclasses import dataclass
 from pathlib import Path
 
-REPO = Path(__file__).resolve().parents[2]
-LOCAL_TOML = REPO / "local.toml"
+from boku4.config import LOCAL_TOML, REPO, resolve as _resolve
+from boku4.importer import ISO_SHA256
+
 EXAMPLE_TOML = REPO / "local.example.toml"
 HASH_CACHE = REPO / "work" / ".iso-hash.json"
 
 PYTHON_MIN = (3, 12)
 PPSSPP_PIN = "1.20.4"  # exact version the harness is written against
 PPSSPP_MIN = (1, 19)
-ISO_SHA256 = "cc44ed954d4e297760ab4890a249d0fde0e8207e145f7e330dce74aecb2b444a"  # UCJS-10095 v1.02
 
 
 @dataclass
@@ -74,11 +73,6 @@ def _win_file_version(path: Path) -> str | None:
     ffi = ctypes.cast(ptr, ctypes.POINTER(wintypes.DWORD * 13)).contents
     ms, ls = ffi[2], ffi[3]
     return f"{ms >> 16}.{ms & 0xFFFF}.{ls >> 16}"
-
-
-def _resolve(p: str) -> Path:
-    path = Path(os.path.expandvars(os.path.expanduser(p)))
-    return path if path.is_absolute() else (REPO / path).resolve()
 
 
 def _sha256_cached(iso: Path) -> str:
@@ -176,9 +170,12 @@ def gather() -> list[Check]:
             checks.append(Check("iso sha256", "OK" if ok else "FAIL",
                                 digest[:16] + ("... matches UCJS-10095 v1.02" if ok else "... unknown dump")))
 
-    disc = REPO / "disc"
-    checks.append(Check("disc/ import", "OK" if disc.is_dir() else "PENDING",
-                        "present" if disc.is_dir() else "created by `boku4 import` (S01)"))
+    manifest = REPO / "disc" / "manifest.tsv"
+    fps = REPO / "disc" / "fingerprints.npy"
+    ok = manifest.is_file() and fps.is_file()
+    checks.append(Check("disc/ import", "OK" if ok else "FAIL",
+                        f"{sum(1 for _ in manifest.open(encoding='utf-8'))} files indexed" if ok
+                        else "run `uv run boku4 import`"))
     return checks
 
 
