@@ -131,26 +131,49 @@ def wrap(cells: list[int], space: int, w: Widths, box: Box, page_param: int = 0)
     return out
 
 
-def render(placed: list[tuple[int, int, int]], atlas, screen=(272, 480), shadow: int = 0):
-    """Alpha image of one page: our mirror of the game's glyph sprites (numpy, 0..15 ink).
+SHADOW_ALPHA = 0xC0   # the engine's drop shadow: the glyph again at (+1, +1), black, alpha x 0xC0/0xFF
 
-    `atlas` is a stacked font atlas (font.atlas layout). Returns (ink, shadow_ink) arrays;
-    the shadow is the same glyphs one pixel down and right, as the engine draws them.
+
+def draw(bg, placed: list[tuple[int, int, int]], atlas, palettes, order: str = "interleaved"):
+    """The game's picture of one page over `bg` (H, W, 3 uint8): numpy float result, rounded.
+
+    `atlas` holds palette indices (font.atlas layout), `palettes` one 16x4 RGBA palette per font
+    page. Each glyph is two sprites: the shadow (black, alpha x SHADOW_ALPHA) at (+1, +1), then the
+    glyph in its palette colours (the item colour is white). `order`: "interleaved" draws shadow,
+    glyph, shadow, glyph...; "shadows-first" draws every shadow before any glyph.
     """
     import numpy as np
 
     from boku4 import font
 
-    ink = np.zeros(screen, np.uint8)
-    sh = np.zeros(screen, np.uint8)
-    for cell, x, y in placed:
-        g = font.glyph(atlas, cell)
-        for dst, dx in ((ink, 0), (sh, 1)):
-            y0, x0 = y + dx, x + dx
-            ys, xs = slice(max(y0, 0), min(y0 + 16, screen[0])), slice(max(x0, 0), min(x0 + 16, screen[1]))
-            sub = g[ys.start - y0:ys.stop - y0, xs.start - x0:xs.stop - x0]
-            np.maximum(dst[ys, xs], sub, out=dst[ys, xs])
-    return ink, sh
+    img = bg.astype(np.float64).copy()
+    h, w = img.shape[:2]
+
+    def blit(cell, x, y, shadow):
+        idx = font.glyph(atlas, cell)
+        pal = np.asarray(palettes[cell // font.PER_PAGE], np.float64)
+        a = pal[idx][..., 3] / 255.0
+        rgb = np.zeros((16, 16, 3)) if shadow else pal[idx][..., :3]
+        if shadow:
+            a = a * SHADOW_ALPHA / 255.0
+            x, y = x + 1, y + 1
+        y0, x0 = max(y, 0), max(x, 0)
+        y1, x1 = min(y + 16, h), min(x + 16, w)
+        if y0 >= y1 or x0 >= x1:
+            return
+        sa = a[y0 - y:y1 - y, x0 - x:x1 - x, None]
+        img[y0:y1, x0:x1] = img[y0:y1, x0:x1] * (1 - sa) + rgb[y0 - y:y1 - y, x0 - x:x1 - x] * sa
+
+    if order == "interleaved":
+        for c, x, y in placed:
+            blit(c, x, y, True)
+            blit(c, x, y, False)
+    else:
+        for c, x, y in placed:
+            blit(c, x, y, True)
+        for c, x, y in placed:
+            blit(c, x, y, False)
+    return np.clip(np.rint(img), 0, 255).astype(np.uint8)
 
 
 def encode(text: str, charmap: dict[str, int]) -> list[int]:

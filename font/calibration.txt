@@ -1,0 +1,33 @@
+# Calibration text for `boku4 vwf-check` (S06): our own English, CC BY-SA 4.0.
+# The gate joins these lines, wraps them with vwf.wrap and uses the first 30 rows. The accented
+# lines come first so they always land inside those rows.
+Crème brûlée, jalapeño, façade, naïve, Ærø, Łódź, Český Krumlov, Smörgåsbord.
+Señor Müller's café: ¿Qué tal? ¡Très bien! Ça va… Zażółć gęślą jaźń!
+Àà Éé Îî Õõ Üü Ýý Ññ Çç Øø Åå Œœ ß Ğğ Şş İı Ąą Ęę Őő Űű Žž Šš Čč Řř
+The quick brown fox jumps over the lazy dog, then naps in the warm summer sun.
+THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG AGAIN!
+Sphinx of black quartz, judge my vow. Pack my box with five dozen jugs.
+0123456789 + 9876543210 = 9999999999 (and 42 / 7 = 6)
+Uncle's boat is red, and it smells like fish and engine oil and old rope.
+"Hey, Boku! Over here!" she called from the far end of the long wooden pier.
+I caught 3 beetles, 2 crickets & 1 frog today, but the frog got away.
+The cicadas were so loud... (Really loud!) I couldn't even hear myself think.
+Wait—is that a rainbow? It's huge! It goes all the way over the mountain!
+Mom said: "Don't forget your hat; it's hot." So I took my straw hat with me.
+illiterate lilies fill little hills, Jill; tiny ill lilies fill it all.
+WWW MMM www mmm: wide letters take up a lot of room in a row, MWMWMW.
+Ice cream for 120 yen? That's 5% off! I'll take a vanilla one, please.
+Ranked #1 at the sumo game - @ the shrine, 7:30. [Map] {Diary} <Bugs> |Fish| ~Swim~
+A tiny 'quoted' word, and a "double" one, and a ‘curly’ one, and a “curly” one.
+Grandpa's radio plays old songs every morning while he waters the tomatoes.
+We ran down to the beach before breakfast and looked for shells in the sand.
+Then the sky turned orange, pink, and purple, and the first stars came out.
+"Shhh..." whispered Moe. "The crabs can hear you, you know. Be quiet!"
+Kids' summer: 31 days of sun, sea & sweets, and not one day of homework.
+Is it Tuesday? No, it's Wednesday, I think. Or maybe it's Thursday already?
+You found a Bottle Cap! (17/40 collected) Keep looking around the village.
+Hmm? What's that shiny thing under the pier? Is it a coin, or a fish scale?
+Jumping, flipping, zipping: quick, quiet, quirky jellyfish in the bay.
+Yay!! Look, Dad, look! I can swim now! All the way to the big rock and back!
+Fireworks tonight at 8 o'clock, by the harbor. Everyone in town will be there.
+The end of summer is the saddest day of all, but there's always next year.

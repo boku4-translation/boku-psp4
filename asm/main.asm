@@ -16,6 +16,7 @@
 .org FREE_START
 .include "asm/hello.asm"
 .include "asm/vwf.asm"
+.include "asm/shade.asm"
 
 .if org() > FREE_END
   .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"

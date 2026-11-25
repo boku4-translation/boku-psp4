@@ -90,3 +90,22 @@ def test_committed_latin_charmap_is_collision_free_and_in_allowed_cells():
     with pytest.raises(ValueError):
         latinfont.validate_charmap(bad)
     latinfont.load_glyphs()   # latin.txt + compose.tsv cover the whole charset
+
+
+def test_dialogue_glyph_keeps_one_pixel_gaps_and_outlines_in_black():
+    # Catches: bold closing a 1 px gap (the two dots of a diaeresis merged into a bar, S06),
+    # an outline texel that lands on a white palette entry, or a palette that changes alpha 0.
+    from boku4 import latinfont
+
+    ramp = np.array([[255, 255, 255, a] for a in np.linspace(0, 255, 16).astype(int)], np.uint8)
+    new, remap = latinfont.dialogue_palette(ramp)
+    assert new[0, 3] == 0 and remap[0] == 0 and remap[15] == latinfont.WHITE_STEPS
+    assert (new[latinfont.WHITE_STEPS + 1:, :3] == 0).all()
+    ink = np.zeros((16, 16), np.uint8)
+    ink[4, 2] = ink[4, 4] = 15                 # two dots, 1 px apart
+    cell, adv = latinfont.outlined((ink, 6), ramp[:, 3], new)
+    assert adv == 6 + latinfont.DIALOGUE_ADVANCE
+    row = cell[4]
+    white = (row >= 1) & (row <= latinfont.WHITE_STEPS)
+    assert white[3] and white[5] and not white[4]   # shifted 1 px right, gap still open
+    assert row[4] == latinfont.BLACK               # and the gap is outline

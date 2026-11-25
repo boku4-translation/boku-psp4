@@ -155,6 +155,28 @@ class Debugger:
     def hold(self, buttons: dict[str, bool]) -> None:
         self.call("input.buttons.send", buttons=buttons)
 
+    def pause(self) -> bool:
+        """Pause the CPU; True if this call paused it (False: it was already paused)."""
+        if self.call("cpu.status").get("stepping"):
+            return False
+        self.send("cpu.stepping")
+        try:
+            self.wait_event("cpu.stepping", timeout=3.0)
+        except (OSError, DebuggerError):
+            if not self.call("cpu.status").get("stepping"):
+                raise
+        return True
+
+    def resume(self) -> None:
+        if not self.call("cpu.status").get("stepping"):
+            return
+        self.send("cpu.resume")
+        try:
+            self.wait_event("cpu.resume", timeout=3.0)
+        except (OSError, DebuggerError):
+            if self.call("cpu.status").get("stepping"):
+                raise
+
     def screenshot_png(self) -> bytes:
         """PNG of the current output frame. Pauses the CPU briefly if it is running."""
         # cpu.stepping / cpu.resume reply only with a broadcast event (no ticket).
@@ -219,6 +241,10 @@ def capture_window(pid: int) -> "Capture":
     if not found:
         raise DebuggerError(f"no visible window for pid {pid}")
     hwnd = found[0]
+    if user32.IsIconic(hwnd):          # minimized: restore it without taking focus
+        SW_SHOWNOACTIVATE = 4
+        user32.ShowWindow(hwnd, SW_SHOWNOACTIVATE)
+        time.sleep(0.5)
     rect = wintypes.RECT()
     user32.GetClientRect(hwnd, ctypes.byref(rect))
     w, h = rect.right, rect.bottom
@@ -285,17 +311,28 @@ def thumb_distance(a: bytes, b: bytes) -> float:
     return sum(abs(x - y) for x, y in zip(a, b)) / len(a)
 
 
-def write_harness_ini(path: Path, port: int, backend: str = "3 (VULKAN)") -> None:
+# Pixel-exact capture (vwf-check): the PSP frame at 1x, scaled to the window by whole
+# pixels without filtering, so every PSP pixel is a solid NxN block in the capture.
+NATIVE_1X = {"InternalResolution": "1", "BufferFiltering": "2", "TextureFiltering": "2",
+             "DisplayIntegerScale": "True"}
+# [General] keys that pin the window so the client area holds the frame at 3x (1440x816).
+WINDOW_3X = {"WindowWidth": "1462", "WindowHeight": "902"}
+
+
+def write_harness_ini(path: Path, port: int, backend: str = "3 (VULKAN)",
+                      graphics: dict[str, str] | None = None, general: dict[str, str] | None = None) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    extra = "".join(f"{k} = {v}\n" for k, v in (graphics or {}).items())
+    gen = "".join(f"{k} = {v}\n" for k, v in (general or {}).items())
     path.write_text(
         "[General]\n"
         "RemoteDebuggerOnStartup = True\n"
         "RemoteDebuggerLocal = True\n"
         f"RemoteISOPort = {port}\n"
         "CheckForNewVersion = False\n"
-        "FirstRun = False\n"
+        "FirstRun = False\n" + gen +
         "[Graphics]\n"
-        f"GraphicsBackend = {backend}\n",
+        f"GraphicsBackend = {backend}\n" + extra,
         encoding="utf-8",
     )
 
@@ -304,7 +341,9 @@ HARNESS_INI = "boku4-harness.ini"
 
 
 def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float = 60.0,
-           state: Path | None = None) -> tuple[subprocess.Popen, Debugger]:
+           state: Path | None = None,
+           graphics: dict[str, str] | None = None,
+           general: dict[str, str] | None = None) -> tuple[subprocess.Popen, Debugger]:
     """Start PPSSPP on `iso` and return (process, connected debugger) once the game runs.
 
     PPSSPP resolves `--config=<name>` inside memstick/PSP/SYSTEM (an absolute
@@ -312,7 +351,8 @@ def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float =
     harness ini is written there. `state` loads a savestate right after boot
     (PPSSPP's --state= flag).
     """
-    write_harness_ini(exe.parent / "memstick" / "PSP" / "SYSTEM" / HARNESS_INI, port)
+    write_harness_ini(exe.parent / "memstick" / "PSP" / "SYSTEM" / HARNESS_INI, port, graphics=graphics,
+                      general=general)
     args = [str(exe), f"--config={HARNESS_INI}"]
     if state is not None:
         args.append(f"--state={state.resolve()}")

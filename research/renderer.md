@@ -27,7 +27,7 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
   - 0x8000 ends the string; 0x8002 ends the page (the rest is drawn later); 0x8001 returns the pen to the start and steps one line; 0x8008 / 0x8009 switch to / from a second colour (the text system's +0x24).
   - Cell 0x000 (full-width space) only advances the pen.
   - Any other cell: remap (vertical: `0x088E3068`, horizontal: `0x088E333C`, the vertical/horizontal punctuation forms), look up its page and UV (`0x088E2EA0`: page = cell / 1024, u = cell % 32 * 16, v = cell / 32 % 32 * 16), take a sprite from the pool (`0x088E406C`, **pages 0 and 1 only**), write x, y, size, UV and colour, then advance by the fixed +0x1E.
-- The engine draws a 1 px dark drop shadow at (+1, +1) under each glyph (visible in captures).
+- The engine draws a drop shadow under each glyph: the same sprite at (+1, +1), black, alpha 0xC0 x the texel alpha (measured to the pixel by `boku4 vwf-check`).
 - **The horizontal path works for dialogue as is.** Clearing +0x34 on the dialogue item gives left-to-right rows, newlines become line breaks, and the brackets switch to their horizontal forms.
 
 ## Dialogue message
@@ -42,13 +42,29 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
   - `0x088E3590` (pen x += fixed advance): the advance comes from the table when the cell is ours.
 - **Wrapping and paging are offline.** The build inserts 0x8001 and 0x8002 using `src/boku4/vwf.py`, which mirrors this layout. The asm never measures text.
 - **Checked in PPSSPP** (2026-11-25, a test table with kana at 9 px and one kana marked blank): rows at y 196, kana packed at 9 px, kanji at 18 px, the blank cell drawn as a gap.
+- **Draw order:** each glyph is drawn as its shadow sprite and then the glyph sprite, glyph after glyph (not all shadows first). `vwf.draw` mirrors this, and `boku4 vwf-check` confirms it to the pixel.
+
+## Dialogue font style (owner pick "Row 3", 2026-11-25)
+- Small Latin glyphs with only the engine shadow were hard to read on bright scenes and small screens. The owner compared mock-ups (shadow, outline, band, bold, a grey-level redraw) and picked bold + outline with softened edges.
+- `boku4 font --inject` rewrites both palettes of `sysdata.bin[3]` as 11 white alpha steps (the game's own ramp, resampled) and 4 black steps (alpha 0x40/0x80/0xC0/0xFF), and remaps every Japanese texel to the nearest white step. Our glyphs are shifted 1 px right in their cells, made bold (the added column at 65%, never closing a 1 px gap), and outlined: black 0xFF on edges, 0x80 at corners. Advance = drawn width + 2. Code: `latinfont.outlined`, `latinfont.inject_dialogue`.
+- The outline is clipped where a glyph touches the cell's top or bottom row (54 accented capitals, 42 descenders).
+- `widths.bin` is shared by every horizontal text item, so plain glyphs in `def_font.bin` (menus) also get the +2 advance until S12 decides the menu style.
+
+## Horizontal shade (`asm/shade.asm`)
+- Both shade styles jump to our method instead (the `j` at `0x088E4950` and `0x088E4958`). It draws the object's colour as a full-width band from y 188 to the screen bottom, with a 20 px soft edge above it, using the game's own helpers. The game still decides when the shade is drawn.
 
 ## Dev notes
 - **Live RAM patches on a savestate need the interpreter.** Code written through the debugger is ignored by PPSSPP's JIT where a block is already compiled. Run with `[CPU] CPUCore = 0`. Code in our free space can't be tested this way at all: in a savestate made on the original EBOOT that memory belongs to the heap. Boot a built ISO instead (`smoke`, about 60 s).
 - With 128 KB of free space, map data loads 0x20000 higher than on the original (the heap starts after our module), for example the first dialogue at 0x08F608CC.
 
+## Dialogue shade
+The dark band at the right edge in dialogue scenes is drawn by the dialogue system, not by the scene picture. Found with a PPSSPP GE frame dump (`gpu.record.dump`) and a write breakpoint on the display list (2026-11-25).
+- **Dispatch `0x088E4928`** (called from the message loop at `0x088E7960` every frame, a0 = msg obj+0x10): nothing when the object is off (+0x22 = 0); style +0x21 = 1 jumps to `0x088E42E8` (right edge), = 2 to `0x088E40F0` (left edge, sprite from 0 to 0x30 + 16n). Object: +0x04 GE context, +0x08..+0x0B colour RGBA (black, alpha 0x99 in the opening scene), +0x20 a count `n`. (The word `0x08A8128C` also holds `0x088E42E8`, but it is not how the method is reached.)
+- **Geometry**, untextured, through mode, s16 positions: a sprite from x0 = `0x1B0 - 16*n` to 480, y 0 to 272, in the colour; then two triangles from x0 - 24 to x0 whose left vertices have alpha 0x01 (a 24 px soft edge). With n = 1, x0 = 416.
+- **Palettes:** each dialogue font page (`sysdata.bin[3]`, PIM2 0 and 1) has its own 16-entry CLUT, and the game uses it as stored: recolouring entry 15 of page 0 and page 1 recoloured exactly the Latin cells on each page in PPSSPP. So glyph cells can carry dark texels (an outline) at no sprite cost.
+
 ## Open
 - The sprite pool size (English pages carry about 3x more glyphs than Japanese ones).
-- A backdrop for the English rows. The dark gradient at the right edge is not part of the dialogue: it is there with no dialogue up and missing in other scenes (it belongs to the scene picture). So the game draws dialogue with only the drop shadow, and the English rows get the same. Whether light scenes need a band behind the rows (a second, black-tinted item stretching one of our cells) is for part 2 to judge on captures.
+- What sets the shade's count `n` (+0x20), and whether any dialogue is shown without the shade.
 - 0x8002's parameter (seemingly a voice time) and the typewriter speed with longer English text.
 - The line-break table in `sysdata.bin[15]`: not read by these routines (it may be used when the game itself breaks lines elsewhere).

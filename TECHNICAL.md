@@ -51,7 +51,9 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | `script-pack` (game-order script `work/script-ja.txt`, `work/text/scenes.tsv` with day/voice/dup) | done; day placement approximate until S07 decodes the day variable | S05 |
 | `translation/layout.toml` (measured dialogue metrics) | done for the Japanese box; English box is S06 | S05 |
 | Renderer RE (research/renderer.md); `asm/vwf.asm` (horizontal dialogue, per-cell advance, blank cells); English box in layout.toml | done; English and accented text display in PPSSPP (3 full rows, 198 glyphs) | S06 part 1 |
-| Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; pixel calibration (30 lines) and typewriter/page timing open | S06 part 1 |
+| Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; typewriter/page timing open | S06 part 1 |
+| Dialogue look (D-008): bold outlined glyphs with split palettes, horizontal shade band (`asm/shade.asm`) | done; checked in PPSSPP | S06 part 2 |
+| `boku4 vwf-check` (30 rows, mirror `vwf.draw` vs PPSSPP at 1x, pixel for pixel), `boku4 dis` | done; passes (worst difference 1) | S06 part 2 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build

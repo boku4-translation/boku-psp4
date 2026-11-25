@@ -130,6 +130,18 @@ def _smoke(args: argparse.Namespace) -> int:
                      Path(args.save_state) if args.save_state else None, args.advance)
 
 
+def _vwf_check(args: argparse.Namespace) -> int:
+    from boku4 import vwfcheck
+
+    return vwfcheck.run(rebuild=not args.no_build, settle=args.settle, reuse=args.reuse)
+
+
+def _dis(args: argparse.Namespace) -> int:
+    from boku4 import dis
+
+    return dis.run(int(args.addr, 16), args.count, args.xref)
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="boku4", description=__doc__)
     sub = p.add_subparsers(dest="verb", required=True, metavar="<verb>")
@@ -194,6 +206,18 @@ def build_parser() -> argparse.ArgumentParser:
     sm.add_argument("--save-state", help="also save a PPSSPP savestate at the dialogue to this path")
     sm.add_argument("-v", "--verbose", action="store_true", help="log the message pointer every 0.5 s")
     sm.set_defaults(func=_smoke)
+
+    vc = sub.add_parser("vwf-check", help="calibration gate: font/calibration.txt in PPSSPP vs the vwf mirror, pixel for pixel")
+    vc.add_argument("--no-build", action="store_true", help="reuse build/vwf-check.iso")
+    vc.add_argument("--settle", type=float, default=0.25, help="seconds from a new string pointer to its first drawn frame")
+    vc.add_argument("--reuse", action="store_true", help="compare the shots of the last run again (no PPSSPP)")
+    vc.set_defaults(func=_vwf_check)
+
+    ds = sub.add_parser("dis", help="disassemble the static EBOOT at a vaddr, or list its xrefs (RE; prints only)")
+    ds.add_argument("addr", help="virtual address (hex)")
+    ds.add_argument("-n", "--count", type=int, default=40, help="instructions to print")
+    ds.add_argument("--xref", action="store_true", help="list jal / word references to addr instead")
+    ds.set_defaults(func=_dis)
 
     sp = sub.add_parser("script-pack", help="whole map script in game order -> work/script-ja.txt (never commit)")
     sp.add_argument("--out", help="script file (default: work/script-ja.txt)")

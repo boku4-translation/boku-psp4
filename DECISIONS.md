@@ -42,3 +42,11 @@ The owner read the S05 GO/NO-GO memo (text inventory: [research/surfaces.md](res
 | D-007.2 | Translation sessions | S09–S11 are **merged** where possible. S09 drafts the whole game in one session with the full Japanese loaded, in game order, committing per day. If S09 runs out of room it continues in parts (S09 part 2, ...), and each part still loads the full Japanese (only earlier English may be condensed). S10 is the independent review pass. S11 resolves the review flags, does the whole-game consistency review and the owner spot-check, and tags `m2-text`. |
 | D-007.3 | Name entry | **Latin keyboard.** The name-entry screen gets English letters: new keyboard rows, its layout tables, the keyboard texture and the EBOOT table that turns the name into the save title. Planned in S08 (text and tables) and S12 (texture). |
 | D-007.4 | Movie credits | **Leave the burned-in Japanese** in mv01/mv03 (credits, title card, signs). English goes on top through the S14 overlay. No re-encoded footage is shipped. |
+
+## D-008: English dialogue look (locked, 2026-11-25)
+The owner compared mock-ups in S06 (shadows, outline, band, bold, a grey-level redraw) against the original Japanese, then the chosen styles in PPSSPP. Engineering record: [research/renderer.md](research/renderer.md).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-008.1 | Dialogue glyphs | **Bold with a black outline, softened ("Row 3"):** the bold side at 65%, outline full on edges and half at corners, no second ring. The engine's own drop shadow stays. A grey-level redraw of the font was tried and not chosen. |
+| D-008.2 | Dialogue shade | The game's vertical shade becomes a **horizontal band** behind the English rows, in the game's own colour and opacity, shown exactly when the game shows its shade (no shade where the original has none). |

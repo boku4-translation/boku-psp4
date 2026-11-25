@@ -279,9 +279,112 @@ def inject(ofs3: bytes, glyphs: dict[str, Glyph], cm: dict[str, int]) -> bytes:
     return o.rewrite({p: pim2_write_4bpp(o.child(p), px) for p, px in pages.items()})
 
 
+# ---------------------------------------------------------------- dialogue style (S06 "G")
+#
+# The dialogue font (sysdata.bin[3]) gets our glyphs bold, with a 1 px black outline baked into
+# each cell. Both of its pages have a 16-entry palette of white at rising alpha, and the game uses
+# it as stored (research/renderer.md), so we rewrite it as 11 white steps and 4 black steps and
+# remap every Japanese texel to the nearest white step. The engine still draws its own shadow.
+
+WHITE_STEPS = 11                       # palette indices 1..11
+BLACK = 15                             # palette indices 12..15 are black; the outline uses 15
+BLACK_ALPHA = (0x40, 0x80, 0xC0, 0xFF)
+DIALOGUE_ADVANCE = 2                   # bold (+1) and 1 px between outlines (+1)
+
+
+def pim2_clut(b: bytes) -> tuple[int, np.ndarray]:
+    """(offset, 16x4 RGBA) of a single-picture PIM2's 32-bit CLUT."""
+    pic = 0x10
+    clut_size, img_size, hdr = struct.unpack_from("<IIH", b, pic + 4)
+    if clut_size != 64 or b[pic + 0x12] != 3:
+        raise ValueError("expected a 16-entry 32-bit CLUT")
+    at = pic + hdr + img_size
+    return at, np.frombuffer(b[at:at + 64], np.uint8).reshape(16, 4).copy()
+
+
+def dialogue_palette(old: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """(new 16x4 RGBA palette, old index -> new index map) for a white alpha-ramp palette."""
+    a_old = old[:, 3].astype(int)
+    new = np.zeros((16, 4), np.uint8)
+    new[0] = (255, 255, 255, 0)
+    for j in range(1, WHITE_STEPS + 1):                 # resample the game's own ramp
+        new[j] = (255, 255, 255, a_old[round(j * 15 / WHITE_STEPS)])
+    for k, a in enumerate(BLACK_ALPHA):
+        new[WHITE_STEPS + 1 + k] = (0, 0, 0, a)
+    remap = np.zeros(16, np.uint8)
+    for i in range(1, 16):
+        remap[i] = 1 + int(np.argmin(np.abs(new[1:WHITE_STEPS + 1, 3].astype(int) - a_old[i])))
+    return new, remap
+
+
+def _neighbours(mask: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+    """(pixels with an edge neighbour in mask, pixels with only a diagonal neighbour)."""
+    p = np.pad(mask, 1)
+    orth = np.zeros_like(mask)
+    diag = np.zeros_like(mask)
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            sh = p[1 + dy:17 + dy, 1 + dx:17 + dx]
+            if dx and dy:
+                diag |= sh
+            elif dx or dy:
+                orth |= sh
+    return orth, diag & ~orth
+
+
+def outlined(g: Glyph, old_alpha: np.ndarray, new_pal: np.ndarray) -> Glyph:
+    """Our glyph in the dialogue style (owner pick "Row 3", 2026-11-25), in new palette indices:
+    shifted 1 px right; bold, the added column at 65% so the bold side is soft; a black outline,
+    full on edges and half at corners."""
+    ink, width = g
+    alpha = old_alpha[ink].astype(int)                  # the look the plain glyph has in game
+    a = np.zeros((16, 16), int)
+    a[:, 1:] = alpha[:, :15]
+    # bold: every column doubled to the right, except where that would close a 1 px gap
+    # (the dots of a diaeresis, the stems of narrow letters)
+    grow = (a[:, :15] * 0.65).astype(int)
+    grow[:, :14][a[:, 2:16] > 0] = 0
+    a[:, 1:] = np.maximum(a[:, 1:], grow)
+    solid = a >= 0x80
+    white = new_pal[1:WHITE_STEPS + 1, 3].astype(int)
+    cell = np.zeros((16, 16), np.uint8)
+    on = a > 0
+    cell[on] = 1 + np.abs(white[None, :] - a[on][:, None]).argmin(1)
+    edge, corner = _neighbours(solid)
+    cell[corner & ~solid] = BLACK - 2                   # black, alpha 0x80
+    cell[edge & ~solid] = BLACK                         # black, alpha 0xFF
+    return cell, width + DIALOGUE_ADVANCE
+
+
+def inject_dialogue(ofs3: bytes, glyphs: dict[str, Glyph], cm: dict[str, int]) -> bytes:
+    """The dialogue font with the new palettes, remapped Japanese texels and our outlined glyphs."""
+    o = Ofs3(ofs3)
+    repl = {}
+    for p in range(len(o.entries)):
+        b = o.child(p)
+        if b[:4] != b"PIM2":
+            continue
+        at, old = pim2_clut(b)
+        new, remap = dialogue_palette(old)
+        px = remap[font.pim2_4bpp(b)]
+        for ch, cell in cm.items():
+            page, i = divmod(cell, font.PER_PAGE)
+            if page == p:
+                r, c = divmod(i, font.PER_ROW)
+                px[r * 16:r * 16 + 16, c * 16:c * 16 + 16] = outlined(glyphs[ch], old[:, 3], new)[0]
+        b = pim2_write_4bpp(b, px)
+        repl[p] = b[:at] + new.tobytes() + b[at + 64:]
+    return o.rewrite(repl)
+
+
+def dialogue_glyphs(glyphs: dict[str, Glyph]) -> dict[str, Glyph]:
+    """Glyphs with the dialogue-style advance (widths.bin is shared by every horizontal item)."""
+    return {ch: (ink, w + (DIALOGUE_ADVANCE if ink.any() else 0)) for ch, (ink, w) in glyphs.items()}
+
+
 def inject_sysdata(sysdata: bytes, glyphs: dict[str, Glyph], cm: dict[str, int], child: int = 3) -> bytes:
     outer = Ofs3(sysdata)
-    return outer.rewrite({child: inject(outer.child(child), glyphs, cm)})
+    return outer.rewrite({child: inject_dialogue(outer.child(child), glyphs, cm)})
 
 
 # ---------------------------------------------------------------- preview
@@ -367,7 +470,7 @@ def run(do_inject: bool, regen_charmap: bool, ja_tsv: Path | None = None) -> int
     validate_charmap(cm)
     out = config.BUILD / "font"
     out.mkdir(parents=True, exist_ok=True)
-    (out / "widths.bin").write_bytes(widths_bin(glyphs, cm))
+    (out / "widths.bin").write_bytes(widths_bin(dialogue_glyphs(glyphs), cm))
     render_preview(config.WORK / "font" / "latin-preview.png", glyphs)
     print(f"font: {len(glyphs)} glyphs, widths -> {out / 'widths.bin'}, preview -> work/font/latin-preview.png")
     if do_inject:

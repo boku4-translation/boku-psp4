@@ -19,7 +19,7 @@ from boku4 import config, ppsspp
 MSG_OBJ = 0x08ADC584   # static global (EBOOT bss, vaddr) -> message object
 MSG_STR = 0x20         # field: pointer to the current string (u16 glyph indices)
 RAM_LO, RAM_HI = 0x08800000, 0x0A000000
-MAX_GLYPH = 0x624
+MAX_GLYPH = 0x7FF      # any cell of the two font pages (our Latin cells reach 0x7FF)
 
 
 def current_string(dbg: ppsspp.Debugger) -> int | None:
@@ -41,23 +41,10 @@ def run(iso: Path, out: Path, timeout: float = 150.0, log: bool = False,
     exe = config.ppsspp()
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port())
     t0 = time.monotonic()
-    found = None
     try:
-        k = 0
-        while time.monotonic() - t0 < timeout:
-            time.sleep(0.5)
-            ptr = current_string(dbg)
-            if log:
-                obj = dbg.read_u32(MSG_OBJ)
-                print(f"smoke: t={time.monotonic() - t0:5.1f}s obj={obj:08X} str={ptr and hex(ptr)}")
-            if ptr is not None:
-                found = ptr
-                time.sleep(2.0)   # let the text finish typing out
-                break
-            k += 1
-            if k % 5 == 0:        # one press every 2.5 s
-                presses = k // 5
-                dbg.press("start" if presses > 12 and presses % 2 else "circle", 6)
+        found = to_first_dialogue(dbg, timeout, log)
+        if found is not None:
+            time.sleep(2.0)   # let the text finish typing out
         if found is None:
             print(f"smoke: no dialogue within {timeout:.0f}s")
             return 1
@@ -88,6 +75,25 @@ def run(iso: Path, out: Path, timeout: float = 150.0, log: bool = False,
         o.with_suffix(".txt").write_text(t + "\n", encoding="utf-8")
         print(f"smoke: string #{n} at 0x{ptr:08X}; wrote {o}")
     return 0 if len(extra) == advance else 1
+
+
+def to_first_dialogue(dbg: ppsspp.Debugger, timeout: float = 150.0, log: bool = False) -> int | None:
+    """Play the new-game path until the first dialogue string is up; its address or None."""
+    t0 = time.monotonic()
+    k = 0
+    while time.monotonic() - t0 < timeout:
+        time.sleep(0.5)
+        ptr = current_string(dbg)
+        if log:
+            obj = dbg.read_u32(MSG_OBJ)
+            print(f"smoke: t={time.monotonic() - t0:5.1f}s obj={obj:08X} str={ptr and hex(ptr)}")
+        if ptr is not None:
+            return ptr
+        k += 1
+        if k % 5 == 0:        # one press every 2.5 s
+            presses = k // 5
+            dbg.press("start" if presses > 12 and presses % 2 else "circle", 6)
+    return None
 
 
 def _next_string(dbg: ppsspp.Debugger, prev: int, timeout: float = 30.0) -> int | None:
