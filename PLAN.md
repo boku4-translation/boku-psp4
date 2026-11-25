@@ -7,7 +7,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S00 | M0 Setup | Bootstrap: repo, guardrails, `doctor`, tools | done |
 | S01 | M1 Tooling | Container round-trip: import, DFI/OFS3/gzip/gzx, ISO rewriter, `build --null` | done |
 | S02 | M1 | EBOOT spike: decryption, segments, armips hello, distribution method | done |
-| S03 | M1 | Glyph table and PPSSPP harness, `smoke` | todo |
+| S03 | M1 | Glyph table and PPSSPP harness, `smoke` | done |
 | S04 | M1 | Event bytecode, `extract`, reinserter | todo |
 | S05 | M1 | Text inventory, layout metrics, GO/NO-GO memo | todo |
 | T1 | M1 | Test trim (mutation testing) | todo |

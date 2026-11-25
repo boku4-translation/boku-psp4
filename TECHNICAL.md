@@ -8,8 +8,10 @@ boku-psp4/
                     iso.py, dfi.py, containers.py (formats: see research/containers.md)
                     importer.py (`import`), build.py (`build`), ppsspp.py + emu.py (`emu`)
                     prx.py (PRX parse/relocate/static), eboot.py (EBOOT pipeline: research/eboot.md)
+                    font.py (atlas, sheets, glyph table), glyphocr.py (template OCR), textscan.py (heuristic
+                    string scan) - research/glyphs.md; smoke.py (`smoke`) - research/harness.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm
-  translation/en/ translation TSVs (S07+)
+  translation/     glyphs.tsv (glyph table, the only CJK file: D-006); en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font (S06)
   research/       reverse-engineering notes
@@ -19,7 +21,7 @@ boku-psp4/
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
-  audit-cjk-allow.txt  CJK allowlist (empty by design)
+  audit-cjk-allow.txt  CJK allowlist (only translation/glyphs.tsv, D-006)
 ```
 Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.tsv` hashes, `fingerprints.npy` audit index), `work/` (scratch and caches), `build/`, `release/`, `local.toml`, `CLAUDE.local.md`, `.claude/settings.local.json`, disc images, ELF/PRX/BIN files.
 
@@ -34,7 +36,9 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | `build --null` (byte-identical), `build --recompress` (boots to title) | done | S01 |
 | `emu`: boot, window capture, thumbnail compare | done | S01 |
 | EBOOT: decrypt (pspdecrypt), static base + 128 KB free space, armips, patch records, `build --eboot` | done; hello patch skips the boot logos | S02 |
-| All other verbs | stubs ("not implemented (Sxx)") | S02–S16 |
+| Font atlas decode, `render-font` sheets (+ `--ocr`), glyphs.tsv (99.68% labeled, text-checked) | done | S03 |
+| Harness: memory read/write, buttons, savestates (F2 hotkey / `--state=`), `smoke` (RAM-detected first dialogue) | done; Windows only | S03 |
+| All other verbs | stubs ("not implemented (Sxx)") | S04–S16 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -62,6 +66,13 @@ uv run boku4 emu build/boku4-null-eboot.iso --wait 20 --compare work/ref-title.p
 ```
 `--eboot` decrypts the disc's EBOOT into `work/eboot/`, converts it to a static ELF with free space (`work/eboot/base.elf`), and assembles `asm/main.asm` into `work/eboot/patched.elf`. It then derives the patch record from those two and applies the record to make the EBOOT that goes into the ISO.
 `emu` captures the PPSSPP window with Win32 PrintWindow, because the debugger's `gpu.buffer.screenshot` fails while paused on every backend in 1.20.4. The window must be visible (not minimized) and the capture is Windows-only for now. Captures hold game pixels and stay in `work/`.
+
+Font and harness (research/glyphs.md, research/harness.md):
+```
+uv run boku4 render-font [--ocr]        # labeled glyph sheets in work/font/ (game pixels)
+uv run boku4 smoke [iso] [--save-state work/states/first-dialogue.ppst]   # exit 1 if no dialogue
+```
+`smoke` writes the capture plus the decoded dialogue (`work/smoke.txt`). Savestates go through PPSSPP's F2 hotkey because the 1.20.4 WebSocket API has none; loading uses `--state=`.
 
 ### External tools (run as separate programs; never vendored)
 | Tool | Version | License | Used for |

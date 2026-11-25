@@ -1,2 +1,4 @@
 # Text files allowed to contain CJK characters (fnmatch globs on repo paths).
-# Empty by design: no Japanese is committed. A glyph table here needs an owner ruling (S03).
+# No Japanese is committed, with one exception by owner ruling D-006 (2026-11-25):
+# the glyph table, single characters only, no game sentences.
+translation/glyphs.tsv

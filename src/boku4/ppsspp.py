@@ -133,6 +133,28 @@ class Debugger:
     def status(self) -> dict:
         return self.call("game.status")
 
+    # --- memory (PSP virtual addresses, e.g. 0x08804000) ---
+    def read(self, address: int, size: int) -> bytes:
+        return base64.b64decode(self.call("memory.read", address=address, size=size)["base64"])
+
+    def write(self, address: int, data: bytes) -> None:
+        self.call("memory.write", address=address, base64=base64.b64encode(data).decode())
+
+    def read_u32(self, address: int) -> int:
+        return self.call("memory.read_u32", address=address)["value"] & 0xFFFFFFFF
+
+    def write_u32(self, address: int, value: int) -> None:
+        self.write(address, struct.pack("<I", value & 0xFFFFFFFF))
+
+    # --- input. Button names: cross circle square triangle up down left right
+    #     start select ltrigger rtrigger (PPSSPP InputSubscriber). ---
+    def press(self, button: str, frames: int = 4) -> None:
+        """Press and release one button; the press lasts `frames` frames."""
+        self.call("input.buttons.press", button=button, duration=frames)
+
+    def hold(self, buttons: dict[str, bool]) -> None:
+        self.call("input.buttons.send", buttons=buttons)
+
     def screenshot_png(self) -> bytes:
         """PNG of the current output frame. Pauses the CPU briefly if it is running."""
         # cpu.stepping / cpu.resume reply only with a broadcast event (no ticket).
@@ -281,16 +303,20 @@ def write_harness_ini(path: Path, port: int, backend: str = "3 (VULKAN)") -> Non
 HARNESS_INI = "boku4-harness.ini"
 
 
-def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT,
-           boot_timeout: float = 60.0) -> tuple[subprocess.Popen, Debugger]:
+def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float = 60.0,
+           state: Path | None = None) -> tuple[subprocess.Popen, Debugger]:
     """Start PPSSPP on `iso` and return (process, connected debugger) once the game runs.
 
     PPSSPP resolves `--config=<name>` inside memstick/PSP/SYSTEM (an absolute
     path is silently ignored and the main ppsspp.ini is used instead), so the
-    harness ini is written there.
+    harness ini is written there. `state` loads a savestate right after boot
+    (PPSSPP's --state= flag).
     """
     write_harness_ini(exe.parent / "memstick" / "PSP" / "SYSTEM" / HARNESS_INI, port)
-    proc = subprocess.Popen([str(exe), f"--config={HARNESS_INI}", str(iso)])
+    args = [str(exe), f"--config={HARNESS_INI}"]
+    if state is not None:
+        args.append(f"--state={state.resolve()}")
+    proc = subprocess.Popen(args + [str(iso)])
     end = time.monotonic() + boot_timeout
     last: Exception | None = None
     while time.monotonic() < end:
@@ -306,6 +332,57 @@ def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT,
         time.sleep(1.0)
     proc.kill()
     raise DebuggerError(f"game did not start within {boot_timeout}s ({last})")
+
+
+def _main_window(pid: int) -> int:
+    import ctypes
+    from ctypes import wintypes
+
+    user32 = ctypes.windll.user32
+    found: list[int] = []
+
+    @ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+    def enum(hwnd, _):
+        owner = wintypes.DWORD()
+        user32.GetWindowThreadProcessId(hwnd, ctypes.byref(owner))
+        if owner.value == pid and user32.IsWindowVisible(hwnd) and not user32.GetWindow(hwnd, 4):
+            found.append(hwnd)
+        return True
+
+    user32.EnumWindows(enum, 0)
+    if not found:
+        raise DebuggerError(f"no visible window for pid {pid}")
+    return found[0]
+
+
+def save_state(exe: Path, proc: subprocess.Popen, dest: Path, timeout: float = 10.0) -> Path:
+    """Save to PPSSPP slot 0 with its default hotkey (F2) and copy the file to `dest`.
+
+    The WebSocket API in 1.20.4 has no savestate events, so this posts the key
+    to the emulator window (Windows only). Savestates hold game memory: work/ only.
+    """
+    import ctypes
+    import shutil
+
+    slot = exe.parent / "memstick" / "PSP" / "PPSSPP_STATE"
+    before = {p: p.stat().st_mtime for p in slot.glob("*.ppst")} if slot.is_dir() else {}
+    user32 = ctypes.WinDLL("user32")
+    user32.PostMessageW.argtypes = [ctypes.c_void_p, ctypes.c_uint, ctypes.c_size_t, ctypes.c_ssize_t]
+    hwnd = _main_window(proc.pid)
+    VK_F2, WM_KEYDOWN, WM_KEYUP = 0x71, 0x100, 0x101
+    user32.PostMessageW(hwnd, WM_KEYDOWN, VK_F2, 0x003C0001)
+    time.sleep(0.1)
+    user32.PostMessageW(hwnd, WM_KEYUP, VK_F2, 0xC03C0001)
+    end = time.monotonic() + timeout
+    while time.monotonic() < end:
+        time.sleep(0.5)
+        for p in slot.glob("*_0.ppst"):
+            if before.get(p) != p.stat().st_mtime:
+                time.sleep(0.5)  # let the write finish
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, dest)
+                return dest
+    raise DebuggerError("savestate did not appear (is the window focused/visible?)")
 
 
 def quit_(proc: subprocess.Popen, dbg: Debugger | None) -> None:

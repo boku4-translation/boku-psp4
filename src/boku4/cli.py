@@ -9,7 +9,6 @@ from pathlib import Path
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
     "extract": ("S04", "extract text tables from the imported disc"),
-    "smoke": ("S03", "boot a build in PPSSPP and screenshot the first dialogue"),
     "lint": ("S07", "lint translation tables"),
     "render": ("S07", "render translated lines with the VWF mirror"),
     "reader": ("S07", "write the local side-by-side reader page"),
@@ -77,6 +76,35 @@ def _emu(args: argparse.Namespace) -> int:
                     args.threshold)
 
 
+def _render_font(args: argparse.Namespace) -> int:
+    from boku4 import font
+
+    out = Path(args.out)
+    paths = font.render_sheets(out, args.per_sheet)
+    print(f"render-font: wrote {len(paths)} sheets to {out}")
+    if args.ocr:
+        from boku4 import glyphocr
+
+        table = font.load_table() if font.TABLE.is_file() else {}
+        rows, disagree = [], 0
+        for i, cands in glyphocr.propose(font.atlas()):
+            label = table.get(i, ("", ""))[0]
+            disagree += bool(label) and label != cands[0][0]
+            rows.append(f"{i:03X}\t{label}\t" + " ".join(f"{c}:{v:.2f}" for c, v in cands))
+        (out / "ocr.tsv").write_text("index\tlabel\tocr_top3\n" + "\n".join(rows) + "\n",
+                                     encoding="utf-8", newline="\n")
+        print(f"render-font: wrote {out / 'ocr.tsv'} (OCR top-1 differs from glyphs.tsv on {disagree})")
+    return 0
+
+
+def _smoke(args: argparse.Namespace) -> int:
+    from boku4 import config, smoke
+
+    iso = Path(args.iso) if args.iso else config.iso()
+    return smoke.run(iso, Path(args.out), args.timeout, args.verbose,
+                     Path(args.save_state) if args.save_state else None)
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="boku4", description=__doc__)
     sub = p.add_subparsers(dest="verb", required=True, metavar="<verb>")
@@ -108,6 +136,21 @@ def build_parser() -> argparse.ArgumentParser:
     e.add_argument("--compare", help="reference PNG thumbnail (.thumb) from an earlier capture")
     e.add_argument("--threshold", type=float, default=12.0, help="max mean luma difference (0-255)")
     e.set_defaults(func=_emu)
+
+    f = sub.add_parser("render-font", help="render labeled font sheets into work/ (game pixels: never commit)")
+    f.add_argument("--out", default="work/font", help="output folder")
+    f.add_argument("--per-sheet", type=int, default=256)
+    f.add_argument("--ocr", action="store_true",
+                   help="also write ocr.tsv: template-OCR top-3 per glyph vs glyphs.tsv (Windows)")
+    f.set_defaults(func=_render_font)
+
+    sm = sub.add_parser("smoke", help="boot an ISO, play to the first dialogue, detect it in RAM, capture it")
+    sm.add_argument("iso", nargs="?", help="ISO to boot (default: the original from local.toml)")
+    sm.add_argument("--out", default="work/smoke.png", help="PNG to write")
+    sm.add_argument("--timeout", type=float, default=150.0, help="seconds before giving up")
+    sm.add_argument("--save-state", help="also save a PPSSPP savestate at the dialogue to this path")
+    sm.add_argument("-v", "--verbose", action="store_true", help="log the message pointer every 0.5 s")
+    sm.set_defaults(func=_smoke)
 
     a = sub.add_parser("audit", help="legal/size audit (pre-commit hook)")
     a.add_argument("target", nargs="?", choices=["payload"], help="payload audit (S15)")
