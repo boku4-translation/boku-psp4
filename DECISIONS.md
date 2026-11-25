@@ -32,3 +32,13 @@ The patcher decrypts the user's own `EBOOT.BIN` locally with pspdecrypt, run as 
 
 ## D-006: Glyph table is committed (locked, 2026-11-25)
 `translation/glyphs.tsv` maps each font cell to its character and is committed. It is the single CJK exception in `audit-cjk-allow.txt`: single characters only, no game sentences. Reason: it was made by vision labeling plus a proofread of the decoded text, so it cannot be regenerated on a user's machine. How it was made: [research/glyphs.md](research/glyphs.md).
+
+## D-007: GO after M1, and scope rulings from S05 (locked, 2026-11-25)
+The owner read the S05 GO/NO-GO memo (text inventory: [research/surfaces.md](research/surfaces.md)).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-007.1 | GO/NO-GO | **GO**, full scope as in D-001.1. |
+| D-007.2 | Translation sessions | S09–S11 are **merged** where possible. S09 drafts the whole game in one session with the full Japanese loaded, in game order, committing per day. If S09 runs out of room it continues in parts (S09 part 2, ...), and each part still loads the full Japanese (only earlier English may be condensed). S10 is the independent review pass. S11 resolves the review flags, does the whole-game consistency review and the owner spot-check, and tags `m2-text`. |
+| D-007.3 | Name entry | **Latin keyboard.** The name-entry screen gets English letters: new keyboard rows, its layout tables, the keyboard texture and the EBOOT table that turns the name into the save title. Planned in S08 (text and tables) and S12 (texture). |
+| D-007.4 | Movie credits | **Leave the burned-in Japanese** in mv01/mv03 (credits, title card, signs). English goes on top through the S14 overlay. No re-encoded footage is shipped. |
