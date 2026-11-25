@@ -18,7 +18,14 @@ max_cells_per_column = 16 # (272 - 14) / 16; the game's own text uses up to 15 (
 max_columns_per_page = 3  # used by 99.9% of pages; 4-9 occur on 43 pages (lists, letters)
 newline_indent = 1        # a newline is followed by one full-width space cell
 
-# The English box is S06's to design (horizontal text, VWF). Placeholders until then;
-# lint must treat these as unset.
+# The English box (S06): horizontal rows at the bottom of the screen, drawn by the game's own
+# horizontal layout routine with our VWF hook (research/renderer.md, asm/vwf.asm). The build
+# wraps and pages offline with src/boku4/vwf.py, which reads these numbers. Change them only
+# together with the EN_* constants in asm/vwf.asm.
 [dialogue.en]
-designed_in = "S06"
+x = 16                    # pen start x (left edge of the first cell)
+y = 196                   # top of the first row's cells
+line_pitch = 18           # 16 px cell + 2
+max_width = 448           # px per row: x 16..464, 16 px margins
+lines_per_page = 3        # rows 196, 214, 232 (bottom 248); a 4th row would end at 266
+fixed_advance = 18        # cells that are not ours (left-over Japanese) keep 16 + 2

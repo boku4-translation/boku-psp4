@@ -9,6 +9,8 @@ Modes:
   --eboot       (with either mode) also replace EBOOT.BIN with our patched,
                 decrypted EBOOT (see src/boku4/eboot.py and research/eboot.md).
   --text TSV    (with either mode) replace map texts (boku4.extract, research/event-bytecode.md).
+  --font        (with either mode) use the fonts with our Latin cells from `boku4 font --inject`
+                (build/font/; research/renderer.md).
 Later sprints add --lang (S07).
 """
 
@@ -25,6 +27,7 @@ from boku4 import config, dfi, iso
 
 IDX_PATH = "PSP_GAME/USRDIR/cdimg.idx"
 IMG_PATH = "PSP_GAME/USRDIR/cdimg0.img"
+FONT_MEMBERS = {"system/sysdata.bin": "sysdata.bin", "font/def_font.bin": "def_font.bin"}
 
 
 def recompress(b: bytes, level: int = 9) -> bytes:
@@ -76,7 +79,7 @@ def patched_eboot(image: iso.IsoImage, log=print) -> bytes:
 
 
 def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
-          texts: dict[str, str] | None = None, log=print) -> str:
+          texts: dict[str, str] | None = None, with_font: bool = False, log=print) -> str:
     """Build `out_iso` from `src_iso`; returns its SHA-256."""
     t0 = time.monotonic()
     out_iso.parent.mkdir(parents=True, exist_ok=True)
@@ -111,6 +114,14 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                 f = next(f for f in index.files if f.path == path)
                 replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
             log(f"text: {len(texts)} texts in {len(extract.map_replacements(texts))} maps")
+
+        if with_font:
+            for path, name in FONT_MEMBERS.items():
+                src = config.BUILD / "font" / name
+                if not src.is_file():
+                    raise FileNotFoundError(f"{src} missing: run `boku4 font --inject` first")
+                replaced[path] = src.read_bytes()
+            log("font: sysdata.bin and def_font.bin with our Latin cells")
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))

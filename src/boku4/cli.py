@@ -64,8 +64,9 @@ def _build(args: argparse.Namespace) -> int:
         from boku4 import extract
 
         texts = extract.read_tsv(Path(args.text))
-    digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts)
-    if args.mode == "null" and not args.eboot and not args.text:
+    digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
+                         with_font=args.font)
+    if args.mode == "null" and not args.eboot and not args.text and not args.font:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
         return 0 if same else 1
@@ -108,6 +109,12 @@ def _render_font(args: argparse.Namespace) -> int:
     return 0
 
 
+def _font(args: argparse.Namespace) -> int:
+    from boku4 import latinfont
+
+    return latinfont.run(args.inject, args.charmap)
+
+
 def _script_pack(args: argparse.Namespace) -> int:
     from boku4 import scriptpack
 
@@ -141,6 +148,7 @@ def build_parser() -> argparse.ArgumentParser:
                       help="repack without changes; must be byte-identical")
     mode.add_argument("--recompress", dest="mode", action="store_const", const="recompress",
                       help="recompress every gzip/gzx member (writer stress test)")
+    b.add_argument("--font", action="store_true", help="use build/font/ (our Latin cells; run `boku4 font --inject` first)")
     b.add_argument("--level", type=int, default=9, help="zlib level for --recompress (1 = grow members)")
     b.add_argument("--eboot", action="store_true",
                    help="also patch the EBOOT (decrypt, armips asm/main.asm, apply the patch record)")
@@ -169,6 +177,13 @@ def build_parser() -> argparse.ArgumentParser:
     f.add_argument("--ocr", action="store_true",
                    help="also write ocr.tsv: template-OCR top-3 per glyph vs glyphs.tsv (Windows)")
     f.set_defaults(func=_render_font)
+
+    ft = sub.add_parser("font", help="build our Latin font: widths.bin, preview PNG, optional patched game fonts")
+    ft.add_argument("--inject", action="store_true",
+                    help="also write build/font/sysdata.bin and def_font.bin with our glyphs (game bytes: build/ only)")
+    ft.add_argument("--charmap", action="store_true",
+                    help="regenerate font/charmap.tsv from cell usage in work/text/ja.tsv")
+    ft.set_defaults(func=_font)
 
     sm = sub.add_parser("smoke", help="boot an ISO, play to the first dialogue, detect it in RAM, capture it")
     sm.add_argument("iso", nargs="?", help="ISO to boot (default: the original from local.toml)")

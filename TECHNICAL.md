@@ -13,11 +13,13 @@ boku-psp4/
                     events.py (map event layout, text splice writer), textcodec.py (text notation),
                     extract.py (`extract`, `build --text`) - research/event-bytecode.md
                     scriptpack.py (`script-pack`: game-order script, scene/day table) - research/surfaces.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm
+                    latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
+                    mirror: wrap, pages, render) - research/renderer.md
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
-  font/           our Latin font (S06)
+  font/           our Latin font: latin.txt (glyphs + widths), compose.tsv (accents), charmap.tsv (char -> cell)
   research/       reverse-engineering notes
   tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
@@ -48,6 +50,8 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Text surface inventory (`research/surfaces.tsv`): 25 groups, all with a path in; texture triage | done; open: name-entry keyboard, fragment-built text, vertical sumo captions, movie credits | S05 |
 | `script-pack` (game-order script `work/script-ja.txt`, `work/text/scenes.tsv` with day/voice/dup) | done; day placement approximate until S07 decodes the day variable | S05 |
 | `translation/layout.toml` (measured dialogue metrics) | done for the Japanese box; English box is S06 | S05 |
+| Renderer RE (research/renderer.md); `asm/vwf.asm` (horizontal dialogue, per-cell advance, blank cells); English box in layout.toml | done; English and accented text display in PPSSPP (3 full rows, 198 glyphs) | S06 part 1 |
+| Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; pixel calibration (30 lines) and typewriter/page timing open | S06 part 1 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
@@ -99,6 +103,7 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
 | pspdecrypt | 1.0 | GPLv3 | EBOOT decryption (dev and patcher) |
 | vgmstream-cli | r2168 | ISC-style | decoding SGXD voice (S14) |
 | 7-Zip | 26.01 | LGPL | archive handling |
+| capstone (Python, dev only) | 5.0 | BSD-3 | disassembling the EBOOT for RE |
 
 ### PPSSPP configuration (portable)
 - Portable mode means **no** `installed.txt` next to the exe. With that file present, PPSSPP uses Documents instead. The memstick is `<exe dir>/memstick/`.
@@ -109,6 +114,12 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
   - `CheckForNewVersion = False`
 - Side effect: while the web server runs, PPSSPP reports its LAN IP and port to `report.ppsspp.org` about every 9 minutes (`Core/WebServer.cpp`, `RegisterServer`). No setting turns this off.
 - `boku4 emu` writes its own `memstick/PSP/SYSTEM/boku4-harness.ini` and starts PPSSPP with `--config=boku4-harness.ini`. PPSSPP resolves that name inside `memstick/PSP/SYSTEM/` and silently ignores an absolute path.
+
+Latin font and VWF (research/renderer.md):
+```
+uv run boku4 font [--inject]            # build/font/widths.bin (+ fonts with our cells), work/font/latin-preview.png
+uv run boku4 build --null --eboot --font --text my.tsv   # asm/vwf.asm reads build/font/widths.bin
+```
 
 Text inventory (research/surfaces.md):
 ```

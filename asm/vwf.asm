@@ -1,0 +1,103 @@
+; VWF (S06): horizontal English dialogue with proportional glyph advance.
+;
+; The text engine already has a horizontal layout routine next to the vertical
+; one the dialogue uses (research/renderer.md). We switch the dialogue's text
+; item to horizontal, move it to the English box, and give the horizontal
+; routine a per-cell advance from our width table:
+;
+;   width[cell] == 0      not our cell: keep the item's fixed advance (Japanese
+;                         layout is unchanged everywhere)
+;   width[cell] 1..127    our glyph: advance by that many px
+;   width[cell] & 0x80    our blank glyph (space): advance, draw nothing, so it
+;                         costs no sprite
+;
+; Wrapping and paging are done offline by the build (src/boku4/vwf.py mirrors
+; this layout), so the asm never measures text.
+
+; --- message open (0x088E72B0): position, direction and spacing -------------
+MSG_SET_Y      equ 0x088E72C4   ; addiu s2, zero, 14    (y, modes 1 and 2)
+MSG_SET_X2     equ 0x088E72C8   ; addiu s1, zero, 64    (x, mode 2)
+MSG_SET_X1     equ 0x088E72E8   ; addiu s1, zero, 454   (x, mode 1)
+MSG_SET_GAPX   equ 0x088E7334   ; addiu v0, zero, 4     (extra advance -> arg [0x10])
+MSG_STORE_GAPY equ 0x088E7360   ; sw zero, 0x14(sp)     (extra line pitch)
+MSG_STORE_VERT equ 0x088E7350   ; sw t5, 0x1c(sp)       (1 = vertical item)
+
+; --- horizontal layout routine (0x088E33A8) --------------------------------
+HL_LOOP        equ 0x088E3414   ; loop head: expects v1 = string, s2 = index
+HL_REMAP_CALL  equ 0x088E34D0   ; jal remap (0x088E333C), delay: move a0, s3
+HL_REMAP       equ 0x088E333C
+HL_ADVANCE     equ 0x088E3590   ; addu v0, s4, s7 / seh s4, v0  (pen x += advance)
+
+EN_X           equ 16           ; left edge of the English text
+EN_Y           equ 196          ; top of the first line's cells
+EN_GAP         equ 2            ; line pitch 16 + 2; fixed advance (cells not ours) 16 + 2
+
+; vwf_pre: replaces the remap call. a1 = cell, a0 = text system (from the delay
+; slot). Blank cells of ours advance the pen and go straight to the next cell.
+vwf_pre:
+    sltiu   t0, a1, 0x800
+    beqz    t0, @@draw
+    lui     t0, hi(vwf_widths)
+    addu    t0, t0, a1
+    lbu     t0, lo(vwf_widths)(t0)
+    andi    t1, t0, 0x80
+    beqz    t1, @@draw
+    andi    t0, t0, 0x7F
+    addu    v0, s4, t0
+    seh     s4, v0
+    addiu   s2, s2, 1
+    j       HL_LOOP
+    lw      v1, 8(s0)
+@@draw:
+    j       HL_REMAP              ; tail call; ra already returns into the loop
+    nop
+
+; vwf_advance: replaces "pen x += fixed advance" after a glyph is drawn.
+; s0 = item (+8 = string), s2 = index of the cell just drawn, s7 = fixed
+; advance. Must keep v1 and a0 (the routine still uses them).
+vwf_advance:
+    lw      t0, 8(s0)
+    sll     t1, s2, 1
+    addu    t0, t0, t1
+    lhu     t0, 0(t0)
+    sltiu   t1, t0, 0x800
+    beqz    t1, @@fixed
+    lui     t1, hi(vwf_widths)
+    addu    t1, t1, t0
+    lbu     t1, lo(vwf_widths)(t1)
+    andi    t1, t1, 0x7F
+    beqz    t1, @@fixed
+    nop
+    addu    v0, s4, t1
+    jr      ra
+    seh     s4, v0
+@@fixed:
+    addu    v0, s4, s7
+    jr      ra
+    seh     s4, v0
+
+    .align 4
+vwf_widths:
+    .incbin "build/font/widths.bin"   ; 2048 bytes, made by `boku4 font`
+vwf_end:
+
+.org MSG_SET_Y
+    addiu   s2, zero, EN_Y
+.org MSG_SET_X2
+    addiu   s1, zero, EN_X
+.org MSG_SET_X1
+    addiu   s1, zero, EN_X
+.org MSG_SET_GAPX
+    addiu   v0, zero, EN_GAP        ; stored to [0x10] (extra advance)
+.org MSG_STORE_GAPY
+    sw      v0, 0x14(sp)            ; same gap as extra line pitch
+.org MSG_STORE_VERT
+    sw      zero, 0x1c(sp)          ; horizontal
+
+.org HL_REMAP_CALL
+    jal     vwf_pre
+.org HL_ADVANCE
+    jal     vwf_advance
+    nop
+
+.org vwf_end

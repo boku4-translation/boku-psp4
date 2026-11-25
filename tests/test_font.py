@@ -36,3 +36,57 @@ def test_committed_glyph_table_covers_every_drawn_cell_once():
     assert sorted(table) == list(range(0x771))   # def_font 0x000-0x624, sysdata.bin[3] up to 0x770
     assert all(ch and conf in {"checked", "sure", "likely", "unsure"} for ch, conf in table.values())
     assert table[0][0] == chr(0x3000)
+
+
+def test_latin_inject_roundtrips_swizzle_and_touches_only_our_cells():
+    # Catches: a swizzle that is not the inverse of font.unswizzle, a null inject that changes bytes,
+    # or an inject that damages pixels outside the glyph cells we own.
+    import pytest
+
+    from boku4 import config, latinfont
+
+    rng = np.random.default_rng(5)
+    lin = rng.integers(0, 256, (64, 64), dtype=np.uint8)
+    assert np.array_equal(font.unswizzle(latinfont.swizzle(lin), 64, 64), lin)
+
+    path = config.DISC / "cdimg/system/sysdata.bin"
+    if not path.is_file():
+        pytest.skip("disc/ not imported")
+    from boku4.containers import Ofs3
+
+    outer = Ofs3(path.read_bytes())
+    child = outer.child(3)
+    glyphs = latinfont.load_glyphs()
+    assert latinfont.inject(child, {}, {}) == child
+    cm = {"A": 0x7F0, "z": 0x034}
+    new = latinfont.inject(child, glyphs, cm)
+    before = font.pim2_4bpp(Ofs3(child).child(0)), font.pim2_4bpp(Ofs3(child).child(1))
+    after = font.pim2_4bpp(Ofs3(new).child(0)), font.pim2_4bpp(Ofs3(new).child(1))
+    mask = [np.zeros((512, 512), bool) for _ in range(2)]
+    for cell in cm.values():
+        page, i = divmod(cell, font.PER_PAGE)
+        r, c = divmod(i, font.PER_ROW)
+        mask[page][r * 16:r * 16 + 16, c * 16:c * 16 + 16] = True
+    for p in range(2):
+        assert np.array_equal(before[p][~mask[p]], after[p][~mask[p]])
+    assert np.array_equal(font.glyph(np.concatenate(after, 0), 0x7F0), glyphs["A"][0])
+
+
+def test_committed_latin_charmap_is_collision_free_and_in_allowed_cells():
+    # Catches: two characters on one cell, a Latin glyph on kana/punctuation cells (< 0x117) or on the
+    # multi-cell words 0x5C2-0x5D6, or a charmap that no longer covers the charset.
+    import pytest
+
+    from boku4 import latinfont
+
+    cm = latinfont.load_charmap()
+    latinfont.validate_charmap(cm)
+    bad = dict(cm)
+    bad["a"] = bad["b"]
+    with pytest.raises(ValueError):
+        latinfont.validate_charmap(bad)
+    bad = dict(cm)
+    bad["%"] = 0x5C5
+    with pytest.raises(ValueError):
+        latinfont.validate_charmap(bad)
+    latinfont.load_glyphs()   # latin.txt + compose.tsv cover the whole charset
