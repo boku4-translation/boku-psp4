@@ -42,7 +42,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Harness: memory read/write, buttons, savestates (F2 hotkey / `--state=`), `smoke` (RAM-detected first dialogue) | done; Windows only | S03 |
 | Map event data: layout, opcode lengths, `extract` (22,373 texts, 3,869 unique), splice writer, `build --text` | done; null round-trip byte-identical on all 471 event slots; a longer line and moved strings display in PPSSPP | S04 |
 | `smoke --advance N` (press on through more strings, capture each) | done | S04 |
-| Glyph cells 0x627-0x76F (used in map text, drawn only in `sysdata.bin[3]`) | open: not in glyphs.tsv | S05 |
+| Second font `sysdata.bin[3]` (the dialogue font; same cells as def_font plus 0x625-0x770), glyphs.tsv extended to 0x770 | done; all 228 extra cells used in map text proofread in context | S05 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build

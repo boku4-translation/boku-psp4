@@ -9,7 +9,15 @@ How the game stores text and how `translation/glyphs.tsv` was made. Findings are
   - CLUT entry n is white with alpha n*0x11, so the pixel value is the ink level (0 = empty).
 - **Cells are 16x16, 32 per row, 1024 per page.** Page p holds glyphs p*1024 to p*1024+1023.
 - Cells 0x000-0x624 are drawn (0x000 is the full-width space); 0x625-0x7FF are blank in this file.
-- **Correction (S04):** they are not free. Map text uses 228 cells in 0x627-0x76F, which are drawn in a second font, `system/sysdata.bin[3]` (research/event-bytecode.md). Which cells S06 can use is open until S05 settles which font the dialogue draws from.
+- **Correction (S04):** they are not free. Map text uses 228 cells in 0x627-0x76F, which are drawn in a second font, `system/sysdata.bin[3]` (research/event-bytecode.md).
+
+## Second font: `cdimg/system/sysdata.bin[3]` (S05)
+- Same format as def_font.bin: an OFS3 of two 512x512 4bpp swizzled PIM2 pages, the same cell grid.
+- **Drawn cells: 0x000-0x770 (1,904).** 0x771-0x7FF (143 cells) are blank in both fonts.
+- **Same character at every shared index.** All 1,572 cells drawn in both fonts were compared. Most are near pixel-identical; the 214 that correlate below 0.9 are the same character drawn at a different offset or weight (checked by eye on the 51 worst, among them the vertical punctuation 0x001/0x002 and the full-width Latin). So the S03 labels carry over unchanged.
+- **0x625-0x770 (332 cells) exist only here:** one kana, a TM sign, stars, a heart, a music note, a triangle, the double corner brackets (U+300E/U+300F), a wave dash and about 320 kanji. Labeled by vision in S05. The 228 that map text uses were proofread in context (two snippets each) and all read correctly, except 0x703: drawn like U+6F2C but the context needs U+6F70, so it is labeled U+6F70 (likely).
+- **The dialogue draws from this font**, since its text uses cells that only this font has. Where def_font.bin is still used (menus? the name entry?) is open for S06/S08.
+- For S06: an English build no longer needs most kanji, so the Latin font can take any cells, not only the 143 blank ones.
 
 ## Glyph order
 | Range | Content |
@@ -44,7 +52,8 @@ How the game stores text and how `translation/glyphs.tsv` was made. Findings are
 5. **Shift-JIS cross-check:** the minigame `subgame/bn4qix.prx` has 56 Shift-JIS sentences (its own manual). 54 of their 58 kanji are in the table. The 4 missing ones (U+5883 U+6613 U+9663 U+9818) appear nowhere in the main font, which fits the minigame using its own font.
 
 ## Result
-- 1,573 drawn glyphs: 40 checked, 1,466 sure, 62 likely, 5 unsure. **99.68% labeled** (unsure counted as unlabeled).
+- S05 added the 332 cells above (267 checked in total now, 1,905 cells labeled, 5 unsure).
+- S03: 1,573 drawn glyphs: 40 checked, 1,466 sure, 62 likely, 5 unsure. **99.68% labeled** (unsure counted as unlabeled).
 - The 5 unsure (0x00A, 0x248, 0x3E9, 0x43D, 0x462) are not used in any decoded map string.
 - 1,236 of the glyphs appear in map text. The other 337 are only checked by eye; system text and menus (S05/S08) will check more of them.
 - The owner ruled (D-006) that the table is committed. It is the only file allowed to contain CJK.
