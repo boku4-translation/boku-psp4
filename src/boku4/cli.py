@@ -8,7 +8,6 @@ from pathlib import Path
 
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
-    "extract": ("S04", "extract text tables from the imported disc"),
     "lint": ("S07", "lint translation tables"),
     "render": ("S07", "render translated lines with the VWF mirror"),
     "reader": ("S07", "write the local side-by-side reader page"),
@@ -60,12 +59,24 @@ def _build(args: argparse.Namespace) -> int:
     src = config.iso()
     name = f"boku4-{args.mode}{'-eboot' if args.eboot else ''}.iso"
     out = Path(args.out) if args.out else config.BUILD / name
-    digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot)
-    if args.mode == "null" and not args.eboot:
+    texts = None
+    if args.text:
+        from boku4 import extract
+
+        texts = extract.read_tsv(Path(args.text))
+    digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts)
+    if args.mode == "null" and not args.eboot and not args.text:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
         return 0 if same else 1
     return 0
+
+
+def _extract(args: argparse.Namespace) -> int:
+    from boku4 import extract
+
+    out = Path(args.out) if args.out else extract.default_tsv()
+    return extract.run_extract(out, args.check, not args.no_stress)
 
 
 def _emu(args: argparse.Namespace) -> int:
@@ -102,7 +113,7 @@ def _smoke(args: argparse.Namespace) -> int:
 
     iso = Path(args.iso) if args.iso else config.iso()
     return smoke.run(iso, Path(args.out), args.timeout, args.verbose,
-                     Path(args.save_state) if args.save_state else None)
+                     Path(args.save_state) if args.save_state else None, args.advance)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -126,8 +137,16 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--level", type=int, default=9, help="zlib level for --recompress (1 = grow members)")
     b.add_argument("--eboot", action="store_true",
                    help="also patch the EBOOT (decrypt, armips asm/main.asm, apply the patch record)")
+    b.add_argument("--text", help="TSV (id, text columns) whose map texts replace the originals")
     b.add_argument("--out", help="output ISO (default: build/boku4-<mode>[-eboot].iso)")
     b.set_defaults(func=_build)
+
+    x = sub.add_parser("extract", help="write the map text table work/text/ja.tsv (game text: never commit)")
+    x.add_argument("--out", help="TSV to write (default: work/text/ja.tsv)")
+    x.add_argument("--check", action="store_true",
+                   help="gate: reinsert every text from the TSV and require byte-identical slots")
+    x.add_argument("--no-stress", action="store_true", help="with --check: skip the grow/shrink stress")
+    x.set_defaults(func=_extract)
 
     e = sub.add_parser("emu", help="boot an ISO in PPSSPP, wait, capture the window, quit")
     e.add_argument("iso", nargs="?", help="ISO to boot (default: build/boku4-null.iso)")
@@ -148,6 +167,8 @@ def build_parser() -> argparse.ArgumentParser:
     sm.add_argument("iso", nargs="?", help="ISO to boot (default: the original from local.toml)")
     sm.add_argument("--out", default="work/smoke.png", help="PNG to write")
     sm.add_argument("--timeout", type=float, default=150.0, help="seconds before giving up")
+    sm.add_argument("--advance", type=int, default=0,
+                    help="then press on through N more strings, capturing each (<out>-N.png/.txt)")
     sm.add_argument("--save-state", help="also save a PPSSPP savestate at the dialogue to this path")
     sm.add_argument("-v", "--verbose", action="store_true", help="log the message pointer every 0.5 s")
     sm.set_defaults(func=_smoke)

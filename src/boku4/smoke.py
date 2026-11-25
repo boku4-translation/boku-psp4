@@ -35,7 +35,9 @@ def current_string(dbg: ppsspp.Debugger) -> int | None:
 
 
 def run(iso: Path, out: Path, timeout: float = 150.0, log: bool = False,
-        save_state: Path | None = None) -> int:
+        save_state: Path | None = None, advance: int = 0) -> int:
+    """`advance`: after the first dialogue, press on through that many more strings,
+    capturing and decoding each into <out stem>-1.png/.txt, -2, ..."""
     exe = config.ppsspp()
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port())
     t0 = time.monotonic()
@@ -64,6 +66,14 @@ def run(iso: Path, out: Path, timeout: float = 150.0, log: bool = False,
         if save_state is not None:
             ppsspp.save_state(exe, proc, save_state)
             print(f"smoke: savestate {save_state}")
+        extra = []
+        ptr = found
+        for n in range(1, advance + 1):
+            ptr = _next_string(dbg, ptr)
+            if ptr is None:
+                print(f"smoke: no string #{n} after pressing on")
+                break
+            extra.append((n, ptr, ppsspp.capture_window(proc.pid), _decode(dbg, ptr)))
     finally:
         ppsspp.quit_(proc, dbg)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -72,7 +82,25 @@ def run(iso: Path, out: Path, timeout: float = 150.0, log: bool = False,
     if text:
         out.with_suffix(".txt").write_text(text + "\n", encoding="utf-8")
     print(f"smoke: first dialogue at {time.monotonic() - t0:.0f}s, string at 0x{found:08X}; wrote {out}")
-    return 0
+    for n, ptr, c, t in extra:
+        o = out.with_name(f"{out.stem}-{n}{out.suffix}")
+        o.write_bytes(c.png())
+        o.with_suffix(".txt").write_text(t + "\n", encoding="utf-8")
+        print(f"smoke: string #{n} at 0x{ptr:08X}; wrote {o}")
+    return 0 if len(extra) == advance else 1
+
+
+def _next_string(dbg: ppsspp.Debugger, prev: int, timeout: float = 30.0) -> int | None:
+    """Press circle until the message object shows a different string; let it type out."""
+    t0 = time.monotonic()
+    while time.monotonic() - t0 < timeout:
+        dbg.press("circle", 6)
+        time.sleep(1.0)
+        ptr = current_string(dbg)
+        if ptr is not None and ptr != prev:
+            time.sleep(2.0)
+            return ptr
+    return None
 
 
 def _decode(dbg: ppsspp.Debugger, ptr: int) -> str:

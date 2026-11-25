@@ -1,0 +1,63 @@
+"""Map event layout, the text splice writer and the text notation (no disc needed).
+The disc-wide gates are `boku4 extract --check` and `smoke` (research/event-bytecode.md)."""
+
+import struct
+
+from boku4 import events
+from boku4.textcodec import Codec
+
+
+def _event(texts: list[tuple[bytes, list[int], int]]) -> bytes:
+    """k = 3 + 2n; tables [0], [1]; code (0x11 show text 0, 0x18 end); then (voice, text) pairs."""
+    k = 3 + 2 * len(texts)
+    head = 4 + 4 * k
+    body = bytearray(b"\x01\x00\x00\x00" * 2)                       # tables [0], [1]
+    code = bytes([0x11, 6]) + struct.pack("<IIH", 0, 0, 1) + bytes([0x18, 1]) + b"\x00\x00"
+    offs = [head, head + 4, head + 8]
+    body += code
+    for voice, words, tail in texts:
+        body += voice.ljust(12, b"\x00") if voice else b""
+        offs += [head + len(body) - 12 if voice else 0, head + len(body)]
+        body += struct.pack(f"<{len(words)}H", *words) + struct.pack("<H", 0x8000) * tail
+        body += b"\x00" * (-len(body) % 4)
+    return struct.pack(f"<I{k}I", k, *offs) + bytes(body)
+
+
+def _slot(evs: list[bytes]) -> bytes:
+    out, off = bytearray(struct.pack("<I", len(evs))), 4 + 12 * len(evs)
+    for i, e in enumerate(evs):
+        out += struct.pack("<III", 0x100 + i, len(e), off)
+        off += len(e)
+    return bytes(out) + b"".join(evs)
+
+
+def test_splice_moves_later_texts_and_events_but_keeps_code_voice_and_terminators():
+    # Catches: a grown text that overwrites the next text's voice ID, an odd growth that
+    # breaks 4-alignment, a stale event size/offset in the slot table, and a no-op edit
+    # that changes bytes (the null round-trip gate).
+    a = _event([(b"013000_18", [0x75, 0x8002, 129, 0x76], 2), (b"013000_19", [0x77, 0x8001, 0], 2)])
+    b = _event([(b"", [0x78, 0x79], 1)])
+    slot = _slot([a, b])
+    orig = events.parse_slot(slot)
+    assert events.rewrite_slot(slot, {(0, 0): orig[0].texts[0].words}) == slot
+
+    grown = orig[0].texts[0].words + [0x7A, 0x7B, 0x7C]              # +3 words: needs padding
+    new = events.rewrite_slot(slot, {(0, 0): grown})
+    back = events.parse_slot(new)
+    assert [(t.words, t.voice, t.tail) for t in back[0].texts] == [
+        (grown, "013000_18", 2), ([0x77, 0x8001, 0], "013000_19", 2)]
+    assert list(back[0].code()) == list(orig[0].code())
+    assert all(x % 4 == 0 for x in back[0].table) and back[1].offset % 4 == 0
+    assert back[1].offset == back[0].offset + len(back[0].raw) and back[1].raw == b
+
+
+def test_notation_is_lossless_for_duplicates_controls_and_unlabeled_cells():
+    # Catches: a higher duplicate cell (horizontal punctuation, second small-kana set)
+    # decoding to the same character as the lower one and re-encoding to the wrong cell,
+    # and a page-break parameter or unknown control word being dropped.
+    c = Codec({0x001: (chr(0x3001), "sure"), 0x5D8: (chr(0x3001), "sure"),
+               0x075: (chr(0x3042), "sure"), 0x00A: (chr(0x3043), "unsure")})
+    words = [0x075, 0x001, 0x5D8, 0x8001, 0x000, 0x00A, 0x8002, 0x8000 - 1, 0x664, 0x8007]
+    s = c.decode(words)
+    assert c.encode(s) == words
+    assert s.startswith(chr(0x3042) + chr(0x3001) + "{G:5D8}{n}")

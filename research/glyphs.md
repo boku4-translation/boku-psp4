@@ -8,7 +8,8 @@ How the game stores text and how `translation/glyphs.tsv` was made. Findings are
   - **Swizzled**: the image is stored as 16-byte x 8-row blocks, row-major (`font.unswizzle`). Low nibble = left pixel.
   - CLUT entry n is white with alpha n*0x11, so the pixel value is the ink level (0 = empty).
 - **Cells are 16x16, 32 per row, 1024 per page.** Page p holds glyphs p*1024 to p*1024+1023.
-- Cells 0x000-0x624 are drawn (0x000 is the full-width space); 0x625-0x7FF are blank. That is **1,243 free cells** for our Latin font (S06), before we touch anything drawn.
+- Cells 0x000-0x624 are drawn (0x000 is the full-width space); 0x625-0x7FF are blank in this file.
+- **Correction (S04):** they are not free. Map text uses 228 cells in 0x627-0x76F, which are drawn in a second font, `system/sysdata.bin[3]` (research/event-bytecode.md). Which cells S06 can use is open until S05 settles which font the dialogue draws from.
 
 ## Glyph order
 | Range | Content |

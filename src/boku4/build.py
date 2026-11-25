@@ -8,6 +8,7 @@ Modes:
                 Exercises all writers; the output must still boot (S01 gate).
   --eboot       (with either mode) also replace EBOOT.BIN with our patched,
                 decrypted EBOOT (see src/boku4/eboot.py and research/eboot.md).
+  --text TSV    (with either mode) replace map texts (boku4.extract, research/event-bytecode.md).
 Later sprints add --lang (S07).
 """
 
@@ -75,7 +76,7 @@ def patched_eboot(image: iso.IsoImage, log=print) -> bytes:
 
 
 def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
-          log=print) -> str:
+          texts: dict[str, str] | None = None, log=print) -> str:
     """Build `out_iso` from `src_iso`; returns its SHA-256."""
     t0 = time.monotonic()
     out_iso.parent.mkdir(parents=True, exist_ok=True)
@@ -102,6 +103,14 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
             log(f"  {changed} members changed ({time.monotonic() - t0:.0f}s)")
         elif mode != "null":
             raise ValueError(f"unknown build mode {mode}")
+        if texts:
+            from boku4 import extract
+
+            for name, reps in extract.map_replacements(texts).items():
+                path = extract.member_path(name)
+                f = next(f for f in index.files if f.path == path)
+                replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
+            log(f"text: {len(texts)} texts in {len(extract.map_replacements(texts))} maps")
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))

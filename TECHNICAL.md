@@ -9,7 +9,9 @@ boku-psp4/
                     importer.py (`import`), build.py (`build`), ppsspp.py + emu.py (`emu`)
                     prx.py (PRX parse/relocate/static), eboot.py (EBOOT pipeline: research/eboot.md)
                     font.py (atlas, sheets, glyph table), glyphocr.py (template OCR), textscan.py (heuristic
-                    string scan) - research/glyphs.md; smoke.py (`smoke`) - research/harness.md
+                    string scan, superseded by events.py) - research/glyphs.md; smoke.py (`smoke`) - research/harness.md
+                    events.py (map event layout, text splice writer), textcodec.py (text notation),
+                    extract.py (`extract`, `build --text`) - research/event-bytecode.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
@@ -38,7 +40,10 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | EBOOT: decrypt (pspdecrypt), static base + 128 KB free space, armips, patch records, `build --eboot` | done; hello patch skips the boot logos | S02 |
 | Font atlas decode, `render-font` sheets (+ `--ocr`), glyphs.tsv (99.68% labeled, text-checked) | done | S03 |
 | Harness: memory read/write, buttons, savestates (F2 hotkey / `--state=`), `smoke` (RAM-detected first dialogue) | done; Windows only | S03 |
-| All other verbs | stubs ("not implemented (Sxx)") | S04–S16 |
+| Map event data: layout, opcode lengths, `extract` (22,373 texts, 3,869 unique), splice writer, `build --text` | done; null round-trip byte-identical on all 471 event slots; a longer line and moved strings display in PPSSPP | S04 |
+| `smoke --advance N` (press on through more strings, capture each) | done | S04 |
+| Glyph cells 0x627-0x76F (used in map text, drawn only in `sysdata.bin[3]`) | open: not in glyphs.tsv | S05 |
+| All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -72,7 +77,14 @@ Font and harness (research/glyphs.md, research/harness.md):
 uv run boku4 render-font [--ocr]        # labeled glyph sheets in work/font/ (game pixels)
 uv run boku4 smoke [iso] [--save-state work/states/first-dialogue.ppst]   # exit 1 if no dialogue
 ```
-`smoke` writes the capture plus the decoded dialogue (`work/smoke.txt`). Savestates go through PPSSPP's F2 hotkey because the 1.20.4 WebSocket API has none; loading uses `--state=`.
+`smoke` writes the capture plus the decoded dialogue (`work/smoke.txt`). `--advance N` presses on through N more strings and writes `<out>-1.png/.txt` and so on. Savestates go through PPSSPP's F2 hotkey because the 1.20.4 WebSocket API has none; loading uses `--state=`.
+
+Map text (research/event-bytecode.md):
+```
+uv run boku4 extract --check            # work/text/ja.tsv (game text), then the null round-trip + stress gate
+uv run boku4 build --null --text work/text/ja.tsv --out build/t.iso   # must equal the original ISO
+uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text columns)
+```
 
 ### External tools (run as separate programs; never vendored)
 | Tool | Version | License | Used for |
