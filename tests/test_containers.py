@@ -1,0 +1,93 @@
+"""Container writers on synthetic archives (no disc needed)."""
+
+import io
+import struct
+
+from boku4 import dfi
+from boku4.containers import BASE, Ofs3
+
+
+def _ofs3(children: list[bytes], gap_names: bytes, tail_names: bytes, name_offs: list[int]) -> bytes:
+    """Named OFS3 (type 3) with 16-aligned children; `gap_names` sits between child 0 and 1."""
+    count = len(children)
+    table = 4 + count * 12  # count field + entries, relative to BASE
+    pos = -(-table // 16) * 16
+    body = bytearray(pos)
+    offs = []
+    for i, c in enumerate(children):
+        offs.append(pos)
+        body += c
+        body += bytes(-len(body) % 16)
+        if i == 0:
+            body += gap_names + bytes(-len(gap_names) % 16)
+        pos = len(body)
+    total = len(body)
+    body += tail_names
+    struct.pack_into("<I", body, 0, count)
+    for i, c in enumerate(children):
+        struct.pack_into("<III", body, 4 + i * 12, offs[i], len(c), name_offs[i])
+    head = b"OFS3" + struct.pack("<IBBHI", 16, 3, 0, 16, total)
+    return head + bytes(body)
+
+
+def test_ofs3_splice_remaps_offsets_names_and_total():
+    # Catches: a grown child overwriting a later child, name pointers in a gap
+    # or after the data not following the shift, a stale `total`, or the
+    # splice breaking the archive's 16-byte child alignment.
+    kids = [b"A" * 20, b"B" * 33, b"C" * 7]
+    gap = b"one\0"                     # lives between child 0 and child 1
+    tail = b"two\0three\0"             # after the last child
+    # name offsets are relative to BASE; compute where the strings landed
+    probe = _ofs3(kids, gap, tail, [0, 0, 0])
+    gap_at = probe.index(gap) - BASE
+    tail_at = probe.index(tail) - BASE
+    raw = _ofs3(kids, gap, tail, [gap_at, tail_at, tail_at + 4])
+    arc = Ofs3(raw)
+    assert [arc.name(i) for i in range(3)] == ["one", "two", "three"]
+    assert arc.rewrite({}) == raw and arc.rewrite({1: kids[1]}) == raw  # no-op edits
+
+    grown = b"X" * 100
+    new = Ofs3(arc.rewrite({0: grown}))
+    assert new.child(0) == grown
+    assert [new.child(i) for i in (1, 2)] == kids[1:]
+    assert [new.name(i) for i in range(3)] == ["one", "two", "three"]
+    assert all(e.offset % 16 == 0 for e in new.entries)
+    assert new.total - arc.total == new.entries[1].offset - arc.entries[1].offset > 0
+
+
+def _dfi(entries: list[tuple[int, int, str, int, int]]) -> bytes:
+    """Index bytes from (is_dir, link, name, sector, size) entries, root first."""
+    names = b""
+    rel = []
+    for is_dir, link, name, sector, size in entries:
+        rel.append(len(names))
+        names += name.encode() + b"\0"
+    n = len(entries)
+    out = b"DFI\0" + struct.pack("<I", 0x200) + bytes(8)
+    for i, (is_dir, link, _, sector, size) in enumerate(entries):
+        to_names = (n - i) * dfi.ENTRY.size  # from this entry to the string area
+        out += dfi.ENTRY.pack(is_dir, link, to_names + rel[i], sector, size)
+    return out + names
+
+
+def test_dfi_nested_dirs_and_pack():
+    # Catches: reading a dir's link as a child count instead of its subtree size
+    # (the part-1 bug), and pack() placing files off the 16-sector grid.
+    idx = dfi.DfiIndex(_dfi([
+        (1, 0, "", 0, 0),        # root
+        (1, 4, "a", 0, 0),       # a/ spans a, b, x, y -> next sibling 4 entries on
+        (1, 2, "b", 0, 0),       # a/b/ spans b, x
+        (0, 0, "x", 0, 5),       # last child of b
+        (0, 0, "y", 0, 3000),    # last child of a
+        (0, 0, "z", 0, 1),       # last child of root
+    ]))
+    assert [f.path for f in idx.files] == ["a/b/x", "a/y", "z"]
+
+    content = {"a/b/x": b"x" * 5, "a/y": b"y" * 3000, "z": b"z"}
+    img = io.BytesIO()
+    dfi.pack(idx, img, lambda f: content[f.path])
+    again = dfi.DfiIndex(idx.to_bytes())
+    assert [(f.sector, f.size) for f in again.files] == [(0, 5), (16, 3000), (32, 1)]
+    for f in again.files:
+        assert dfi.read_member(img, f) == content[f.path]
+    assert len(img.getvalue()) == 48 * dfi.SECTOR

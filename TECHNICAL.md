@@ -3,13 +3,16 @@
 ## Layout
 ```
 boku-psp4/
-  src/boku4/      CLI (cli.py) and library: doctor.py, audit.py, later the formats and the build
+  src/boku4/      CLI (cli.py) and library:
+                    config.py (local.toml), doctor.py, audit.py (pre-commit gate, disc-match index)
+                    iso.py, dfi.py, containers.py (formats: see research/containers.md)
+                    importer.py (`import`), build.py (`build`), ppsspp.py + emu.py (`emu`)
   asm/            armips patches (our bytes only)
   translation/en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font (S06)
   research/       reverse-engineering notes
-  tools/          dev helpers (PPSSPP harness, S01+)
+  tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
   docs/           contributor docs (testing-learnings.md, adding-a-language.md later)
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
@@ -17,7 +20,7 @@ boku-psp4/
   audit-allow.txt      binary allowlist for the audit
   audit-cjk-allow.txt  CJK allowlist (empty by design)
 ```
-Gitignored: `disc/` (imported disc files), `work/` (scratch and caches), `build/`, `release/`, `local.toml`, `CLAUDE.local.md`, `.claude/settings.local.json`, disc images, ELF/PRX/BIN files.
+Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.tsv` hashes, `fingerprints.npy` audit index), `work/` (scratch and caches), `build/`, `release/`, `local.toml`, `CLAUDE.local.md`, `.claude/settings.local.json`, disc images, ELF/PRX/BIN files.
 
 ## Status
 | Area | State | Sprint |
@@ -25,9 +28,11 @@ Gitignored: `disc/` (imported disc files), `work/` (scratch and caches), `build/
 | Repo, guardrails, `doctor`, `audit --staged` | done | S00 |
 | PPSSPP 1.20.4 portable, armips, pspdecrypt, vgmstream | installed (local) | S00 |
 | WSL2 and mutmut | pending: owner deferred (D-003) | T1 |
-| Disc-match check in the audit (64-byte runs) | pending: needs `disc/` | S01 |
-| Import, containers, null build | not started | S01 |
-| All other verbs | stubs ("not implemented (Sxx)") | S01–S16 |
+| Disc-match check in the audit (64-byte runs) | done (live once `disc/` is imported) | S01 |
+| `import`, ISO/DFI/gzip/gzx/OFS3 readers and writers | done | S01 |
+| `build --null` (byte-identical), `build --recompress` (boots to title) | done | S01 |
+| `emu`: boot, window capture, thumbnail compare | done | S01 |
+| All other verbs | stubs ("not implemented (Sxx)") | S02–S16 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -38,6 +43,16 @@ uv run boku4 doctor           # check tools and the ISO
 uv run pytest -q
 ```
 One-time git setup in a fresh clone: `git config core.hooksPath .githooks`.
+
+Disc round-trip:
+```
+uv run boku4 import                     # verify the ISO, unpack into disc/ (re-run = verify)
+uv run boku4 build --null               # build/boku4-null.iso, must be byte-identical
+uv run boku4 build --recompress         # writer stress test (--level 1 also grows the image)
+uv run boku4 emu <original.iso> --out work/ref-title.png
+uv run boku4 emu build/boku4-recompress.iso --compare work/ref-title.png   # exit 1 if different
+```
+`emu` captures the PPSSPP window with Win32 PrintWindow, because the debugger's `gpu.buffer.screenshot` fails while paused on every backend in 1.20.4. The window must be visible (not minimized) and the capture is Windows-only for now. Captures hold game pixels and stay in `work/`.
 
 ### External tools (run as separate programs; never vendored)
 | Tool | Version | License | Used for |
@@ -56,3 +71,4 @@ One-time git setup in a fresh clone: `git config core.hooksPath .githooks`.
   - `DumpFileTypes = 3`: bitmask `DumpFileType` (EBOOT = 1, PRX = 2). It replaced the old `DumpDecryptedEboot` boolean.
   - `CheckForNewVersion = False`
 - Side effect: while the web server runs, PPSSPP reports its LAN IP and port to `report.ppsspp.org` about every 9 minutes (`Core/WebServer.cpp`, `RegisterServer`). No setting turns this off.
+- `boku4 emu` writes its own `memstick/PSP/SYSTEM/boku4-harness.ini` and starts PPSSPP with `--config=boku4-harness.ini`. PPSSPP resolves that name inside `memstick/PSP/SYSTEM/` and silently ignores an absolute path.
