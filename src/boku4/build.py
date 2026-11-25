@@ -6,6 +6,8 @@ Modes:
   --recompress  additionally decompress and recompress every gzip/gzx member and
                 rewrite every OFS3 archive that contains one, at every nesting level.
                 Exercises all writers; the output must still boot (S01 gate).
+  --eboot       (with either mode) also replace EBOOT.BIN with our patched,
+                decrypted EBOOT (see src/boku4/eboot.py and research/eboot.md).
 Later sprints add --lang (S07).
 """
 
@@ -18,7 +20,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from boku4 import containers as C
-from boku4 import dfi, iso
+from boku4 import config, dfi, iso
 
 IDX_PATH = "PSP_GAME/USRDIR/cdimg.idx"
 IMG_PATH = "PSP_GAME/USRDIR/cdimg0.img"
@@ -64,12 +66,24 @@ def sha256_file(p: Path) -> str:
     return h.hexdigest()
 
 
-def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, log=print) -> str:
+def patched_eboot(image: iso.IsoImage, log=print) -> bytes:
+    from boku4 import eboot
+
+    tools = {"pspdecrypt": config.path("tools", "pspdecrypt"), "armips": config.path("tools", "armips")}
+    return eboot.build(image.read_file(image.find(eboot.EBOOT_PATH)), tools, config.REPO,
+                       config.WORK / "eboot", config.BUILD / "eboot.patch.json", log)
+
+
+def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
+          log=print) -> str:
     """Build `out_iso` from `src_iso`; returns its SHA-256."""
     t0 = time.monotonic()
     out_iso.parent.mkdir(parents=True, exist_ok=True)
     img_tmp = out_iso.with_suffix(".cdimg0.tmp")
     with iso.IsoImage.open(src_iso) as image:
+        extra: dict[str, bytes] = {}
+        if with_eboot:
+            extra["PSP_GAME/SYSDIR/EBOOT.BIN"] = patched_eboot(image, log)
         index = dfi.DfiIndex(image.read_file(image.find(IDX_PATH)))
         img_base = image.find(IMG_PATH).lba * iso.SECTOR
 
@@ -91,7 +105,7 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, log=print) ->
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))
-    iso.rewrite(src_iso, out_iso, {IDX_PATH: index.to_bytes(), IMG_PATH: img_tmp})
+    iso.rewrite(src_iso, out_iso, {IDX_PATH: index.to_bytes(), IMG_PATH: img_tmp, **extra})
     img_tmp.unlink()
     digest = sha256_file(out_iso)
     log(f"wrote {out_iso} ({out_iso.stat().st_size} bytes, {time.monotonic() - t0:.0f}s) sha256 {digest}")

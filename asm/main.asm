@@ -1,0 +1,23 @@
+; EBOOT patch entry point. Assembled by `boku4 build --eboot` (src/boku4/eboot.py).
+; The build passes BASE_ELF and OUT_ELF (paths), HEADERSIZE (vaddr minus file
+; offset, the same for every segment) and FREE_START/FREE_END (our free space
+; after the original bss). Addresses are virtual addresses at the fixed load
+; base 0x08804000. Layout and conventions: research/eboot.md.
+;
+; Convention for feature files: each one starts in free space, puts its bodies
+; there, defines <name>_end, places its hooks with .org, and ends with
+; `.org <name>_end` so the next file continues in free space.
+
+.psp
+.open BASE_ELF, OUT_ELF, HEADERSIZE
+
+.include "asm/macros.asm"
+
+.org FREE_START
+.include "asm/hello.asm"
+
+.if org() > FREE_END
+  .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"
+.endif
+
+.close

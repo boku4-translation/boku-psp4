@@ -7,7 +7,8 @@ boku-psp4/
                     config.py (local.toml), doctor.py, audit.py (pre-commit gate, disc-match index)
                     iso.py, dfi.py, containers.py (formats: see research/containers.md)
                     importer.py (`import`), build.py (`build`), ppsspp.py + emu.py (`emu`)
-  asm/            armips patches (our bytes only)
+                    prx.py (PRX parse/relocate/static), eboot.py (EBOOT pipeline: research/eboot.md)
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm
   translation/en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font (S06)
@@ -32,6 +33,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | `import`, ISO/DFI/gzip/gzx/OFS3 readers and writers | done | S01 |
 | `build --null` (byte-identical), `build --recompress` (boots to title) | done | S01 |
 | `emu`: boot, window capture, thumbnail compare | done | S01 |
+| EBOOT: decrypt (pspdecrypt), static base + 128 KB free space, armips, patch records, `build --eboot` | done; hello patch skips the boot logos | S02 |
 | All other verbs | stubs ("not implemented (Sxx)") | S02–S16 |
 
 ## Build
@@ -52,6 +54,13 @@ uv run boku4 build --recompress         # writer stress test (--level 1 also gro
 uv run boku4 emu <original.iso> --out work/ref-title.png
 uv run boku4 emu build/boku4-recompress.iso --compare work/ref-title.png   # exit 1 if different
 ```
+
+EBOOT patching (research/eboot.md):
+```
+uv run boku4 build --null --eboot       # build/boku4-null-eboot.iso + build/eboot.patch.json
+uv run boku4 emu build/boku4-null-eboot.iso --wait 20 --compare work/ref-title.png   # S02 gate
+```
+`--eboot` decrypts the disc's EBOOT into `work/eboot/`, converts it to a static ELF with free space (`work/eboot/base.elf`), and assembles `asm/main.asm` into `work/eboot/patched.elf`. It then derives the patch record from those two and applies the record to make the EBOOT that goes into the ISO.
 `emu` captures the PPSSPP window with Win32 PrintWindow, because the debugger's `gpu.buffer.screenshot` fails while paused on every backend in 1.20.4. The window must be visible (not minimized) and the capture is Windows-only for now. Captures hold game pixels and stay in `work/`.
 
 ### External tools (run as separate programs; never vendored)

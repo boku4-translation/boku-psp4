@@ -26,3 +26,6 @@ The owner deferred the WSL2 install (it needs admin rights). `doctor` reports WS
 
 ## D-004: Emulator pin (locked, 2026-11-22)
 PPSSPP **v1.20.4** (Windows x64, portable), the latest official release on 2026-11-22. It meets D-001.11's "1.19+". `doctor` pins it and warns on any other version.
+
+## D-005: EBOOT distribution (recorded, 2026-11-25; within D-001.8)
+The patcher decrypts the user's own `EBOOT.BIN` locally with pspdecrypt, run as a separate program. It converts the result to a static ELF at 0x08804000 with free space after the bss, applies our patch record, and writes the result as a plain-ELF `EBOOT.BIN`. The record holds only our bytes plus copy-from-original ops. The loader-stub alternative (no decryption) was judged and rejected in S02. Details and risks: [research/eboot.md](research/eboot.md). This sits inside D-001.8 ("decrypt locally"); the owner may override it.

@@ -59,9 +59,10 @@ def _build(args: argparse.Namespace) -> int:
         print("boku4 build: choose --null or --recompress (--lang arrives in S07)", file=sys.stderr)
         return 2
     src = config.iso()
-    out = Path(args.out) if args.out else config.BUILD / f"boku4-{args.mode}.iso"
-    digest = build.build(src, out, args.mode, level=args.level)
-    if args.mode == "null":
+    name = f"boku4-{args.mode}{'-eboot' if args.eboot else ''}.iso"
+    out = Path(args.out) if args.out else config.BUILD / name
+    digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot)
+    if args.mode == "null" and not args.eboot:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
         return 0 if same else 1
@@ -95,7 +96,9 @@ def build_parser() -> argparse.ArgumentParser:
     mode.add_argument("--recompress", dest="mode", action="store_const", const="recompress",
                       help="recompress every gzip/gzx member (writer stress test)")
     b.add_argument("--level", type=int, default=9, help="zlib level for --recompress (1 = grow members)")
-    b.add_argument("--out", help="output ISO (default: build/boku4-<mode>.iso)")
+    b.add_argument("--eboot", action="store_true",
+                   help="also patch the EBOOT (decrypt, armips asm/main.asm, apply the patch record)")
+    b.add_argument("--out", help="output ISO (default: build/boku4-<mode>[-eboot].iso)")
     b.set_defaults(func=_build)
 
     e = sub.add_parser("emu", help="boot an ISO in PPSSPP, wait, capture the window, quit")
