@@ -9,7 +9,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S02 | M1 | EBOOT spike: decryption, segments, armips hello, distribution method | done |
 | S03 | M1 | Glyph table and PPSSPP harness, `smoke` | done |
 | S04 | M1 | Event bytecode, `extract`, reinserter | done |
-| S05 | M1 | Text inventory, layout metrics, GO/NO-GO memo | todo |
+| S05 | M1 | Text inventory, layout metrics, GO/NO-GO memo | done; owner GO/NO-GO ruling pending |
 | T1 | M1 | Test trim (mutation testing) | todo |
 | S06 | M2 Text | Latin font and VWF | todo |
 | S07 | M2 | Translation pipeline: TSVs, `build --lang`, `lint`, `reader`, `states` | todo |

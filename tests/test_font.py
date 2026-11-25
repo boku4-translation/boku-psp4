@@ -33,6 +33,6 @@ def test_committed_glyph_table_covers_every_drawn_cell_once():
     # Catches: a hand edit that drops, duplicates or misnumbers a row. That would
     # shift decoding and encoding for every later glyph without any other error.
     table = font.load_table()
-    assert sorted(table) == list(range(0x625))
+    assert sorted(table) == list(range(0x771))   # def_font 0x000-0x624, sysdata.bin[3] up to 0x770
     assert all(ch and conf in {"checked", "sure", "likely", "unsure"} for ch, conf in table.values())
     assert table[0][0] == chr(0x3000)

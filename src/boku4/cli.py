@@ -108,6 +108,13 @@ def _render_font(args: argparse.Namespace) -> int:
     return 0
 
 
+def _script_pack(args: argparse.Namespace) -> int:
+    from boku4 import scriptpack
+
+    return scriptpack.run(Path(args.out) if args.out else None,
+                          Path(args.scenes) if args.scenes else None, args.stats)
+
+
 def _smoke(args: argparse.Namespace) -> int:
     from boku4 import config, smoke
 
@@ -172,6 +179,12 @@ def build_parser() -> argparse.ArgumentParser:
     sm.add_argument("--save-state", help="also save a PPSSPP savestate at the dialogue to this path")
     sm.add_argument("-v", "--verbose", action="store_true", help="log the message pointer every 0.5 s")
     sm.set_defaults(func=_smoke)
+
+    sp = sub.add_parser("script-pack", help="whole map script in game order -> work/script-ja.txt (never commit)")
+    sp.add_argument("--out", help="script file (default: work/script-ja.txt)")
+    sp.add_argument("--scenes", help="scene table (default: work/text/scenes.tsv)")
+    sp.add_argument("--stats", action="store_true", help="print lines/unique/voiced per day")
+    sp.set_defaults(func=_script_pack)
 
     a = sub.add_parser("audit", help="legal/size audit (pre-commit hook)")
     a.add_argument("target", nargs="?", choices=["payload"], help="payload audit (S15)")

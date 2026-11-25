@@ -61,3 +61,15 @@ def test_notation_is_lossless_for_duplicates_controls_and_unlabeled_cells():
     s = c.decode(words)
     assert c.encode(s) == words
     assert s.startswith(chr(0x3042) + chr(0x3001) + "{G:5D8}{n}")
+
+
+def test_condition_table_and_voice_prefix_give_the_day():
+    # Catches: reading table [1]'s record count from the wrong byte (S05 first misread it as
+    # 8-byte records from +16), and taking a generic clip prefix (00, 9x) as a day.
+    from boku4 import scriptpack
+
+    t1 = struct.pack("<I3BBI", 28, 0, 0, 0, 2, 0) + struct.pack("<HHIHHI", 0x0B, 5, 15, 0x0A, 2, 7)
+    raw = struct.pack("<4I", 3, 16, 20, 48) + b"\x00" * 4 + t1 + bytes([0x18, 1, 0, 0])
+    ev = events.parse_event(0, 1, 0, raw)
+    assert scriptpack.conditions(ev) == [(0x0B, 5, 15), (0x0A, 2, 7)]
+    assert [scriptpack.voice_day(v) for v in ("150802_00", "003540_17", "900101_00", "320001_00")] == [15, None, None, 32]

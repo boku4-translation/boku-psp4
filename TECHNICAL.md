@@ -12,8 +12,10 @@ boku-psp4/
                     string scan, superseded by events.py) - research/glyphs.md; smoke.py (`smoke`) - research/harness.md
                     events.py (map event layout, text splice writer), textcodec.py (text notation),
                     extract.py (`extract`, `build --text`) - research/event-bytecode.md
+                    scriptpack.py (`script-pack`: game-order script, scene/day table) - research/surfaces.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm
-  translation/     glyphs.tsv (glyph table, the only CJK file: D-006); en/ translation TSVs (S07+)
+  translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
+                    en/ translation TSVs (S07+)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font (S06)
   research/       reverse-engineering notes
@@ -43,6 +45,9 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Map event data: layout, opcode lengths, `extract` (22,373 texts, 3,869 unique), splice writer, `build --text` | done; null round-trip byte-identical on all 471 event slots; a longer line and moved strings display in PPSSPP | S04 |
 | `smoke --advance N` (press on through more strings, capture each) | done | S04 |
 | Second font `sysdata.bin[3]` (the dialogue font; same cells as def_font plus 0x625-0x770), glyphs.tsv extended to 0x770 | done; all 228 extra cells used in map text proofread in context | S05 |
+| Text surface inventory (`research/surfaces.tsv`): 25 groups, all with a path in; texture triage | done; open: name-entry keyboard, fragment-built text, vertical sumo captions, movie credits | S05 |
+| `script-pack` (game-order script `work/script-ja.txt`, `work/text/scenes.tsv` with day/voice/dup) | done; day placement approximate until S07 decodes the day variable | S05 |
+| `translation/layout.toml` (measured dialogue metrics) | done for the Japanese box; English box is S06 | S05 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
@@ -104,3 +109,8 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
   - `CheckForNewVersion = False`
 - Side effect: while the web server runs, PPSSPP reports its LAN IP and port to `report.ppsspp.org` about every 9 minutes (`Core/WebServer.cpp`, `RegisterServer`). No setting turns this off.
 - `boku4 emu` writes its own `memstick/PSP/SYSTEM/boku4-harness.ini` and starts PPSSPP with `--config=boku4-harness.ini`. PPSSPP resolves that name inside `memstick/PSP/SYSTEM/` and silently ignores an absolute path.
+
+Text inventory (research/surfaces.md):
+```
+uv run boku4 script-pack [--stats]      # work/script-ja.txt + work/text/scenes.tsv (game text: never commit)
+```

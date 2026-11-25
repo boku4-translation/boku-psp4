@@ -1,0 +1,24 @@
+# Textbox metrics, measured in S05 (our measurements, no game data). Read by `boku4 lint` (S07).
+# Units: PSP screen pixels (480x272). How they were measured: research/surfaces.md, "Layout".
+
+[screen]
+width = 480
+height = 272
+
+# The original Japanese dialogue: vertical columns, right to left, no box (a dark gradient
+# behind the right edge), white text from the second font (system/sysdata.bin[3]).
+[dialogue.ja]
+cell = 16                 # glyph cell, px
+advance_y = 16            # down a column
+column_pitch = 20         # right to left
+first_column_x = 454      # left edge of the first (rightmost) column's cells
+first_cell_y = 14         # top of the first cell
+wrap = false              # a long column runs off the screen bottom (S04)
+max_cells_per_column = 16 # (272 - 14) / 16; the game's own text uses up to 15 (+ rare 18-19 with a speaker name)
+max_columns_per_page = 3  # used by 99.9% of pages; 4-9 occur on 43 pages (lists, letters)
+newline_indent = 1        # a newline is followed by one full-width space cell
+
+# The English box is S06's to design (horizontal text, VWF). Placeholders until then;
+# lint must treat these as unset.
+[dialogue.en]
+designed_in = "S06"
