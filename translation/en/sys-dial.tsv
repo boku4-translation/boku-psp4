@@ -238,9 +238,10 @@ DIAL:001:025		Mahi-mahi
 DIAL:001:026		Gurnard
 DIAL:001:027		Pomfret
 DIAL:001:028		Conger Eel
-DIAL:001:029		Horse-Face
+DIAL:001:029		Horse-face Filefish
 # JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
-# NOTE umazurahagi (black scraper), literal 'horse-face filefish'; the owner shortened it to the joke name (D-010); FISH:029 still says it is a filefish
+# NOTE umazurahagi (black scraper), literal 'horse-face filefish'; the full name is kept (S08 review) because DIAS:029, DIAC:046 and 356 play on the horse face; FSHL is widened to fit it
+# NOTE long: 136 px in FSHL (max_px 128); owner ruling keeps 'horse face', FSHL needs max_px 144
 DIAL:002:000		You can write in your picture diary
 DIAL:002:001		as many times a day as you like.
 DIAL:002:002		When something comes up to write about,

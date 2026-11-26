@@ -356,7 +356,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | D13000:000:08 | DIAC:401:000 | the flower fushiguro sennou, and Boku's garbles of it (DIAC:091 "Fishy Crow TV", DIAC:711 "Wild Boar Stampede") |
 | A03000:037:07 | DIAC:068:000 | the turtle names Kamekichi, Super Kametaro, Kimiko (DIAC:068-070, 378-380, 688-690) |
 | B05000:058:06 | DIAC:749:000 | Sayuri's schoolmate "Yoshida" without the Mr.; Boku copies it |
-| A06000:006 | DIAL:001:029 | the filefish is called "horse face": Horse-Face everywhere (DIAS:029, DIAC:046, 356, 666) |
+| A06000:006 | DIAL:001:029 | the filefish is called "horse face": Horse-face Filefish everywhere (DIAS:029, DIAC:046, 356, 666) |
 
 ## 6. Tone notes
 
@@ -375,7 +375,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 ### Running gags and joke names
 | Ids | The joke in the Japanese | English approach | Status |
 |---|---|---|---|
-| DIAL:001:029, DIAC:046, DIAC:356, DIAC:666, DIAS:029; map A06000:006 | The filefish's Japanese name, umazura, literally means "horse face"; the diary and Aunt's cooking joke about it, and it sounds like umai ("tasty") | Keep "Horse-Face" everywhere (locked); the tasty pun becomes "mare-velous" | adapted (locked) |
+| DIAL:001:029, DIAC:046, DIAC:356, DIAC:666, DIAS:029; map A06000:006 | The filefish's Japanese name, umazura, literally means "horse face"; the diary and Aunt's cooking joke about it, and it sounds like umai ("tasty") | Keep "Horse-face Filefish" everywhere (locked); the tasty pun becomes "mare-velous" | adapted (locked) |
 | DIAC:089, DIAC:399; map D09002:001:13-14 | Boku hears "publisher" as a bakery for goats | "pudding for goats" (Boku hears "publishing" as "pudding") | adapted |
 | DIAC:181, DIAC:182, DIAC:455 | Boku writes sayonara as sayo-onara (a fart) by mistake | "Fartwell"; the farewells around it say "Farewell" so the slip reads | adapted |
 | DIAC:419 | Boku mixes up keiki (economy) and keeki (cake) | recession / recess | adapted |
@@ -407,13 +407,13 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | BASE:013:154 | michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path. | Pathfinder Throw | adapted |
 | BASE:015:013 | kuwa (stag beetle) + Ranger, the sentai hero teams. | Stag Rangers | adapted |
 | BASE:015:019 | kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out". | Squeaky Division | adapted |
-| DIAC:046:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Aunt made me Horse-Face, simmered horse-face style. | adapted (locked) |
+| DIAC:046:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Aunt made me horse-face filefish, simmered horse-face style. | adapted |
 | DIAC:089:000 | Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks) | I met Sayuri, who makes pudding for goats. | adapted |
 | DIAC:091:000 | Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black | The flower's name is Fishy Crow TV. | adapted |
 | DIAC:106:000 | gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06 | What was Goro again? | adapted |
 | DIAC:167:000 | harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there | What about harusame? | adapted |
 | DIAC:182:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | At first I made a mistake and wrote "fartwell." | adapted |
-| DIAC:356:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | The Horse-Face I caught became horse-face stew. | adapted (locked) |
+| DIAC:356:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | The horse-face filefish I caught became horse-face stew. | adapted |
 | DIAC:419:000 | Boku writes keiki (the economy) as keeki (cake), a child's slip; English slip: recession heard as recess. The slip is the original's, kept by an English equivalent (D-009.13) | Uncle looks kind of down. They say we're in a recess too. | adapted |
 | DIAC:640:000 | kaminari ('thunder') ika, 'so good it's electrifying'; English plays on 'kisslip' | Grilled kisslip cuttlefish. It's so good I could kiss it! | adapted |
 | DIAC:642:000 | aori has ao ('blue') in it: 'where on earth is it blue?'; English plays on 'bigfin' (as DIAS:004) | Bigfin reef squid... so where exactly is the big fin? | adapted |
@@ -427,11 +427,11 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAC:659:000 | kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them' | I want to catch a whole rainbow of rainbow wrasse! | adapted |
 | DIAC:662:000 | shiira (mahi-mahi) and miira (mummy) | Whole roasted mahi-mahi. Not a mummy-mummy, a mahi-mahi! | adapted |
 | DIAC:663:000 | houbou (gurnard) and houbou ('everywhere'); English keeps the meaning | I looked all over for a gurnard and finally caught one. It's a rare fish. | adapted |
-| DIAC:666:000 | umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English: the name sounds like a stable animal (was a file / filefish pun before the name was shortened) | A Horse-Face sounds like it lives in a stable, but it has nothing to do with horses. | adapted (locked) |
+| DIAC:666:000 | umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English plays on file / filefish | Horse-face filefish sound like paper files, but they have nothing to do with each other. | adapted |
 | DIAC:765:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | My family went home. Fartwell. | adapted |
 | DIAC:770:000 | nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense') | Kimiko and her sense of whatever. Nonsense! | adapted |
 | DIAC:834:000 | rea mon-keshi shortened to remon, 'lemon' | There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen. | adapted |
-| DIAL:001:029 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Horse-Face | adapted (locked) |
+| DIAL:001:029 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Horse-face Filefish | adapted |
 | DIAS:003:000 | shiriyake ('burnt bottom'): 'cooked before it was even caught, poor thing'; English plays on 'spineless' instead | Spineless? Poor thing, it gave up before I even caught it. | adapted |
 | DIAS:004:000 | aori has ao ('blue') in its name but isn't blue; English plays on 'bigfin' instead | Bigfin? Its fins aren't that big. It really fooled me. | adapted |
 | DIAS:009:000 | ushinoshita ('cow's tongue'): 'so this is the famous gyutan (beef tongue)'; English keeps Boku's mix-up through the name tongue sole | A tongue sole! So this is where beef tongue comes from. I never knew that. | adapted |
@@ -444,6 +444,6 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAS:023:000 | kasago and kasakasa ('rough, scratchy') | Scorpionfish: a scratchy name and scratchy looks. I touched it. Ouch! | adapted |
 | DIAS:025:000 | Boku mistakes shiira for the famous shiirakansu (coelacanth); English mistakes it for a dolphin through its other name, dolphinfish (as FISH:025:000) | I caught a dolphin! Well, a dolphinfish. I still want to brag to everybody. | adapted |
 | DIAS:026:000 | houbou (gurnard) and houbou ('all over'); English keeps the meaning | A pretty, pretty fish. I hear gurnards live all over the place. | adapted |
-| DIAS:029:000 | umazura ('horse face') sounds like umai ('tasty'): 'sounds delicious, I'm happy'; English: mare / marvelous, still about tasting good | A Horse-Face? Sounds like a mare-velous dinner. I'm happy! | adapted (locked) |
+| DIAS:029:000 | umazura ('horse face') sounds like umai ('tasty'): 'sounds delicious, I'm happy'; English: mare / marvelous, still about tasting good | A horse-face fish? Sounds like a mare-velous dinner. I'm happy! | adapted |
 | FISH:025:000 | the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up. | A mahi-mahi, also called dolphinfish, but no relation to dolphins. Tough-skinned and a very strong swimmer. Sometimes it leaps out of the water. | adapted |
 | ITEM:007:000 | "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver". | "Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car? | adapted |

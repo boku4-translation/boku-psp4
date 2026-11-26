@@ -228,7 +228,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | houbou | fish | Gurnard | DIAL:001:026 | houbou also = all over (DIAS:026, DIAC:663) |
 | managatsuo | fish | Pomfret | DIAL:001:027 |  |
 | maanago | fish | Conger Eel | DIAL:001:028 | Anago of Sazae-san (DIAS:028) |
-| umazurahagi | fish, joke | Horse-Face (locked, D-010) | DIAL:001:029 | literal "horse-face filefish"; the horse face is a running joke (A06000:006, DIAS:029, DIAC:046, 356, 666): keep it everywhere (owner, S08). FSHL widened |
+| umazurahagi | fish, joke | Horse-face Filefish (locked, D-010) | DIAL:001:029 | literal "horse-face filefish"; the horse face is a running joke (A06000:006, DIAS:029, DIAC:046, 356, 666): keep it everywhere (owner, S08). FSHL widened |
 | yadokari | sea life | Hermit Crab | DIAL:000:150 | last item of the insect list; Taiyo's sumo hermit crab (DIAC:203) |
 | beni-hon-yadokari | sea life | Red Hermit Crab | FSHL:000:030 | no common English name; descriptive |
 | isogani | sea life | Shore Crab | FSHL:000:031 |  |

@@ -51,7 +51,7 @@ DIAC:042:000		Aunt made me a whole roasted mahi-mahi.
 DIAC:043:000		Aunt made me gurnard sashimi with its liver.
 DIAC:044:000		Aunt made me seared pomfret, Aunt-style.
 DIAC:045:000		Aunt made me jumbo conger eel tempura.
-DIAC:046:000		Aunt made me Horse-Face, simmered horse-face style.
+DIAC:046:000		Aunt made me horse-face filefish, simmered horse-face style.
 # JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
 # NOTE umazura-ni; umazura ('horse face') is the filefish's name
 DIAC:047:000		I got Brightman.
@@ -318,7 +318,7 @@ DIAC:352:000		Aunt made the mahi-mahi I caught into a whole roast.
 DIAC:353:000		Aunt made the gurnard I caught into sashimi with its liver.
 DIAC:354:000		The pomfret I caught became seared pomfret, Aunt-style.
 DIAC:355:000		The conger eel I caught became jumbo tempura.
-DIAC:356:000		The Horse-Face I caught became horse-face stew.
+DIAC:356:000		The horse-face filefish I caught became horse-face stew.
 # JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
 DIAC:357:000		I got Rubber-Monster Collection (Rare) 01, Brightman!
 # NOTE the Japanese varies between the full name, monsutaa keshigomu, and the short mon-keshi; both are Rubber-Monster
@@ -601,8 +601,8 @@ DIAC:663:000		I looked all over for a gurnard and finally caught one. It's a rar
 DIAC:664:000		The pomfret became tataki. Tataki means pounded, but nobody pounded it.
 # NOTE tataki, lightly seared fish; the word means 'pounded'
 DIAC:665:000		It was a huge conger eel, so it made a huge tempura.
-DIAC:666:000		A Horse-Face sounds like it lives in a stable, but it has nothing to do with horses.
-# JOKE umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English: the name sounds like a stable animal (was a file / filefish pun before the name was shortened)
+DIAC:666:000		Horse-face filefish sound like paper files, but they have nothing to do with each other.
+# JOKE umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English plays on file / filefish
 DIAC:667:000		I got the coolest Rubber-Monster of all, 01 Brightman!
 DIAC:668:000		I got the oldest Rubber-Monster of all, 02 Mokumoku-jii.
 DIAC:669:000		Found at the bottom of the deep sea: 04 Cable Master.
