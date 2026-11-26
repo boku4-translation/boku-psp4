@@ -155,3 +155,20 @@ The base's password quiz (82 rounds) is a call and answer: Junior says the first
 
 Why it matters: B is a rewrite of most of the quiz, and C adds content to the screen; A keeps the game's 1985 setting.
 
+
+## Batch 3 (2026-11-26, S08 part 4; open)
+
+### Q18. The English subtitle line on the title screen
+D-001.5 keeps the Japanese logo and adds a small English subtitle line under it (drawn as a texture in S12). The Japanese title is "Boku no Natsuyasumi 4" ("My Summer Vacation 4") with the subtitle "Setouchi Shonen Tanteidan, Boku to Himitsu no Chizu" ("The Seto Inland Sea Boy Detectives: Me and the Secret Map").
+- **A.** "My Summer Vacation 4: The Seto Inland Sea Boy Detectives and the Secret Map" (one line, the full meaning).
+- **B.** "My Summer Vacation 4" only (short; the subtitle stays in the Japanese logo).
+- **C.** "Boku no Natsuyasumi 4: The Boy Detectives and the Secret Map" (keeps the series name as fans know it).
+
+Why it matters: it is the first English the player sees and the name the release is known by; a long line has to be small to fit under the logo.
+
+### Q19. Name length on the Latin keyboard
+The game allows names of at most 4 keys (the save title and the diary cover both stop at 4). With kana that is a normal name; in English it fits "Boku", "Ken", "Mia", "Taro" but not "Michael" or "Sophie".
+- **A.** Keep 4 letters (no code change; the game's own limit).
+- **B.** Raise the limit to 8 letters. The name sits in the game state at +0x2A, which is saved, so this needs a research step first: find what the bytes after it hold, and grow the name only if they are free. Old saves would still load.
+
+Why it matters: B risks breaking save data if the bytes after the name are used, and the diary cover draws at most 5 name sprites, so B also needs cover changes (S12).
