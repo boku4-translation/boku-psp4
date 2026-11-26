@@ -171,8 +171,14 @@ def init(lang: str, ja: Japanese, log=print) -> int:
 
 # --- English -> words ---------------------------------------------------------------------
 
+def layout_section(lang: str) -> str:
+    """The layout.toml [dialogue.<lang>] section, falling back to the English box."""
+    d = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))["dialogue"]
+    return lang if lang in d else "en"
+
+
 def speaker_format(lang: str = "en") -> str:
-    d = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))["dialogue"][lang]
+    d = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))["dialogue"][layout_section(lang)]
     return d.get("speaker_format", "{speaker}: {text}")
 
 
@@ -213,7 +219,7 @@ class Layout:
     @classmethod
     def load(cls, lang: str = "en") -> "Layout":
         from boku4 import latinfont
-        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=lang), speaker_format(lang))
+        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=layout_section(lang)), speaker_format(lang))
 
     def words(self, row: Row) -> list[int]:
         c = cells(compose(row.speaker, row.text, self.fmt), self.charmap)

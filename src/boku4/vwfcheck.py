@@ -193,6 +193,15 @@ def capture_all(iso: Path, wanted: list[list[int]], settle: float, log=print,
             if tuple(read_words(dbg, ptr)) not in index:   # not one this pass still needs
                 continue
             time.sleep(settle)
+            # Once a press has switched the message to manual mode the page types out (S07,
+            # research/renderer.md "Typewriter"): wait for the reveal to finish (+0x3C 0 or 3).
+            t_rev = time.monotonic()
+            while time.monotonic() - t_rev < 12.0:
+                obj = dbg.read_u32(smoke.MSG_OBJ)
+                if dbg.read(obj + 0x3C, 1)[0] in (0, 3):
+                    break
+                time.sleep(0.05)
+            time.sleep(0.1)
             shot = _shoot(dbg, proc, ptr)
             t_last = t_press = time.monotonic()
             if shot is None:

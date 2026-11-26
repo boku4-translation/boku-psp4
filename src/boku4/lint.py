@@ -1,0 +1,197 @@
+"""`boku4 lint`: check the translation tables against the local Japanese (docs/translation-format.md).
+
+Per row: known id, one default row per Japanese group, status, encodable text, pixel fit and page
+count, effects kept (or a `# EFFECT` note), possible added content, locked wording.
+Per surface (research/surfaces.tsv): which translation files cover it, or why none do yet.
+Messages name ids only; Japanese text is never printed or written.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from collections import Counter
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from boku4 import config, textcodec, translation, vwf
+
+SURFACES = config.REPO / "research" / "surfaces.tsv"
+TEXT_KINDS = ("glyph", "utf8", "sjis")
+# surfaces whose lines live in translation/<lang>/day*.tsv + any.tsv (ids map:event:pair)
+EVENT_SURFACES = {"map dialogue": "map ids", "system events": "SYS14 ids"}
+ADDED_RATIO = 5.0        # English chars per Japanese cell above which a line is flagged
+ADDED_MIN_CHARS = 60
+EXTRA_PAGES = 2          # English pages allowed beyond the Japanese page count before a warning
+
+
+@dataclass
+class Report:
+    errors: list[str] = field(default_factory=list)
+    warnings: list[str] = field(default_factory=list)
+    info: list[str] = field(default_factory=list)
+
+    def err(self, m: str) -> None:
+        self.errors.append(m)
+
+    def warn(self, m: str) -> None:
+        self.warnings.append(m)
+
+
+def _where(r: translation.Row) -> str:
+    return f"{r.file}:{r.line} {r.id}"
+
+
+def _ja_pages(notation: str) -> int:
+    return notation.count("{p:") + 1
+
+
+def _ja_cells(notation: str) -> int:
+    return len(re.sub(r"\{[^}]*\}", "", notation)) + len(re.findall(r"\{G:[0-9A-Fa-f]+\}", notation))
+
+
+def _digits(s: str) -> Counter:
+    return Counter(re.findall(r"\d+", unicodedata.normalize("NFKC", s)))
+
+
+def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, rep: Report) -> dict:
+    rows = translation.load(lang)
+    status = translation.load_status(lang)
+    locked = translation.load_locked(lang)
+    seen: set[str] = set()
+    defaults: dict[str, str] = {}
+    stats = Counter()
+    for r in rows:
+        w = _where(r)
+        if r.id in seen:
+            rep.err(f"{w}: duplicate id")
+            continue
+        seen.add(r.id)
+        if r.id not in ja.group:
+            rep.err(f"{w}: unknown id (not in work/text/ja.tsv)")
+            continue
+        g = ja.group[r.id]
+        if g in defaults:
+            stats["overrides"] += 1
+            rep.info.append(f"{w}: overrides {defaults[g]} for this id only")
+        else:
+            defaults[g] = r.id
+        st = status.get(r.id)
+        if st not in translation.STATUSES:
+            rep.err(f"{w}: status {st!r} (status.tsv) is not one of {', '.join(translation.STATUSES)}")
+        filled = bool(r.text or r.speaker)
+        if not filled:
+            stats["undrafted"] += 1
+            if st not in (None, "undrafted"):
+                rep.err(f"{w}: status {st} but no text")
+            continue
+        stats["translated"] += 1
+        if st == "undrafted":
+            rep.warn(f"{w}: has text but status undrafted")
+        if r.id in locked and locked[r.id][0] != r.digest():
+            rep.err(f"{w}: locked wording changed ({locked[r.id][1] or 'no ruling named'})")
+        kinds = {k for k, _ in r.comments}
+        stats["unsure"] += "UNSURE" in kinds
+        jtext = ja.text[r.id]
+        # encodable and fit
+        try:
+            words = layout.words(r)
+        except ValueError as e:
+            rep.err(f"{w}: {e}")
+            continue
+        placed = vwf.pages(words + [vwf.END], layout.widths, layout.box)
+        right = layout.box.x + layout.box.max_width
+        for p in placed:
+            if p and max(x + layout.widths.advance(c, layout.box.fixed_advance) for c, x, _ in p) > right + 2:
+                rep.err(f"{w}: a row runs past the box")
+                break
+        cells = translation.cells(translation.compose(r.speaker, r.text, layout.fmt), layout.charmap)
+        space = layout.charmap[" "]
+        longest = max((len(x) for x in _split(cells, space)), default=0)
+        if any(vwf.measure(x, layout.widths, layout.box) > layout.box.max_width for x in _split(cells, space)):
+            rep.warn(f"{w}: a word is wider than the box and was split ({longest} cells)")
+        if len(placed) > _ja_pages(jtext) + EXTRA_PAGES:
+            rep.warn(f"{w}: {len(placed)} English pages for {_ja_pages(jtext)} Japanese")
+        # effects
+        if Counter(textcodec.effects(jtext)) != Counter(textcodec.effects(r.text)) and "EFFECT" not in kinds:
+            rep.err(f"{w}: effects differ from the Japanese ({' '.join(textcodec.effects(jtext)) or 'none'})"
+                    " and no # EFFECT note")
+        # added content (heuristics)
+        n_ja = max(_ja_cells(jtext), 1)
+        n_en = len(r.text)
+        if n_en >= ADDED_MIN_CHARS and n_en / n_ja > ADDED_RATIO and "NOTE" not in kinds:
+            rep.warn(f"{w}: {n_en} chars for {n_ja} Japanese cells: check for added content")
+        extra = _digits(r.text) - _digits(jtext)
+        if extra:
+            rep.warn(f"{w}: numbers not in the Japanese: {' '.join(sorted(extra))}")
+    missing = [g for g in ja.members if g not in defaults]
+    if missing:
+        rep.err(f"{len(missing)} Japanese groups have no row (run `boku4 tl-init`)")
+    for i in status:
+        if i not in seen:
+            rep.err(f"status.tsv: {i} has no row")
+    for i in locked:
+        if i not in seen:
+            rep.err(f"locked.tsv: {i} has no row")
+    stats["groups"] = len(ja.members)
+    return stats
+
+
+def _split(cells: list[int], space: int) -> list[list[int]]:
+    out, cur = [], []
+    for c in cells:
+        if c == space or c >= 0x8000:
+            if cur:
+                out.append(cur)
+            cur = []
+        else:
+            cur.append(c)
+    if cur:
+        out.append(cur)
+    return out
+
+
+def surfaces(path: Path = SURFACES) -> list[dict[str, str]]:
+    lines = [ln for ln in path.read_text(encoding="utf-8").splitlines() if ln and not ln.startswith("#")]
+    head = lines[0].split("\t")
+    return [dict(zip(head, ln.split("\t"))) for ln in lines[1:]]
+
+
+def check_surfaces(ja: translation.Japanese, rep: Report) -> list[str]:
+    """One line per text surface: covered by which files, or pending in which sprint."""
+    out = []
+    sys_ids = sum(1 for i in ja.group if i.startswith("SYS14:"))
+    for s in surfaces():
+        name = s["surface"]
+        if s["kind"] not in TEXT_KINDS:
+            continue
+        if name in EVENT_SURFACES:
+            n = sys_ids if name == "system events" else len(ja.group) - sys_ids
+            state = f"checked: translation/<lang>/day*.tsv, any.tsv ({EVENT_SURFACES[name]}, {n} texts)"
+        elif "replace" in s["path_out"] or "engineering" in s["notes"]:
+            state = f"engineering, not translated ({s['sprint']})"
+        else:
+            state = f"pending: no translation file yet ({s['sprint']})"
+        out.append(f"{name}: {state}")
+    return out
+
+
+def run(lang: str, verbose: bool = False) -> int:
+    ja = translation.Japanese.load()
+    rep = Report()
+    stats = check_rows(lang, ja, translation.Layout.load(lang), rep)
+    surf = check_surfaces(ja, rep)
+    for m in rep.errors:
+        print(f"ERROR {m}")
+    for m in rep.warnings:
+        print(f"warn  {m}")
+    if verbose:
+        for m in rep.info:
+            print(f"info  {m}")
+    print("surfaces:")
+    for line in surf:
+        print(f"  {line}")
+    print(f"lint {lang}: {stats['translated']} translated, {stats['undrafted']} undrafted, "
+          f"{stats['groups']} Japanese groups, {stats['overrides']} overrides, {stats['unsure']} unsure; "
+          f"{len(rep.errors)} errors, {len(rep.warnings)} warnings")
+    return 1 if rep.errors else 0

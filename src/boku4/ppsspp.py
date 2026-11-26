@@ -155,6 +155,10 @@ class Debugger:
     def hold(self, buttons: dict[str, bool]) -> None:
         self.call("input.buttons.send", buttons=buttons)
 
+    def analog(self, x: float, y: float) -> None:
+        """Set the left stick (-1..1 each; y = 1 is up). The field walks with the stick, not the d-pad."""
+        self.call("input.analog.send", x=x, y=y, stick="left")
+
     def pause(self) -> bool:
         """Pause the CPU; True if this call paused it (False: it was already paused)."""
         if self.call("cpu.status").get("stepping"):
@@ -353,6 +357,7 @@ def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float =
     """
     write_harness_ini(exe.parent / "memstick" / "PSP" / "SYSTEM" / HARNESS_INI, port, graphics=graphics,
                       general=general)
+    ensure_state_keys(exe.parent / "memstick" / "PSP" / "SYSTEM" / "controls.ini")
     args = [str(exe), f"--config={HARNESS_INI}"]
     if state is not None:
         args.append(f"--state={state.resolve()}")
@@ -372,6 +377,58 @@ def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float =
         time.sleep(1.0)
     proc.kill()
     raise DebuggerError(f"game did not start within {boot_timeout}s ({last})")
+
+
+STATE_KEYS = {"Save State": "1-132", "Load State": "1-134"}   # F2 / F4 (PPSSPP keycodes)
+
+
+def ensure_state_keys(controls: Path) -> None:
+    """`save_state` posts F2. PPSSPP rewrites controls.ini and can drop the Save State mapping
+    (it happened between S06 and S07), so put the F2/F4 mappings back before every launch."""
+    lines = controls.read_text(encoding="utf-8").splitlines() if controls.is_file() else ["[ControlMapping]"]
+    have = {ln.split("=")[0].strip() for ln in lines if "=" in ln}
+    missing = [f"{k} = {v}" for k, v in STATE_KEYS.items() if k not in have]
+    if not missing:
+        return
+    i = next((k for k, ln in enumerate(lines) if ln.strip() == "[ControlMapping]"), None)
+    if i is None:
+        lines = ["[ControlMapping]"] + missing + lines
+    else:
+        lines[i + 1:i + 1] = missing
+    controls.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def menu_command(hwnd: int, label: str) -> int | None:
+    """Command id of the main-window menu item whose text (without '&' and the shortcut) is `label`.
+    In 1.20.4: File > Save state = 40034, Load state = 40035."""
+    import ctypes
+    from ctypes import wintypes
+
+    u = ctypes.WinDLL("user32")
+    u.GetMenu.restype = wintypes.HMENU
+    u.GetMenu.argtypes = [wintypes.HWND]
+    u.GetSubMenu.restype = wintypes.HMENU
+    u.GetSubMenu.argtypes = [wintypes.HMENU, ctypes.c_int]
+    u.GetMenuItemCount.argtypes = [wintypes.HMENU]
+    u.GetMenuItemID.restype = wintypes.UINT
+    u.GetMenuItemID.argtypes = [wintypes.HMENU, ctypes.c_int]
+    u.GetMenuStringW.argtypes = [wintypes.HMENU, wintypes.UINT, wintypes.LPWSTR, ctypes.c_int, wintypes.UINT]
+
+    def walk(m) -> int | None:
+        for i in range(u.GetMenuItemCount(m)):
+            buf = ctypes.create_unicode_buffer(256)
+            u.GetMenuStringW(m, i, buf, 256, 0x400)       # MF_BYPOSITION
+            sub = u.GetSubMenu(m, i)
+            if sub:
+                found = walk(sub)
+                if found is not None:
+                    return found
+            elif buf.value.split("\t")[0].replace("&", "").strip().lower() == label:
+                return u.GetMenuItemID(m, i)
+        return None
+
+    menu = u.GetMenu(hwnd)
+    return walk(menu) if menu else None
 
 
 def _main_window(pid: int) -> int:
@@ -409,10 +466,14 @@ def save_state(exe: Path, proc: subprocess.Popen, dest: Path, timeout: float = 1
     user32 = ctypes.WinDLL("user32")
     user32.PostMessageW.argtypes = [ctypes.c_void_p, ctypes.c_uint, ctypes.c_size_t, ctypes.c_ssize_t]
     hwnd = _main_window(proc.pid)
-    VK_F2, WM_KEYDOWN, WM_KEYUP = 0x71, 0x100, 0x101
-    user32.PostMessageW(hwnd, WM_KEYDOWN, VK_F2, 0x003C0001)
-    time.sleep(0.1)
-    user32.PostMessageW(hwnd, WM_KEYUP, VK_F2, 0xC03C0001)
+    cmd = menu_command(hwnd, "save state")
+    if cmd is not None:   # File > Save state (quick save to the current slot): needs no focus or key map
+        user32.PostMessageW(hwnd, 0x111, cmd, 0)          # WM_COMMAND
+    else:
+        VK_F2, WM_KEYDOWN, WM_KEYUP = 0x71, 0x100, 0x101
+        user32.PostMessageW(hwnd, WM_KEYDOWN, VK_F2, 0x003C0001)
+        time.sleep(0.1)
+        user32.PostMessageW(hwnd, WM_KEYUP, VK_F2, 0xC03C0001)
     end = time.monotonic() + timeout
     while time.monotonic() < end:
         time.sleep(0.5)

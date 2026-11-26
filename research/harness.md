@@ -7,8 +7,9 @@ What the test harness can do and the game facts it relies on. Code: `src/boku4/p
 |---|---|---|
 | Memory read/write | `memory.read` / `memory.write` (base64), `memory.read_u32` | Virtual addresses. 24 MB of user RAM reads in about a second |
 | Buttons | `input.buttons.press` {button, duration in frames}, `input.buttons.send` {buttons: {name: bool}} | Names: cross circle square triangle up down left right start select ltrigger rtrigger |
-| Savestate save | **No WebSocket event.** Post F2 (PPSSPP's default save-slot-0 hotkey) to the window, wait for `memstick/PSP/PPSSPP_STATE/UCJS10095_1.02_0.ppst`, copy it | `ppsspp.save_state`. Windows only, and the window must exist (not minimized) |
-| Savestate load | Command line `--state=<path>` at launch | `ppsspp.launch(..., state=)`. The game is at the saved point about 0.5 s after the debugger connects |
+| Walking | `input.analog.send` {x, y, stick: "left"} (`Debugger.analog`) | The field walks with the **stick only**; the d-pad just turns Boku (S07) |
+| Savestate save | **No WebSocket event.** Post WM_COMMAND for the menu item File > Save state (id 40034 in 1.20.4, looked up by its text) to the main window, wait for `memstick/PSP/PPSSPP_STATE/UCJS10095_1.02_0.ppst`, copy it. The old F2 hotkey stopped working when PPSSPP rewrote `controls.ini` without the Save State mapping (S07); `launch` now puts F2/F4 back, and the menu command needs neither focus nor a key map | `ppsspp.save_state`. Windows only, and the window must exist (not minimized) |
+| Savestate load | Command line `--state=<path>` at launch; in a running emulator copy the file into slot 0 and post File > Load state (40035) | `ppsspp.launch(..., state=)`, `states.load_state`. The game is at the saved point about 0.5 s after the debugger connects |
 | Screenshot | Win32 PrintWindow of the client area | `gpu.buffer.screenshot` fails while paused (S01) |
 
 Savestates hold game memory, so they live in `work/states/` only.
@@ -29,3 +30,12 @@ Savestates hold game memory, so they live in `work/states/` only.
 ## Gate results (2026-11-25)
 - `boku4 smoke` on the original ISO: dialogue at 57 s, string at 0x08F408CC, and the decoded text equals the on-screen text.
 - Savestate round-trip: saved at the first dialogue, then loaded with `--state=`; the same string pointer is back within 0.5 s.
+
+## Game state and warp states (S07)
+- `0x08AC5BDC` (static global) points to the game state: **+0x1C day** (1-31, August; the setter `0x08805E4C` clamps to 1..31), +0x1D hour, +0x1E minute, +0x2A the player's name. Found from the save title format at `0x08AB2398` (the day comes from `0x088060CC`).
+- `0x08AC272D`: the period flag (1 morning, 2 night; 2 gives the night lighting).
+- New game: `0x0892D838` sets day 1, 15:00 and the period flag 1. Next day: `0x0892D6B0` sets 07:00, day + 1 and the period flag 1.
+- **Map loads re-derive the hour** (back to 15:10 on day 1 after a room change, wherever we write +0x1D), so warps set the day and the period only; the hour source is not found yet.
+- Writing the day in the middle of the opening breaks the scene chain (black screen): the next arrival event needs day 1. Warps start from free control.
+- **`boku4 states`:** plays the new-game path through the opening until no text has shown for 30 s (Boku's room, day 1, free control, about 150 s) and saves `work/states/base-free.ppst`. For each day N it reloads that base, writes day N, 07:00 and the morning flag, and walks out of the room (stick up 2.5 s, then left with a little up while pressing circle: the sliding door opens on circle) until another map is on screen, so the next map loads under day N. `--check` reloads every `dayNN.ppst` and requires the day to read back and a live picture.
+- Not covered yet: the endings (day 31 night and after), and whether each day's own events fire on the first map (the hallway outside the room has none). The event condition (0x0B, var 5, v) matches the voice-clip day in 109 events (research/surfaces.md), but the evaluator that reads var 5 is not found yet.

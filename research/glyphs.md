@@ -57,3 +57,11 @@ How the game stores text and how `translation/glyphs.tsv` was made. Findings are
 - The 5 unsure (0x00A, 0x248, 0x3E9, 0x43D, 0x462) are not used in any decoded map string.
 - 1,236 of the glyphs appear in map text. The other 337 are only checked by eye; system text and menus (S05/S08) will check more of them.
 - The owner ruled (D-006) that the table is committed. It is the only file allowed to contain CJK.
+
+## Our Latin cells (S06, S07)
+Which cells `boku4 font --inject` overwrites with our glyphs, in both `font/def_font.bin` and `sysdata.bin[3]`. The map is `font/charmap.tsv`; the policy is in its header and `latinfont.build_charmap`.
+- **0x034-0x071:** `0-9A-Za-z` take the game's own full-width Latin cells (redrawn as our proportional glyphs).
+- **0x771-0x7FF:** 143 cells that are blank in both fonts take the rest, in code-point order.
+- **121 kanji cells** (0x117-0x770, never 0x5C2-0x5D6, the multi-cell words) take what is left: the least-used cells first. Since S07 the usage counts map dialogue, system events and a scan of every other glyph-text surface (`latinfont.surface_usage`: menus, diaries, minigames, AQ quiz), and all 121 chosen cells have **zero** uses on all of them. (S06 counted map text only; 47 of its picks were used in menus, diaries or the quiz.)
+- Japanese text that stays Japanese can therefore never show one of our glyphs, as long as the charmap is regenerated with `boku4 font --charmap` after a new surface is added.
+- `widths.bin` (one byte per cell, research/renderer.md) marks exactly these cells; every other cell keeps the game's fixed advance.

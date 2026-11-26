@@ -16,6 +16,7 @@ boku-psp4/
                     latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
+                    lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates) - research/harness.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, status.tsv, locked.tsv (ids and our English only)
@@ -24,7 +25,7 @@ boku-psp4/
   research/       reverse-engineering notes
   tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
-  docs/           contributor docs (translation-format.md, testing-learnings.md, adding-a-language.md later)
+  docs/           contributor docs (translation-format.md, adding-a-language.md, testing-learnings.md)
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
@@ -55,7 +56,14 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; voiced-line display time and the 0x8002 parameter move to S07 | S06 |
 | Dialogue look (D-008): bold outlined glyphs with split palettes, horizontal shade band (`asm/shade.asm`) | done; checked in PPSSPP | S06 |
 | `boku4 vwf-check` (30 rows, mirror `vwf.draw` vs PPSSPP at 1x, pixel for pixel), `boku4 dis` | done; passes (worst difference 1) | S06 |
-| All other verbs | stubs ("not implemented (Sxx)") | S05â€“S16 |
+| Page timing RE (0x8002 N = page time in 1/60 s; the last page ends at voice end); `asm/pagetime.asm` (a reading minimum per timed page) | done; checked in PPSSPP (long pages outlast short clips, a press still skips) | S07 |
+| Effect tags in the notation (`{color}`, `{num:...}`), research/text-effects.md, the visual-fidelity rule in CLAUDE.md | done; typewriter pacing open for V1 | S07 |
+| `translation/en/` format, `tl-init` (3,929 id-only stub rows), `build --lang en [--fill id]` | done; the stub build boots and shows each line's id | S07 |
+| System events (`sysdata.bin[14]`, 112 texts) in `extract`, `build` and `script-pack` as map `SYS14` | done; null round-trip byte-identical (472/472) | S07 |
+| `lint` (ids, status, encodability, fit, pages, effects, added content, locks; lists every surface), `render`, `reader` (local HTML) | done; checked on planted faults | S07 |
+| `states` (base after the opening, one warp state per day 1-31, `--check`); game state +0x1C = day | done; `states --check` 31/31 load with their day; endings and per-day event checks open | S07 |
+| Charmap step (c) from all glyph-text surfaces (121 kanji cells, zero uses anywhere); docs/adding-a-language.md | done | S07 |
+| All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -89,7 +97,7 @@ Font and harness (research/glyphs.md, research/harness.md):
 uv run boku4 render-font [--ocr]        # labeled glyph sheets in work/font/ (game pixels)
 uv run boku4 smoke [iso] [--save-state work/states/first-dialogue.ppst]   # exit 1 if no dialogue
 ```
-`smoke` writes the capture plus the decoded dialogue (`work/smoke.txt`). `--advance N` presses on through N more strings and writes `<out>-1.png/.txt` and so on. Savestates go through PPSSPP's F2 hotkey because the 1.20.4 WebSocket API has none; loading uses `--state=`.
+`smoke` writes the capture plus the decoded dialogue (`work/smoke.txt`). `--advance N` presses on through N more strings and writes `<out>-1.png/.txt` and so on. Savestates go through PPSSPP's File > Save state menu command because the 1.20.4 WebSocket API has none; loading uses `--state=` or File > Load state (research/harness.md).
 
 Map text (research/event-bytecode.md):
 ```
@@ -122,11 +130,15 @@ Latin font and VWF (research/renderer.md):
 ```
 uv run boku4 font [--inject]            # build/font/widths.bin (+ fonts with our cells), work/font/latin-preview.png
 uv run boku4 build --null --eboot --font --text my.tsv   # asm/vwf.asm reads build/font/widths.bin
-```n
-Translation (docs/translation-format.md):
-```nuv run boku4 extract; uv run boku4 script-pack   # the local Japanese index (work/, never committed)
+```
+
+Translation (docs/translation-format.md, docs/adding-a-language.md):
+```
+uv run boku4 extract; uv run boku4 script-pack   # the local Japanese index (work/, never committed)
 uv run boku4 tl-init --lang en           # stub rows for lines not covered yet
 uv run boku4 build --lang en [--fill id]  # build/boku4-en.iso (runs `font --inject` itself)
+uv run boku4 lint; uv run boku4 render; uv run boku4 reader   # checks; work/render/en/, work/reader/en.html (local)
+uv run boku4 states [--check]           # work/states/dayNN.ppst (one per day; --check is the gate)
 ```
 
 Text inventory (research/surfaces.md):

@@ -106,15 +106,6 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
             log(f"  {changed} members changed ({time.monotonic() - t0:.0f}s)")
         elif mode != "null":
             raise ValueError(f"unknown build mode {mode}")
-        if texts:
-            from boku4 import extract
-
-            for name, reps in extract.map_replacements(texts).items():
-                path = extract.member_path(name)
-                f = next(f for f in index.files if f.path == path)
-                replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
-            log(f"text: {len(texts)} texts in {len(extract.map_replacements(texts))} maps")
-
         if with_font:
             for path, name in FONT_MEMBERS.items():
                 src = config.BUILD / "font" / name
@@ -122,6 +113,20 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                     raise FileNotFoundError(f"{src} missing: run `boku4 font --inject` first")
                 replaced[path] = src.read_bytes()
             log("font: sysdata.bin and def_font.bin with our Latin cells")
+
+        if texts:   # after the font: system events live in the (font-patched) sysdata.bin
+            from boku4 import extract
+
+            reps_all = extract.map_replacements(texts)
+            for name, reps in reps_all.items():
+                if name == extract.SYS_EVENTS:
+                    f = next(f for f in index.files if f.path == extract.SYSDATA)
+                    replaced[f.path] = extract.patch_sysdata(replaced.get(f.path) or original(f), reps)
+                    continue
+                path = extract.member_path(name)
+                f = next(f for f in index.files if f.path == path)
+                replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
+            log(f"text: {len(texts)} texts in {len(reps_all)} maps")
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))

@@ -172,6 +172,62 @@ def cell_usage(ja_tsv: Path, table: dict[int, tuple[str, str]] | None = None) ->
     return use
 
 
+SURFACE_DIRS = ("system/", "musi/", "kesigomu/", "subgame/", "sound/aq/")   # glyph text outside maps
+
+
+def _leaves(b: bytes, depth: int = 0):
+    from boku4.containers import Ofs3, kind, parse_gzip, parse_gzx
+
+    k = kind(b)
+    if k in ("gzip", "gzx"):
+        yield from _leaves((parse_gzip if k == "gzip" else parse_gzx)(b).data, depth + 1)
+    elif k == "ofs3" and depth < 6:
+        o = Ofs3(b)
+        for i, e in enumerate(o.entries):
+            if e.size:
+                yield from _leaves(o.child(i), depth + 1)
+    else:
+        yield b
+
+
+def surface_usage(disc: Path | None = None, table: dict[int, tuple[str, str]] | None = None) -> np.ndarray:
+    """Cell usage in glyph text outside map dialogue (research/surfaces.tsv: menus, diaries, minigames,
+    AQ quiz). A heuristic scan of every container leaf under SURFACE_DIRS: runs of >= 2 cells ending in
+    0x8000/0x8001 of which 80% are labeled glyphs. False hits only make a cell look used (conservative)."""
+    import struct
+
+    labeled = {i for i, (ch, conf) in (table or font.load_table()).items() if ch and conf != "unsure"}
+    use = np.zeros(CELLS, np.int64)
+    root = (disc or config.DISC) / "cdimg"
+    for p in sorted(root.rglob("*")):
+        rel = p.relative_to(root).as_posix()
+        if not p.is_file() or not rel.startswith(SURFACE_DIRS):
+            continue
+        try:
+            leaves = list(_leaves(p.read_bytes()))
+        except Exception:      # not a container we parse: scan the file as is
+            leaves = [p.read_bytes()]
+        for b in leaves:
+            w = struct.unpack_from(f"<{len(b) // 2}H", b, 0)
+            cur: list[int] = []
+            i = 0
+            while i < len(w):
+                x = w[i]
+                if x in (0x8000, 0x8001):
+                    if len(cur) >= 2 and sum(c in labeled for c in cur) >= 0.8 * len(cur):
+                        for c in cur:
+                            use[c] += 1
+                    cur = []
+                elif x == 0x8002:
+                    i += 1
+                elif x < CELLS:
+                    cur.append(x)
+                else:
+                    cur = []
+                i += 1
+    return use
+
+
 def build_charmap(usage: np.ndarray) -> tuple[dict[str, int], dict[str, int]]:
     """Allocate cells. Returns (charmap, per-step counts)."""
     cm: dict[str, int] = {}
@@ -463,7 +519,7 @@ def run(do_inject: bool, regen_charmap: bool, ja_tsv: Path | None = None) -> int
     glyphs = load_glyphs()
     if regen_charmap:
         ja = ja_tsv or config.WORK / "text" / "ja.tsv"
-        cm, steps = build_charmap(cell_usage(ja))
+        cm, steps = build_charmap(cell_usage(ja) + surface_usage())   # map + system events + other surfaces
         write_charmap(cm)
         print(f"font: wrote {CHARMAP.name}: " + ", ".join(f"{k} {v}" for k, v in steps.items()))
     cm = load_charmap()

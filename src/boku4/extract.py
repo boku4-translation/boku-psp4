@@ -11,10 +11,11 @@ from __future__ import annotations
 
 import random
 from collections import Counter
+from collections.abc import Iterator
 from pathlib import Path
 
 from boku4 import config, events, font
-from boku4.containers import GzipMember, build_gzip, parse_gzip
+from boku4.containers import GzipMember, Ofs3, build_gzip, parse_gzip
 from boku4.textcodec import Codec
 
 HEADER = "id\thash\tvoice\ttext"
@@ -24,12 +25,44 @@ def codec() -> Codec:
     return Codec(font.load_table())
 
 
+SYS_EVENTS = "SYS14"                    # pseudo map name: system/sysdata.bin[14], one event per child
+SYSDATA = "system/sysdata.bin"
+SYS_CHILD = 14
+
+
+def sys_events(sysdata: bytes) -> list[events.Event]:
+    """The system events (research/surfaces.md): sysdata.bin[14] is an OFS3 with one event per child."""
+    inner = Ofs3(Ofs3(sysdata).child(SYS_CHILD))
+    return [events.parse_event(i, 0, 0, inner.child(i)) for i in range(len(inner.entries))
+            if inner.entries[i].size]
+
+
+def all_texts(disc: Path | None = None) -> Iterator[events.MapText]:
+    """Every event text: map dialogue, then the system events (map name SYS14)."""
+    yield from events.map_texts(disc)
+    sysdata = ((disc or config.DISC) / "cdimg" / SYSDATA).read_bytes()
+    for ev in sys_events(sysdata):
+        for t in ev.texts:
+            yield events.MapText(SYS_EVENTS, ev, t)
+
+
+def patch_sysdata(sysdata: bytes, reps: dict[tuple[int, int], list[int]]) -> bytes:
+    """sysdata.bin with system-event text bodies replaced ({(child, pair): words})."""
+    outer = Ofs3(sysdata)
+    inner = Ofs3(outer.child(SYS_CHILD))
+    per: dict[int, dict[int, list[int]]] = {}
+    for (ei, pair), w in reps.items():
+        per.setdefault(ei, {})[pair] = w
+    new = {ei: events.rewrite_event(events.parse_event(ei, 0, 0, inner.child(ei)), r) for ei, r in per.items()}
+    return outer.rewrite({SYS_CHILD: inner.rewrite(new)})
+
+
 def write_tsv(out: Path, disc: Path | None = None, log=print) -> int:
     c = codec()
     rows = [HEADER]
     hashes: Counter[str] = Counter()
     maps = set()
-    for mt in events.map_texts(disc):
+    for mt in all_texts(disc):
         hashes[mt.text.digest] += 1
         maps.add(mt.map)
         rows.append(f"{mt.id}\t{mt.text.digest}\t{mt.text.voice}\t{c.decode(mt.text.words)}")
@@ -109,6 +142,16 @@ def check(tsv: Path, disc: Path | None = None, stress: bool = True, log=print) -
         n_texts += len(mine)
         if not good:
             log(f"  FAIL {name}")
+    sys_path = (disc or config.DISC) / "cdimg" / SYSDATA
+    sysdata = sys_path.read_bytes()
+    mine = reps.get(SYS_EVENTS, {})
+    n_maps += 1
+    n_texts += len(mine)
+    want = {(ev.index, t.pair) for ev in sys_events(sysdata) for t in ev.texts}
+    if set(mine) == want and patch_sysdata(sysdata, mine) == sysdata:
+        ok += 1
+    else:
+        log(f"  FAIL {SYS_EVENTS}")
     log(f"check: {ok}/{n_maps} maps round-trip byte-identical ({n_texts} texts"
         f"{', grow/shrink stress included' if stress else ''})")
     return ok == n_maps

@@ -8,10 +8,6 @@ from pathlib import Path
 
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
-    "lint": ("S07", "lint translation tables"),
-    "render": ("S07", "render translated lines with the VWF mirror"),
-    "reader": ("S07", "write the local side-by-side reader page"),
-    "states": ("S07", "make warp savestates for every day and ending"),
     "textures": ("S12", "decode, typeset and encode textures"),
     "release": ("S16", "package a release zip"),
     "patch": ("S15", "player-facing patcher: ISO in, patched ISO/CSO/CHD out"),
@@ -89,6 +85,12 @@ def _tl_init(args: argparse.Namespace) -> int:
 
     translation.init(args.lang, translation.Japanese.load())
     return 0
+
+
+def _lint(args: argparse.Namespace) -> int:
+    from boku4 import lint
+
+    return lint.run(args.lang, args.verbose)
 
 
 def _extract(args: argparse.Namespace) -> int:
@@ -192,6 +194,30 @@ def build_parser() -> argparse.ArgumentParser:
     ti = sub.add_parser("tl-init", help="add stub rows (ids only) to translation/<lang>/ for every Japanese line not covered")
     ti.add_argument("--lang", default="en")
     ti.set_defaults(func=_tl_init)
+
+    li = sub.add_parser("lint", help="check translation/<lang>/ against the local Japanese (ids, fit, effects, locks, surfaces)")
+    li.add_argument("--lang", default="en")
+    li.add_argument("-v", "--verbose", action="store_true", help="also list overrides")
+    li.set_defaults(func=_lint)
+
+    rn = sub.add_parser("render", help="draw every translated row's pages with the vwf mirror -> work/render/<lang>/")
+    rn.add_argument("--lang", default="en")
+    rn.add_argument("--promote", action="store_true", help="move rows at `checked` to `rendered`")
+    rn.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_render(a.lang, a.promote))
+
+    st = sub.add_parser("states", help="warp savestates, one per day, in work/states/ (or --check them)")
+    st.add_argument("iso", nargs="?", help="ISO (default: build/boku4-null.iso)")
+    st.add_argument("--base", action="store_true", help="remake the free-control base state first")
+    st.add_argument("--check", action="store_true", help="gate: every day state loads with its day and a live picture")
+    st.add_argument("--days", help="comma-separated days (default: 1-31)")
+    st.set_defaults(func=lambda a: __import__("boku4.states").states.run(
+        Path(a.iso) if a.iso else None, a.base, a.check,
+        [int(x) for x in a.days.split(",")] if a.days else None))
+
+    rd = sub.add_parser("reader", help="write work/reader/<lang>.html: Japanese and English side by side (local only)")
+    rd.add_argument("--lang", default="en")
+    rd.add_argument("--no-images", action="store_true", help="skip the rendered pages")
+    rd.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_reader(a.lang, not a.no_images))
 
     x = sub.add_parser("extract", help="write the map text table work/text/ja.tsv (game text: never commit)")
     x.add_argument("--out", help="TSV to write (default: work/text/ja.tsv)")

@@ -62,12 +62,17 @@ def split_speaker(text: str) -> tuple[str, str]:
 def lines(disc: Path | None = None) -> list[Line]:
     c = codec()
     out: list[Line] = []
+    from boku4 import extract
+
+    sources = []
     for p in events.map_files(disc):
         _, slot = events.load_slot(p)
-        if slot is None:
-            continue
-        name = events.map_name(p)
-        for ev in events.parse_slot(slot):
+        if slot is not None:
+            sources.append((events.map_name(p), events.parse_slot(slot)))
+    sources.append((extract.SYS_EVENTS,
+                    extract.sys_events(((disc or config.DISC) / "cdimg" / extract.SYSDATA).read_bytes())))
+    for name, evs in sources:
+        for ev in evs:
             if not ev.texts:
                 continue
             cond = [v for op, var, v in conditions(ev) if op == 0x0B and var == 5 and 1 <= v <= 32]

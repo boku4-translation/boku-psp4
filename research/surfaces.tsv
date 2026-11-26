@@ -2,14 +2,14 @@
 # kind: glyph = u16 cells (translation/glyphs.tsv); img = texture; sjis/utf8 = byte strings. path_in/path_out: have = code exists; known = format understood, code to write; unknown = needs RE.
 # unique = distinct strings (glyph text) or images with Japanese (img). sprint = where the work lands.
 surface	location	kind	unique	path_in	path_out	sprint	notes
-map dialogue	map_gz/M_*.bin.gz[1]	glyph	3869	have (extract)	have (build --text; splice)	S07	22,373 texts; vertical columns; page param 0x8002 N open
-system events	system/sysdata.bin[14][0..9]	glyph	78	known (events.parse_event per child)	known (rewrite_event + Ofs3.rewrite)	S07	112 texts, 30 shared with map text
+map dialogue	map_gz/M_*.bin.gz[1]	glyph	3869	have (extract)	have (build --text; splice)	S07	22,373 texts; 0x8002 N = page time in 1/60 s (research/renderer.md)
+system events	system/sysdata.bin[14][0..9]	glyph	78	have (extract, map SYS14)	have (build --text / --lang; extract.patch_sysdata)	S07	112 texts, 30 shared with map text
 diary captions	system/submenu_diary.bin.gzx[8][0..929] [10][0..29]	glyph	797	known (one string per child)	known (Ofs3.rewrite + gzx)	S08	largest non-map surface (~17.7k glyphs); Boku's picture-diary sentences
 diary lists	system/submenu_diary.bin.gzx[7][0..4]	glyph	269	known (0x8001 line list)	known	S08	insect, sea-life and place names, diary help
 item/fish/monkeshi/food/insect submenus	system/submenu_{item,fish,monkeshi,food,insect}.bin.gzx	glyph	299	known (child per string or line list)	known; monkeshi bios are 9-cell x 5-line columns, need re-wrap	S08	descriptions and names
 menu line lists	system/{saveload,medal,memories,submenu_config}.bin.gzx, sysdata.bin[24][0] [37] [39] [46][0]	glyph	~180	known (0x8001 lists, some without 0x8000)	known but item count/positions fixed; lookup by position not confirmed	S08	save/load, medals, memories, config, controls help, fish list, bike prompt
 name entry	system/nameentry.bin.gzx[2] + EBOOT name->UTF-8 table	glyph	49	known	unknown: Latin keyboard needs new rows, layout tables [3..7] and EBOOT table remap	S08	owner call likely (keep kana entry or add Latin)
-line-break table	system/sysdata.bin[15]	glyph	1	known	replace (Latin rules), not translate	S06	engineering
+line-break table	system/sysdata.bin[15]	glyph	1	known	replace (Latin rules), not translate	S08	engineering; not read by the dialogue layout; reader not found (S07): find it with a memory-read breakpoint when menus are done
 insect sumo lists	musi/*.bin *.bms, msumo2tx_sys.bin.gzx[7][4], sumodata.bin[6..8]	glyph	790	known (.bms line lists)	known (Ofs3.rewrite; line count and order fixed); sumodata = copy of basedata[13..15]	S08	151 species, 162 moves, menus; nicknames built from prefix+noun+suffix lists
 eraser sumo list	kesigomu/kesidata.bin[3]	glyph	43	known	known; result message assembled from fragments in Japanese order	S08	
 qix prompts	subgame/qix.bin[2], qix_manual.bin[2]	glyph	12	known	known	S08	pause, quit, coin count
