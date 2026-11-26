@@ -26,7 +26,8 @@ HEADER = "id\tspeaker\ttext"
 STATUSES = ("undrafted", "drafted", "reviewed", "checked", "rendered", "finalized")
 COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT", "JOKE")
 PAGE_SEP = " // "
-_TAG = re.compile(r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{color\}|\{/color\}|.", re.S)
+_TAG = re.compile(r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{color\}|\{/color\}|\{empty\}|.", re.S)
+EMPTY = "{empty}"   # a translated text with no cells: a menu piece whose words moved into the piece before it
 
 
 @dataclass
@@ -212,6 +213,8 @@ def cells(text: str, charmap: dict[str, int]) -> list[int]:
                 out.append(textcodec.COLOR_ON)
             elif tok == "{/color}":
                 out.append(textcodec.COLOR_OFF)
+            elif tok == EMPTY:
+                pass
             elif tok in charmap:
                 out.append(charmap[tok])
             else:

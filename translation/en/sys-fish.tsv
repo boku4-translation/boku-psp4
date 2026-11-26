@@ -68,17 +68,21 @@ FISH:064:000		If it's 20 cm or more, Aunt will lightly sear it and make sashimi.
 FISH:065:000		If you have 5 or more, Aunt will make tempura out of them whole.
 FISH:066:000		If it's 25 cm or more, Aunt will simmer it in soy sauce.
 FISH:034:000		Fishing Gear
-FISH:034:001		Catch
-# NOTE 001 + 002 make the title "Catch Log"; 001 + 011 make "Catch Log (Total)". The Japanese splits the word choka (catch) the same way.
-FISH:034:002		 Log
+FISH:034:001		{empty}
+# NOTE The menu draws each Japanese piece at its own fixed x, so English pieces would overlap: the whole title sits in 002 (and 011 on the Total screen), 001 draws nothing.
+FISH:034:002		Catch Log
 FISH:034:003		Total
 FISH:034:004		Recent
-FISH:034:005		{G:5D7}last 
-# NOTE 005, number, 008, 009 make "(last 24 hours)"; the brackets are the game's own cells.
-FISH:034:008		 hours
-FISH:034:009		{G:5D8}
+FISH:034:005		(last 24 hours)
+# NOTE The menu draws each Japanese piece at its own fixed x, so English pieces would overlap: the whole phrase sits in 005, 006-009 draw nothing. 005 shares its Japanese with TRAD:001:003, which keeps the bracket.
+FISH:034:006		{empty}
+FISH:034:007		{empty}
+FISH:034:008		{empty}
+FISH:034:009		{empty}
+TRAD:001:003		{G:5D7}
+# NOTE Overrides the FISH:034:005 group: the insect sumo record keeps its lone bracket.
 FISH:034:010		Rigs
-FISH:034:011		 Log {G:5D7}Total{G:5D8}
+FISH:034:011		Catch Log (Total)
 FISH:034:012		 caught
 # NOTE 012-014 are counters after a number (Japanese bi for fish, hai for squid and octopus, mai for flat fish); English needs one word for all three. Shared with FSHL:000:037-039.
 FISH:034:013		 caught

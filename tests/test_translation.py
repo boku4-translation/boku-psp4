@@ -3,15 +3,18 @@ from boku4 import translation, vwf
 
 def test_row_covers_its_whole_japanese_group_and_overrides_stay_local(tmp_path, monkeypatch):
     # Catches: a translated row reaching only its own id (identical Japanese lines elsewhere stay
-    # untranslated), or a per-id override leaking into the rest of its group.
+    # untranslated), a per-id override leaking into the rest of its group, or an `{empty}` override
+    # dropped as untranslated or drawn as literal characters (S08 fishing menu pieces).
     monkeypatch.setattr(translation, "ROOT", tmp_path)
     (tmp_path / "en").mkdir()
     (tmp_path / "en" / "day01.tsv").write_text(
-        "id\tspeaker\ttext\nA:000:00\tMom\tHi\n# NOTE a note\nB:000:00\t\tYo\nA:000:02\t\tHo\n",
+        "id\tspeaker\ttext\nA:000:00\tMom\tHi\n# NOTE a note\nB:000:00\t\tYo\nA:000:02\t\tHo\n"
+        "A:000:03\t\t{empty}\n",
         encoding="utf-8")
     ja = translation.Japanese(text={}, voice={}, group={"A:000:00": "g1", "A:000:01": "g1",
-                                                        "A:000:02": "g1", "B:000:00": "g2"},
-                              members={"g1": ["A:000:00", "A:000:01", "A:000:02"], "g2": ["B:000:00"]},
+                                                        "A:000:02": "g1", "A:000:03": "g1", "B:000:00": "g2"},
+                              members={"g1": ["A:000:00", "A:000:01", "A:000:02", "A:000:03"],
+                                       "g2": ["B:000:00"]},
                               order=["A:000:00", "B:000:00"], day={})
     chars = "HiMomYo: "
     cm = {ch: 0x100 + k for k, ch in enumerate(chars)}
@@ -24,8 +27,40 @@ def test_row_covers_its_whole_japanese_group_and_overrides_stay_local(tmp_path, 
     out = translation.texts_for_build("en", ja, layout, log=lambda *_: None)
     enc = lambda s: vwf.notation([cm[ch] for ch in s])
     assert out == {"A:000:00": enc("Mom: Hi"), "A:000:01": enc("Mom: Hi"), "A:000:02": enc("Ho"),
-                   "B:000:00": enc("Yo")}
+                   "A:000:03": enc(""), "B:000:00": enc("Yo")}
     assert translation.load("en")[0].comments == [("NOTE", "a note")]
+
+
+def test_lint_fits_a_group_row_only_to_members_without_their_own_row(tmp_path, monkeypatch):
+    # Catches: lint measuring a group's row against a member that has its own override (S08: the fishing
+    # menu's "(last 24 hours)" failed against TRAD:001:003, whose override is a lone bracket).
+    from boku4 import lint
+
+    monkeypatch.setattr(translation, "ROOT", tmp_path)
+    (tmp_path / "en").mkdir()
+    rows = "id\tspeaker\ttext\nFISH:034:005\t\taaa bbb ccc\n"
+    (tmp_path / "en" / "sys-x.tsv").write_text(rows + "TRAD:001:003\t\taa\n", encoding="utf-8")
+    (tmp_path / "en" / "status.tsv").write_text(
+        "id\tstatus\nFISH:034:005\tdrafted\nTRAD:001:003\tdrafted\n", encoding="utf-8")
+    ja = translation.Japanese(text={"FISH:034:005": "x", "TRAD:001:003": "x"}, voice={},
+                              group={"FISH:034:005": "g", "TRAD:001:003": "g"},
+                              members={"g": ["FISH:034:005", "TRAD:001:003"]}, order=[], day={})
+    cm = {ch: 0x100 + k for k, ch in enumerate("abc ")}
+    table = bytearray(2048)
+    for ch, c in cm.items():
+        table[c] = 0x80 | 4 if ch == " " else 10
+    layout = translation.Layout(cm, vwf.Widths(bytes(table)),
+                                vwf.Box(x=0, y=0, line_pitch=18, max_width=400, lines_per_page=3,
+                                        fixed_advance=18), "{speaker}: {text}",
+                                {"FISH": {"max_px": 400}, "TRAD": {"max_px": 50}})
+    rep = lint.Report()
+    lint.check_rows("en", ja, layout, rep)
+    assert rep.errors == []
+    (tmp_path / "en" / "sys-x.tsv").write_text(rows, encoding="utf-8")   # no override: TRAD gets the long text
+    (tmp_path / "en" / "status.tsv").write_text("id\tstatus\nFISH:034:005\tdrafted\n", encoding="utf-8")
+    rep = lint.Report()
+    lint.check_rows("en", ja, layout, rep)
+    assert any("TRAD:001:003" in e and "max_px" in e for e in rep.errors)
 
 
 def test_lint_flags_a_dropped_effect_unless_the_row_explains_it(tmp_path, monkeypatch):

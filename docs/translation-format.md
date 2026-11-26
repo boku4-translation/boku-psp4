@@ -31,6 +31,7 @@ H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
 | `{num:5E}` | a number the game fills in (here from variable 0x5E, up to 3 digits); keep the same tag where the number goes |
 | `{G:hex}` | a raw glyph cell (rare: a symbol we keep from the Japanese font) |
 | `{X:hex}` | any other control word, kept as is |
+| `{empty}` | (the whole text) nothing is drawn. Some menus build one phrase from several texts, each drawn at an x position fixed for the Japanese; write the English phrase in the first text and `{empty}` in the others, so wider English pieces don't run into each other. A blank text column would mean "not translated yet" |
 
 The effect tags and what each one does: [research/text-effects.md](../research/text-effects.md). Every effect in the Japanese line must appear in the English line, or the row needs a `# EFFECT` note saying why (lint checks this).
 

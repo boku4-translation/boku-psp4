@@ -61,6 +61,7 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
     seen: set[str] = set()
     defaults: dict[str, str] = {}
     stats = Counter()
+    own = {r.id for r in rows if r.text or r.speaker}   # ids whose English comes from their own row
     for r in rows:
         w = _where(r)
         if r.id in seen:
@@ -93,11 +94,15 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
         kinds = {k for k, _ in r.comments}
         stats["unsure"] += "UNSURE" in kinds
         jtext = ja.text[r.id]
+        # the ids this row's English reaches: an override only its own; the group's row every member
+        # without a row of its own (translation.texts_for_build)
+        reach = ([r.id] if defaults[g] != r.id
+                 else [i for i in ja.members[g] if i == r.id or i not in own])
         if systext.is_sys(r.id):
-            _check_system(r, w, jtext, ja, layout, kinds, rep)
+            _check_system(r, w, jtext, ja, layout, kinds, rep, reach)
             continue
         if r.id in ja.choice:
-            _check_system(r, w, jtext, ja, layout, kinds, rep)
+            _check_system(r, w, jtext, ja, layout, kinds, rep, reach)
             if r.text.count("{n}") != jtext.count("{n}"):
                 rep.err(f"{w}: a choice list needs {jtext.count('{n}') + 1} rows (prompt rows, then one per option)")
             for m in translation.choice_problems(r, layout):
@@ -148,13 +153,13 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
 
 
 def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japanese,
-                  layout: translation.Layout, kinds: set[str], rep: Report) -> None:
+                  layout: translation.Layout, kinds: set[str], rep: Report, reach: list[str]) -> None:
     """A system row (research/surfaces.md, S08): encodable, effects kept, and nothing that would change a list.
-    No dialogue wrap or pages. The English reaches every id of the group, so a line-list member forbids `{n}`."""
+    No dialogue wrap or pages. The English reaches every id in `reach`, so a line-list member forbids `{n}`."""
     if ebtext.is_ebot(r.id):
         _check_ebot(r, w, jtext, layout, rep)
         return
-    for i in ja.members[ja.group[r.id]]:    # the English reaches every id of the group; each id has its own fit
+    for i in reach:                         # each id the English reaches has its own fit
         if not systext.is_sys(i) and i != r.id:
             continue
         try:
@@ -169,7 +174,7 @@ def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japane
                 rep.err(f"{w}: {m}")
     if translation.PAGE_SEP in r.text or "{p:" in r.text:
         rep.err(f"{w}: page breaks do not exist in system text")
-    if "{n}" in r.text and any(systext.is_sys(i) and systext.shape_of(i) != "S" for i in ja.members[ja.group[r.id]]):
+    if "{n}" in r.text and any(systext.is_sys(i) and systext.shape_of(i) != "S" for i in reach):
         rep.err(f"{w}: {{n}} in a line-list item (its item count is fixed)")
     if Counter(textcodec.effects(jtext)) != Counter(textcodec.effects(r.text)) and "EFFECT" not in kinds:
         rep.err(f"{w}: effects differ from the Japanese ({' '.join(textcodec.effects(jtext)) or 'none'})"
