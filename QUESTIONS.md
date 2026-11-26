@@ -2,7 +2,7 @@
 
 Style and scope calls that need your ruling before the full draft (S09). Each answer becomes a DECISIONS.md entry. Background on the characters and scenes: [translation/en/bible.md](translation/en/bible.md); term list: [translation/en/glossary.md](translation/en/glossary.md). My recommendation is always option A.
 
-## Batch 1 (2026-11-26)
+## Batch 1 (2026-11-26; answered, see DECISIONS.md D-009; Q3 and Q7 open)
 
 ### Q1. Speaker labels for the adults in the house
 The name box shows who is talking. The Japanese labels for the family are not names but roles: "uncle", "aunt", "grandma". The uncle's real name (Yukio) appears only on the mailbox, and the aunt's (Mako) once in a bath chat. The shopkeeper's label is the name of his shop ("Yoshida's Store").
