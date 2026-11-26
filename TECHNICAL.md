@@ -68,7 +68,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | System text (S08): 33 surfaces (diaries, submenus, menu lists, sumo lists, qix, AQ quiz) in `extract`, `script-pack` (`== System ==`), `tl-init` (`sys-<code>.tsv`), `build --lang` (S strings wrap to a section's `max_px` in `layout.toml`, L items never; no pages; `--fill id` stubs like `[8:12]`) and `lint` | done; `extract --check` null round-trip byte-identical on all 33 plus grow/shrink stress; menus not yet seen in PPSSPP | S08 |
 | Choices (op 0x24, EBOOT presets fix the option count) in `work/text/choices.tsv`; built unwrapped, `lint` checks the row count. Number fields as one `{num:var}` tag; `asm/numbers.asm` (Arabic digits) | done; the English choice box (vertical, Japanese-sized) and a number field not yet seen in PPSSPP | S08 |
 | `sysdata.bin[15]` = the punctuation-form map (not line breaks); `boku4 font` refuses charmap cells in it | done | S08 |
-| Story bible, glossary, style guide, checklist (`translation/en/*.md`), QUESTIONS.md batch 1 | done; batch 1 ruled (D-009); batch 2 (Q16-Q17) open | S08 |
+| Story bible, glossary, style guide, checklist (`translation/en/*.md`), QUESTIONS.md batch 1 | done; batch 1 ruled (D-009), batch 2 ruled (D-011) | S08 |
 | System text translated: 2,579 rows reviewed (Opus-TL x3, Opus-REV); `# JOKE` notes, joke inventory in the bible, Horse-face locked (D-010); `max_px` per surface from the Japanese widths | done; diary help box checked in PPSSPP; menu centring uses cell counts (needs a hook); diary captions, eraser bios and the AQ quiz boxes not seen yet | S08 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
