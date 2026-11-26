@@ -7,16 +7,14 @@ EBOT:000:004		There is not enough free space on the Memory Stick™.{n}{n}To sav
 EBOT:000:005		The Memory Stick™ is not inserted.{n}Do you want to start the game anyway?
 EBOT:001:000		Miyama Stag Beetle
 EBOT:001:001		Giant Stag Beetle
-EBOT:001:002		Small Stag
-# NOTE the byte budget is 15: "Small Stag Beetle" (glossary spelling) needs 17, so the sumo-list short form is used
+EBOT:001:002		Small Stag Beetle
 EBOT:001:003		Saw Stag Beetle
 EBOT:001:004		Red-Legged Stag Beetle
 EBOT:001:005		Oni Stag Beetle
 EBOT:001:006		Flat Stag Beetle
-EBOT:001:007		Rhino Beetle
-# NOTE the byte budget is 15: "Rhinoceros Beetle" (glossary spelling) needs 17, so the sumo-list short form is used
-EBOT:001:008		Rhino Beetle ♀
-# NOTE the byte budget is 19: "Rhinoceros Beetle ♀" needs 21; the firmware font draws the female sign (the original uses it), so no "(F)" here
+EBOT:001:007		Rhinoceros Beetle
+EBOT:001:008		Rhinoceros Beetle ♀
+# NOTE the firmware font draws the female sign (the original uses it), so no "(F)" here
 EBOT:001:009		Green Flower Chafer
 EBOT:001:010		White-Striped Longhorn
 EBOT:001:011		Thinwing Longhorn

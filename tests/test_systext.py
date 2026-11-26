@@ -83,3 +83,11 @@ def test_ebtext_asm_pads_to_the_next_string_so_no_japanese_tail_stays():
     assert ".byte 0x41,0x62,0x0A,0x63" in E.asm_text([(addr, unit, data)])
     with pytest.raises(ValueError):
         E.patches({it.id: it}, {it.id: "x" * 15}, lambda t: [])
+    # Catches: a moved string (the beetle names) written over the Japanese bytes instead of free space,
+    # or its pointer word left pointing at the Japanese.
+    mv = E.Item("EBOT:001:001", lo, "utf8", 39, 0x2000)
+    (pa, unit, data), = E.patches({mv.id: mv}, {mv.id: "Rhinoceros Beetle"}, lambda t: [])
+    assert (pa, unit, data) == (0x2000, "moved", b"Rhinoceros Beetle\0")
+    asm = E.asm_text([(pa, unit, data)])
+    assert asm.index("ebtext_s0:") < asm.index("ebtext_end:") < asm.index(".org 0x00002000\n.word ebtext_s0")
+    assert ".org 0x00001000" not in asm

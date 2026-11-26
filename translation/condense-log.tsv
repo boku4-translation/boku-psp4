@@ -1,4 +1,1 @@
 id	lang	full	condensed	reason
-EBOT:001:002	en	Small Stag Beetle	Small Stag	EBOOT byte budget 15 (in place); fix: move the beetle names to free space and repoint the 19-pointer table at 0x08AA7384
-EBOT:001:007	en	Rhinoceros Beetle	Rhino Beetle	EBOOT byte budget 15 (in place); same fix
-EBOT:001:008	en	Rhinoceros Beetle ♀	Rhino Beetle ♀	EBOOT byte budget 19 (in place); same fix
