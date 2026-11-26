@@ -149,11 +149,16 @@ def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japane
                   layout: translation.Layout, kinds: set[str], rep: Report) -> None:
     """A system row (research/surfaces.md, S08): encodable, effects kept, and nothing that would change a list.
     No dialogue wrap or pages. The English reaches every id of the group, so a line-list member forbids `{n}`."""
-    try:
-        translation.system_words(r, layout)
-    except ValueError as e:
-        rep.err(f"{w}: {e}")
-        return
+    for i in ja.members[ja.group[r.id]]:    # the English reaches every id of the group; each id has its own fit
+        if not systext.is_sys(i) and i != r.id:
+            continue
+        try:
+            _, problems = translation.system_fit(r, layout, i)
+        except ValueError as e:
+            rep.err(f"{w}: {e}")
+            return
+        for m in problems:
+            rep.err(f"{w}: {m}")
     if translation.PAGE_SEP in r.text or "{p:" in r.text:
         rep.err(f"{w}: page breaks do not exist in system text")
     if "{n}" in r.text and any(systext.is_sys(i) and systext.shape_of(i) != "S" for i in ja.members[ja.group[r.id]]):

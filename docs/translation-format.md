@@ -39,6 +39,9 @@ Page timing is automatic. In voiced (auto-advancing) lines every English page st
 ## Choices
 A choice list is one text shown by the choice command (research/event-bytecode.md, "Choices"): its `{n}`-separated rows are the prompt rows, if any, then one row per option. The game takes the number of options and the box from a fixed preset, so **keep the exact row count and the option order**. `lint` checks the row count.
 
+## System text sizes
+Menus, lists and captions (`sys-*.tsv`) are never paged. An optional `[system.<CODE>]` section in `translation/layout.toml` can set `max_px` (the widest row in pixels, with our Latin widths). Then a one-string-per-child (S) row is word-wrapped to it, and an explicit `{n}` still forces a break; a fixed list item (L) is never wrapped, and `lint` reports an L item wider than `max_px`. `max_lines` (optional) makes `lint` report an S row that needs more rows. `fixed_advance` (optional) is the advance of non-Latin cells, and defaults to the dialogue box's. With no `max_px` set, nothing is wrapped. Choice lists stay as written. `build`, `lint`, `render` and `reader` measure the same way (`translation.system_fit`).
+
 ## Comments
 A line starting with `#` belongs to the row above it:
 - `# NOTE` a translator's note (why a word was chosen, a kept honorific)

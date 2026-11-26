@@ -41,10 +41,16 @@ class Renderer:
         self.atlas, self.palettes = dialogue_atlas(sysdata)
         self.bg = background()
 
-    def pages(self, row: translation.Row) -> list[np.ndarray]:
-        words = self.layout.words(row)
+    def pages(self, row: translation.Row, ja: translation.Japanese | None = None) -> list[np.ndarray]:
+        """The row's pages as the game gets them: system text and choices as the build words them (S08)."""
+        box = self.layout.box
+        if ja is not None and ja.unwrapped(row.id):
+            words = translation.system_words(row, self.layout)
+            box = translation.system_box(self.layout, row.id) or box
+        else:
+            words = self.layout.words(row)
         out = []
-        for placed in vwf.pages(words + [vwf.END], self.layout.widths, self.layout.box):
+        for placed in vwf.pages(words + [vwf.END], self.layout.widths, box):
             out.append(vwf.draw(self.bg, placed, self.atlas, self.palettes)[CROP_TOP:])
         return out
 
@@ -62,11 +68,12 @@ def run_render(lang: str, promote: bool, log=print) -> int:
     out.mkdir(parents=True, exist_ok=True)
     status = translation.load_status(lang)
     rows = translation.load(lang)
+    ja = translation.Japanese.load()
     n = 0
     for row in rows:
         if not (row.text or row.speaker):
             continue
-        for k, page in enumerate(r.pages(row), start=1):
+        for k, page in enumerate(r.pages(row, ja), start=1):
             (out / f"{row.id.replace(':', '_')}-{k}.png").write_bytes(png(page))
         n += 1
         if promote and status.get(row.id) == "checked":
@@ -107,7 +114,7 @@ def run_reader(lang: str, with_images: bool = True, log=print) -> int:
         if r and (row.text or row.speaker):
             try:
                 imgs = "".join(f'<img src="data:image/png;base64,{base64.b64encode(png(p)).decode()}">'
-                               for p in r.pages(row))
+                               for p in r.pages(row, ja))
             except ValueError as e:
                 imgs = f'<div class="c err">{html.escape(str(e))}</div>'
         st = status.get(row.id, "?")

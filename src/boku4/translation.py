@@ -16,7 +16,7 @@ import hashlib
 import re
 import tomllib
 from collections import defaultdict
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 from boku4 import config, systext, textcodec, vwf
@@ -225,20 +225,60 @@ class Layout:
     widths: vwf.Widths
     box: vwf.Box
     fmt: str
+    system: dict = field(default_factory=dict)   # layout.toml [system.<CODE>] sections: max_px, max_lines, fixed_advance
 
     @classmethod
     def load(cls, lang: str = "en") -> "Layout":
         from boku4 import latinfont
-        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=layout_section(lang)), speaker_format(lang))
+        sysx = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8")).get("system", {})
+        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=layout_section(lang)),
+                   speaker_format(lang), sysx)
 
     def words(self, row: Row) -> list[int]:
         c = cells(compose(row.speaker, row.text, self.fmt), self.charmap)
         return vwf.wrap(c, self.charmap[" "], self.widths, self.box)
 
 
-def system_words(row: Row, layout: Layout) -> list[int]:
-    """A system row as words: our cells, no dialogue wrap or pages (menus are not dialogue). `{n}` stays."""
-    return cells(compose(row.speaker, row.text, layout.fmt), layout.charmap)
+def system_box(layout: Layout, sid: str) -> vwf.Box | None:
+    """The wrap box of system id `sid`: its `[system.<CODE>]` `max_px` as the row width, all rows on one page,
+    `fixed_advance` from the section or else the dialogue box. None when `max_px` is unset or `sid` is not system text."""
+    if not systext.is_sys(sid):
+        return None
+    sec = layout.system.get(systext.parse_id(sid)[0], {})
+    if not sec.get("max_px"):
+        return None
+    return replace(layout.box, max_width=int(sec["max_px"]), lines_per_page=10 ** 6,
+                   fixed_advance=int(sec.get("fixed_advance", layout.box.fixed_advance)))
+
+
+def system_fit(row: Row, layout: Layout, sid: str | None = None) -> tuple[list[int], list[str]]:
+    """A system row as words for text id `sid` (default the row's own), and what does not fit its `max_px`.
+
+    Menus are not dialogue: no pages. An S id (one string per child) wraps to `max_px` when its section sets
+    it (an explicit `{n}` still breaks); an L id (a fixed list item) never wraps. Build and lint both call this.
+    """
+    sid = sid or row.id
+    c = cells(compose(row.speaker, row.text, layout.fmt), layout.charmap)
+    box = system_box(layout, sid)
+    if box is None:
+        return c, []
+    sec = layout.system[systext.parse_id(sid)[0]]
+    problems = []
+    if systext.shape_of(sid) != "S":
+        wide = vwf.measure(c, layout.widths, box)
+        if wide > box.max_width:
+            problems.append(f"{sid}: list item is {wide}px, wider than max_px {box.max_width}")
+        return c, problems
+    words = vwf.wrap(c, layout.charmap[" "], layout.widths, box)
+    rows = words.count(vwf.NEWLINE) + 1
+    if sec.get("max_lines") and rows > int(sec["max_lines"]):
+        problems.append(f"{sid}: needs {rows} rows, max_lines is {sec['max_lines']}")
+    return words, problems
+
+
+def system_words(row: Row, layout: Layout, sid: str | None = None) -> list[int]:
+    """A system row as words (see `system_fit`). `{n}` stays."""
+    return system_fit(row, layout, sid)[0]
 
 
 def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
@@ -257,11 +297,15 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
             by_group[g] = r
     out: dict[str, str] = {}
     for g, r in by_group.items():
-        note = vwf.notation(system_words(r, layout) if ja.unwrapped(r.id) else layout.words(r))
-        for i in ja.members[g]:
-            out[i] = note
+        dialogue = None
+        for i in ja.members[g]:     # the rule differs per id (S wraps, L does not), so system ids are built one by one
+            if ja.unwrapped(i):
+                out[i] = vwf.notation(system_words(r, layout, i))
+            else:
+                dialogue = dialogue or vwf.notation(layout.words(r))
+                out[i] = dialogue
     for i, r in override.items():
-        out[i] = vwf.notation(system_words(r, layout) if ja.unwrapped(i) else layout.words(r))
+        out[i] = vwf.notation(system_words(r, layout, i) if ja.unwrapped(i) else layout.words(r))
     if fill == "id":
         for g, ids in ja.members.items():
             if g in by_group:

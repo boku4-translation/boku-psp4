@@ -21,7 +21,7 @@ from pathlib import Path
 from boku4 import config, events, systext
 from boku4.extract import codec
 
-OPEN = {"\u300c": "\u300d", "\uff08": "\uff09"}   # speaker name precedes a quote or thought bracket
+OPEN = "\u300c\u300e\uff08"   # speaker = text before the first of these: corner bracket, white corner bracket, full-width parenthesis
 ANY = 99
 
 
@@ -53,8 +53,9 @@ class Line:
 
 
 def split_speaker(text: str) -> tuple[str, str]:
+    """Speaker = the text before the first opening bracket of any kind; empty if the text starts with one."""
     for i, ch in enumerate(text[:12]):
-        if ch in OPEN and i > 0:
+        if ch in OPEN:
             return text[:i], text[i:]
     return "", text
 

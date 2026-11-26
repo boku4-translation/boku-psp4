@@ -88,3 +88,24 @@ def test_choice_keeps_its_rows_unwrapped_and_a_number_field_is_four_words(tmp_pa
     lint.check_rows("en", ja, layout, rep)
     choice_errs = [e for e in rep.errors if "A:000:00" in e or "B:000:00" in e]
     assert len(choice_errs) == 1 and "B:000:00" in choice_errs[0] and "3 rows" in choice_errs[0]
+
+
+def test_system_s_row_wraps_to_max_px_and_an_l_item_never_wraps_but_lint_flags_it():
+    # Catches: a system string ignoring its section's max_px (still one long row), an L list item being
+    # wrapped (its item count is fixed, so a break would shift the list), or lint missing a too-wide L item.
+    cm = {ch: 0x100 + k for k, ch in enumerate("abc ")}
+    table = bytearray(2048)
+    for ch, c in cm.items():
+        table[c] = 0x80 | 4 if ch == " " else 10
+    layout = translation.Layout(cm, vwf.Widths(bytes(table)),
+                                vwf.Box(x=0, y=0, line_pitch=18, max_width=400, lines_per_page=3, fixed_advance=18),
+                                "{speaker}: {text}", {"ITEM": {"max_px": 50, "max_lines": 2}})
+    row = translation.Row("x", "", "aaa bbb ccc aaa", "f", 1)
+    s_id, l_id = "ITEM:000:000", "ITEM:028:000"  # ITEM children 0-27 are S, 28-30 are L (boku4.systext)
+    words, problems = translation.system_fit(row, layout, s_id)
+    assert words.count(vwf.NEWLINE) == 3 and vwf.PAGE not in words
+    assert problems and "max_lines" in problems[0]  # 4 rows needed, 2 allowed
+    words, problems = translation.system_fit(row, layout, l_id)
+    assert vwf.NEWLINE not in words and problems and "max_px" in problems[0]
+    layout.system.clear()  # no max_px: unchanged, unwrapped
+    assert vwf.NEWLINE not in translation.system_words(row, layout, s_id)
