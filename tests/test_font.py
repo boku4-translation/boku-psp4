@@ -40,7 +40,8 @@ def test_committed_glyph_table_covers_every_drawn_cell_once():
 
 def test_latin_inject_roundtrips_swizzle_and_touches_only_our_cells():
     # Catches: a swizzle that is not the inverse of font.unswizzle, a null inject that changes bytes,
-    # or an inject that damages pixels outside the glyph cells we own.
+    # an inject that damages pixels outside our cells and their facing border columns, or a border
+    # texel left inked (the thin bar after line ends in scaled/upscaled text, S08).
     import pytest
 
     from boku4 import config, latinfont
@@ -67,9 +68,22 @@ def test_latin_inject_roundtrips_swizzle_and_touches_only_our_cells():
         page, i = divmod(cell, font.PER_PAGE)
         r, c = divmod(i, font.PER_ROW)
         mask[page][r * 16:r * 16 + 16, c * 16:c * 16 + 16] = True
+        mask[page][r * 16:r * 16 + 16, c * 16 + 16] = True        # column 0 of the cell after
+        if c:
+            mask[page][r * 16:r * 16 + 16, c * 16 - 1] = True    # column 15 of the cell before
+        if r < font.PER_ROW - 1:
+            mask[page][r * 16 + 16, c * 16:c * 16 + 16] = True    # row 0 of the cell below
+        if r:
+            mask[page][r * 16 - 1, c * 16:c * 16 + 16] = True    # row 15 of the cell above
     for p in range(2):
         assert np.array_equal(before[p][~mask[p]], after[p][~mask[p]])
-    assert np.array_equal(font.glyph(np.concatenate(after, 0), 0x7F0), glyphs["A"][0])
+    at = np.concatenate(after, 0)
+    assert np.array_equal(font.glyph(at, 0x7F0), latinfont.placed(glyphs["A"][0]))
+    for cell in cm.values():
+        assert not font.glyph(at, cell)[:, [0, 15]].any()
+        assert not font.glyph(at, cell + 1)[:, 0].any() and not font.glyph(at, cell - 1)[:, 15].any()
+        assert cell + 32 >= 2048 or not font.glyph(at, cell + 32)[0].any()
+        assert not font.glyph(at, cell - 32)[15].any()
 
 
 def test_committed_latin_charmap_is_collision_free_and_in_allowed_cells():
@@ -102,10 +116,11 @@ def test_dialogue_glyph_keeps_one_pixel_gaps_and_outlines_in_black():
     assert new[0, 3] == 0 and remap[0] == 0 and remap[15] == latinfont.WHITE_STEPS
     assert (new[latinfont.WHITE_STEPS + 1:, :3] == 0).all()
     ink = np.zeros((16, 16), np.uint8)
-    ink[4, 2] = ink[4, 4] = 15                 # two dots, 1 px apart
+    ink[4, 0] = ink[4, 2] = 15                 # two dots, 1 px apart, the first on column 0
     cell, adv = latinfont.outlined((ink, 6), ramp[:, 3], new)
     assert adv == 6 + latinfont.DIALOGUE_ADVANCE
     row = cell[4]
     white = (row >= 1) & (row <= latinfont.WHITE_STEPS)
-    assert white[3] and white[5] and not white[4]   # shifted 1 px right, gap still open
-    assert row[4] == latinfont.BLACK               # and the gap is outline
+    assert white[2] and white[4] and not white[3]   # shifted 2 px right, gap still open
+    assert row[3] == latinfont.BLACK               # and the gap is outline
+    assert not cell[:, 0].any()                    # outline clear of the cell border

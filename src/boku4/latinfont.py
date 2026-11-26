@@ -320,19 +320,70 @@ def pim2_write_4bpp(b: bytes, px: np.ndarray) -> bytes:
     return b[:start] + img + b[start + img_size:]
 
 
+# Cell borders: scaled text (the diary captions) and upscaled rendering in PPSSPP sample one texel
+# past a sprite's edge, so a texel in the next cell's column 0 showed as a thin bar after the last
+# glyph of a line (S08). Our glyphs are therefore placed one column in (column 0 and 15 empty), and
+# the facing edge column of a Japanese neighbour cell is cleared (research/renderer.md "Cell borders").
+
+def placed(ink: np.ndarray, dx: int = 1) -> np.ndarray:
+    """A 16x16 cell with `ink` moved `dx` px right; refuses ink that would reach column 15."""
+    if ink[:, 16 - dx - 1:].any():
+        raise ValueError("glyph too wide for a clear cell border")
+    cell = np.zeros_like(ink)
+    cell[:, dx:] = ink[:, :16 - dx]
+    return cell
+
+
+def clear_borders(pages: dict[int, np.ndarray], cells: set[int], get_page) -> None:
+    """Clear the edge facing each of our cells in its neighbours that are not ours: column 0 of the
+    cell after, column 15 of the cell before, row 0 of the cell below, row 15 of the cell above
+    (same page and row of the atlas only). `get_page(p)` loads a page into `pages` on first use."""
+    row = font.PER_ROW
+    for cell in cells:
+        for nb, edge in ((cell + 1, "c0"), (cell - 1, "c15"), (cell + row, "r0"), (cell - row, "r15")):
+            if nb in cells or not 0 <= nb < CELLS or nb // font.PER_PAGE != cell // font.PER_PAGE:
+                continue
+            if edge[0] == "c" and nb // row != cell // row:   # wrapped to another atlas row
+                continue
+            page, i = divmod(nb, font.PER_PAGE)
+            px = pages.get(page)
+            if px is None:
+                px = pages[page] = get_page(page)
+                if px is None:
+                    continue
+            r, c = divmod(i, font.PER_ROW)
+            blk = px[r * 16:r * 16 + 16, c * 16:c * 16 + 16]
+            if edge == "c0":
+                blk[:, 0] = 0
+            elif edge == "c15":
+                blk[:, 15] = 0
+            elif edge == "r0":
+                blk[0] = 0
+            else:
+                blk[15] = 0
+
+
 def inject(ofs3: bytes, glyphs: dict[str, Glyph], cm: dict[str, int]) -> bytes:
-    """Write our glyph cells into a font OFS3 (def_font.bin or sysdata.bin[3]); all other pixels stay."""
+    """Write our glyph cells into a font OFS3 (def_font.bin or sysdata.bin[3]), one column in, and
+    clear the facing border column of their Japanese neighbours; all other pixels stay."""
     if not cm:
         return ofs3
     o = Ofs3(ofs3)
     pages: dict[int, np.ndarray] = {}
+
+    def get_page(p: int) -> np.ndarray | None:
+        if p >= len(o.entries) or o.child(p)[:4] != b"PIM2":
+            return None
+        return font.pim2_4bpp(o.child(p)).copy()
+
     for ch, cell in cm.items():
         page, i = divmod(cell, font.PER_PAGE)
         if page not in pages:
-            pages[page] = font.pim2_4bpp(o.child(page)).copy()
+            pages[page] = get_page(page)
         r, c = divmod(i, font.PER_ROW)
-        pages[page][r * 16:r * 16 + 16, c * 16:c * 16 + 16] = glyphs[ch][0]
-    return o.rewrite({p: pim2_write_4bpp(o.child(p), px) for p, px in pages.items()})
+        pages[page][r * 16:r * 16 + 16, c * 16:c * 16 + 16] = placed(glyphs[ch][0])
+    clear_borders(pages, set(cm.values()), get_page)
+    return o.rewrite({p: pim2_write_4bpp(o.child(p), px) for p, px in pages.items() if px is not None})
 
 
 # ---------------------------------------------------------------- dialogue style (S06 "G")
@@ -390,12 +441,15 @@ def _neighbours(mask: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
 
 def outlined(g: Glyph, old_alpha: np.ndarray, new_pal: np.ndarray) -> Glyph:
     """Our glyph in the dialogue style (owner pick "Row 3", 2026-11-25), in new palette indices:
-    shifted 1 px right; bold, the added column at 65% so the bold side is soft; a black outline,
-    full on edges and half at corners."""
+    shifted 2 px right (the outline then leaves column 0 clear: "Cell borders" above); bold, the
+    added column at 65% so the bold side is soft; a black outline, full on edges and half at corners."""
     ink, width = g
+    # shift 2 + bold 1 + outline 1 must end by column 14
+    if ink[:, 11:].any():
+        raise ValueError("glyph too wide for the dialogue cell")
     alpha = old_alpha[ink].astype(int)                  # the look the plain glyph has in game
     a = np.zeros((16, 16), int)
-    a[:, 1:] = alpha[:, :15]
+    a[:, 2:] = alpha[:, :14]
     # bold: every column doubled to the right, except where that would close a 1 px gap
     # (the dots of a diaeresis, the stems of narrow letters)
     grow = (a[:, :15] * 0.65).astype(int)
@@ -428,6 +482,7 @@ def inject_dialogue(ofs3: bytes, glyphs: dict[str, Glyph], cm: dict[str, int]) -
             if page == p:
                 r, c = divmod(i, font.PER_ROW)
                 px[r * 16:r * 16 + 16, c * 16:c * 16 + 16] = outlined(glyphs[ch], old[:, 3], new)[0]
+        clear_borders({p: px}, set(cm.values()), lambda _p: None)
         b = pim2_write_4bpp(b, px)
         repl[p] = b[:at] + new.tobytes() + b[at + 64:]
     return o.rewrite(repl)
