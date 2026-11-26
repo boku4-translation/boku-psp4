@@ -19,7 +19,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 
-from boku4 import config, systext, textcodec, vwf
+from boku4 import config, ebtext, systext, textcodec, vwf
 
 ROOT = config.REPO / "translation"
 HEADER = "id\tspeaker\ttext"
@@ -364,6 +364,8 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
     out: dict[str, str] = {}
 
     def sysnote(r: Row, i: str) -> str:
+        if ebtext.is_utf8(i):       # UTF-8 firmware text: the English as written (`{n}` = a newline byte), no cells
+            return r.text
         w = system_words(r, layout, i)
         if key_item(layout, i):
             w = add_keys(w)
@@ -384,9 +386,9 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
             if g in by_group:
                 continue
             for i in ids:
-                if systext.is_sys(i):      # short, fits any menu: the last two id fields
+                if systext.is_sys(i) and not ebtext.is_ebot(i):   # short, fits any menu: the last two id fields
                     out.setdefault(i, sysnote(Row(i, "", systext.stub(i), "", 0), i))
-            if systext.is_sys(ids[0]):
+            if systext.is_sys(ids[0]):      # (an untranslated EBOOT text keeps the game's string)
                 continue
             stub = vwf.notation(layout.words(Row(ids[0], "", f"[{ids[0]}]", "", 0)))
             for i in ids:
@@ -397,7 +399,8 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
 
 # ---------------------------------------------------------------- name entry (D-007.3)
 
-NAME_SLOTS = config.REPO / "build" / "nameentry" / "utf8.bin"   # asm/nameentry.asm puts it over the EBOOT table
+NAME_SLOTS = config.REPO / "build" / "nameentry" / "slots.asm"   # included by asm/nameentry.asm
+NAME_PTRS, NAME_TABLE_END = 0x08AC0658, 0x08AB272C   # 200 pointers (key index -> UTF-8 slot); the slots end here
 _KEY_ROWS = (11, 12) + tuple(range(13, 49))
 
 
@@ -414,8 +417,8 @@ def name_slot_index() -> dict[int, list[int]]:
     return out
 
 
-def name_slots(lang: str, charmap: dict[str, int]) -> bytes | None:
-    """The EBOOT's 200 four-byte UTF-8 slots (key index -> the save title's text) from the NENT key rows.
+def name_slots(lang: str, charmap: dict[str, int]) -> list[bytes] | None:
+    """The save title's UTF-8 text of each of the 200 key indices, from the NENT key rows.
     None when any key row is untranslated (the table then stays the game's)."""
     from boku4 import font
 
@@ -441,4 +444,33 @@ def name_slots(lang: str, charmap: dict[str, int]) -> bytes | None:
             if not b or len(b) > 3:
                 raise ValueError(f"NENT line {line}: key cell {c:03X} has no 1-3 byte UTF-8 text ({ch!r})")
             slots[index[line][n]] = b
-    return b"".join(s.ljust(4, b"\0") for s in slots)
+    return slots
+
+
+def name_slots_asm(slots: list[bytes], ptrs: list[int]) -> str:
+    """armips source writing each key index's text where the game's pointer for that index points.
+
+    Several indices share a slot (the blanks), so a shared slot must get the same text from all of them.
+    A slot's room runs to the next slot (the last one to NAME_TABLE_END); text + NUL must fit."""
+    by_addr: dict[int, bytes] = {}
+    for n, a in enumerate(ptrs):
+        if by_addr.setdefault(a, slots[n]) != slots[n]:
+            raise ValueError(f"key index {n} shares the slot at {a:08X} with a different text")
+    addrs = sorted(by_addr)
+    out = []
+    for k, a in enumerate(addrs):
+        room = (addrs[k + 1] if k + 1 < len(addrs) else NAME_TABLE_END) - a
+        b = by_addr[a]
+        if len(b) + 1 > room:
+            raise ValueError(f"slot {a:08X}: {b!r} needs {len(b) + 1} bytes, room {room}")
+        out.append(f".org 0x{a:08X}\n    .byte " + ", ".join(f"0x{x:02X}" for x in b.ljust(room, b"\0")))
+    return "\n".join(out) + "\n"
+
+
+def name_ptrs() -> list[int]:
+    """The game's 200 key-index pointers, read from the decrypted EBOOT (work/eboot/base.elf)."""
+    import struct
+
+    from boku4 import dis
+    mem, lo, _ = dis._image()
+    return list(struct.unpack_from("<200I", mem, NAME_PTRS - lo))

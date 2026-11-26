@@ -18,7 +18,7 @@ boku-psp4/
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates) - research/harness.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, nameentry.asm
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, nameentry.asm, ebtext.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
                     bible.md, glossary.md, style-guide.md, checklist.md (translator guides)
@@ -72,6 +72,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | System text translated: 2,579 rows reviewed (Opus-TL x3, Opus-REV); `# JOKE` notes, joke inventory in the bible, Horse-face locked (D-010); `max_px` per surface from the Japanese widths | done; diary help box checked in PPSSPP; diary captions, eraser bios and the AQ quiz boxes not seen yet | S08 |
 | Menu centring: `[system.<CODE>] centre` puts a `0x8040+n` marker before each line; `vwf_centre` (asm/vwf.asm) re-centres it on the Japanese width | done for the diary help (DIAL child 2), checked in PPSSPP; other centred menus get `centre` as the sweep finds them | S08 |
 | Name entry (D-007.3): NENT surface (prompts, key rows), Latin keyboard (2 pages, KEY marker `vwf_key` draws keys on the fixed grid), save-title UTF-8 slots from the key rows (`asm/nameentry.asm`) | done; keyboard and typing checked in PPSSPP; the save title in the PSP dialog not seen yet; the typed name on the diary cover is a texture (S12) | S08 |
+| EBOOT text: 26 fixed strings in the EBOOT image (`EBOT` ids: 6 save-dialog UTF-8 strings, 19 beetle names, the glyph Yes/No) in `extract`, `script-pack`, `tl-init`, `lint` (byte budget, `%d`/`%s` order), `build --lang` (`build/ebtext/ebtext.asm` via `asm/ebtext.asm`) | done; translated in `sys-ebot.tsv`; byte-checked in the patched ELF, not seen in the PSP dialog yet | S08 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build

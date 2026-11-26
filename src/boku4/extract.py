@@ -14,7 +14,7 @@ from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 
-from boku4 import config, events, font, systext
+from boku4 import config, ebtext, events, font, systext
 from boku4.containers import GzipMember, Ofs3, build_gzip, parse_gzip
 from boku4.textcodec import Codec
 
@@ -76,6 +76,12 @@ def write_tsv(out: Path, disc: Path | None = None, log=print) -> int:
         h = systext.digest(words)
         sys_hashes[h] += 1
         rows.append(f"{tid}\t{h}\t\t{c.decode(words)}")
+    if ebtext.image_path().is_file():       # the EBOOT's own strings (boku4.ebtext), in their own groups
+        for tid, h, notation in ebtext.japanese(c):
+            sys_hashes[h] += 1
+            rows.append(f"{tid}\t{h}\t\t{notation}")
+    else:
+        log(f"extract: {ebtext.image_path()} missing: no EBOOT text rows (run `boku4 build --eboot` first)")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     choices_path(out).write_text("\n".join(choice_rows) + "\n", encoding="utf-8", newline="\n")

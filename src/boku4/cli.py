@@ -71,16 +71,25 @@ def _build(args: argparse.Namespace) -> int:
         lang_texts = translation.texts_for_build(args.lang, translation.Japanese.load(),
                                                  translation.Layout.load(args.lang), fill=args.fill)
         texts = {**lang_texts, **(texts or {})}
+        from boku4 import ebtext, extract
+
+        n_eb = ebtext.write_asm(texts, extract.codec().encode)
+        if n_eb:
+            print(f"EBOOT text: {n_eb} strings -> {ebtext.ASM}")
         slots = translation.name_slots(args.lang, latinfont.load_charmap())
         translation.NAME_SLOTS.unlink(missing_ok=True)
         if slots is not None:
             translation.NAME_SLOTS.parent.mkdir(parents=True, exist_ok=True)
-            translation.NAME_SLOTS.write_bytes(slots)
+            translation.NAME_SLOTS.write_text(translation.name_slots_asm(slots, translation.name_ptrs()),
+                                              encoding="utf-8", newline="\n")
             print("name entry: save-title slots from the NENT key rows")
     elif args.eboot:
         from boku4 import translation
 
+        from boku4 import ebtext
+
         translation.NAME_SLOTS.unlink(missing_ok=True)      # a build without a language keeps the game's table
+        ebtext.ASM.unlink(missing_ok=True)                  # and the game's EBOOT strings
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
                          with_font=args.font)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:

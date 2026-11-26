@@ -23,7 +23,7 @@ from collections.abc import Callable, Iterator
 from dataclasses import dataclass
 from pathlib import Path
 
-from boku4 import config
+from boku4 import config, ebtext
 from boku4.containers import GzipMember, Ofs3, build_gzip, build_gzx, kind, parse_gzip, parse_gzx
 
 END, NEWLINE = 0x8000, 0x8001
@@ -133,12 +133,16 @@ def parse_id(i: str) -> tuple[str, int, int]:
 
 
 def is_sys(i: str) -> bool:
-    return i.split(":", 1)[0] in BY_CODE
+    code = i.split(":", 1)[0]
+    return code in BY_CODE or code == ebtext.CODE
 
 
 def shape_of(i: str) -> str:
-    """"S", "L" or "Q" (an AQ text counts as a list item) for a system id."""
+    """"S", "L" or "Q" (an AQ text counts as a list item) for a system id. An EBOOT text (boku4.ebtext) is a
+    fixed string: it never wraps and gets no pages, so it counts as "L"."""
     code, child, _ = parse_id(i)
+    if code == ebtext.CODE:
+        return "L"
     return BY_CODE[code].part(child).shape
 
 

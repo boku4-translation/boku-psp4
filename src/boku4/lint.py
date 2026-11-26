@@ -14,7 +14,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from boku4 import config, systext, textcodec, translation, vwf
+from boku4 import config, ebtext, systext, textcodec, translation, vwf
 
 SURFACES = config.REPO / "research" / "surfaces.tsv"
 TEXT_KINDS = ("glyph", "utf8", "sjis")
@@ -149,6 +149,9 @@ def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japane
                   layout: translation.Layout, kinds: set[str], rep: Report) -> None:
     """A system row (research/surfaces.md, S08): encodable, effects kept, and nothing that would change a list.
     No dialogue wrap or pages. The English reaches every id of the group, so a line-list member forbids `{n}`."""
+    if ebtext.is_ebot(r.id):
+        _check_ebot(r, w, jtext, layout, rep)
+        return
     for i in ja.members[ja.group[r.id]]:    # the English reaches every id of the group; each id has its own fit
         if not systext.is_sys(i) and i != r.id:
             continue
@@ -169,6 +172,27 @@ def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japane
     if Counter(textcodec.effects(jtext)) != Counter(textcodec.effects(r.text)) and "EFFECT" not in kinds:
         rep.err(f"{w}: effects differ from the Japanese ({' '.join(textcodec.effects(jtext)) or 'none'})"
                 " and no # EFFECT note")
+
+
+def _check_ebot(r: translation.Row, w: str, jtext: str, layout: translation.Layout, rep: Report) -> None:
+    """An EBOOT text (boku4.ebtext): UTF-8 byte budget and printf specifiers, or the glyph Yes/No word budget."""
+    try:
+        it = ebtext.by_id().get(r.id)
+    except (OSError, ValueError) as e:
+        rep.warn(f"{w}: EBOOT image unreadable ({e}): budget not checked")
+        return
+    if it is None:
+        rep.err(f"{w}: no such EBOOT text")
+        return
+    words = None
+    if it.kind == "glyph":
+        try:
+            words = translation.cells(r.text, layout.charmap)
+        except ValueError as e:
+            rep.err(f"{w}: {e}")
+            return
+    for m in ebtext.check_row(it, jtext, r.text, words):
+        rep.err(f"{w}: {m}")
 
 
 def _split(cells: list[int], space: int) -> list[list[int]]:
@@ -198,11 +222,15 @@ def check_surfaces(ja: translation.Japanese, rep: Report) -> list[str]:
     sys_codes: dict[str, list[str]] = {}
     for sf in systext.SURFACES:
         sys_codes.setdefault(sf.row, []).append(sf.code)
+    eb_rows = {name: [k for k in kids] for name, kids in ebtext.ROWS.items()}
     for s in surfaces():
         name = s["surface"]
         if s["kind"] not in TEXT_KINDS:
             continue
-        if name in sys_codes:
+        if name in eb_rows:
+            n = sum(1 for i in ja.group if ebtext.is_ebot(i) and int(i.split(":")[1]) in eb_rows[name])
+            state = f"checked: translation/<lang>/sys-ebot.tsv ({ebtext.CODE}, {n} texts)"
+        elif name in sys_codes:
             n = sum(1 for i in ja.group if i.split(":", 1)[0] in sys_codes[name])
             state = f"checked: translation/<lang>/sys-*.tsv ({' '.join(sys_codes[name])}, {n} texts)"
         elif name in EVENT_SURFACES:

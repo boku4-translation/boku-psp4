@@ -115,9 +115,9 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
             log("font: sysdata.bin and def_font.bin with our Latin cells")
 
         if texts:   # after the font: system events live in the (font-patched) sysdata.bin
-            from boku4 import extract, systext
+            from boku4 import ebtext, extract, systext
 
-            sys_texts = {i: t for i, t in texts.items() if systext.is_sys(i)}
+            sys_texts = {i: t for i, t in texts.items() if systext.is_sys(i) and not ebtext.is_ebot(i)}   # EBOT: asm/ebtext.asm
             reps_all = extract.map_replacements(texts)
             for name, reps in reps_all.items():
                 if name == extract.SYS_EVENTS:
@@ -127,7 +127,7 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                 path = extract.member_path(name)
                 f = next(f for f in index.files if f.path == path)
                 replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
-            log(f"text: {len(texts) - len(sys_texts)} texts in {len(reps_all)} maps")
+            log(f"text: {sum(not systext.is_sys(i) for i in texts)} texts in {len(reps_all)} maps")
             if sys_texts:     # after the SYS14 events: the same sysdata.bin gets both
                 enc = extract.codec().encode
                 files = systext.by_file({i: enc(t) for i, t in sys_texts.items()})

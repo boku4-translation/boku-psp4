@@ -18,7 +18,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from boku4 import config, events, systext
+from boku4 import config, ebtext, events, systext
 from boku4.extract import codec
 
 OPEN = "\u300c\u300e\uff08"   # speaker = text before the first of these: corner bracket, white corner bracket, full-width parenthesis
@@ -111,6 +111,18 @@ def system_section(out: list[str], disc: Path | None) -> tuple[list[str], int, i
             out.append(f"{tid} |  | {c.decode(words)}")
         rows.append(f"{tid}\tsys\tsys\t{code}\t0\t{dup}")
         n += 1
+    if ebtext.image_path().is_file():       # the EBOOT's own strings, after the disc surfaces
+        scene = None
+        for tid, h, notation in ebtext.japanese(c):
+            dup = first.get(h, "")
+            if not dup:
+                first[h] = tid
+                if scene is None:
+                    scene = ebtext.CODE
+                    out.append(f"-- {ebtext.CODE} (EBOOT text) --")
+                out.append(f"{tid} |  | {notation}")
+            rows.append(f"{tid}\tsys\tsys\t{ebtext.CODE}\t0\t{dup}")
+            n += 1
     return rows, n, len(first)
 
 

@@ -128,7 +128,8 @@ def test_centred_system_text_gets_a_marker_per_line_with_the_japanese_width_and_
 def test_key_rows_keep_the_japanese_gaps_and_the_save_title_slots_count_ten_per_line(tmp_path, monkeypatch):
     # Catches: a keyboard row whose keys or gaps drift from the Japanese (the typed key index, and with it
     # the save title and the cover sprite, would point at the wrong key), a gap given a KEY marker, and the
-    # UTF-8 slots numbered by row instead of 10 per keyboard line (a right block continues its left block).
+    # UTF-8 slots numbered by row instead of 10 per keyboard line (a right block continues its left block), and slots
+    # written at table + 4n instead of where the game's pointer for the index points.
     cm = {ch: 0x100 + k for k, ch in enumerate("ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789")}
     layout = translation.Layout(cm, vwf.Widths(bytes(2048)),
                                 vwf.Box(x=0, y=0, line_pitch=18, max_width=400, lines_per_page=3, fixed_advance=18),
@@ -149,8 +150,10 @@ def test_key_rows_keep_the_japanese_gaps_and_the_save_title_slots_count_ten_per_
     rows[20] = "K{G:000}L{G:000}M"      # first page, line 4, right block: 3 keys
     (tmp_path / "en" / "sys-nent.tsv").write_text(
         "id\tspeaker\ttext\n" + "".join(f"NENT:002:{k:03d}\t\t{t}\n" for k, t in rows.items()), encoding="utf-8")
-    slots = translation.name_slots("en", cm)
-    slot = [slots[4 * i:4 * i + 4].rstrip(b"\0") for i in range(200)]
+    slot = translation.name_slots("en", cm)
     assert slot[8] == b"9" and slot[9] == b"" and slot[18] == b"I" and slot[19] == b""
     assert slot[20:30] == [c.encode() for c in rows[13] + rows[14]]          # line 1: left then right block
     assert slot[50:60] == [c.encode() for c in rows[19]] + [b"K", b"L", b"M", b"", b""]   # gaps drop, blanks at the end
+    # the game reads index n through its own pointer (blanks share a slot), not at table + 4n
+    asm = translation.name_slots_asm([b"A", b"", b""], [0x08AB2434, 0x08AB2438, 0x08AB2438])
+    assert ".org 0x08AB2434\n    .byte 0x41, 0x00, 0x00, 0x00" in asm and asm.count(".org") == 2

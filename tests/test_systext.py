@@ -4,6 +4,7 @@ import struct
 
 import pytest
 
+from boku4 import ebtext as E
 from boku4 import systext as T
 
 
@@ -55,3 +56,30 @@ def test_aq_footer_size_and_padding_follow_the_block():
     out = T.aq_splice(raw, {1: [9] * 12})
     assert out == make(_w(1, 2, T.NEWLINE) + _w(*[9] * 12) + _w(T.END, 4, T.END)) and len(out) % 16 == 0
     assert T.aq_splice(out, {1: [3]}) == make(_w(1, 2, T.NEWLINE, 3, T.END, 4, T.END))
+
+
+def test_ebtext_lint_rejects_overlong_text_and_reordered_format_specifiers():
+    # Catches: an English save-dialog string longer than the bytes up to the next EBOOT string (it would overwrite
+    # its neighbour), or %d/%s in another order than the Japanese (the game passes the arguments by position).
+    it = E.Item("EBOT:000:001", 0x1000, "utf8", 12)
+    assert E.check_row(it, "%d)%s x", "%d) %s b", None) == []
+    assert any("budget 12" in m for m in E.check_row(it, "%d)%s x", "%d) %s 123456", None))
+    assert any("differ" in m for m in E.check_row(it, "%d)%s x", "%s %d", None))
+    yn = E.Item("EBOT:002:000", 0x2000, "glyph", 7)
+    assert E.check_row(yn, "", "Yes{n}No", [1, 2, 3, 0x8001, 4, 5]) == []
+    assert E.check_row(yn, "", "Yes No", [1, 2, 3, 0, 4, 5]) != []
+
+
+def test_ebtext_asm_pads_to_the_next_string_so_no_japanese_tail_stays():
+    # Catches: a shorter English string leaving the rest of the Japanese string after our NUL, and a budget
+    # that ignores the NUL padding up to the next string's start.
+    lo = 0x1000
+    mem = bytes([0xE3, 0x81, 0x82]) * 4 + bytes(3) + b"next" + bytes(9)
+    img = (mem, lo, lo + len(mem))
+    assert E.budget_at(img, lo) == 14                         # 12 text bytes + 3 NULs - 1
+    it = E.Item("EBOT:001:000", lo, "utf8", 14)
+    (addr, unit, data), = E.patches({it.id: it}, {it.id: "Ab{n}c"}, lambda t: [])
+    assert (addr, unit, data) == (lo, "byte", b"Ab\nc" + bytes(11))
+    assert ".byte 0x41,0x62,0x0A,0x63" in E.asm_text([(addr, unit, data)])
+    with pytest.raises(ValueError):
+        E.patches({it.id: it}, {it.id: "x" * 15}, lambda t: [])
