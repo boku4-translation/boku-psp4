@@ -26,6 +26,49 @@ MONK_GAP        equ 1           ; 16 + 1 = 17 px rows: the 6th row's descenders 
 MONK_Y          equ 89          ; ascenders start 2 px into the cell (y 91)
 MONK_X          equ 140         ; with max_px 136 the rows end at the pane's right edge (x 276)
 
+; Title tabs (S08 part 11). The green windows and their title tabs are drawn by code from lists of
+; pieces in EBOOT data, 10 bytes each: s16 sprite id, x, y, w, h (-1 = the sprite's own size), ended
+; by id -1. The tab was sized for the Japanese title, so "Fishing Gear" and "Settings" ran past its
+; right side. Each tab grows to the right: its right corners and right edge move, its top and bottom
+; edges widen, and the window's top edge (which starts where the tab ends) starts later by as much.
+;
+; Fishing gear (submenu_fish): list 0x08AA1D4C, drawn from index 0 by 0x088716E8 (called with index 0
+; at 0x088746D4; the other calls start at 16, 28, 40 and 49, past this list's end at index 15).
+; Text runs x 53-137 in the tab (inner edge x 47): 24 px more keeps the same 6 px margin.
+FISH_TAB_D      equ 24
+FISH_WIN_TOP    equ 0x08AA1D6A  ; index 3:  (12, 126, 33, 92, -1)  window top edge
+FISH_TAB_TR     equ 0x08AA1D9C  ; index 8:  (8, 119, 18)           tab top-right corner
+FISH_TAB_BR     equ 0x08AA1DB0  ; index 10: (10, 119, 44)          tab bottom-right corner
+FISH_TAB_TOP    equ 0x08AA1DBA  ; index 11: (12, 47, 18, 72, -1)   tab top edge
+FISH_TAB_BOT    equ 0x08AA1DC4  ; index 12: (12, 47, 47, 72, -1)   tab bottom edge
+FISH_TAB_RIGHT  equ 0x08AA1DD8  ; index 14: (14, 122, 26, -1, 18)  tab right edge
+; The dark translucent fill under the frame is a second list, 8 bytes each: s16 x, y, w, h, ended by
+; x -1 (0x08AA1CAC, drawn from index 0 by 0x088714DC; other calls start at 4, 8, 12, 14). The tab's
+; fill widens and the strip right of the tab starts later, so the two do not overlap (double alpha).
+FISH_FILL_TAB   equ 0x08AA1CAC  ; (44, 22, 83, 26)
+FISH_FILL_STRIP equ 0x08AA1CB4  ; (126, 36, 95, 13)
+;
+; Settings (submenu_config): edges and corners in one list at 0x08AA0A98, drawn by 0x08863378.
+; Text runs x 53-113 (inner edge x 46): 20 px more keeps a 7 px margin.
+CONF_TAB_D      equ 20
+CONF_TAB_TOP    equ 0x08AA0A98  ; (7, 46, 15, 54, -1)    tab top edge
+CONF_TAB_BOT    equ 0x08AA0AA2  ; (7, 46, 44, 54, -1)    tab bottom edge
+CONF_WIN_TOP    equ 0x08AA0AAC  ; (7, 108, 30, 149, -1)  window top edge, to the corner at x 257
+CONF_TAB_RIGHT  equ 0x08AA0ACA  ; (9, 103, 23, -1, 18)   tab right edge
+CONF_TAB_TR     equ 0x08AA0AF2  ; (3, 100, 15, -1, -1)   tab top-right corner
+CONF_TAB_BR     equ 0x08AA0B06  ; (5, 100, 41, -1, -1)   tab bottom-right corner
+; Fill list (x, y, w, h) at 0x08AA0A58, drawn by 0x088631A8.
+CONF_FILL_TAB   equ 0x08AA0A58  ; (40, 15, 64, 32)
+CONF_FILL_STRIP equ 0x08AA0A60  ; (106, 30, 153, 19)
+
+; Medals grid (submenu_medal): the nine labels are drawn by 0x089024D0 with x as an immediate at each
+; call (columns x 32, 176, 320). The left column's cell runs x 26-167 and "Rubber-Monsters" ended on
+; its divider; the column's three labels move 4 px left (3 px clear on both sides).
+MEDAL_COL1_X    equ 28
+MEDAL_COL1_A    equ 0x08889D90  ; addiu a3, zero, 0x20  (Picture Diary)
+MEDAL_COL1_B    equ 0x08889E20  ; addiu a3, zero, 0x20  (Rubber-Monsters)
+MEDAL_COL1_C    equ 0x08889EB0  ; addiu a3, zero, 0x20  (Empty Bottles)
+
 menus_end:
 
 .org ITEM_DESC_PITCH
@@ -42,5 +85,55 @@ menus_end:
     addiu   t0, zero, MONK_Y
 .org MONK_BIO_X
     addiu   a3, zero, MONK_X
+
+; Each piece: x at +2, w at +6.
+.org FISH_WIN_TOP + 2
+    .halfword 126 + FISH_TAB_D
+.org FISH_WIN_TOP + 6
+    .halfword 92 - FISH_TAB_D
+.org FISH_TAB_TR + 2
+    .halfword 119 + FISH_TAB_D
+.org FISH_TAB_BR + 2
+    .halfword 119 + FISH_TAB_D
+.org FISH_TAB_TOP + 6
+    .halfword 72 + FISH_TAB_D
+.org FISH_TAB_BOT + 6
+    .halfword 72 + FISH_TAB_D
+.org FISH_TAB_RIGHT + 2
+    .halfword 122 + FISH_TAB_D
+.org FISH_FILL_TAB + 4
+    .halfword 83 + FISH_TAB_D
+.org FISH_FILL_STRIP
+    .halfword 126 + FISH_TAB_D
+.org FISH_FILL_STRIP + 4
+    .halfword 95 - FISH_TAB_D
+
+.org CONF_TAB_TOP + 6
+    .halfword 54 + CONF_TAB_D
+.org CONF_TAB_BOT + 6
+    .halfword 54 + CONF_TAB_D
+.org CONF_WIN_TOP + 2
+    .halfword 108 + CONF_TAB_D
+.org CONF_WIN_TOP + 6
+    .halfword 149 - CONF_TAB_D
+.org CONF_TAB_RIGHT + 2
+    .halfword 103 + CONF_TAB_D
+.org CONF_TAB_TR + 2
+    .halfword 100 + CONF_TAB_D
+.org CONF_TAB_BR + 2
+    .halfword 100 + CONF_TAB_D
+.org CONF_FILL_TAB + 4
+    .halfword 64 + CONF_TAB_D
+.org CONF_FILL_STRIP
+    .halfword 106 + CONF_TAB_D
+.org CONF_FILL_STRIP + 4
+    .halfword 153 - CONF_TAB_D
+
+.org MEDAL_COL1_A
+    addiu   a3, zero, MEDAL_COL1_X
+.org MEDAL_COL1_B
+    addiu   a3, zero, MEDAL_COL1_X
+.org MEDAL_COL1_C
+    addiu   a3, zero, MEDAL_COL1_X
 
 .org menus_end
