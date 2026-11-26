@@ -108,9 +108,9 @@ max_px = 288   # S08: the longest Japanese row (18 cells x 16 px); not yet seen 
 [system.KESI]
 max_px = 176   # S08: the longest Japanese row (11 cells x 16 px); not yet seen in PPSSPP
 [system.QIXP]
-max_px = 176   # S08: the longest Japanese row (11 cells x 16 px); not yet seen in PPSSPP
+max_px = 176   # S08: the longest Japanese row (11 cells x 16 px); seen in PPSSPP (part 12, qix test ISO): "Paused" and "Quit the game?" sit in their boxes
 [system.QIXM]
-max_px = 144   # S08: the longest Japanese row (9 cells x 16 px); not yet seen in PPSSPP
+max_px = 135   # S08 part 12: the coin picker, made horizontal by asm/qixmenu.asm: question rows from x 180 to the box's right edge (x 315); option rows start at x 204 (111 px). Seen in PPSSPP
 [system.AQ]
 max_px = 448   # S08 part 11: the quiz copies the character lines into map dialogue texts (one row each in the dialogue box, [dialogue.en] max_width; seen in PPSSPP on a test ISO). The question and answers go to a choice the scripts always jump over (research/surfaces.md, AQ)
 [system.NENT]

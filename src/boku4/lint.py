@@ -244,6 +244,8 @@ def check_surfaces(ja: translation.Japanese, rep: Report) -> list[str]:
         elif name in EVENT_SURFACES:
             n = sys_ids if name == "system events" else len(ja.group) - sys_ids - sum(map(systext.is_sys, ja.group))
             state = f"checked: translation/<lang>/day*.tsv, any.tsv ({EVENT_SURFACES[name]}, {n} texts)"
+        elif s["notes"].startswith("never shown"):
+            state = f"never shown, not translated ({s['sprint']})"
         elif "replace" in s["path_out"] or "engineering" in s["notes"]:
             state = f"engineering, not translated ({s['sprint']})"
         else:

@@ -16,7 +16,7 @@ qix prompts	subgame/qix.bin[2], qix_manual.bin[2]	glyph	12	have (systext QIXP QI
 AQ quiz	sound/aq/AQ00..81.sgd (block after audio, PSTE footer)	glyph	331	have (systext AQ)	have (systext.aq_splice: block, zero pad to 16, footer size)	S08	question + 3 answers per file
 EBOOT glyph Yes/No	EBOOT vaddr 0x08AC1B68	glyph	1	have (boku4.ebtext EBOT:002)	have (in place: asm/ebtext.asm, 7 words)	S08	done in S08
 EBOOT save dialog strings	EBOOT vaddr 0x08AB2378-0x08AB2938, beetle names via ptr table vaddr 0x08AA7384	utf8	25	have (boku4.ebtext EBOT:000, EBOT:001)	have (in place: asm/ebtext.asm, budgets from the gaps)	S08	drawn by the firmware font: ASCII works; 6 save strings + 19 beetle names
-qix SJIS strings	subgame/bn4qix.prx .rodata	sjis	31	known	unknown (relocatable PRX; renderer unclear)	S08	probably never shown (framework text, no SJIS decoder in the PRX); confirm in PPSSPP
+qix SJIS strings	subgame/bn4qix.prx .rodata	sjis	31	known	none (never shown)	S08	never shown: the wrapped arcade framework's own menu text (button mapping, sort orders, per-stage difficulty); the 50-yen game shows only QIXP/QIXM and textures (S08 part 12, PPSSPP)
 title	title/title.bin.gzx[0..1], title/demo_tex.pm2	img	3	known (PIM2)	known (PIM2 codec to write)	S12	keep logo, add subtitle line (D-001.5)
 menu and HUD textures	system/sysdata.bin PIM2 children, submenu_*, saveload, nameentry, medal, memories, make_favorite, lupe	img	38	known	known (codec to write; BUV sprite tables)	S12	must tier
 diary textures	system/diary_img/*.tm2.arn (+ same image in diary_n.bin or diary_dfi.bin)	img	80	known (TIM2 8bpp, linear)	known; each image stored twice	S13	14 hint memos must; 31 day headers + ~35 captions should; ~420 plain could/none
