@@ -85,6 +85,21 @@ class Event:
                 return
 
 
+OP_CHOICE = 0x24          # u8 preset, u8 0, u8 pair, u8 flag (research/event-bytecode.md, "Choices")
+
+
+def choices(ev: Event) -> dict[int, tuple[int, int]]:
+    """{pair: (preset, flag)} for the texts this event shows as a choice list (op 0x24).
+    The preset (EBOOT table 0x08AC1984) fixes the box and the number of options; the text's
+    0x8001-separated rows are the prompt rows, then one row per option."""
+    out = {}
+    for _, op, arg in ev.code():
+        if op == OP_CHOICE:
+            preset, _, pair, flag = arg[:4]
+            out[pair] = (preset, flag)
+    return out
+
+
 def read_body(raw: bytes, pos: int) -> tuple[list[int], int]:
     """Words from `pos` up to the first 0x8000 (0x8002 takes one parameter); also the 0x8000 run length."""
     words: list[int] = []

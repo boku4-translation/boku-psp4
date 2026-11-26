@@ -1,0 +1,362 @@
+# Story bible: Boku no Natsuyasumi 4
+
+For translators. Built from a full read of `work/script-ja.txt` (all 5,141 lines, Days 1 to 32 plus "Day any"). Ids are `map:event` (a scene) or `map:event:pair` (a line). Romaji in this file is wapuro-style (`ou`, `uu`) so a speaker label can be matched to the script exactly; the proposed English spelling may differ (see [glossary.md](glossary.md)). Open style calls are in [QUESTIONS.md](../../QUESTIONS.md). Anything marked `UNSURE` is a doubt, not a fact.
+
+## 1. Premise and setting
+
+- **Who:** Boku, a 4th-grade city boy, spends August with his father's side of the family on a small island in the Seto Inland Sea (Setouchi). He is the son of the youngest of three brothers. The nickname "Boku" is what everyone calls him (C10000:004:01).
+- **When:** summer 1985. The war ended "40 years ago" (A03107:007, A01200:007), and the narrator notes the Space Shuttle Challenger disaster was "about half a year" away (A03107:018:03). The great strait bridge (Kaikyou Oohashi, a two-deck road-and-rail bridge linking Honshu and Shikoku, clearly modelled on the Seto Ohashi) is being finished this month (A03000:029).
+- **Where:** Kocchi-jima ("this-side island"), where the uncle's house stands on the beach next to Yoshida's shop. Across a narrow channel lies Acchi-jima ("that-side island", officially written Aoike-jima: D02000:000), with the shipyard, the old Shiroya mansion and its storehouse, mikan orchards and a reservoir pond. Further out: Tonari-jima ("next-door island", cabbage field, quarry, the ruined castle of the suigun, the old sea clans), Kodomo-jima (quarry ruins), and Wasure-jima ("forgotten island", hill with a steel pylon). Kocchi-jima has the school, the shrine-like hokora and the huge Spirit Tree (seirei no ki), the Kocchi forest, the back beach (Mukou-hama), the cemetery, the post office and Shiomachi pier, where the ferry and the bus stop are. A steelworks and a factory with red-and-white chimneys stand on reclaimed land across the water.
+- **The house:** the Shimanami family home (mailbox: Shimanami Yukio and Mako, B10000:030). Boku sleeps in cousin Taiyou's room; a closet connects it to the elder daughter's room (A15000:017), a secret that comes back (A10200:002, A14200:003). Grandma's room has the butsudan (family altar) where Boku helps with her nightly prayers.
+- **The summer's spine:** at the first dinner the uncle tells of the suigun's hidden treasure and five old maps scattered over the islands, and sets finding them as Boku's "summer homework" (A03200:046). Around that: the secret base under Shiomachi pier, bug sumo and monster-eraser (mon-keshi) contests, the obon reunion (13th to 16th), the bon-odori drum contest, Grandma's nightly ancestor story, the uncle's nightly shipyard stories, and the mystery of the "extra child" the adults can never count.
+- **Narration:** two voices. In-game dialogue is child Boku (pronoun *boku*). Narration boxes (in the script, the lines in book-quote brackets) are **adult Boku looking back**, using the adult pronoun *watashi* ("I"), often "at that time I did not yet know..." (B08000:010:11, C08000:130:05). The final scenes jump 25 years ahead (Day 32).
+
+## 2. Characters
+
+Speaker label = the Japanese speaker cell, romanized. Proposed English labels are recommendations pending QUESTIONS.md.
+
+| Character | Speaker label (romaji) | Proposed EN label | Relationship to Boku | Personality | Speech style |
+|---|---|---|---|---|---|
+| **Boku** | Boku | Boku | the player | curious, cheeky, quick with a comeback, secretly kind (escorts Kimiko in the dark, B29200:000:12) | plain boy's speech, *boku*; calls the skipper *ossan* ("old man") to his face, catchphrase *uso dappyon* "just kidding!"; introduces himself as "I'm Boku" (B05200:056:03, B10001:001:14); funny literal misreadings of words (B17000:020:03, B21200:016:09, A10000:006:01) |
+| **Taiyou** (Shimanami Taiyou) | Taiyou | Taiyo | cousin, 5th grade, roommate | loud, competitive, sporty, bad at writing kanji, cries at the end (A16200:001:14) | rough boy's speech: *ore*, *~ze*, *~nee yo*, *ke!*; calls his parents *chichiue/hahaue* ("honoured father/mother", a jokey stiff form, A03106:006:07); calls Boku *Boku-chan*; base leader catchphrase "everyone to your posts!" |
+| **Noa** (Manga-neechan) | Manga-ane (first appears as onna no ko, B10001:001) | Manga Sis (UNSURE: see Q3) | cousin, the elder daughter, art student in Osaka | sleeps all day, eats alone, eccentric, a big kid at heart, kind; plays the monster in a friend's film | Kansai-tinged *~yan* (Osaka influence), calls everyone *otaku* ("you", a habit picked up in Osaka that she tries to spread, B29000:000:10-15), calls her parents *chichiue/hahaue*, calls herself *oneechan* |
+| **Uncle** (Shimanami Yukio) | oji | Uncle | father's eldest brother, works at the Acchi-jima shipyard | jokey, boyish, loves suigun lore ("not pirates, suigun!", A03200:046:09), was a treasure-hunter as a boy, softie | casual male Tokyo-ish speech with dropped vowels (*nee*, *~tte koto*, *yaru kara*); calls Boku *Boku-chan* |
+| **Aunt** (Shimanami Mako) | oba | Aunt | uncle's wife, his childhood friend | warm, bossy, sneaks ice cream, loves laundry, teases her husband | plain warm female speech; calls Boku *Boku-kun*; scolds "Kora!" |
+| **Grandma** | baachan | Grandma | father's mother | sly joker, deadpan, half-pretends to be senile, devout but irreverent | old-woman speech with *~ja*, *~jaa*, *~kai*, *~na*; nonsense nembutsu chant (A03200:015:00); calls Boku *Boku-kun* |
+| **Grandpa** (dead) | none | none | grandfather | shipwright; hurt himself fixing a warship boiler and so survived the war (A03010:005) | appears only in talk; Grandma says he sat beside Boku every night (A03200:014) |
+| **Kimiko** (Shimanami Kimiko) | Kimiko | Kimiko | cousin, daughter of the middle brother, arrives Day 5 | polite, sporty (relay runner), easily scared, prim but funny; grows a crush on Boku | polite *desu/masu* even to kids, *watashi*; says odd things and then asks "did I say something weird?" (B03100:022); her name's kanji splits into "ham" + "child", so Grandma calls her Ham-chan (A03000:027) |
+| **Uncle No. 2** | oji nigou (also oji 2gou, A03200:012) | Uncle No. 2 (UNSURE: Q2) | father's middle brother, Kimiko's dad | gentle, slightly lost, afraid of heights | soft male speech; running joke: nobody remembers his name (A03200:012-013) |
+| **Kayo-chan** (Kayoko) | Kayo-chan | Kayo | Kimiko's mother | gentle, reflective; from Hiroshima (A03107:007:04) | standard female; insists on being called "Kayo-chan" (A04201:001), the reflective lantern scene (B02201:002) |
+| **Father** | chichi | Father (UNSURE: Q2) | Boku's dad, youngest brother | teasing, nostalgic | joking; drew a treasure map as a boy (A03201:012) |
+| **Mother** | haha | Mother (UNSURE: Q2) | Boku's mum | dry humour, worrier | teases Boku she'll leave him here (B17000:000) |
+| **Little sister** | imouto-sama | Sis (UNSURE: Q2) | Boku's younger sister, visits 13th-16th | little devil, sweet to adults, cruel to Boku | sing-song threats, evil laugh *ihihi*, spanking threats (A05001:003); label ends in the over-polite *-sama* as a joke |
+| **Mame** (Kawanuma Mei) | Mame (first mizugi no onna no ko, C10000:004) | Mame | base member, 3rd grade | knows everything, "prophet" not fortune-teller, says she came from the future; probably the zashiki-warashi (see 4.2) | talks about herself in the third person ("Mame knows everything"), *~da yo*, "it's a prophecy, not fortune-telling" (C10000:002) |
+| **Tomoko-hime** (Shiroya Tomoko) | Tomoko-hime (first mizugi no onna no ko, C10000:010) | Tomoko (UNSURE: Q5) | base member, 6th grade, lives on Acchi-jima | dreamy, wistful, ladylike, can't touch bugs, likes scary things; last primary-school summer | soft feminine, *~kashira*, *~na no yo*; ponders odd questions ("why is August sad?", C08000:016); everyone calls her *hime* ("princess"), she says it would be *tono* ("lord") if she were a boy (C10000:010:05) |
+| **Pettan** | Pettan | Pettan | base member, 5th grade, Yoshida's elder son, Taiyou's best friend | blustering, scheming (sells his dad's stock), can't swim, malaprops (C08000:061, B05200:034) | rough, *ore*, *~yan* (Kansai-ish), *ke!*; "originality" fad |
+| **Junior** | Junior | Junior | Pettan's brother, 2nd grade, base password keeper | innocent, wets the bed, deadpan corrections of his brother | polite little-boy *boku*, adds "...my brother says" (C08001:010) |
+| **Yoshida** (shopkeeper) | Yoshida Shouten (the shop's name) | Mr. Yoshida (UNSURE: Q1) | owns the shop next door; father of Pettan and Junior | gruff, kind, croquette-obsessed; was Sayuri's junior-high boyfriend | rough male *~nee*, *~ze*; "Thanks, come again!" sign-off; calls Boku *Boku-chan* |
+| **Sayuri** (Hashimoto Sayuri) | Sayuri | Sayuri | grown woman, book editor from the city, staying with the Shiroyas | elegant, playful, a little lonely; grew up on Acchi-jima, moved away in junior high | gentle teacher-like speech ("Bzzt! Wrong!", D06000:000:04); "my bearded grandpa said so" |
+| **Mayumi** (Shiroya Mayumi, born Aoike) | Mayumi (first wasou no josei, D08000:015) | Mayumi | Tomoko's mother, Sayuri's friend | proud of her lord's-family lineage, warm, gossipy | delighted to be called *oneesan* (big sister) instead of *obachan* (auntie): a running joke |
+| **Postal Beard** (Tomoko's father) | Yuubin Hige (first Yuubinkyoku no ojisan, B17000:020) | Postal Beard (UNSURE: Q6) | postmaster, Mayumi's husband | worrier (practises diving in the bath to rescue Tomoko, B03000:009), forgetful with proverbs | polite and warm; Boku secretly nicknames him (B17000:020:06), and the label changes at that moment |
+| **Nanajuugo** (No. 75) | Nanajuugo (first nazo no ossan, H06000:000) | Seventy-Five (UNSURE: Q6) | ferry skipper of the No. 75 boat, lives alone behind the house | grumpy-funny sparring partner; lost family in the war's last August; blows the ship's whistle at the lantern floating | calls Boku *kusogaki* ("brat"), catchphrase *hara no tatsu gaki da na* ("what an infuriating brat"); "sailors get up early" |
+| **Ultra** | Ultra (also inu) | Ultra | the uncle's black dog | reminds Boku of Tora-chan; fathers Vivian's puppies | barks |
+| **Vivian** | shiroi inu | Vivian (white dog) | Shiroya family's white dog | "clever" dog who fails arithmetic (D08000:016-018) | barks |
+| **The unseen voice** | (blank) | (blank) | answers Boku on the last morning (A03000:014:03, :05) | the zashiki-warashi, or the house itself (UNSURE) | short, kind questions |
+| **In stories / memory** | none | none | Heisuke-don (Grandma's ancestor tale), Michio (the Green Baseball Cap serial), Tora-chan (Boku's dead childhood dog), Akkun (boy whose mon-keshi were thrown into the sea), Yoshida's absent wife (C01000:001, C01000:005; UNSURE whether dead or separated) | | |
+
+Labels for crowds: minna / zenin ("Everyone"), kodomo zenin ("All the kids"), joshi nimei ("The girls"), futari, sannin, yonin ("Both", "All three", "All four"), Boku / Taiyou ("Boku and Taiyo"), josei ("Woman", Day 32 epilogue).
+
+## 3. Day by day
+
+The heuristic placement is often off. Lines marked "any day" are hub chatter that depends on flags (time of day, a contest happened, a map was found). Corrections are marked **Placement**.
+
+- **Day 1 (Aug 1): arrival.** Aunt meets Boku off the bus at Shiomachi pier; he throws the skipper's "who are you, kid?" straight back at him, who explains Acchi/Kocchi (H06000:000). At the house: Uncle, Grandma, sleepy Noa ("Manga-neechan"), Taiyou (B10001:001). First dinner: the suigun legend and the five maps as summer homework; Boku plans to keep the treasure to himself (A03200:046). Grandma offers a nightly ancestor story if he helps with prayers (A03200:020); the uncle offers nightly work stories (A04200:020); bath with Taiyou starts the "country vs city" contest (A08200:012). Skipper: too late to cross today (C05000:001:04). **Placement:** Day 1 also holds most general hub chatter for the whole game: Grandma's instalments (A03200:015-019), Mame's prophecies (B03000:018), Yoshida's daily lines (B05000:032-037, B05200:005-028), the skipper's daily lines (C05000:002-028, which mention later events such as the race, bon odori and the drained pond), Pettan and Junior (B20000:011-015, B05200:052-056), the dog (B10000:024-026), first meetings with Mame and Tomoko (C10000:004, C10000:010), and the broken bridge (E01000).
+- **Day 2: the tour.** Aunt orders Taiyou to show Boku round (A03000:030): storehouse, the pier "you must never go to" (he is hiding the base), the Spirit Tree and hokora (B09000:000), the post office and Yoshida's shop, which Taiyou avoids so Boku won't find rare mon-keshi (B17000:002). Postal Beard gets his nickname (B17000:020). On Acchi-jima: the shipyard and Uncle (D02000), meeting Sayuri at the mikan orchard, who mistakes him for a lost child (D09002:001). **Placement:** Sayuri's guided tour (D04000:005 "we really met again", D06000:000, D08000:015, D09000:000, D13000:000) is a second meeting, so a later day (UNSURE which). A03102:011 (dinner after visiting Acchi-jima) and A03200:056-062 (dinner after each map) are any day. A08200:019:02-04 (Noa: "we bathed together a lot this summer") is end-of-summer.
+- **Day 3:** construction crews thinning out; the bridge opens at month's end (A03000:029). Boku praises the boiled shrimp (A03102:006), which sets up a running joke. Little else is placed here.
+- **Day 4: the secret base.** Noa takes Boku to return a library book borrowed seven years ago (A03000:028, B24000:000), shows the water-bug creek and the broken bridge (B29000:000), and storms off to "protest" at the secret base nobody told him about. Boku must find it himself; Noa barges in and the base kids are introduced: Pettan, Junior, Mame, Tomoko, with bug sumo and mon-keshi sumo and the 25th/26th tournaments (C08005:001). If Boku misses her, she comes looking (SYS14:009). Aunt: Kimiko arrives tomorrow night (A03104:005); Taiyou is this year's children's-drum turn (A03004:005).
+- **Day 5: Kimiko arrives.** The girl at the window; Boku says "hello" and blurts "poop" (a sound slip, A03200:045:15). Taiyou founds the Boys' Alliance against the girls (A17200:001). **Placement:** A03003:009 ("I already have three maps") is any day.
+- **Day 6:** Kimiko's name (Ham-chan, A03000:027). Noa returns to Osaka to play the monster in a friend's film, *Revenge of the Pants Monster* (A03006:006, B08000:010:17). Tour for Kimiko (B08000:010), with three absurd "I never dreamed she would become..." narrations (B08000:010:11-13). Dinner: 40 years since the war, the bomb on Hiroshima, the shipyard bombed, ships sounding 108 whistles at New Year since then (A03107:007, A07200:019). Base: Pettan and Junior begin a training camp for a preliminary contest on the 10th (C08000:114). Skipper's house at night (B21200:016). **Placement:** all "you cheated / you lost the race" lines (A03200:034, A05000:007, A07200:016, B05000:040, B05000:051, B05200:020, B05200:048, B11000:020) follow Day 7.
+- **Day 7: the race.** Taiyou makes Boku race Kimiko and suggests a shortcut (A03000:026). Win by cheating (B19000:000) or lose fairly (B20000:021). Taiyou calls Kimiko cute and the alliance collapses (A16200:005).
+- **Day 8:** the kids count seven, the skipper counts six; Grandma says a zashiki-warashi (house spirit) is among them (A03000:025). Nails from Yoshida's back door (A03005:005). Shiroyas decide to donate the storehouse contents to a museum (D08000:005).
+- **Day 9: test of courage.** Yukata offers (Aunt wants Boku in a girl's yukata, A03000:024). Taiyou mocks Boku's bridge repair and proposes a night test of courage; Grandma outs the uncle and aunt's first kiss (A03200:053). At the bridge Tomoko joins; pairs Boku+Kimiko, Taiyou+Tomoko (E01201:000); Kimiko and Boku hold hands under the stars (E06200:000); the back beach (E11200:000). If Kimiko went alone, Boku apologises for cheating (B29200:000). Boku glimpses a pale girl in the night bamboo grove: Tomoko (B16200:001).
+- **Day 10: preliminary bug sumo** at the base, secret from adults (A03000:023, C08000:114, C08001:014, results C08001:016). Ferry tickets explained (A03008:012). The shrimp come back in a mountain (A03107:006).
+- **Day 11:** adults know about the "secret" contest (A03000:022). Night fishing on the breakwater (A03200:044, B17200:000, B13203). **Placement:** C08000:011 (returning Tomoko's ruler set) needs B16200:000 and B27000:002, so after Day 20.
+- **Day 12:** Boku mentions the girl in the bamboo; Grandma: Kaguya-hime, going home at full moon, around the 20th (A03000:021). Relatives arrive tomorrow; "chichi-haha" and "Baba-ue-sama" (A03106:006). Sayuri recognises Yoshida, her old friend (B05000:058), and starts minding his shop (B05000:005-011).
+- **Day 13: obon reunion.** "Six o'clock! Everyone assemble!" (A03112:006, a TV-show parody); Boku's father, mother and sister, Kimiko's parents. Kayo-chan (A04201:001). Father's childhood treasure map and a cave (A03201:012). Taiko lessons (B24001).
+- **Day 14:** grave visit; Grandma's obon chant; nobody agrees when grandpa died (A03013:014). Old class photo before Hashimoto moved; Yoshida and Sayuri dated (A03201:011). Bon odori night 1, sister judges Boku's dancing (B23201:004).
+- **Day 15: end-of-war day.** Grandpa's lucky injury (A03010:005). Taiko final, with Noa as ring announcer (B24201:014). Lantern floating with Kayo-chan: lights as life, Boku remembers Tora-chan, the shrimp stop, a sad whistle from the pier (B02201:002).
+- **Day 16:** parents leave (A03000:020). The skipper blew the whistle: he lost his family in August 1945 (A03012:005). Overheard: Postal Beard and Mayumi worry about "a baby" (C03000:004).
+- **Day 17:** "Bijin-chan" (Sayuri) at the shop; she is the aunt's age (A03000:038). The door on Tonari-jima needs a screwdriver (A03005:010). Kimiko decides to stay (A03114:006).
+- **Day 18:** Kimiko's parents leave (A03006:005). Taiyou asks about "the baby"; Uncle must "go and settle it" (A03200:048). Kimiko's gossip and confessions (B03000:019-024, B03100:020-025).
+- **Day 19:** Pettan asks Yoshida whether "the baby" is his and Sayuri's (B05000:004); Sayuri leaves for the city (C01000:005, B05000:023). **Placement:** A10200:010 ("the team contest is tomorrow") belongs to Day 24.
+- **Day 20:** the map site on Tonari-jima: a cookie tin of 1950s toys and the real map, "the power, heart and weight of seven open the door" (F08000:000); the castle floor-switch door (F24000:000); a kicked pillar opens a shortcut (G03000:015). Full moon: Tomoko in the bamboo searching for her ruler set at night so her father won't worry (B16200:000).
+- **Day 21:** the Shiroya donation is imminent; Uncle runs to Acchi-jima for the storehouse key: "the key that drains the reservoir" (D06000:001). The last door: all seven push, the pond drains through the cave, the kids are flushed out at Acchi pond (G07000:000).
+- **Day 22-24:** after-talk: jellyfish, sharks and harusame (A03000:040), Uncle's "errand after the 20th" (A03200:047), the skipper on dwindling islands (B21200:003), the giant turtle and naming it (A03000:037), Yoshida's map hints (B05000:017-019), team-contest camp (C08000:112).
+- **Day 25: team tournament** (C08002:014, results C08002:016); the base kids reveal the school-roof secret path to Ookochi-yama (B34001:002, A03200:055).
+- **Day 26: individual tournament** (C08003:014, C08003:016).
+- **Day 27:** Uncle apologises at the Shiroyas: "the baby" is Vivian's litter, fathered by Ultra (A03000:016). Sayuri returns with a new running shirt (A03000:016:20-26) and becomes the shop's night clerk (B05200:002-004, B05200:030-032; also D04000:000). End-of-summer talk at the beach (B05100:000-100), Mame "must go back to the future" (B05000:044-045).
+- **Day 28:** Sayuri back (A03110:005, B05000:000-002); Pettan proposes a group photo (C01000:000); second night fishing (A03200:042).
+- **Day 29:** Noa leaves; the uncle's gruff goodbye; three possible futures for her (A03000:015). Photo by the skipper, "for everyone's summer memories" (C08004:000). Farewell at the base, Boku gives the order and a speech (C08000:110).
+- **Day 30:** last prayers; Grandma: grandpa sat with you every night (A03200:014). Medal reviews (diary, insects, bottles, mon-keshi: A03200:021, A04200:009, A07200:000, B05200:029). Taiyou: "I tried hard to beat you" (A16200:001). Kimiko's tan confession (B10200:011). Farewells (B05200:000, B05200:001, B10000:004, B11000:013, D08001:006).
+- **Day 31:** last morning; Boku talks to the zashiki-warashi (A03000:014); breakfast scramble, Kimiko's "UFO!" (A03009:005).
+- **Day 32 (endings):** 25 years later. One epilogue, chosen from what Boku put his effort into (the A16200:001 choice and medals): illustrator still keeping a diary (I40000), insect doctor in Indonesia (I40001), toy-shop owner (I40002), game planner (I40003), struggling novelist (I40004), natural-food researcher who still picks up bottles (I40005), shipyard worker who fishes (I40006), Shonan businessman (I40007), shopkeeper with the same 50-yen game (I40008), ordinary salaryman (I40009), the coast reclaimed 25 km out (I40010), a city worker under a small sky (I40011). UNSURE which choice maps to I40004, I40009, I40010 and I40011.
+- **Any day:** room inspections (A01000, A04000:014-016, A14000, A17000), fish cooking and the fridge (A06000:002, A06000:006), bath chat (A08200), toothbrushing, the toolbox (A11000:003), bottles and bottle sales, mon-keshi pick-ups, bug-sumo and mon-keshi lectures (C08000:120-168), passwords (C08000:135), heatstroke and food poisoning (SYS14:003-005), the uncle fetching Boku for dinner (SYS14:000).
+
+## 4. Recurring threads and running jokes
+
+### 4.1 Grandma's ancestor story ("Heisuke-don")
+Untitled on screen; Grandma calls it the story of the family's ancestor, Boku keeps calling it a folk tale. Told after evening prayers, one instalment a night, each paid with 50 yen. The instalments run backwards in event number, and **the story is a loop**: the last instalment ends with Heisuke on the island hearing a cry for help, which is how the first begins.
+
+| # | Scene | Content |
+|---|---|---|
+| 0 | A03200:020 | setup: "good child", Grandma offers a story every night |
+| 1 | A03200:019 | Grandpa's grandpa Heisuke-don pulls a giant tanuki out of a well; it invites him to its castle. Boy: "that's just a folk tale!" |
+| 2 | A03200:018 | Heisuke, a shipwright (the family trade), drops his golden hammer in a pond and calls on the pond spirit; the tanuki offers to find it |
+| 3 | A03200:017 | the tanuki drums its belly, the pond drains into a hole: the gateway to the other world; through the oni kingdom and the Dragon Palace to the castle |
+| 4 | A03200:016 | luxury at the castle (sea bream and flounder dancing), boredom, escape, he builds a boat |
+| 5 | A03200:015 | lost in fog, the Spirit Tree calls "this island is over here!", hence "Kocchi-jima"; he lands, hears a cry for help... (loops to 1) |
+| end | A03200:014 | last night: "grandpa sat beside you all along" |
+
+The running exchange: Boy says "that's just like a folk tale!", Grandma says "now, now, listen to the end!" (A03200:018:08-09, A03200:019:07-09, A03200:016:03-04, A03200:017:03-04). Translate both halves identically every time. The draining pond (3) foreshadows the kids draining Acchi pond (G07000:000), and the Spirit Tree as a sailors' landmark is confirmed by Taiyou (B09000:000:11) and Junior (B20000:005).
+
+### 4.2 The extra child (zashiki-warashi)
+Adults always count one child fewer than the kids do. Grandma names it a zashiki-warashi (A03000:025, A07200:014); the skipper keeps recounting (C05000:010-015); Tomoko says her parents' generation was also "seven" though the sum is less (C08000:011:09) and warns Boku not to think about it (B16200:000:12-15). Clues point at Mame: nobody knows her address (B05000:053, C08000:111), she says she is from the future and lets slip "in this era there are few air conditioners" (B05000:054, B05000:050), the skipper never notices her (B03000:011), she sometimes doesn't show in photos (C08000:031), she must "go back" (B05000:044-045). The parents' gang left a note in the castle, 25 Aug 1959, "seven members" (G03000:014), and a sepia photo of seven children hangs in the uncle's room (A01000:001). Boku calls on the spirit to help push the last door (G07000:000:09) and speaks to it on the last morning (A03000:014). Keep it ambiguous; never name Mame as the spirit.
+
+### 4.3 Other threads
+- **The five maps:** A03200:046 setup; map dinners A03200:056-062; Yoshida's five hints (B05000:017-018) match the five spots; the real map (F08000:000); the uncle's count line varies with maps found (A03200:056:05-09).
+- **The baby misunderstanding:** C03000:004 > A03200:048 > B05000:004 > C01000:005 > A03006:011 > A03000:016 (puppies). Foreshadowed by the black dog visiting the Shiroyas (D08000:012) and Boku asking Ultra how many puppies (B10000:024).
+- **Yoshida and Sayuri:** reunion B05000:058, shop minding B05000:005-011, junior-high romance A03201:011, she leaves (C01000:003-005), returns as "self-invited wife" (D04000:000, A03000:016, B05200:001-004), Junior wants her as a mum (B05200:030-031, C01000:005).
+- **Nanajuugo and Boku:** insult duels every visit; his loneliness (B21200:016), the war whistle (A03107:007, B02201:002, A03012:005), the photo (C08004:000), the last goodbye (B05200:000).
+- **Kimiko and Boku:** race grudge > apology > hand-holding > dance invitations (B26201:010-011) > tan confession (B10200:011). Taiyou's crush (A16200:005, B23100:002).
+- **Taiyou vs Boku:** rivalry declared and redeclared (B08000:008, A16200:004, A03012:005:07), country-vs-city bath duels (A08200:003-011), ends with A16200:001.
+- **Noa:** sleeping (A15000:008-014, A04000:010-012), the monster film, never eating with the family, *otaku*, bath encounters, her futures.
+- **Aunt's ice cream:** A06200:009, A06200:011:03, A06200:003-007.
+- **"Don't say stupid in front of the kids":** A03200:062:04-05, A03105:006:07-08, A03107:006:03-06 (each scolder gets scolded).
+- **Uncle's work stories:** A04200:020 setup, then A04200:016 (Izanagi boom, oil shock), A04200:017 (coal to oil), A04200:018 (kankan-mushi).
+- **The Green Baseball Cap:** a horror serial written in chapters on the school backstop (B25000:003-008), found by Kimiko (B25000:001-002): Michio is swallowed by a 400-year-old zelkova that became the backstop.
+- **Mon-keshi:** 30 kinds plus the legendary 31st, Station 21 (C08000:159, H06000:001:01, C08000:133, A03200:054); the ones Akkun's mother threw in the sea (B05200:056, C08000:167).
+- **Sayuri's "bearded grandpa":** quoted as an authority (D06000:000:09, D09000:000:05) though he died 20 years ago (D04000:004).
+- **Mayumi, big sister or auntie:** D08000:015:04-06, D08000:015:14, D08001:013:02, D06000:001:14-15.
+
+## 5. Callbacks
+
+Lines that must be worded to match. "Same" means the payoff should reuse the setup's English wording.
+
+| setup id | payoff id | note |
+|---|---|---|
+| A03200:020:05 | A03200:019:06 | Grandma's offer of a nightly ancestor story, then instalment 1 |
+| A03200:019:06 | A03200:015:07 | the cry for help in the rice paddies: instalment 5 loops back into 1; word both alike |
+| A03200:019:07 | A03200:018:08 | "just like a folk tale!": same phrase each time |
+| A03200:019:08 | A03200:018:09 | "now, now, listen to the end!": same phrase each time |
+| A03200:018:09 | A03200:016:04 | same "listen to the end" line |
+| A03200:017:03 | A03200:017:04 | Boy: "you said folk tale yourself!", Grandma's same "listen to the end" variant |
+| A03200:018:03 | A03200:019:03 | not a folk tale, the ancestor's story; Boy repeats "the ancestor story" |
+| A03200:018:05 | A03200:017:06 | the dropped hammer is found when the pond drains |
+| A03200:017:06 | G07000:000:12 | the tanuki drains the pond into the other world; the kids drain the real pond into the cave |
+| A03200:016:04 | A03200:015:05 | he builds a boat and sails; the fog |
+| A03200:015:05 | B09000:000:11 | the Spirit Tree as the sailors' landmark (Taiyou) |
+| A03200:015:05 | B20000:005:00 | Junior: find the Spirit Tree from the sea and you can land |
+| A03200:015:02 | A03200:014:02 | "thanks for doing the prayers every night", last night |
+| A03200:015:00 | A03013:014:07 | Grandma's nonsense nembutsu, obon version |
+| B10000:023:04 | A03200:014:07 | lie vs joke lesson; Grandma's "just a joke" and Boku's "I know" |
+| B10000:023:02 | A03200:014:09 | Grandma notes Boku now gets jokes / can play straight man |
+| B10000:023:04 | B17000:003:05 | Boku jokes he will stay; "you get jokes, I like that" |
+| A03200:046:09 | A03200:011:01 | "not pirates, suigun!": Boku repeats the uncle's correction to Kayo |
+| A03200:046:09 | A03200:011:02 | Kayo: "my husband says the same" |
+| A03200:046:18 | C05000:026:00 | the maps as summer homework (skipper) |
+| A03200:046:18 | B05200:027:11 | same (Yoshida) |
+| A03200:046:19 | F24000:000:18 | Boku plans to keep the treasure to himself, then says it to the gang |
+| A03200:046:13 | A04200:010:01 | five maps, "don't forget it" |
+| A03200:056:05 | A03200:056:09 | map count countdown: keep one sentence shape for all five |
+| B05000:017:12 | A03200:062:02 | hint "small grave with a view of the Spirit Tree" = the bird grave |
+| B05000:017:12 | A03200:060:02 | hint "something floating on the sea" = the boat |
+| B05000:017:12 | A03200:058:02 | hint "old poem on a stone" = the cape monument |
+| B05000:017:12 | A03200:057:02 | hint "bank of the Milky Way" = the star field |
+| B05000:017:12 | A03200:056:02 | hint "rocky peak at the edge of the world" = Tonari-jima's summit |
+| B05000:017:12 | B05000:018:11 | Yoshida's hint list: identical wording both times |
+| A03200:058:04 | D21000:000:06 | the castle poem on the monument; render the poem once and reuse it |
+| A03200:058:04 | D02000:006:00 | "the poet was shady" / sign: all monuments on this island are suspicious |
+| A03200:058:05 | F10000:000:00 | "castle of summer grasses" = signpost to the suigun castle |
+| F08000:000:19 | F24000:000:11 | "the power, heart and weight of seven open the door, proof of friendship": identical |
+| F24000:000:11 | F24000:000:27 | Taiyou's "join the power and heart of seven" |
+| F08000:000:19 | A03106:011:04 | "friendship" is the treasure (Taiyou) |
+| F08000:000:07 | A03106:005:03 | the 1950s toys; Aunt calls them filthy, Uncle is offended (they were his) |
+| G03000:014:00 | A10200:011:00 | the 1959 detective-team message by the door |
+| G03000:014:00 | A01200:000:02 | Uncle: "heirs of the Kocchi-jima Boy Detectives" |
+| A03201:012:06 | F08000:000:18 | Father drew a treasure map as a boy / map annotated by "someone later" (UNSURE link) |
+| A03201:012:06 | A03106:012:00 | Father's cave / the cave's last key |
+| A03005:011:05 | D25000:006:00 | the big old key in the Shiroya storehouse |
+| A03005:011:05 | D06000:001:12 | the key "to drain the reservoir pond" |
+| D06000:001:13 | G07000:000:29 | Mayumi: odd name for a key / "I told you, it drains the pond"; key name must be literal |
+| A03106:012:04 | D06000:001:08 | Uncle almost remembers the key, then runs for it |
+| D08000:005:00 | A03005:011:00 | storehouse donation |
+| D08000:005:01 | D08001:014:01 | doors left open to air the storehouse |
+| B05000:049:00 | D06000:001:12 | Mame: the clue is a literal key |
+| A03000:025:08 | A07200:014:00 | zashiki-warashi named / explained |
+| A03000:025:02 | C05000:015:02 | the count of children differs (skipper) |
+| C05000:015:02 | C05000:010:00 | skipper's recount suspects: Boku, Junior, Pettan, Taiyou, Tomoko (C05000:010-014): keep the opening phrase identical |
+| A03000:025:04 | F24000:000:12 | Seven Samurai etc. are seven / "exactly seven!" |
+| C08000:011:09 | G03000:014:00 | the parents' group of seven |
+| A01000:001:00 | A03201:011:02 | sepia photo of seven children / the class photo before Hashimoto moved |
+| B05000:054:01 | B05000:045:00 | "I came from the future" / "I must go back to the future" |
+| B05000:054:02 | B05000:054:01 | Boku hears "Mirai" (future) as a town name: needs English wordplay |
+| G07000:000:09 | A03000:014:02 | Boku calls the zashiki-warashi twice |
+| A03114:006:01 | A03000:014:04 | Kimiko fears she'll "become this house's child"; Boku wonders if he was this house's child |
+| B17000:000:02 | A03114:006:01 | Mother's joke that Boku could become this family's child |
+| A07200:024:02 | A03112:006:08 | Grandma confuses Boku's mum with "Kayo-chan"; Kayo-chan appears |
+| A04201:001:02 | A03200:010:00 | "call me Kayo-chan" / "call me Kayo-chan next time" |
+| A04201:001:04 | A04201:001:05 | "only when you need me" |
+| A03102:006:01 | A03107:006:01 | Boku likes boiled shrimp; the shrimp return in a mountain |
+| A03107:006:02 | B02201:002:22 | narrator's "relatives' houses" truth / the shrimp stop after he tells Kayo |
+| B10000:026:10 | B02201:002:15 | Ultra looks like Tora-chan; at the lanterns he remembers the name |
+| B10000:026:11 | B02201:002:13 | "died, I don't even know if he has a grave": same wording |
+| A03107:007:05 | B02201:002:23 | the 108 whistles at New Year / a whistle at the lantern floating |
+| B02201:002:23 | A03012:005:08 | Aunt: the whistle usually only sounds on New Year's Eve |
+| A03012:005:09 | A03012:005:12 | the skipper lost his family in August 1945 |
+| D08000:012:00 | A03000:016:19 | the black dog seen at the Shiroyas / Ultra is the father |
+| B10000:024:00 | A03000:016:16 | "how many puppies?" / "it may not be just one" |
+| C03000:004:01 | A03000:016:14 | "a baby, suddenly" / which house raises the baby |
+| A03200:048:04 | A03000:016:12 | Uncle must "go and settle it" / his formal apology |
+| A03200:047:04 | A03000:016:03 | Uncle's errand after the 20th / he takes paid leave to go |
+| B05000:004:02 | C01000:005:00 | Pettan asks if the baby is his dad's; Sayuri leaves |
+| C01000:002:00 | A03110:005:00 | "I want her back" / she is back |
+| D04000:005:10 | A03000:016:25 | Sayuri: "no reason is needed to like a field": same |
+| D09002:001:13 | A03102:011:11 | publisher heard as "bakery" (shuppansha / pan-ya): English pun needed |
+| D09002:001:14 | D09002:001:13 | "only goats eat what I make" (paper): keep the bakery joke alive |
+| D04000:004:01 | D06000:000:09 | grandpa died 20 years ago / "my bearded grandpa said so" |
+| D06000:000:09 | D09000:000:05 | same "bearded grandpa" tag |
+| A03102:011:08 | B17000:019:01 | Acchi-jima men must wear beards |
+| B17000:020:06 | B17000:020:07 | nickname given / "did you say something?" |
+| D08000:015:04 | D08000:015:14 | Mayumi: "big sister, not auntie!": same line |
+| D08000:015:04 | D08001:013:02 | same joke later |
+| D08000:015:04 | D06000:001:15 | Boku calls her "big sister" again |
+| D08000:003:00 | D08000:014:00 | Mayumi's lord's-family pride; Postal Beard's "yes, Princess" |
+| C10000:010:05 | D08000:003:01 | "hime" (princess) / mother called "princess" too |
+| B05000:058:08 | A03201:011:05 | "Yoshida-kun, we were friends" / they dated |
+| B05000:058:03 | B05000:002:03 | Pettan and Junior shouting for a band-aid, twice |
+| A03000:016:22 | B05000:002:06 | the new running shirt / Pettan's new shirt |
+| B05200:032:00 | C01000:000:02 | the shirt / Pettan wants a photo in it |
+| C01000:000:00 | C08004:000:06 | photo proposed / taken |
+| C08004:000:10 | C08004:000:16 | "for everyone's summer memories": same |
+| C08004:000:01 | A03007:005:02 | the tripod (sankyaku pun) / skipper with camera and tripod |
+| C08004:000:19 | C05000:002:00 | last frame / "hope that photo came out" |
+| C08000:007:09 | C08000:087:00 | Tomoko: photos fade, I'll memorise your face / Taiyou: I'll remember this summer (till next week) |
+| B08000:003:02 | C08000:087:00 | Taiyou will remember all of this summer |
+| C08000:114:08 | C08000:110:07 | Taiyou's "everyone to your posts!" / Boku says it at the farewell |
+| C08000:113:02 | C08004:000:22 | same order, final use |
+| B17000:002:18 | B17000:002:19 | Taiyou's threat / Boku's rhyming taunt and the choice menu B17000:002:20 |
+| B08000:009:13 | B17000:002:09 | "sounds like you'd be in trouble if I went there": same pattern |
+| B08000:009:12 | B29000:000:15 | "never go to the pier" / the secret base is at the pier |
+| C03000:001:01 | C08005:001:09 | "a secret base you must find yourself": Noa says it, then Taiyou |
+| C08005:001:09 | C08005:001:10 | "how cruel to spill it!", then all kids in chorus |
+| B08000:005:00 | C08000:109:00 | Taiyou blames Noa for exposing the base |
+| B29000:000:10 | C08000:038:00 | Noa spreads "otaku" (you); Junior catches it |
+| B29000:000:15 | C08000:062:00 | Pettan catches it too |
+| B29000:000:21 | B29000:000:27 | "kanpyou rolls are unforgivable too" / Boku: was it the pier or kanpyou rolls? |
+| A03000:028:05 | B24000:000:01 | book borrowed "before summer break" / seven years ago |
+| A03101:005:04 | A03000:015:03 | Noa never eats with the family / "you never ate with us all summer" |
+| A03006:006:05 | A03112:006:10 | the Pants Monster film / "Sis is being a monster in Osaka" |
+| A03112:006:10 | A03013:014:18 | Mother: why a monster? Noa: "Rawr!" |
+| A03006:006:07 | A15000:006:01 | she is "the monster" / inside the suit |
+| A15000:007:02 | A15000:007:03 | Taiyou told / "how does he know?" |
+| A06200:011:02 | A14201:001:02 | Aunt says Noa is still a child / Noa says she's treated as an adult |
+| A14201:001:01 | A08200:025:27 | adult or child (Noa) |
+| A06200:011:03 | A06200:003:01 | Aunt's ice cream / "the one mystery I haven't solved" |
+| A06200:009:00 | A06200:005:00 | same ice-cream accusation: keep the phrasing |
+| A08200:012:04 | A08200:003:00 | country vs city bath duel: same framing every round |
+| A08200:018:00 | A08200:018:02 | who is "Mako" / the aunt |
+| A03004:005:04 | A03013:015:07 | the last round of the children's drum is the highest honour: same |
+| A03004:005:05 | B24201:014:00 | Uncle's offer / the drum contest |
+| B24001:002:00 | B24001:002:01 | "don't count don-don-don, think donto-donto": same rhythm word |
+| B24001:000:00 | B24001:000:01 | "love" (ai) / "timing" (maai): English pun needed |
+| B24201:014:02 | B26201:004:04 | Noa's ring announcement / her "English pronunciation" of pounds |
+| B03000:018:224 | B24201:008:00 | Mame afraid of heights / Uncle No. 2 too |
+| A17200:001:03 | A16200:005:06 | "glorious birth" / "deplorable collapse" of the Boys' Alliance: mirror the wording |
+| A17200:001:02 | A03000:026:17 | the alliance's "iron bond" |
+| A16200:003:00 | A17200:001:03 | "remember the glorious Boys' Alliance?" |
+| A03000:026:19 | B19000:000:01 | Taiyou suggests the shortcut / Kimiko: you cheated |
+| B19000:000:03 | B01000:006:00 | it was Taiyou's idea |
+| B19000:000:07 | B29200:000:10 | "I won't forgive you" / Boku apologises |
+| B29200:000:08 | B29200:000:09 | "not a cheat, a strategy" |
+| B20000:021:04 | A03200:039:01 | lost fairly; Kimiko spreads that he's nice |
+| A16200:005:02 | B23100:002:02 | Taiyou finds Kimiko cute / she likes tanned boys |
+| B23100:002:02 | B10200:011:08 | tanned boys / Kimiko likes Boku's tan |
+| E06200:000:12 | E06200:000:13 | cold hand / warm hand |
+| E06200:000:13 | A14200:006:01 | "your heart is warm": keep the warm image |
+| E06200:000:04 | A03112:006:01 | the TV show blackout memory / the "Six o'clock, everyone assemble!" parody |
+| E06200:000:10 | B05000:017:12 | Milky Way / "bank of the Milky Way" hint |
+| B08000:010:11 | B05100:095:00 | narrator: Kimiko becomes an idol singer / Mame predicted it |
+| B08000:010:12 | B05100:094:00 | leverage trading, world recession / Mame's prediction |
+| B08000:010:13 | B05100:096:00 | physicist's collider risk / black hole in Europe |
+| A03000:027:03 | A03000:027:06 | "ham-child" kanji / "I don't mind Ham-chan" |
+| A03104:005:03 | D08000:015:00 | Boku is the son of the youngest brother / "third son's son" |
+| A03105:006:05 | C08000:011:05 | strawberry case suggested for water bugs / Tomoko gives one |
+| B29000:000:07 | C08000:011:07 | Noa: a strawberry case works / Tomoko the same |
+| A03105:006:06 | B16200:000:06 | "not rich like the Shiroyas" / Tomoko: "we seem short of money lately" |
+| B16200:001:05 | A03000:021:05 | Boku sees Tomoko / tells no one it was her |
+| A03000:021:06 | B16200:000:03 | Kaguya-hime / "is she really Kaguya-hime?" |
+| A03000:021:07 | A03107:018:00 | full moon around the 20th / "this month's full moon was lovely" |
+| B16200:000:09 | B27000:002:01 | lost ruler set / found |
+| B27000:002:01 | C08000:011:00 | returned |
+| B16200:000:11 | B03000:009:00 | Tomoko hides things so her worried father won't fret / he practises diving |
+| B03200:001:00 | B03000:009:00 | Tomoko's castle trip kept from her father |
+| B17000:005:00 | B03200:001:00 | Postal Beard relieved Tomoko wasn't at the pond |
+| A03200:053:12 | D08000:001:00 | first kiss at the test of courage / Uncle once confessed to Mayumi (keep it from Aunt) |
+| A03200:053:02 | E01201:000:07 | Taiyou mocks the bridge repair; the narrow-board or short-board variant must match E01000:001:01/:03 |
+| E01000:001:01 | E01201:000:07 | narrow boards |
+| E01000:001:03 | E01201:000:08 | short boards |
+| A03005:005:03 | B06000:001:04 | nails from the shop's back door |
+| A03005:010:05 | F05000:001:04 | "only a screwdriver" / the screws |
+| A03005:010:09 | A11000:003:03 | toolbox with hammer and screwdriver |
+| A03200:030:00 | A11000:003:01 | Aunt suspects someone used the toolbox |
+| A06000:002:39 | C05000:028:04 | no fishing rod / the skipper lends his |
+| A06000:002:40 | C05000:028:00 | "the boatman wants you" |
+| C05000:023:06 | C05000:023:03 | rod promised / "it's out, take it" |
+| A06000:002:01 | A03013:014:02 | no cooking on the 14th, grave visit day |
+| A06000:003:07 | A06000:003:08 | "24 hours is about five days?" / "one day" |
+| C05000:001:09 | C05000:001:03 | "uso dappyon" in the boarding menu |
+| C05000:001:02 | C05000:023:02 | infuriating-brat catchphrase: keep one stock form, vary only where the Japanese varies |
+| C05000:001:00 | B05200:000:02 | "yo, brat" / last day "what an infuriating brat" |
+| C05000:001:13 | D01000:001:05 | could a dog swim back? / "how did you get here?" (swimming over) |
+| A03102:011:04 | B03000:018:211 | "hang a rope at the quay" / Mame's prophecy of a handy rope at the Acchi port |
+| B05200:056:00 | C08000:167:02 | mon-keshi thrown in the sea by Akkun's mom |
+| B05200:056:01 | B05200:051:02 | Pettan can't swim |
+| B05200:042:00 | C08000:159:00 | legendary mon-keshi / the 31st, Station 21 |
+| C08000:159:05 | H06000:001:01 | voucher hidden on the mountain |
+| B34001:002:07 | A03200:055:07 | school-roof path to Ookochi-yama |
+| C08000:130:03 | B34001:002:00 | the secret passage after you win |
+| C08000:037:00 | C08000:061:02 | Pettan's "originality" |
+| C08000:064:00 | C08000:040:00 | okite (base rules) puns, okite! (wake up), okitegami (letter): English puns needed |
+| C08000:126:09 | C08000:126:11 | "a hermit crab isn't a bug" |
+| C08001:016:00 | C08001:016:26 | preliminary results opening/closing: tournament formula repeated for C08002:016 and C08003:016 |
+| C08001:014:00 | C08002:014:00 | tournament title formula ("1st preliminary" / "7th annual") |
+| C08001:014:03 | C08002:014:03 | Junior's toilet worry / "sneak home": same |
+| C08000:114:05 | C08000:023:09 | preliminary on the 10th, main on the 25th |
+| A03000:023:07 | A03000:022:02 | contest secret from adults / everyone knew |
+| A03000:022:04 | A03000:022:07 | Kimiko's "obvious" / "very obvious" |
+| A03000:018:03 | A03000:017:03 | Aunt overhears "secret team" / "busted again" |
+| B05000:032:03 | B05000:005:01 | getting your unused 50-yen coins back: Yoshida, later Sayuri: same sentence |
+| B05000:032:13 | B05000:002:12 | "Thanks, come again!": same stock sign-off |
+| B05000:037:09 | B05200:001:11 | "come by every day" / "it's been a long acquaintance" |
+| B05200:015:11 | B05200:016:11 | croquette sales schemes |
+| A03201:011:02 | A01000:001:00 | photo with the uncle "in the middle" |
+| A03013:014:10 | A03013:014:11 | Uncle misremembers grandpa's death in summer; all correct him |
+| A03200:012:00 | A03200:013:00 | "remember my name?" (Uncle No. 2) |
+| A03106:006:05 | A03112:006:02 | Boku's stiff "chichi and haha"; the parents introduce themselves with the same words (A03112:006:03-04) |
+| A03106:006:09 | A03106:006:10 | "Baba-ue-sama" |
+| A05001:003:05 | B18000:003:02 | sister's "ihihi" evil laugh: same spelling |
+| A05001:003:05 | A03000:038:11 | spanking threat (sister, then Aunt) |
+| A03000:024:04 | A03000:024:08 | girl's yukata joke |
+| B10000:021:00 | B10000:013:00 | Grandma's potted plants |
+| A07200:005:01 | A07200:001:00 | "come back tomorrow" for her youth stories |
+| A07200:006:00 | A15000:000:02 | "Acchi-ike" (go away) pond-name pun, twice |
+| B10000:005:00 | B05000:016:11 | Grandma's pond senryuu / Yoshida: where did the water go |
+| B03000:014:00 | B03000:015:02 | Mame's rock-paper-scissors with a crab |
+| B17000:016:00 | B17000:014:00 | Postal Beard's busy proverb mix-up |
+| A03000:037:07 | A03000:037:08 | turtle naming choice, name appears in diary |
+| D13000:000:08 | D15000:000:01 | the flower name (fushiguro-sennou) Sayuri teaches, Boku repeats |
+| A04200:020:04 | A04200:016:01 | Uncle's nightly work stories |
+| A04200:020:02 | A04200:018:01 | "I build space battleships" / kankan-mushi |
+| B05100:065:00 | C08000:007:09 | Tomoko's proposal / memorising his face |
+| A03101:005:01 | A03112:006:02 | Grandma: everyone home for Bon / they come |
+| A03013:015:10 | A03112:006:00 | "the great family gathering" |
+| A08200:019:04 | B11000:013:00 | "if you come next year" (Noa / Aunt) |
+| B10000:004:00 | B10000:004:02 | "come back next year" / "I live here" |
+| A16200:001:01 | I40000:000:00 | the effort choice decides the Day 32 epilogue |
+| A16200:001:10 | I40008:000:02 | 50-yen game / same 50-yen game in his shop |
+| A16200:001:08 | I40005:000:01 | bottles |
+| A16200:001:09 | I40007:000:00 | tan / "that deep-tanned summer" |
+| A16200:001:04 | I40006:000:06 | fish / shipyard worker who fishes, "not yet a pro like my uncle" |
+| B05100:099:00 | I40006:000:03 | Taiyou may build ships / Boku works at the shipyard (UNSURE: the speaker is unlabeled) |
+| A03200:025:00 | I40000:000:02 | keep a picture diary / still keeps it |
+| A03200:032:00 | I40000:000:00 | Boku's father was good at drawing / Boku becomes an illustrator |
+
+## 6. Tone notes
+
+- **Two Bokus.** Child Boku is blunt, literal and funny; never give him adult vocabulary. Adult narrator Boku is gentle, slightly melancholy, and writes in long, soft sentences ("the summer wind and dazzling sunlight were dancing quietly", B09000:000:09). Keep his past tense and his "I didn't know then" foreshadowing. The charter's "a little run-on" fits him best.
+- **Comedy first.** Most lines are manzai-style exchanges: a straight line, a twist, a deadpan reply. Grandma names it herself (boke and tsukkomi, A03200:014:09). Keep the timing: a short punchline beats an explained one. Many jokes are wordplay (publisher/bakery, Mirai, okite, ai/maai, Acchi-ike, harusame, kizou/capybara A03000:035:05, chikuonki/akachinki A07200:003:01, doma/mado A10000:006:01). Replace each with English wordplay that does the same job, and keep the reply line logical. Log each one.
+- **Insults are affectionate.** The skipper and Boku trade "brat" and "old man" every day; it is love. Keep it rude but never cruel.
+- **Where it turns serious:** the war (A03107:007, A07200:019, A03010:005, A03012:005); the lantern floating and Tora-chan (B02201:002); the skipper's loneliness (B21200:016, B21200:003); Sayuri's father's layoff (D04000:003); Tomoko's family money worries (B16200:000:06) and the end of her childhood (C08000:013-015, C08000:009); Junior missing a mother (C01000:001, C01000:005); the endings, some sad (I40010, I40011). Play these straight and quiet; no jokes added.
+- **Nostalgia:** 1985 details matter (radio not TV at night, VHS, 8 mm film, Captain Tsubasa, Urusei Yatsura, Macross, Lupin III, Jaws, Ultraman, Seven Samurai, Wild 7, the bullet train names). Keep them; gloss lightly only where an English player would be lost.
+- **Fade-outs:** many lines trail off with ellipses; adult narration ends on them. Keep the ellipses.
+- **Repeated stock lines** (shop sign-off, ferry departure announcement C05000:001:11 and D01000:001:07, tournament openers, Mame's prophecy frame) must stay word-identical.

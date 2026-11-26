@@ -1,0 +1,138 @@
+# Questions for the owner
+
+Style and scope calls that need your ruling before the full draft (S09). Each answer becomes a DECISIONS.md entry. Background on the characters and scenes: [translation/en/bible.md](translation/en/bible.md); term list: [translation/en/glossary.md](translation/en/glossary.md). My recommendation is always option A.
+
+## Batch 1 (2026-11-26)
+
+### Q1. Speaker labels for the adults in the house
+The name box shows who is talking. The Japanese labels for the family are not names but roles: "uncle", "aunt", "grandma". The uncle's real name (Yukio) appears only on the mailbox, and the aunt's (Mako) once in a bath chat. The shopkeeper's label is the name of his shop ("Yoshida's Store").
+- **A.** Role labels: "Uncle", "Aunt", "Grandma", and "Mr. Yoshida" for the shopkeeper. Closest to how Boku sees them.
+- **B.** Real names: "Yukio", "Mako", "Grandma", "Yoshida".
+- **C.** Possessive: "Uncle Yukio", "Aunt Mako".
+
+Why it matters: these four speak in about a third of all lines, so the choice shows on almost every screen.
+
+### Q2. Boku's own family and the second uncle
+During obon (Day 13 to 16) Boku's parents, his little sister and Kimiko's parents visit. Boku calls his parents by stiff, bookish words (roughly "my father and my mother" said formally), and his aunt teases him for it, so the labels are part of a joke. The sister's label adds an over-polite title, like "Her Highness Little Sister", which is ironic because she is a little terror. Kimiko's father is labelled "Uncle No. 2", and a running gag is that nobody ever learns his name.
+- **A.** "Father", "Mother", "Sis", "Uncle No. 2". The stiff "Father/Mother" keeps the aunt's joke working.
+- **B.** "Dad", "Mom", "Little Sis", "Uncle Two". Friendlier, but the joke about formality gets weaker.
+- **C.** "Father", "Mother", "Her Majesty" (for the sister), "Uncle #2". Keeps the irony on the sister too, but is a louder joke than the original label.
+
+Why it matters: the parents introduce themselves using the same words ("I'm Father", "I'm Mother"), so the label and the dialogue must match.
+
+### Q3. The elder cousin's label
+Noa, the art-student cousin, is labelled with her nickname, literally "Manga Big Sister" (she was named for always reading manga). She introduces herself with it, and Boku asks why she has that name.
+- **A.** "Manga Sis". Short, fits the box, keeps "manga".
+- **B.** "Manga Girl". Sounds natural, loses the big-sister feel.
+- **C.** "Noa". Clear, but the nickname scenes then need explaining.
+
+Why it matters: she is the third most visible family character, and several scenes are about the nickname itself.
+
+### Q4. How others address Boku
+Adults and kids call him "Boku" with one of two endings: the aunt, grandma and girls use the polite-friendly "-kun", the uncle, cousin Taiyo and the shopkeeper use the cuter, teasing "-chan". Your charter says to drop most honorifics.
+- **A.** Drop both: everyone says "Boku". Use words like "kiddo" or "little guy" in a few lines where the teasing matters.
+- **B.** Keep "Boku-chan" only (it is teasing and carries tone), drop "-kun".
+- **C.** Keep both as in the Japanese.
+
+Why it matters: it appears in hundreds of lines. A is the cleanest English; B keeps a little of the flavour.
+
+### Q5. Honorifics that carry meaning
+A few name endings are part of jokes or plot:
+- **Kayo-chan:** Kimiko's mother asks Boku to call her "Kayo-chan" (cute, like a girl), he chants it, and later she reminds him. The joke is the "-chan".
+- **Tomoko-hime:** a girl everyone calls "princess" (hime); she says that if she were a boy it would be "lord".
+- **Heisuke-don:** the ancestor in Grandma's bedtime story, with an old-fashioned folk-tale ending.
+- **Mame-chan / Ham-chan:** nicknames (bean, ham) with "-chan".
+
+Options:
+- **A.** Keep "Kayo-chan" (with a one-time gloss like "just call me Kayo-chan, like my friends do"); translate the princess as "Princess Tomoko" in speech with label "Tomoko"; tell the tale as "old Heisuke"; drop "-chan" from Mame and use "Ham-chan" only where the hamster joke needs it.
+- **B.** Translate all into English (for example "Kayo, dear", "Princess", "Old Heisuke", "Beanie").
+- **C.** Keep all endings everywhere.
+
+Why it matters: these are the cases where dropping the ending breaks a joke, so they need a written exception (a `# NOTE` on each line).
+
+### Q6. Nicknames used as name labels
+Two adults are labelled by the nicknames Boku gives them. The ferry skipper is called "No. 75" after his boat (spoken "Seventy-five"). The postmaster has a big beard, so Boku secretly names him something like "Postal Beard", and the label changes at that exact moment.
+- **A.** "Seventy-Five" and "Postal Beard".
+- **B.** "No. 75" and "Mr. Beard".
+- **C.** Keep them in Japanese: "Nanajugo" and "Yubin Hige".
+
+Why it matters: the nickname moment is a scene, and the label must read as a nickname a 9-year-old would make up.
+
+### Q7. Noa's word "otaku"
+Noa calls everyone "otaku", here an old-fashioned polite word for "you" that she picked up in Osaka and is trying to make fashionable on the island. By the end, two of the boys start calling Boku that, and he asks why. In English "otaku" means "nerd", which would mislead.
+- **A.** Use a quirky address word she can "spread", such as "dude", and keep it the same in every line.
+- **B.** Another quirky word: "pardner" or "my good sir".
+- **C.** Keep "otaku" and add a short gloss once.
+
+Why it matters: it is her verbal tic in nearly every line, and it is the setup for a payoff late in the summer.
+
+### Q8. The recurring catchphrases
+The game lives on repeated lines. My proposals:
+- The skipper, every visit: "What an infuriating brat!" He calls Boku "brat" and Boku calls him "old man".
+- Boku's taunt: "Just kidding! Nyah-nyah!"
+- Mame: "Mame knows everything!" and "It's a prophecy, not fortune-telling."
+- Taiyo's order at the secret base: "Everyone, to your posts!" Boku says it himself at the farewell.
+- Grandma's story: Boku says "That's just like a folk tale!", Grandma answers "Now, now, listen to the end!"
+
+Options:
+- **A.** Approve these wordings and lock them (they then go in `locked.tsv`, so they never drift).
+- **B.** Approve the idea, but ask for 2-3 alternatives each to choose from.
+- **C.** Let the translator vary them a little for natural English.
+
+Why it matters: these lines repeat dozens of times and pay off at the end; one fixed wording is what makes them land.
+
+### Q9. Grandma's bedtime story
+Each night Grandma tells one part of a story about the family's ancestor Heisuke, a shipwright who rescues a tanuki (a folk-tale raccoon dog), drops a golden hammer in a pond, visits a magic castle and finds his way home by a talking tree, which is how the island got its name. The last part ends where the first begins, so it loops. It has no title on screen.
+- **A.** No title in the game (as in the Japanese). In our notes call it "The Tale of Heisuke".
+- **B.** Same, notes title "Grandma's Ancestor Story".
+- **C.** Add a title in the dialogue. I advise against: the charter says never add content.
+
+Why it matters: only for consistency in our notes and reviews; nothing new appears on screen under A or B.
+
+### Q10. The island names "Kocchi" and "Acchi"
+The two main islands are called, literally, "This-side Island" and "That-side Island", and the skipper explains it as a joke on Day 1 ("it's that island over there, so it's That Island"). Other islands are "Next-door Island", "Children's Island" and "Forgotten Island". A pond is "Acchi Pond", which also sounds like "go away!".
+- **A.** Keep the Japanese names (Kocchi Island, Acchi Island, Tonari Island...) and explain the meaning in the line where the skipper and aunt joke about it.
+- **B.** Translate them: "Hither Island" and "Yon Island", "Nextdoor Island", and so on.
+- **C.** Mix: keep Kocchi and Acchi, translate the minor islands.
+
+Why it matters: the names appear on maps, signs, prophecies and in hundreds of lines, and the first-day joke only works if the meaning is visible.
+
+### Q11. Spelling of long vowels in names
+Some names have long vowels: the cousin is "Taiyou" in strict romanization (it means "sun"); also the folklore palace "Ryuuguu". English releases usually write "Taiyo".
+- **A.** Plain English spelling: Taiyo, Ryugu, Nanajugo.
+- **B.** With macrons: Taiyō, Ryūgū (needs those glyphs in our font).
+- **C.** Doubled vowels: Taiyou, Ryuuguu.
+
+Why it matters: it fixes how every name looks; A needs no extra glyphs.
+
+### Q12. The collectible erasers ("mon-keshi")
+Boku collects "monster erasers", nicknamed "mon-keshi", a parody of the real 1980s "kinkeshi" toy craze. The kids play sumo with them. Their individual names are already English-like (Station 21, Tug Boy, Killer Shovel).
+- **A.** "mon-erasers" (short for monster erasers), with "monster eraser" in full the first time.
+- **B.** Keep "mon-keshi" with a gloss.
+- **C.** "MonEras" or another brand-like word.
+
+Why it matters: it is a whole collection system with its own menus, and the word appears in many item messages.
+
+### Q13. Puns and wordplay
+Dozens of jokes are puns that only work in Japanese (for example Boku hears "publisher" as "bakery", "from the future" as a town called Future, "love" for "timing" in drumming). Translating them literally makes the reply lines nonsense.
+- **A.** Replace each with an English pun that does the same job and keeps the next line logical, and log each one in `condense-log.tsv` or a new `pun-log.tsv` for your review.
+- **B.** Translate literally and accept that some jokes fall flat.
+- **C.** Explain the pun in the line (makes the line longer and kills the joke).
+
+Why it matters: A changes words but not content, which is within "never add content" only if you agree that a substitute pun is not "added content".
+
+### Q14. Dialect and speech flavour
+Most of the island speaks standard Japanese with a rough, casual edge. Noa and the boy Pettan use a few Osaka-style words (she studies in Osaka). Grandma uses old-lady endings. Kimiko is very polite, even to kids.
+- **A.** Show it through word choice only: Grandma a bit old-fashioned, Kimiko formal ("I am", "do not"), Noa and Pettan slangy. No spelled-out accents.
+- **B.** Give Noa and Pettan a light English regional flavour (for example Southern US "y'all").
+- **C.** Flatten everything to neutral English.
+
+Why it matters: regional English accents would place the island somewhere real that it is not; A keeps the voices distinct without that.
+
+### Q15. Food, fish and culture words
+Aunt cooks any of about 30 local fish Boku catches, and many lines mention obon, the bon dance, yukata, ohagi and other summer things.
+- **A.** English names for fish and food where a common one exists (horse mackerel, black sea bream, conger eel); keep festival words in Japanese with a short gloss the first time (for example "obon, when the family's dead come home for summer").
+- **B.** Japanese names throughout with glosses.
+- **C.** English everywhere, dropping the Japanese festival words.
+
+Why it matters: the charter already says "short gloss in the line", but the fish list alone is 30 names and some names carry jokes (one fish is literally "horse face").

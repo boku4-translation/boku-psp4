@@ -76,8 +76,9 @@ def pages(words: list[int], w: Widths, box: Box) -> list[list[tuple[int, int, in
             continue
         if c == NEWLINE:
             x, y = box.x, y + box.line_pitch
-        elif c in NUMBER_FIELDS:
+        elif c == NUMBER_FIELD:
             x += advance(c, w, box)
+            i += 1                       # the variable word: not a glyph
         elif c >= 0x8000:
             pass
         else:
@@ -88,22 +89,27 @@ def pages(words: list[int], w: Widths, box: Box) -> list[list[tuple[int, int, in
     return out
 
 
-NUMBER_FIELDS = (0x8007, 0x800A)   # runtime number fields (research/text-effects.md)
-NUMBER_RESERVE = 2                 # width kept for one, in fixed advances (two full-width digits)
+NUMBER_FIELD = 0x800A   # 0x800A var 0x8007 0x8007: up to 3 digits written at run time (research/text-effects.md)
+DIGITS = range(0x034, 0x03E)   # the digit cells the game writes (EBOOT table 0x08AC1B90; asm/numbers.asm)
 
 
 def advance(c: int, w: Widths, box: Box) -> int:
-    """Pen advance of one word: control words take none, number fields a reserve."""
-    if c in NUMBER_FIELDS:
-        return NUMBER_RESERVE * box.fixed_advance
+    """Pen advance of one word: control words take none, a number field 3 of the widest digit."""
+    if c == NUMBER_FIELD:
+        return 3 * max(w.advance(d, box.fixed_advance) for d in DIGITS)
     if c >= 0x8000:
         return 0
     return w.advance(c, box.fixed_advance)
 
 
 def measure(cells: list[int], w: Widths, box: Box) -> int:
-    """Pen advance of a run of cells (control words other than number fields count 0)."""
-    return sum(advance(c, w, box) for c in cells)
+    """Pen advance of a run of cells (control words count 0, a number field's variable word too)."""
+    total, skip = 0, False
+    for c in cells:
+        if not skip:
+            total += advance(c, w, box)
+        skip = c == NUMBER_FIELD
+    return total
 
 
 def wrap(cells: list[int], space: int, w: Widths, box: Box, page_param: int = 0) -> list[int]:

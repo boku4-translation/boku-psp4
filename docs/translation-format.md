@@ -28,13 +28,16 @@ H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
 | ` // ` (space, two slashes, space) | force a new page |
 | `{n}` | force a new row (lists, letters) |
 | `{color}`...`{/color}` | the second text colour |
-| `{num:8007}`, `{num:800A}` | a number the game fills in; keep it where the number goes |
+| `{num:5E}` | a number the game fills in (here from variable 0x5E, up to 3 digits); keep the same tag where the number goes |
 | `{G:hex}` | a raw glyph cell (rare: a symbol we keep from the Japanese font) |
 | `{X:hex}` | any other control word, kept as is |
 
 The effect tags and what each one does: [research/text-effects.md](../research/text-effects.md). Every effect in the Japanese line must appear in the English line, or the row needs a `# EFFECT` note saying why (lint checks this).
 
 Page timing is automatic. In voiced (auto-advancing) lines every English page stays up at least 1 s plus about 20 characters a second, even past the end of the voice clip, and a button press still turns the page (`asm/pagetime.asm`).
+
+## Choices
+A choice list is one text shown by the choice command (research/event-bytecode.md, "Choices"): its `{n}`-separated rows are the prompt rows, if any, then one row per option. The game takes the number of options and the box from a fixed preset, so **keep the exact row count and the option order**. `lint` checks the row count.
 
 ## Comments
 A line starting with `#` belongs to the row above it:

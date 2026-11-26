@@ -524,6 +524,14 @@ def run(do_inject: bool, regen_charmap: bool, ja_tsv: Path | None = None) -> int
         print(f"font: wrote {CHARMAP.name}: " + ", ".join(f"{k} {v}" for k, v in steps.items()))
     cm = load_charmap()
     validate_charmap(cm)
+    sd_path = config.DISC / "cdimg/system/sysdata.bin"
+    if sd_path.is_file():   # the horizontal remap would swap such a cell (research/renderer.md, sysdata.bin[15])
+        import struct
+        from boku4.containers import Ofs3
+        forms = Ofs3(sd_path.read_bytes()).child(15)
+        hit = set(struct.unpack(f"<{len(forms) // 2}H", forms)) & set(cm.values())
+        if hit:
+            raise ValueError(f"charmap uses punctuation-form cells {sorted(hit)} (sysdata.bin[15])")
     out = config.BUILD / "font"
     out.mkdir(parents=True, exist_ok=True)
     (out / "widths.bin").write_bytes(widths_bin(dialogue_glyphs(glyphs), cm))

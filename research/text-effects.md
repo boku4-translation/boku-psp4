@@ -10,7 +10,7 @@ The inline tags a translator writes in `translation/<lang>/*.tsv` (format: [docs
 | Tag | Words | Meaning |
 |---|---|---|
 | `{color}`...`{/color}` | 0x8008 ... 0x8009 | the text system's second colour (+0x24) |
-| `{num:8007}`, `{num:800A}` | 0x8007, 0x800A | a runtime number field (kept as is; see below) |
+| `{num:5E}` | 0x800A, var, 0x8007, 0x8007 | a runtime number field showing variable 0x5E (see below) |
 | `{G:hex}` | a cell | a raw glyph cell (a Japanese glyph kept on purpose) |
 | `{X:hex}` | any control word | any other control word, kept as is |
 
@@ -18,7 +18,7 @@ The inline tags a translator writes in `translation/<lang>/*.tsv` (format: [docs
 | Effect | Where | Found | How English reproduces it | Status |
 |---|---|---|---|---|
 | Second colour (0x8008/0x8009) | layout routines `0x088E30D4`/`0x088E33A8` switch the item colour to the text system's +0x24 | S06 (renderer.md) | `{color}` tags; the horizontal routine handles them unchanged. **No map text uses them** (S07 count: 0 of 22,373); menus and other surfaces not checked yet (S08) | mapped |
-| Number fields (0x8007, 0x800A) | 168 uses in two C05000 events, all unvoiced ("tickets left: N"); the digits come in at run time | S07 | kept as `{num:...}` in the English at the matching place; what fills them is S08's job (system text) | open |
+| Number fields (0x800A var 0x8007 0x8007) | 56 fields in two C05000 events, all unvoiced ("tickets left: N"). At message open `0x088E6DC0` (entry `0x088E6F04`, called by the text and choice handlers) reads the byte variable (game state +0x9978 + var) and writes up to 3 digit cells over the field's first 3 words, 0x8007 for leading zeros (no advance) | S07, decoded S08 | one tag `{num:var}`; `asm/numbers.asm` points the routine at the digit table `0x08AC1B90` (cells 0x034-0x03D, our Latin digits) instead of the kanji numerals `0x08AC1BA4`; `vwf` reserves 3 widest digits | mapped (check in PPSSPP: part 2) |
 | Page timing (0x8002 N) | every voiced multi-page string | S07 (renderer.md, "Page timing") | `asm/pagetime.asm`: a reading minimum per page; a press still skips | mapped |
 | Typewriter reveal | manual (button) messages; per-state rates at `0x08AC1B84`; extra pauses after cell 0x012, newlines and cells 0x001-0x002 | S07 (renderer.md, "Typewriter") | unchanged for now (one cell a tick); V1 sets English pacing in characters per second, and whether our punctuation cells get the pauses | open (V1) |
 | Drop shadow | every glyph item | S06 | kept (engine) plus our outline (D-008.1) | ruled (D-008.1) |

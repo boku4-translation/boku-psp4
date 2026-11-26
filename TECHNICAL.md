@@ -12,14 +12,16 @@ boku-psp4/
                     string scan, superseded by events.py) - research/glyphs.md; smoke.py (`smoke`) - research/harness.md
                     events.py (map event layout, text splice writer), textcodec.py (text notation),
                     extract.py (`extract`, `build --text`) - research/event-bytecode.md
+                    systext.py (system-text surfaces S08: registry, readers, patcher, gate) - research/surfaces.md
                     scriptpack.py (`script-pack`: game-order script, scene/day table) - research/surfaces.md
                     latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates) - research/harness.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
-                    en/ translation TSVs: dayNN.tsv, any.tsv, status.tsv, locked.tsv (ids and our English only)
+                    en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
+                    bible.md, glossary.md, style-guide.md, checklist.md (translator guides)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font: latin.txt (glyphs + widths), compose.tsv (accents), charmap.tsv (char -> cell)
   research/       reverse-engineering notes
@@ -63,6 +65,10 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | `lint` (ids, status, encodability, fit, pages, effects, added content, locks; lists every surface), `render`, `reader` (local HTML) | done; checked on planted faults | S07 |
 | `states` (base after the opening, one warp state per day 1-31, `--check`); game state +0x1C = day | done; `states --check` 31/31 load with their day; endings and per-day event checks open | S07 |
 | Charmap step (c) from all glyph-text surfaces (121 kanji cells, zero uses anywhere); docs/adding-a-language.md | done | S07 |
+| System text (S08): 33 surfaces (diaries, submenus, menu lists, sumo lists, qix, AQ quiz) in `extract`, `script-pack` (`== System ==`), `tl-init` (`sys-<code>.tsv`), `build --lang` (not wrapped, `--fill id` stubs like `[8:12]`) and `lint` | done; `extract --check` null round-trip byte-identical on all 33 plus grow/shrink stress; menus not yet seen in PPSSPP | S08 |
+| Choices (op 0x24, EBOOT presets fix the option count) in `work/text/choices.tsv`; built unwrapped, `lint` checks the row count. Number fields as one `{num:var}` tag; `asm/numbers.asm` (Arabic digits) | done; the English choice box (vertical, Japanese-sized) and a number field not yet seen in PPSSPP | S08 |
+| `sysdata.bin[15]` = the punctuation-form map (not line breaks); `boku4 font` refuses charmap cells in it | done | S08 |
+| Story bible, glossary, style guide, checklist (`translation/en/*.md`), QUESTIONS.md batch 1 | done; batch 1 awaits the owner | S08 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build

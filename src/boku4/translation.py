@@ -19,7 +19,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from boku4 import config, textcodec, vwf
+from boku4 import config, systext, textcodec, vwf
 
 ROOT = config.REPO / "translation"
 HEADER = "id\tspeaker\ttext"
@@ -118,7 +118,12 @@ class Japanese:
     group: dict[str, str]         # id -> hash
     members: dict[str, list[str]] # hash -> ids
     order: list[str]              # canonical ids (first of each group) in game order
-    day: dict[str, str]           # canonical id -> "01".."32" or "any"
+    day: dict[str, str]           # canonical id -> "01".."32", "any" or "sys" (system text: boku4.systext)
+    choice: set[str] = field(default_factory=set)   # ids shown as choice lists (work/text/choices.tsv)
+
+    def unwrapped(self, i: str) -> bool:
+        """System text and choice lists keep their rows as written: no dialogue wrap or pages."""
+        return systext.is_sys(i) or i in self.choice
 
     @classmethod
     def load(cls, ja_tsv: Path | None = None, scenes_tsv: Path | None = None) -> "Japanese":
@@ -137,8 +142,11 @@ class Japanese:
             i, d, _src, _scene, _voiced, dup = line.split("\t")
             if not dup and i in group:
                 order.append(i)
-                day[i] = d if d == "any" else f"{int(d):02d}"
-        return cls(text, voice, group, dict(members), order, day)
+                day[i] = d if d in ("any", "sys") else f"{int(d):02d}"
+        cp = ja_tsv.with_name("choices.tsv")
+        choice = ({ln.split("\t")[0] for ln in cp.read_text(encoding="utf-8").splitlines()[1:] if ln}
+                  if cp.is_file() else set())
+        return cls(text, voice, group, dict(members), order, day, choice)
 
 
 def init(lang: str, ja: Japanese, log=print) -> int:
@@ -149,10 +157,10 @@ def init(lang: str, ja: Japanese, log=print) -> int:
     new: dict[str, list[str]] = defaultdict(list)
     for i in ja.order:
         if ja.group[i] not in covered:
-            new[ja.day[i]].append(i)
+            new[f"sys-{i.split(':', 1)[0].lower()}" if ja.day[i] == "sys" else ja.day[i]].append(i)
     added = 0
     for day, ids in sorted(new.items()):
-        p = d / ("any.tsv" if day == "any" else f"day{day}.tsv")
+        p = d / (f"{day}.tsv" if day.startswith("sys-") else "any.tsv" if day == "any" else f"day{day}.tsv")
         body = p.read_text(encoding="utf-8") if p.is_file() else HEADER + "\n"
         body += "".join(f"{i}\t\t\n" for i in ids)
         p.write_text(body, encoding="utf-8", newline="\n")
@@ -194,7 +202,9 @@ def cells(text: str, charmap: dict[str, int]) -> list[int]:
             out.append(vwf.PAGE)
         for m in _TAG.finditer(seg):
             tok = m.group(0)
-            if m.group(1):
+            if m.group(1) == "num":
+                out += textcodec.number_field(int(m.group(2), 16))
+            elif m.group(1):
                 out.append(int(m.group(2), 16))
             elif tok == "{n}":
                 out.append(vwf.NEWLINE)
@@ -226,6 +236,11 @@ class Layout:
         return vwf.wrap(c, self.charmap[" "], self.widths, self.box)
 
 
+def system_words(row: Row, layout: Layout) -> list[int]:
+    """A system row as words: our cells, no dialogue wrap or pages (menus are not dialogue). `{n}` stays."""
+    return cells(compose(row.speaker, row.text, layout.fmt), layout.charmap)
+
+
 def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                     log=print) -> dict[str, str]:
     """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
@@ -242,14 +257,19 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
             by_group[g] = r
     out: dict[str, str] = {}
     for g, r in by_group.items():
-        note = vwf.notation(layout.words(r))
+        note = vwf.notation(system_words(r, layout) if ja.unwrapped(r.id) else layout.words(r))
         for i in ja.members[g]:
             out[i] = note
     for i, r in override.items():
-        out[i] = vwf.notation(layout.words(r))
+        out[i] = vwf.notation(system_words(r, layout) if ja.unwrapped(i) else layout.words(r))
     if fill == "id":
         for g, ids in ja.members.items():
             if g in by_group:
+                continue
+            for i in ids:
+                if systext.is_sys(i):      # short, fits any menu: the last two id fields
+                    out.setdefault(i, vwf.notation(system_words(Row(i, "", systext.stub(i), "", 0), layout)))
+            if systext.is_sys(ids[0]):
                 continue
             stub = vwf.notation(layout.words(Row(ids[0], "", f"[{ids[0]}]", "", 0)))
             for i in ids:

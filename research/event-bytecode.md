@@ -40,9 +40,20 @@ u32 offset[k]               relative to the event start; 0 = absent
 | 0x18 | 1 | end of script |
 | 0x1D | 2 | a mode flag, set to 1 before dialogue and to 0 after (seen around text) |
 
+| 0x24 | 3 | **choice list** (S08): u8 preset, u8 0, u8 pair, u8 flag. 250 calls, 24 distinct texts (none also used as plain dialogue; none in `sysdata.bin[14]`) |
+
 - In 2,932 of the 3,184 events with text, the count of 0x11 plus 0x1B equals the count of texts. The rest branch.
 - **No opcode holds a text's byte offset.** All text references go by pair index, so a text can move if the offset tables move with it. A scan of every argument against every text offset found only scattered coincidences.
 - Jump targets (if any) point into the bytecode, which sits before the strings and never moves.
+
+## Choices (S08)
+Found from the script interpreter's handler table at `0x08ABF94C` (virtual address; one handler per opcode, entry 0x24 = `0x0881C310`). Code: `events.choices`.
+- The handler opens the text through the message system, then calls `0x088DD484` (choice object at `0x08ADC55C`, string, preset, flag). When the player picks, it stores the cursor (choice object +0x1C) in **script variable 0xB4** (`0x08815990`); the following op 0x05 records compare var 0xB4 with 0, 1, 2.
+- **The text is a row list:** 0x8001-separated rows, first the prompt rows (if any), then one row per option. Japanese indents option rows with full-width spaces when a prompt is present.
+- **The preset** indexes a 20-byte table at `0x08AC1984` (EBOOT data, entries 0-2 and 9-20 used): s16 box x, y, w, h, two more s16 (the cursor's column?) and a pitch (16 or 20), then bytes: +0x10 **option count**, +0x11 default cursor, +0x12 a row index for the cursor. So the option count and the box size come from the EBOOT, not from the text. Every use checked: rows = prompt rows + the preset's option count.
+- Japanese boxes are tall and narrow (for example 95 x 231 px): vertical columns. The text item is made at `0x088DD830` through `0x088E6314`, not through the dialogue open that `asm/vwf.asm` turns horizontal. **Open (part 2):** check in PPSSPP how a choice draws in the English build, then patch the item to horizontal and resize the presets for English rows.
+- The flag byte (+0x1E on the choice object) is not decoded (0 or 1; not tied to the prompt).
+- **For translators:** keep the row count exactly (`{n}` between rows): prompt rows, then the options in the same order. `lint` checks this.
 
 ## Text words
 - u16 glyph cell indices (research/glyphs.md) and control words:

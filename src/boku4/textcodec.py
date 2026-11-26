@@ -6,7 +6,8 @@
   {n}           0x8001 newline
   {p:120}       0x8002 page break with its parameter word (decimal)
   {color} {/color}   0x8008 / 0x8009 second colour (research/text-effects.md)
-  {num:8007}    0x8007 / 0x800A runtime number fields
+  {num:5E}      a number field: 0x800A, the variable (here 0x5E), 0x8007, 0x8007. At message open the
+                game writes the variable's value over these 4 words (research/text-effects.md)
   {X:8007}      any other control word, by hex value
 decode(encode(s)) == s and encode(decode(w)) == w for every word list.
 The tags are the effect tags translators write (docs/translation-format.md).
@@ -19,7 +20,7 @@ import re
 from boku4.events import NEWLINE, PAGE
 
 COLOR_ON, COLOR_OFF = 0x8008, 0x8009
-NUMBER_FIELDS = (0x8007, 0x800A)
+NUMBER_FIELD, NUMBER_PAD = 0x800A, 0x8007
 
 _TOKEN = re.compile(
     r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{p:(\d+)\}|\{color\}|\{/color\}|.", re.S)
@@ -33,14 +34,22 @@ def control_name(w: int) -> str:
         return "{color}"
     if w == COLOR_OFF:
         return "{/color}"
-    if w in NUMBER_FIELDS:
-        return f"{{num:{w:04X}}}"
     return f"{{X:{w:04X}}}"
 
 
 def effects(s: str) -> list[str]:
     """The effect tags in a notation string, in order (lint compares Japanese and English)."""
-    return [control_name(int(m.group(1), 16)) if m.group(1) else m.group(0) for m in EFFECT.finditer(s)]
+    out = []
+    for m in EFFECT.finditer(s):
+        if m.group(0).startswith("{num:"):
+            out.append(f"{{num:{int(m.group(1), 16):X}}}")
+        else:
+            out.append(control_name(int(m.group(1), 16)) if m.group(1) else m.group(0))
+    return out
+
+
+def number_field(var: int) -> list[int]:
+    return [NUMBER_FIELD, var, NUMBER_PAD, NUMBER_PAD]
 
 
 class Codec:
@@ -62,6 +71,9 @@ class Codec:
             elif w == PAGE:
                 out.append(f"{{p:{words[i + 1]}}}")
                 i += 1
+            elif w == NUMBER_FIELD and words[i + 2:i + 4] == [NUMBER_PAD] * 2 and i + 1 < len(words):
+                out.append(f"{{num:{words[i + 1]:X}}}")
+                i += 3
             elif w >= 0x8000:
                 out.append(control_name(w))
             else:
@@ -73,7 +85,9 @@ class Codec:
         out = []
         for m in _TOKEN.finditer(s):
             tok = m.group(0)
-            if m.group(1):
+            if m.group(1) == "num":
+                out += number_field(int(m.group(2), 16))
+            elif m.group(1):
                 out.append(int(m.group(2), 16))
             elif tok == "{n}":
                 out.append(NEWLINE)

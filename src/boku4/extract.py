@@ -14,7 +14,7 @@ from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 
-from boku4 import config, events, font
+from boku4 import config, events, font, systext
 from boku4.containers import GzipMember, Ofs3, build_gzip, parse_gzip
 from boku4.textcodec import Codec
 
@@ -62,14 +62,32 @@ def write_tsv(out: Path, disc: Path | None = None, log=print) -> int:
     rows = [HEADER]
     hashes: Counter[str] = Counter()
     maps = set()
+    sys_hashes: Counter[str] = Counter()
+    choice_rows = ["id\tpreset\tflag"]
     for mt in all_texts(disc):
         hashes[mt.text.digest] += 1
         maps.add(mt.map)
         rows.append(f"{mt.id}\t{mt.text.digest}\t{mt.text.voice}\t{c.decode(mt.text.words)}")
+        ch = events.choices(mt.event).get(mt.text.pair)
+        if ch:
+            choice_rows.append(f"{mt.id}\t{ch[0]}\t{ch[1]}")
+    n_map = len(rows) - 1
+    for tid, words in systext.all_texts(disc):      # after the map and SYS14 rows; salted hash (own groups)
+        h = systext.digest(words)
+        sys_hashes[h] += 1
+        rows.append(f"{tid}\t{h}\t\t{c.decode(words)}")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
-    log(f"extract: {len(rows) - 1} texts from {len(maps)} maps, {len(hashes)} unique -> {out}")
+    choices_path(out).write_text("\n".join(choice_rows) + "\n", encoding="utf-8", newline="\n")
+    log(f"extract: {n_map} texts from {len(maps)} maps, {len(hashes)} unique -> {out}")
+    log(f"extract: {len(rows) - 1 - n_map} system texts in {len(systext.SURFACES)} surfaces, "
+        f"{len(sys_hashes)} unique")
     return len(rows) - 1
+
+
+def choices_path(ja_tsv: Path) -> Path:
+    """Texts shown as choice lists (op 0x24, research/event-bytecode.md): id, preset, flag."""
+    return ja_tsv.with_name("choices.tsv")
 
 
 def read_tsv(path: Path) -> dict[str, str]:
@@ -90,6 +108,8 @@ def map_replacements(texts: dict[str, str], c: Codec | None = None) -> dict[str,
     c = c or codec()
     out: dict[str, dict[tuple[int, int], list[int]]] = {}
     for tid, s in texts.items():
+        if systext.is_sys(tid):
+            continue                      # system text: boku4.systext
         m, e, p = events.parse_id(tid)
         out.setdefault(m, {})[(e, p)] = c.encode(s)
     return out
@@ -154,7 +174,11 @@ def check(tsv: Path, disc: Path | None = None, stress: bool = True, log=print) -
         log(f"  FAIL {SYS_EVENTS}")
     log(f"check: {ok}/{n_maps} maps round-trip byte-identical ({n_texts} texts"
         f"{', grow/shrink stress included' if stress else ''})")
-    return ok == n_maps
+    all_texts = read_tsv(tsv)
+    c = codec()
+    sys_ok = systext.check(all_texts, c.encode, disc, stress, log)
+    log(f"check: system surfaces {'all ok' if sys_ok else 'FAILED'} ({len(systext.SURFACES)} surfaces)")
+    return ok == n_maps and sys_ok
 
 
 def run_extract(out: Path, do_check: bool, stress: bool) -> int:

@@ -3,7 +3,7 @@
 How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. All addresses are **virtual addresses** in the static EBOOT at 0x08804000 (research/eboot.md). Found with capstone (dev dependency, BSD-3) on `work/eboot/base.elf`, plus RAM reads at the first dialogue. No game bytes are quoted.
 
 ## Objects
-- **Text system** (`a0` of the routines below): +0x10 list of text items, +0x1C font descriptor, +0x20 sprite pool, +0x30/+0x34 two parallel u16 tables that map vertical-form cells to horizontal-form cells (and back).
+- **Text system** (`a0` of the routines below): +0x10 list of text items, +0x1C font descriptor, +0x20 sprite pool, +0x30/+0x34 two parallel u16 lists that map vertical-form cells to horizontal-form cells. **Both come from `sysdata.bin[15]`** (S08): 33 vertical-form punctuation and small-kana cells, 0x8002, the 33 horizontal forms in the same order, 0x8000. The horizontal remap `0x088E333C` scans +0x34 for the cell (stopping at 0x8000-0x8002) and returns the same index in +0x30. Found with a memory-read breakpoint in PPSSPP: it fires every frame from the layout call at `0x088E34D8`. surfaces.tsv's old "line-break table" guess was wrong. **None of our Latin cells are in the lists** (checked against `font/charmap.tsv`), so English needs no change; a Japanese cell kept with `{G:..}` still gets its horizontal form.
 - **Font descriptor:** +0x08/+0x0A cell w/h (16/16), +0x0C cells per row (32), +0x0E rows per page, +0x10 glyph count, +0x18 enabled.
 - **Text item** (0x3C bytes, built by 0x088E58A4):
 
@@ -83,4 +83,3 @@ Found statically (`boku4 dis`) and checked by polling the message object in PPSS
 ## Open
 - The sprite pool size (English pages carry about 3x more glyphs than Japanese ones).
 - What sets the shade's count `n` (+0x20), and whether any dialogue is shown without the shade.
-- The line-break table in `sysdata.bin[15]`: not read by these routines (it may be used when the game itself breaks lines elsewhere).

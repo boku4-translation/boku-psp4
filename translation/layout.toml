@@ -30,3 +30,72 @@ max_width = 448           # px per row: x 16..464, 16 px margins
 lines_per_page = 3        # rows 196, 214, 232 (bottom 248); a 4th row would end at 266
 fixed_advance = 18        # cells that are not ours (left-over Japanese) keep 16 + 2
 speaker_format = "{speaker}: {text}"   # how a row's speaker column is shown (docs/translation-format.md; V1 may change it)
+
+# System text (S08, src/boku4/systext.py): menus, lists and captions are not dialogue, so they are not
+# wrapped. A surface may get `max_px` (widest allowed line in pixels) for a future fit check; unset for now.
+[system.DIAC]
+# max_px = 
+[system.DIAS]
+# max_px = 
+[system.DIAL]
+# max_px = 
+[system.ITEM]
+# max_px = 
+[system.FISH]
+# max_px = 
+[system.MONK]
+# max_px = 
+[system.FOOD]
+# max_px = 
+[system.INSE]
+# max_px = 
+[system.SAVE]
+# max_px = 
+[system.MEDA]
+# max_px = 
+[system.MEMO]
+# max_px = 
+[system.CONF]
+# max_px = 
+[system.FSHL]
+# max_px = 
+[system.BIKE]
+# max_px = 
+[system.CTRL]
+# max_px = 
+[system.LABL]
+# max_px = 
+[system.BASE]
+# max_px = 
+[system.CARR]
+# max_px = 
+[system.FAVO]
+# max_px = 
+[system.JUMB]
+# max_px = 
+[system.MTCH]
+# max_px = 
+[system.KAGO]
+# max_px = 
+[system.KEIK]
+# max_px = 
+[system.NAME]
+# max_px = 
+[system.TEAM]
+# max_px = 
+[system.TOUR]
+# max_px = 
+[system.TRAD]
+# max_px = 
+[system.VIEW]
+# max_px = 
+[system.MSUM]
+# max_px = 
+[system.KESI]
+# max_px = 
+[system.QIXP]
+# max_px = 
+[system.QIXM]
+# max_px = 
+[system.AQ]
+# max_px = 

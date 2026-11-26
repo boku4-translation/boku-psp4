@@ -18,7 +18,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from boku4 import config, events
+from boku4 import config, events, systext
 from boku4.extract import codec
 
 OPEN = {"\u300c": "\u300d", "\uff08": "\uff09"}   # speaker name precedes a quote or thought bracket
@@ -91,6 +91,28 @@ def lines(disc: Path | None = None) -> list[Line]:
     return out
 
 
+def system_section(out: list[str], disc: Path | None) -> tuple[list[str], int, int]:
+    """Append `== System ==` (grouped by surface, one line per distinct text) to `out`; return its
+    scenes.tsv rows (day `sys`), the text count and the unique count. After every map line, so the map order stays."""
+    c = codec()
+    rows, n, first = [], 0, {}
+    out.append("\n== System ==")
+    scene = None
+    for tid, words in systext.all_texts(disc):
+        code = tid.split(":", 1)[0]
+        h = systext.digest(words)
+        dup = first.get(h, "")
+        if not dup:
+            first[h] = tid
+            if code != scene:
+                scene = code
+                out.append(f"-- {code} ({systext.BY_CODE[code].row}) --")
+            out.append(f"{tid} |  | {c.decode(words)}")
+        rows.append(f"{tid}\tsys\tsys\t{code}\t0\t{dup}")
+        n += 1
+    return rows, n, len(first)
+
+
 def write(script: Path, scenes: Path, disc: Path | None = None, log=print) -> dict:
     ls = lines(disc)
     by_scene: dict[str, list[Line]] = defaultdict(list)
@@ -131,6 +153,8 @@ def write(script: Path, scenes: Path, disc: Path | None = None, log=print) -> di
         rep = len(v) - len(new)
         out.append(f"-- {s} --" + (f" (+{rep} repeated)" if rep else ""))
         out += new
+    sys_rows, sys_n, sys_unique = system_section(out, disc)
+    rows += sys_rows
     text = "\n".join(out) + "\n"
     script.parent.mkdir(parents=True, exist_ok=True)
     script.write_text(text, encoding="utf-8", newline="\n")
@@ -142,6 +166,7 @@ def write(script: Path, scenes: Path, disc: Path | None = None, log=print) -> di
                "day_src": dict(src), "per_day": {k: dict(v) for k, v in sorted(stats.items())}}
     log(f"script-pack: {len(ls)} lines ({len(first_line)} unique), {len(text):,} chars "
         f"({cjk:,} CJK) -> {script}")
+    log(f"script-pack: system texts {sys_n} ({sys_unique} unique), day 'sys' -> a final == System == section")
     log(f"script-pack: day from voice {src['voice']}, cond {src['cond']}, near {src['near']}, "
         f"unplaced {src['any']}; scene table -> {scenes}")
     return summary

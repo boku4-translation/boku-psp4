@@ -14,7 +14,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from boku4 import config, textcodec, translation, vwf
+from boku4 import config, systext, textcodec, translation, vwf
 
 SURFACES = config.REPO / "research" / "surfaces.tsv"
 TEXT_KINDS = ("glyph", "utf8", "sjis")
@@ -93,6 +93,14 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
         kinds = {k for k, _ in r.comments}
         stats["unsure"] += "UNSURE" in kinds
         jtext = ja.text[r.id]
+        if systext.is_sys(r.id):
+            _check_system(r, w, jtext, ja, layout, kinds, rep)
+            continue
+        if r.id in ja.choice:
+            _check_system(r, w, jtext, ja, layout, kinds, rep)
+            if r.text.count("{n}") != jtext.count("{n}"):
+                rep.err(f"{w}: a choice list needs {jtext.count('{n}') + 1} rows (prompt rows, then one per option)")
+            continue
         # encodable and fit
         try:
             words = layout.words(r)
@@ -137,6 +145,24 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
     return stats
 
 
+def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japanese,
+                  layout: translation.Layout, kinds: set[str], rep: Report) -> None:
+    """A system row (research/surfaces.md, S08): encodable, effects kept, and nothing that would change a list.
+    No dialogue wrap or pages. The English reaches every id of the group, so a line-list member forbids `{n}`."""
+    try:
+        translation.system_words(r, layout)
+    except ValueError as e:
+        rep.err(f"{w}: {e}")
+        return
+    if translation.PAGE_SEP in r.text or "{p:" in r.text:
+        rep.err(f"{w}: page breaks do not exist in system text")
+    if "{n}" in r.text and any(systext.is_sys(i) and systext.shape_of(i) != "S" for i in ja.members[ja.group[r.id]]):
+        rep.err(f"{w}: {{n}} in a line-list item (its item count is fixed)")
+    if Counter(textcodec.effects(jtext)) != Counter(textcodec.effects(r.text)) and "EFFECT" not in kinds:
+        rep.err(f"{w}: effects differ from the Japanese ({' '.join(textcodec.effects(jtext)) or 'none'})"
+                " and no # EFFECT note")
+
+
 def _split(cells: list[int], space: int) -> list[list[int]]:
     out, cur = [], []
     for c in cells:
@@ -161,12 +187,18 @@ def check_surfaces(ja: translation.Japanese, rep: Report) -> list[str]:
     """One line per text surface: covered by which files, or pending in which sprint."""
     out = []
     sys_ids = sum(1 for i in ja.group if i.startswith("SYS14:"))
+    sys_codes: dict[str, list[str]] = {}
+    for sf in systext.SURFACES:
+        sys_codes.setdefault(sf.row, []).append(sf.code)
     for s in surfaces():
         name = s["surface"]
         if s["kind"] not in TEXT_KINDS:
             continue
-        if name in EVENT_SURFACES:
-            n = sys_ids if name == "system events" else len(ja.group) - sys_ids
+        if name in sys_codes:
+            n = sum(1 for i in ja.group if i.split(":", 1)[0] in sys_codes[name])
+            state = f"checked: translation/<lang>/sys-*.tsv ({' '.join(sys_codes[name])}, {n} texts)"
+        elif name in EVENT_SURFACES:
+            n = sys_ids if name == "system events" else len(ja.group) - sys_ids - sum(map(systext.is_sys, ja.group))
             state = f"checked: translation/<lang>/day*.tsv, any.tsv ({EVENT_SURFACES[name]}, {n} texts)"
         elif "replace" in s["path_out"] or "engineering" in s["notes"]:
             state = f"engineering, not translated ({s['sprint']})"
