@@ -136,3 +136,22 @@ Aunt cooks any of about 30 local fish Boku catches, and many lines mention obon,
 - **C.** English everywhere, dropping the Japanese festival words.
 
 Why it matters: the charter already says "short gloss in the line", but the fish list alone is 30 names and some names carry jokes (one fish is literally "horse face").
+
+## Batch 2 (2026-11-26, from the S08 system-text review)
+
+### Q16. Rubber-Monster names that are half Japanese
+Most of the 31 Rubber-Monster names are already English-style (Brightman, Tug Boy, Killer Shovel). Four mix in a Japanese word: "Man of the Yatai" (yatai, a street food stall), "Tairyou Fisher" (tairyou, a big haul of fish), "Adventure Nankyoku" (nankyoku, the Antarctic) and "The Himawari" (himawari, a sunflower). The draft now translates those four word for word. A few others hold Japanese sounds too ("The Kaisoku", a rapid train; "Mokumoku-jii", a smoky old man; "Autobai Joe", motorbike Joe; "Super Wanwan Nine", woof-woof) and are kept as they sound.
+- **A.** Translate the four: Man of the Food Stall, Big Haul Fisher, Adventure Antarctica, The Sunflower; keep the rest as they sound (the current draft).
+- **B.** Keep all names as they sound in Japanese, including the four.
+- **C.** Translate every name with a Japanese part (also The Rapid, Smoky Gramps, Motorbike Joe, Super Woof-Woof Nine).
+
+Why it matters: the names appear in the collection menu, the eraser-sumo screen and about 90 diary captions, and some captions joke about what the name means (the sunflower "always smiling").
+
+### Q17. 1980s Japanese TV and pop references in the password quiz
+The base's password quiz (82 rounds) is a call and answer: Junior says the first half of a famous phrase and Boku must finish it. About 60 rounds quote 1980s Japanese TV shows, anime, songs and idols (Ippatsuman, Creamy Mami, Shojo-tai, Kinnikuman moves). English players will not know most of them, but the right answer is always one of three shown on screen. The proverb rounds already use English proverbs with sound-alike wrong answers.
+- **A.** Keep the Japanese pop references as names (the period flavour of 1985), translating only the parts that are plain words (the current draft).
+- **B.** Replace them with 1980s English-language pop references that fit the same call and answer.
+- **C.** Keep them, and add a short hint in the question line.
+
+Why it matters: B is a rewrite of most of the quiz, and C adds content to the screen; A keeps the game's 1985 setting.
+

@@ -207,8 +207,9 @@ DIAL:001:000		Horse Mackerel
 DIAL:001:001		Sardinella
 DIAL:001:002		Kisslip Cuttlefish
 # NOTE kaminari-ika (Sepia lycidas), literal 'thunder squid'; the English name fits the 'kiss mark' joke at DIAS:002
-DIAL:001:003		Spineless Squid
-# NOTE shiriyake-ika (Sepiella japonica, the Japanese spineless cuttlefish), literal 'burnt-bottom squid'; 'Spineless Cuttlefish' is 143px, over the fishing log's 128px (FSHL), so squid; restore it if FSHL is widened
+DIAL:001:003		Spineless Cuttlefish
+# NOTE shiriyake-ika (Sepiella japonica, the Japanese spineless cuttlefish), literal 'burnt-bottom squid'; the full name is kept (S08 review), and FSHL is widened to fit it
+# NOTE long: 143 px in FSHL (max_px 128); the correct name, FSHL needs max_px 144
 DIAL:001:004		Bigfin Reef Squid
 DIAL:001:005		Bobtail Squid
 DIAL:001:006		Octopus
@@ -231,13 +232,16 @@ DIAL:001:021		Gunnel
 DIAL:001:022		Rainbow Wrasse
 # NOTE kyuusen (Parajulis poecilepterus), the multicolorfin rainbowfish, a wrasse
 DIAL:001:023		Scorpionfish
-DIAL:001:024		Sea Snake
+DIAL:001:024		Snake Eel
+# NOTE umihebi here is the fish, the snake eel (FISH:024:000 says so), not the reptile sea snake; the same name in every list, caption and dish (S08 review)
 DIAL:001:025		Mahi-mahi
 DIAL:001:026		Gurnard
 DIAL:001:027		Pomfret
 DIAL:001:028		Conger Eel
-DIAL:001:029		Filefish
-# NOTE umazurahagi (black scraper), literal 'horse-face filefish'; the horse face is said in DIAS:029 and the dish rows. 'Horse-face Filefish' (136px) does not fit FSHL 128px
+DIAL:001:029		Horse-face Filefish
+# JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
+# NOTE umazurahagi (black scraper), literal 'horse-face filefish'; the full name is kept (S08 review) because DIAS:029, DIAC:046 and 356 play on the horse face; FSHL is widened to fit it
+# NOTE long: 136 px in FSHL (max_px 128); owner ruling keeps 'horse face', FSHL needs max_px 144
 DIAL:002:000		You can write in your picture diary
 DIAL:002:001		as many times a day as you like.
 DIAL:002:002		When something comes up to write about,
@@ -276,7 +280,7 @@ DIAL:004:001		Beach by Uncle's House
 DIAL:004:002		Near Yoshida's
 DIAL:004:003		In Front of Uncle's House
 DIAL:004:004		Fork Behind the House
-DIAL:004:006		The Graves (Cemetery)
+DIAL:004:006		The Cemetery
 DIAL:004:007		Kocchi Island Breakwater
 DIAL:004:008		Road to the Breakwater
 DIAL:004:009		In Front of the Big Mansion
@@ -313,7 +317,6 @@ DIAL:004:043		Kocchi Forest Secret Garden
 DIAL:004:045		The Star Field
 DIAL:004:046		Kocchi Island Rice Paddies
 DIAL:004:047		Far Beach Swimming Area
-# UNSURE glossary has 'the Far Beach' as UNSURE for Mukou-hama; follow its final ruling
 DIAL:004:048		Kodomo Island Quarry
 DIAL:004:049		Kodomo Island Rocky Shore
 DIAL:004:050		Tonari Island Castle Wall Ruins
@@ -321,7 +324,6 @@ DIAL:004:051		Tonari Island Cabbage Field
 DIAL:004:052		Tonari Island Meadow
 DIAL:004:053		Tonari Island Crossroads
 DIAL:004:054		Tonari Island Sunrise Cape
-# UNSURE glossary has 'Sunrise Cape' as UNSURE for Asayake-misaki; follow its final ruling
 DIAL:004:055		Near Tonari Island's Summit
 DIAL:004:056		Tonari Island Deep Forest
 DIAL:004:057		Tonari Island High Cliff
@@ -332,4 +334,3 @@ DIAL:004:061		School Rooftop
 DIAL:004:062		On the School Roof
 DIAL:004:063		Out Behind the School
 DIAL:004:064		Near the Top of Mount Ookochi
-# UNSURE glossary has 'Mount Ookochi' as UNSURE; follow its final ruling

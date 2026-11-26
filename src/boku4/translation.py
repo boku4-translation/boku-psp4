@@ -24,7 +24,7 @@ from boku4 import config, systext, textcodec, vwf
 ROOT = config.REPO / "translation"
 HEADER = "id\tspeaker\ttext"
 STATUSES = ("undrafted", "drafted", "reviewed", "checked", "rendered", "finalized")
-COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT")
+COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT", "JOKE")
 PAGE_SEP = " // "
 _TAG = re.compile(r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{color\}|\{/color\}|.", re.S)
 

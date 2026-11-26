@@ -350,6 +350,13 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B05100:099:00 | I40006:000:03 | Taiyou may build ships / Boku works at the shipyard (UNSURE: the speaker is unlabeled) |
 | A03200:025:00 | I40000:000:02 | keep a picture diary / still keeps it |
 | A03200:032:00 | I40000:000:00 | Boku's father was good at drawing / Boku becomes an illustrator |
+| D09002:001:13 | DIAC:089:000 | Boku mishears Sayuri's job: English "publishing" heard as "pudding", so the diary says "Sayuri, who makes pudding for goats" (also DIAC:399, the goats at DIAC:709) |
+| B29000:000:04 | DIAC:106:000 | "Goro" from gengorou, the diving beetle (also DIAC:416, 726) |
+| A03000:040:03 | DIAC:167:000 | which part of a shark harusame noodles are (also DIAC:477, 787) |
+| D13000:000:08 | DIAC:401:000 | the flower fushiguro sennou, and Boku's garbles of it (DIAC:091 "Fishy Crow TV", DIAC:711 "Wild Boar Stampede") |
+| A03000:037:07 | DIAC:068:000 | the turtle names Kamekichi, Super Kametaro, Kimiko (DIAC:068-070, 378-380, 688-690) |
+| B05000:058:06 | DIAC:749:000 | Sayuri's schoolmate "Yoshida" without the Mr.; Boku copies it |
+| A06000:006 | DIAL:001:029 | the filefish is called "horse face": Horse-face Filefish everywhere (DIAS:029, DIAC:046, 356, 666) |
 
 ## 6. Tone notes
 
@@ -360,3 +367,83 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 - **Nostalgia:** 1985 details matter (radio not TV at night, VHS, 8 mm film, Captain Tsubasa, Urusei Yatsura, Macross, Lupin III, Jaws, Ultraman, Seven Samurai, Wild 7, the bullet train names). Keep them; gloss lightly only where an English player would be lost.
 - **Fade-outs:** many lines trail off with ellipses; adult narration ends on them. Keep the ellipses.
 - **Repeated stock lines** (shop sign-off, ferry departure announcement C05000:001:11 and D01000:001:07, tournament openers, Mame's prophecy frame) must stay word-identical.
+
+## 7. Jokes and wordplay
+
+The joke inventory (D-010): every pun, funny name and running gag, so no later pass "corrects" one away. Each entry: the line ids, what is funny in the Japanese (in English), the English approach, and a status (`kept`, `adapted`, `dropped by ruling`, `open`). Rows mirror the `# JOKE` notes in the TSVs; add new ones as they are found. Map-script jokes join in S09 (the draft), and J1 (after S11) reviews them all.
+
+### Running gags and joke names
+| Ids | The joke in the Japanese | English approach | Status |
+|---|---|---|---|
+| DIAL:001:029, DIAC:046, DIAC:356, DIAC:666, DIAS:029; map A06000:006 | The filefish's Japanese name, umazura, literally means "horse face"; the diary and Aunt's cooking joke about it, and it sounds like umai ("tasty") | Keep "Horse-face Filefish" everywhere (locked); the tasty pun becomes "mare-velous" | adapted (locked) |
+| DIAC:089, DIAC:399; map D09002:001:13-14 | Boku hears "publisher" as a bakery for goats | "pudding for goats" (Boku hears "publishing" as "pudding") | adapted |
+| DIAC:181, DIAC:182, DIAC:455 | Boku writes sayonara as sayo-onara (a fart) by mistake | "Fartwell"; the farewells around it say "Farewell" so the slip reads | adapted |
+| DIAC:419 | Boku mixes up keiki (economy) and keeki (cake) | recession / recess | adapted |
+
+### System text (S08), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| AQ:000:001 | the Japanese answers are three look-alike kanji, shu (province), kawa (river), you (use); the call "yama" (mountain) / "kawa" (river) is the classic Japanese password. English keeps Mountain/River and uses rhyming look-alikes. | Liver | adapted |
+| AQ:004:001 | proverb "chiri mo tsumoreba yama to naru" (even dust piles up into a mountain); the decoys were look-alike kanji for "mountain" (sen, toge). English proverb with sound-alike decoys. | yelps | adapted |
+| AQ:005:001 | proverb "toranu tanuki no kawazanyo" (counting the pelts of tanuki you haven't caught); the decoys played on -yo ("for men", "for women"). English uses the same-meaning proverb and rhymes; Pettan's "tanuki soup" becomes chicken soup. | before they scratch | adapted |
+| AQ:006:001 | proverb "atama kakushite shiri kakusazu" (hide your head, leave your butt showing); decoys were one-kana changes ("your butt stinks", "doesn't hide the nun"). English: the ostrich's head in the sand. | in the can | adapted |
+| AQ:008:001 | proverb "warau kado ni wa fuku kitaru" (good luck comes to the house that laughs); Pettan's "bump your head" played on kado (gate, corner). English uses "Laugh and the world laughs with you"; Pettan keeps his bump on the head. | laughs at you | adapted |
+| AQ:010:001 | proverb "sawaranu kami ni tatari nashi" (an untouched god sends no curse); decoys changed one kana. English: "Let sleeping dogs lie" with rhymes. | fly | adapted |
+| AQ:012:001 | proverb "mateba kairo no hiyori ari" (wait, and fair sailing weather comes); decoys were hi- words (eclipse, class duty), Pettan's "Mohammed Ali" played on "ari". English: "Good things come to those who wait"; Muhammad Ali kept as the non sequitur. | to those who skate | adapted |
+| AQ:016:001 | proverb "mi kara deta sabi" (rust from your own body: your own fault); decoys saba (mackerel), sara (plate); Pettan's "snot" also comes out of your body. English: "You reap what you sow", Pettan "sneeze". | what you mow | adapted |
+| AQ:017:001 | "atama-dekkachi" (big-headed, all brains); decoys rhymed on -kachi (tonkachi hammer, sekkachi impatient). Pettan twists "head" into "the smartest head". English "swelled head" with rhymes. | bed | adapted |
+| AQ:018:001 | "shoshi senban" (utterly laughable); the answers were look-alike kanji (sen "thousand", hoshi-imo "dried sweet potato"), and Pettan counts up the units after senban (ten million). English: "Not in a million years", with Pettan counting up. | million years | adapted |
+| AQ:019:001 | "kannin-bukuro no o ga kireru" (the string of the patience bag snaps); decoys changed one kana. English: "My patience has run out"; Pettan's bag "has no bottom" becomes bottomless patience. | has run up | adapted |
+| AQ:023:001 | "kuwazu-girai" (hating a food without tasting it); decoys changed one kana. Pettan made "kuwazu ni itara" (if you don't eat, you get hungry). English: "Don't knock it till you've tried it", with rhymes. | till you've fried it | adapted |
+| AQ:027:001 | proverb "neko ni koban" (gold coins to a cat); decoys pearls (shinju) and a seal of approval (taikoban), and Pettan would have the cat support him. English: "Pearls before swine". | wine | adapted |
+| AQ:028:001 | "heso ga cha o wakasu" (so funny your belly button boils tea); decoys rhymed on -kasu. English: "enough to make a cat laugh". | a cat cough | adapted |
+| AQ:030:001 | proverb "dai wa sho o kaneru" (the big can do the small's job); decoys rhymed on -neru. English: "Better too big than too small", with rhymes. | than too tall | adapted |
+| AQ:033:001 | "suisen benjo" (flush toilet); the decoys were look-alike kanji (benri, handy; shiyo, use). English rhymes. | pilot | adapted |
+| AQ:034:001 | "shinki itten" (a fresh start); decoys were number words (gorin, sanryo); Pettan counts "one point, two points" on itten. English: "turn over a new leaf", Pettan counts leaves. | leash | adapted |
+| AQ:036:001 | "hakoiri musume" (a boxed-in daughter, a sheltered girl); decoys suzume (sparrow), musuko (son). Pettan thinks of a boxed snack (Angel Pie). English: "Daddy's little girl". | bird | adapted |
+| AQ:038:001 | "daikon yakusha" (radish actor = a ham actor); decoys were look-alike kanji. Pettan would swing the radish like a bat. English: "ham actor", Pettan swings a ham bone. | factor | adapted |
+| AQ:039:001 | proverb "tade kuu mushi mo sukizuki" (some bugs even eat bitter knotweed: to each his own); decoys changed one sound (suki-suki, zuki-zuki). English: "There's no accounting for taste". | for haste | adapted |
+| AQ:057:001 | the sutra phrase "anokutara sanmyaku sanbodai" (Sanskrit anuttara samyak sambodhi, supreme enlightenment); decoys Jurakudai (a palace) and kuihodai (all-you-can-eat). Pettan hears sanmyaku as "mountain range" (Southern Alps); English Pettan hears "Sam's yak". | Sam's Diner | adapted |
+| BASE:013:154 | michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path. | Pathfinder Throw | adapted |
+| BASE:015:013 | kuwa (stag beetle) + Ranger, the sentai hero teams. | Stag Rangers | adapted |
+| BASE:015:019 | kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out". | Squeaky Division | adapted |
+| DIAC:046:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Aunt made me horse-face filefish, simmered horse-face style. | adapted |
+| DIAC:089:000 | Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks) | I met Sayuri, who makes pudding for goats. | adapted |
+| DIAC:091:000 | Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black | The flower's name is Fishy Crow TV. | adapted |
+| DIAC:106:000 | gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06 | What was Goro again? | adapted |
+| DIAC:167:000 | harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there | What about harusame? | adapted |
+| DIAC:182:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | At first I made a mistake and wrote "fartwell." | adapted |
+| DIAC:356:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | The horse-face filefish I caught became horse-face stew. | adapted |
+| DIAC:419:000 | Boku writes keiki (the economy) as keeki (cake), a child's slip; English slip: recession heard as recess. The slip is the original's, kept by an English equivalent (D-009.13) | Uncle looks kind of down. They say we're in a recess too. | adapted |
+| DIAC:640:000 | kaminari ('thunder') ika, 'so good it's electrifying'; English plays on 'kisslip' | Grilled kisslip cuttlefish. It's so good I could kiss it! | adapted |
+| DIAC:642:000 | aori has ao ('blue') in it: 'where on earth is it blue?'; English plays on 'bigfin' (as DIAS:004) | Bigfin reef squid... so where exactly is the big fin? | adapted |
+| DIAC:645:000 | ii (cooked rice) in iidako; no English pun, so the meaning is said in the line | In Japanese it's called rice octopus, because its eggs look like rice. | adapted |
+| DIAC:647:000 | ushi no shita (cow's tongue, also 'cow's underside') is gyutan; 'then what's ushi no ue (cow's top)?' | If this is a tongue sole, is there a cheek sole too? | adapted |
+| DIAC:652:000 | okashira-tsuki, 'with the head on'; okashira also means 'the boss' | "Head and all." So red sea bream have a head boss too. What a discovery! | adapted |
+| DIAC:653:000 | ankake (gravy) and maekake (apron); no English pun found, meaning kept | Aunt put on her apron and made striped beakfish with gravy. | adapted |
+| DIAC:655:000 | ushio-jiru (clear salted soup): 'did a Mr. Ushio invent it?' | Clear sea bass soup. Did a Mr. Clear invent it? | adapted |
+| DIAC:657:000 | bora (mullet) and oobora-fuki (a big fibber) | Are mullets big fibbers? I wouldn't want one for a friend. | adapted |
+| DIAC:658:000 | ginpo (gunnel) and denpo (telegram), with a knock at the door | Knock, knock! It's a gunnel! ...No wait, that's a telegram. | adapted |
+| DIAC:659:000 | kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them' | I want to catch a whole rainbow of rainbow wrasse! | adapted |
+| DIAC:662:000 | shiira (mahi-mahi) and miira (mummy) | Whole roasted mahi-mahi. Not a mummy-mummy, a mahi-mahi! | adapted |
+| DIAC:663:000 | houbou (gurnard) and houbou ('everywhere'); English keeps the meaning | I looked all over for a gurnard and finally caught one. It's a rare fish. | adapted |
+| DIAC:666:000 | umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English plays on file / filefish | Horse-face filefish sound like paper files, but they have nothing to do with each other. | adapted |
+| DIAC:765:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | My family went home. Fartwell. | adapted |
+| DIAC:770:000 | nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense') | Kimiko and her sense of whatever. Nonsense! | adapted |
+| DIAC:834:000 | rea mon-keshi shortened to remon, 'lemon' | There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen. | adapted |
+| DIAL:001:029 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Horse-face Filefish | adapted |
+| DIAS:003:000 | shiriyake ('burnt bottom'): 'cooked before it was even caught, poor thing'; English plays on 'spineless' instead | Spineless? Poor thing, it gave up before I even caught it. | adapted |
+| DIAS:004:000 | aori has ao ('blue') in its name but isn't blue; English plays on 'bigfin' instead | Bigfin? Its fins aren't that big. It really fooled me. | adapted |
+| DIAS:009:000 | ushinoshita ('cow's tongue'): 'so this is the famous gyutan (beef tongue)'; English keeps Boku's mix-up through the name tongue sole | A tongue sole! So this is where beef tongue comes from. I never knew that. | adapted |
+| DIAS:010:000 | makogarei: 'Mako must be a girl's name' (Mako is also Aunt's name); English plays on 'marbled' | Marbled flounder? It must be a fish that plays marbles. | adapted |
+| DIAS:013:000 | tai (sea bream) in medetai, 'happy, lucky' | A black sea bream! What a surprise. A bream come true! | adapted |
+| DIAS:014:000 | mitai ('just like') rhymes with tai; red sea bream is the New Year celebration fish | Catching a red sea bream was just like New Year's. I'm living the bream! | adapted |
+| DIAS:016:000 | fugu (puffer) and futoru (get fat) | What did it eat to puff up so fat? Puffer food, maybe? | adapted |
+| DIAS:018:000 | suzuki (sea bass) is a common family name; no English pun, so the name is glossed in the line | Sea bass is suzuki in Japanese, and my friend's name is Suzuki! I'll tell him next time. | adapted |
+| DIAS:020:000 | bora (mullet) also means a tall tale; kept as meaning | It really looks like a mullet. I know just how it feels. | adapted |
+| DIAS:023:000 | kasago and kasakasa ('rough, scratchy') | Scorpionfish: a scratchy name and scratchy looks. I touched it. Ouch! | adapted |
+| DIAS:025:000 | Boku mistakes shiira for the famous shiirakansu (coelacanth); English mistakes it for a dolphin through its other name, dolphinfish (as FISH:025:000) | I caught a dolphin! Well, a dolphinfish. I still want to brag to everybody. | adapted |
+| DIAS:026:000 | houbou (gurnard) and houbou ('all over'); English keeps the meaning | A pretty, pretty fish. I hear gurnards live all over the place. | adapted |
+| DIAS:029:000 | umazura ('horse face') sounds like umai ('tasty'): 'sounds delicious, I'm happy'; English: mare / marvelous, still about tasting good | A horse-face fish? Sounds like a mare-velous dinner. I'm happy! | adapted |
+| FISH:025:000 | the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up. | A mahi-mahi, also called dolphinfish, but no relation to dolphins. Tough-skinned and a very strong swimmer. Sometimes it leaps out of the water. | adapted |
+| ITEM:007:000 | "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver". | "Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car? | adapted |

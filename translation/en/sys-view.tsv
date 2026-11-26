@@ -63,7 +63,7 @@ VIEW:002:276		Counter Lv1: Damage
 VIEW:002:285		Grab Lv4
 VIEW:002:290		Counter Lv2: Thr/Grab/Push
 # NOTE nage tsukami oshi: throw, grab, push.
-# NOTE long: 198 px against 176; the three types can't be cut further and stay readable.
+# NOTE long: 198 px; VIEW was widened to 208 px for it.
 VIEW:002:294		Counter Lv3: Dodge
 VIEW:002:319		Weaken (Footing)
 VIEW:002:323		Weaken (Move Rate)

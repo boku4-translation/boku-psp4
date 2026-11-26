@@ -2,7 +2,7 @@ id	speaker	text
 AQ:000:000		What's today's password?
 # NOTE shared by all 82 files. Each file: this question, three answers (the game decides which slot is right; it is always the one Boku says), then Junior's call, Boku's answer, Pettan's wrong guess, and a closing mark. Junior keeps the base password (bible); the call-and-response is the base's password.
 AQ:000:001		Liver
-# NOTE pun: the Japanese answers are three look-alike kanji, shu (province), kawa (river), you (use); the call "yama" (mountain) / "kawa" (river) is the classic Japanese password. English keeps Mountain/River and uses rhyming look-alikes.
+# JOKE the Japanese answers are three look-alike kanji, shu (province), kawa (river), you (use); the call "yama" (mountain) / "kawa" (river) is the classic Japanese password. English keeps Mountain/River and uses rhyming look-alikes.
 AQ:000:002		River
 AQ:000:003		Rover
 AQ:000:004	Junior	Mountain
@@ -34,7 +34,7 @@ AQ:003:004	Junior	We're the...
 AQ:003:005	Boku	Joker Tribe
 AQ:003:006	Pettan	biggest dummies!
 AQ:004:001		yelps
-# NOTE pun: proverb "chiri mo tsumoreba yama to naru" (even dust piles up into a mountain); the decoys were look-alike kanji for "mountain" (sen, toge). English proverb with sound-alike decoys.
+# JOKE proverb "chiri mo tsumoreba yama to naru" (even dust piles up into a mountain); the decoys were look-alike kanji for "mountain" (sen, toge). English proverb with sound-alike decoys.
 AQ:004:002		melts
 AQ:004:003		helps
 AQ:004:004	Junior	Every little bit...
@@ -42,14 +42,14 @@ AQ:004:005	Boku	helps
 AQ:004:006	Pettan	goes in my lunch box!
 # NOTE Pettan: "okazu ni naru", it becomes a side dish.
 AQ:005:001		before they scratch
-# NOTE pun: proverb "toranu tanuki no kawazanyo" (counting the pelts of tanuki you haven't caught); the decoys played on -yo ("for men", "for women"). English uses the same-meaning proverb and rhymes; Pettan's "tanuki soup" becomes chicken soup.
+# JOKE proverb "toranu tanuki no kawazanyo" (counting the pelts of tanuki you haven't caught); the decoys played on -yo ("for men", "for women"). English uses the same-meaning proverb and rhymes; Pettan's "tanuki soup" becomes chicken soup.
 AQ:005:002		before they match
 AQ:005:003		before they hatch
 AQ:005:004	Junior	Don't count your chickens...
 AQ:005:005	Boku	before they hatch
 AQ:005:006	Pettan	Chicken soup!
 AQ:006:001		in the can
-# NOTE pun: proverb "atama kakushite shiri kakusazu" (hide your head, leave your butt showing); decoys were one-kana changes ("your butt stinks", "doesn't hide the nun"). English: the ostrich's head in the sand.
+# JOKE proverb "atama kakushite shiri kakusazu" (hide your head, leave your butt showing); decoys were one-kana changes ("your butt stinks", "doesn't hide the nun"). English: the ostrich's head in the sand.
 AQ:006:002		on the land
 AQ:006:003		in the sand
 AQ:006:004	Junior	Bury your head...
@@ -63,12 +63,12 @@ AQ:007:004	Junior	The Tortoise and the Hare...
 AQ:007:005	Boku	The tortoise wins
 AQ:007:006	Pettan	The Giraffe and the Elephant!
 AQ:008:001		laughs at you
-# NOTE pun: proverb "warau kado ni wa fuku kitaru" (good luck comes to the house that laughs); Pettan's "bump your head" played on kado (gate, corner). English uses "Laugh and the world laughs with you"; Pettan gets a new silly ending.
+# JOKE proverb "warau kado ni wa fuku kitaru" (good luck comes to the house that laughs); Pettan's "bump your head" played on kado (gate, corner). English uses "Laugh and the world laughs with you"; Pettan keeps his bump on the head.
 AQ:008:002		laughs with you
 AQ:008:003		leaves without you
 AQ:008:004	Junior	Laugh, and the world...
 AQ:008:005	Boku	laughs with you
-AQ:008:006	Pettan	sees milk come out your nose!
+AQ:008:006	Pettan	bonks you on the head!
 AQ:009:001		is overflowing
 # NOTE the 1985 C-C-B hit "Romantic ga Tomaranai" ("Romantic Won't Stop"); the second decoy split ro-man-tick into "Tick and Tack".
 AQ:009:002		Tick and Tack
@@ -77,7 +77,7 @@ AQ:009:004	Junior	Romantic...
 AQ:009:005	Boku	won't stop
 AQ:009:006	Pettan	looks good on me!
 AQ:010:001		fly
-# NOTE pun: proverb "sawaranu kami ni tatari nashi" (an untouched god sends no curse); decoys changed one kana. English: "Let sleeping dogs lie" with rhymes.
+# JOKE proverb "sawaranu kami ni tatari nashi" (an untouched god sends no curse); decoys changed one kana. English: "Let sleeping dogs lie" with rhymes.
 AQ:010:002		dry
 AQ:010:003		lie
 AQ:010:004	Junior	Let sleeping dogs...
@@ -91,7 +91,7 @@ AQ:011:004	Junior	Rainy...
 AQ:011:005	Boku	Nishi-Azabu
 AQ:011:006	Pettan	Nakayama Racecourse!
 AQ:012:001		to those who skate
-# NOTE pun: proverb "mateba kairo no hiyori ari" (wait, and fair sailing weather comes); decoys were hi- words (eclipse, class duty), Pettan's "Mohammed Ali" played on "ari". English: "Good things come to those who wait"; Muhammad Ali kept as the non sequitur.
+# JOKE proverb "mateba kairo no hiyori ari" (wait, and fair sailing weather comes); decoys were hi- words (eclipse, class duty), Pettan's "Mohammed Ali" played on "ari". English: "Good things come to those who wait"; Muhammad Ali kept as the non sequitur.
 AQ:012:002		to those who wait
 AQ:012:003		to those who bait
 AQ:012:004	Junior	Good things come...
@@ -119,14 +119,14 @@ AQ:015:004	Junior	A clever hawk hides...
 AQ:015:005	Boku	its talons
 AQ:015:006	Pettan	That's me, all right!
 AQ:016:001		what you mow
-# NOTE pun: proverb "mi kara deta sabi" (rust from your own body: your own fault); decoys saba (mackerel), sara (plate); Pettan's "snot" also comes out of your body. English: "You reap what you sow", Pettan "sneeze".
+# JOKE proverb "mi kara deta sabi" (rust from your own body: your own fault); decoys saba (mackerel), sara (plate); Pettan's "snot" also comes out of your body. English: "You reap what you sow", Pettan "sneeze".
 AQ:016:002		what you sow
 AQ:016:003		what you owe
 AQ:016:004	Junior	You reap...
 AQ:016:005	Boku	what you sow
 AQ:016:006	Pettan	what you sneeze!
 AQ:017:001		bed
-# NOTE pun: "atama-dekkachi" (big-headed, all brains); decoys rhymed on -kachi (tonkachi hammer, sekkachi impatient). Pettan twists "head" into "the smartest head". English "swelled head" with rhymes.
+# JOKE "atama-dekkachi" (big-headed, all brains); decoys rhymed on -kachi (tonkachi hammer, sekkachi impatient). Pettan twists "head" into "the smartest head". English "swelled head" with rhymes.
 AQ:017:002		bread
 AQ:017:003		head
 AQ:017:004	Junior	Swelled...
@@ -134,14 +134,14 @@ AQ:017:005	Boku	head
 AQ:017:006	Pettan	The smartest head around
 AQ:017:007		belongs to the great me!
 AQ:018:001		million years
-# NOTE pun: "shoshi senban" (utterly laughable); the answers were look-alike kanji (sen "thousand", hoshi-imo "dried sweet potato"), and Pettan counts up the units after senban (ten million). English: "Not in a million years", with Pettan counting up.
+# JOKE "shoshi senban" (utterly laughable); the answers were look-alike kanji (sen "thousand", hoshi-imo "dried sweet potato"), and Pettan counts up the units after senban (ten million). English: "Not in a million years", with Pettan counting up.
 AQ:018:002		thousand years
 AQ:018:003		billion yams
 AQ:018:004	Junior	Not in a...
 AQ:018:005	Boku	million years
 AQ:018:006	Pettan	million, billion, trillion, zillion years!
 AQ:019:001		has run up
-# NOTE pun: "kannin-bukuro no o ga kireru" (the string of the patience bag snaps); decoys changed one kana. English: "My patience has run out"; Pettan's bag "has no bottom" becomes bottomless patience.
+# JOKE "kannin-bukuro no o ga kireru" (the string of the patience bag snaps); decoys changed one kana. English: "My patience has run out"; Pettan's bag "has no bottom" becomes bottomless patience.
 AQ:019:002		has run off
 AQ:019:003		has run out
 AQ:019:004	Junior	My patience...
@@ -169,12 +169,12 @@ AQ:022:004	Junior	For pay phones...
 AQ:022:005	Boku	Phone card
 AQ:022:006	Pettan	They never give change!
 AQ:023:001		till you've fried it
-# NOTE pun: "kuwazu-girai" (hating a food without tasting it); decoys changed one kana. Pettan made "kuwazu ni itara" (if you don't eat, you get hungry). English: "Don't knock it till you've tried it", with rhymes.
+# JOKE "kuwazu-girai" (hating a food without tasting it); decoys changed one kana. Pettan made "kuwazu ni itara" (if you don't eat, you get hungry). English: "Don't knock it till you've tried it", with rhymes.
 AQ:023:002		till you've dried it
 AQ:023:003		till you've tried it
 AQ:023:004	Junior	Don't knock it...
 AQ:023:005	Boku	till you've tried it
-AQ:023:006	Pettan	Just eat it, I'm starving!
+AQ:023:006	Pettan	till you're starving!
 AQ:024:001		the fifth month
 # NOTE Nostradamus's prophecy for "1999, the seventh month"; Pettan mangles the name.
 AQ:024:002		the seventh month
@@ -197,14 +197,14 @@ AQ:026:004	Junior	The Whole World...
 AQ:026:005	Boku	How Much?
 AQ:026:006	Pettan	Quiz Derby!
 AQ:027:001		wine
-# NOTE pun: proverb "neko ni koban" (gold coins to a cat); decoys pearls (shinju) and a seal of approval (taikoban), and Pettan would have the cat support him. English: "Pearls before swine".
+# JOKE proverb "neko ni koban" (gold coins to a cat); decoys pearls (shinju) and a seal of approval (taikoban), and Pettan would have the cat support him. English: "Pearls before swine".
 AQ:027:002		swine
 AQ:027:003		twine
 AQ:027:004	Junior	Pearls before...
 AQ:027:005	Boku	swine
 AQ:027:006	Pettan	me, so I'm set for life!
 AQ:028:001		a cat cough
-# NOTE pun: "heso ga cha o wakasu" (so funny your belly button boils tea); decoys rhymed on -kasu. English: "enough to make a cat laugh".
+# JOKE "heso ga cha o wakasu" (so funny your belly button boils tea); decoys rhymed on -kasu. English: "enough to make a cat laugh".
 AQ:028:002		a cat laugh
 AQ:028:003		a cat's bath
 AQ:028:004	Junior	It's enough to make...
@@ -218,7 +218,7 @@ AQ:029:004	Junior	Fall down seven times...
 AQ:029:005	Boku	get up eight
 AQ:029:006	Pettan	compound fracture!
 AQ:030:001		than too tall
-# NOTE pun: proverb "dai wa sho o kaneru" (the big can do the small's job); decoys rhymed on -neru. English: "Better too big than too small", with rhymes.
+# JOKE proverb "dai wa sho o kaneru" (the big can do the small's job); decoys rhymed on -neru. English: "Better too big than too small", with rhymes.
 AQ:030:002		than too small
 AQ:030:003		than a ball
 AQ:030:004	Junior	Better too big...
@@ -240,14 +240,14 @@ AQ:032:004	Junior	Wind, Forest...
 AQ:032:005	Boku	Fire, Mountain
 AQ:032:006	Pettan	Ring-a-ling-a-ling!
 AQ:033:001		pilot
-# NOTE pun: "suisen benjo" (flush toilet); the decoys were look-alike kanji (benri, handy; shiyo, use). English rhymes.
+# JOKE "suisen benjo" (flush toilet); the decoys were look-alike kanji (benri, handy; shiyo, use). English rhymes.
 AQ:033:002		violet
 AQ:033:003		toilet
 AQ:033:004	Junior	Flush...
 AQ:033:005	Boku	toilet
 AQ:033:006	Pettan	The Great Toilet Flood!
 AQ:034:001		leash
-# NOTE pun: "shinki itten" (a fresh start); decoys were number words (gorin, sanryo); Pettan counts "one point, two points" on itten. English: "turn over a new leaf", Pettan counts leaves.
+# JOKE "shinki itten" (a fresh start); decoys were number words (gorin, sanryo); Pettan counts "one point, two points" on itten. English: "turn over a new leaf", Pettan counts leaves.
 AQ:034:002		leak
 AQ:034:003		leaf
 AQ:034:004	Junior	Turn over a new...
@@ -261,7 +261,7 @@ AQ:035:004	Junior	One stone...
 AQ:035:005	Boku	two birds
 AQ:035:006	Pettan	two hawks, three eggplants!
 AQ:036:001		bird
-# NOTE pun: "hakoiri musume" (a boxed-in daughter, a sheltered girl); decoys suzume (sparrow), musuko (son). Pettan thinks of a boxed snack (Angel Pie). English: "Daddy's little girl".
+# JOKE "hakoiri musume" (a boxed-in daughter, a sheltered girl); decoys suzume (sparrow), musuko (son). Pettan thinks of a boxed snack (Angel Pie). English: "Daddy's little girl".
 AQ:036:002		girl
 AQ:036:003		boy
 AQ:036:004	Junior	Daddy's little...
@@ -276,14 +276,14 @@ AQ:037:005	Boku	Ganmo
 AQ:037:006	Pettan	Snoozing...
 AQ:037:007		that's my dad!
 AQ:038:001		factor
-# NOTE pun: "daikon yakusha" (radish actor = a ham actor); decoys were look-alike kanji. Pettan would swing the radish like a bat. English: "ham actor", Pettan swings a ham bone.
+# JOKE "daikon yakusha" (radish actor = a ham actor); decoys were look-alike kanji. Pettan would swing the radish like a bat. English: "ham actor", Pettan swings a ham bone.
 AQ:038:002		actor
 AQ:038:003		tractor
 AQ:038:004	Junior	Ham...
 AQ:038:005	Boku	actor
 AQ:038:006	Pettan	bone! Swing it for a homer!
 AQ:039:001		for haste
-# NOTE pun: proverb "tade kuu mushi mo sukizuki" (some bugs even eat bitter knotweed: to each his own); decoys changed one sound (suki-suki, zuki-zuki). English: "There's no accounting for taste".
+# JOKE proverb "tade kuu mushi mo sukizuki" (some bugs even eat bitter knotweed: to each his own); decoys changed one sound (suki-suki, zuki-zuki). English: "There's no accounting for taste".
 AQ:039:002		for taste
 AQ:039:003		for paste
 AQ:039:004	Junior	There's no accounting...
@@ -411,7 +411,7 @@ AQ:056:004	Junior	Turnaround...
 AQ:056:005	Boku	Ippatsuman
 AQ:056:006	Pettan	Grand slam home run!
 AQ:057:001		Sam's Diner
-# NOTE pun: the sutra phrase "anokutara sanmyaku sanbodai" (Sanskrit anuttara samyak sambodhi, supreme enlightenment); decoys Jurakudai (a palace) and kuihodai (all-you-can-eat). Pettan hears sanmyaku as "mountain range" (Southern Alps); English Pettan hears "Sam's yak".
+# JOKE the sutra phrase "anokutara sanmyaku sanbodai" (Sanskrit anuttara samyak sambodhi, supreme enlightenment); decoys Jurakudai (a palace) and kuihodai (all-you-can-eat). Pettan hears sanmyaku as "mountain range" (Southern Alps); English Pettan hears "Sam's yak".
 AQ:057:002		Sambodhi
 AQ:057:003		Sam's Buffet
 AQ:057:004	Junior	Anuttara
@@ -529,8 +529,7 @@ AQ:072:005	Boku	Daiohja
 AQ:072:006	Pettan	If you think it over calmly,
 AQ:072:007		it's Ideon!
 AQ:073:001		to where hands clap
-# NOTE decoys: "te no naru ho e" (from the tag call "Oni-san kochira, te no naru ho e"), "hikari yo" (O light).
-# UNSURE the source of "Hoshi yo, michibiki tamae" (O stars, guide me) was not identified; translated literally.
+# NOTE decoys: "te no naru ho e" (from the tag call "Oni-san kochira, te no naru ho e"), "hikari yo" (O light). The source of "Hoshi yo, michibiki tamae" (O stars, guide me) was not identified; the literal English works as a call and answer either way.
 AQ:073:002		O light
 AQ:073:003		guide me
 AQ:073:004	Junior	O stars...
@@ -551,8 +550,7 @@ AQ:075:004	Junior	Kojiro Hyuga...
 AQ:075:005	Boku	Tiger Shot
 AQ:075:006	Pettan	Nice shot!
 AQ:076:001		Pin Pon Pan
-# NOTE the NHK kids' news show "600 Kochira Johobu" ("600: This Is the Info Desk"); decoys other kids' TV. Pettan turns "600" into a doodle song (a circle, a fat little piglet).
-# UNSURE the exact doodle song Pettan quotes was not identified.
+# NOTE the NHK kids' news show "600 Kochira Johobu" ("600: This Is the Info Desk"); decoys other kids' TV. Pettan reads the zeros of 600 as circles (maru) and turns them into a doodle song; the exact song is not identified, the English keeps the circle and the piglet.
 AQ:076:002		This Is the Info Desk
 AQ:076:003		Kids' Show
 AQ:076:004	Junior	600...

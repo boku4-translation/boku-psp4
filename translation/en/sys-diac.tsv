@@ -23,7 +23,7 @@ DIAC:018:000		Aunt made me fried horse mackerel.
 DIAC:019:000		Aunt made me spicy pickled sardinella.
 # NOTE nanban-zuke, fried fish pickled in chili vinegar
 DIAC:020:000		Aunt made me grilled kisslip cuttlefish.
-DIAC:021:000		Aunt made me spineless squid with liver sauce.
+DIAC:021:000		Aunt made me spineless cuttlefish with liver sauce.
 DIAC:022:000		Aunt made me bigfin reef squid sashimi.
 DIAC:023:000		Aunt made me bobtail squid tsukudani, simmered in sweet soy.
 # NOTE tsukudani glossed once, here and at 333
@@ -45,13 +45,14 @@ DIAC:037:000		Aunt made me curry-grilled mullet.
 DIAC:038:000		Aunt made me gunnel tempura.
 DIAC:039:000		Aunt made me rainbow wrasse in tomato sauce.
 DIAC:040:000		Aunt made me fried scorpionfish.
-DIAC:041:000		Aunt made me sea snake kabayaki, grilled like eel.
-# NOTE kabayaki, the sweet grilled-eel style, glossed once here and at 351
+DIAC:041:000		Aunt made me snake eel kabayaki, grilled with a sweet glaze.
+# NOTE kabayaki, the sweet soy-glazed grilled-eel style, glossed once here and at 351
 DIAC:042:000		Aunt made me a whole roasted mahi-mahi.
 DIAC:043:000		Aunt made me gurnard sashimi with its liver.
 DIAC:044:000		Aunt made me seared pomfret, Aunt-style.
 DIAC:045:000		Aunt made me jumbo conger eel tempura.
-DIAC:046:000		Aunt made me filefish, simmered horse-face style.
+DIAC:046:000		Aunt made me horse-face filefish, simmered horse-face style.
+# JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
 # NOTE umazura-ni; umazura ('horse face') is the filefish's name
 DIAC:047:000		I got Brightman.
 # NOTE Rubber-Monster names as in the glossary (mon-keshi names row; several are UNSURE there); 'Rubber-Monster Collection (Rare) 01' keeps the Japanese numbering
@@ -63,13 +64,13 @@ DIAC:052:000		I got Fire Fighter.
 DIAC:053:000		I got Tall Girl.
 DIAC:054:000		I got Super Great.
 DIAC:055:000		I got Autobai Joe.
-DIAC:056:000		I got Man of the Yatai.
+DIAC:056:000		I got Man of the Food Stall.
 DIAC:057:000		I got Killer Shovel.
 DIAC:058:000		I got Bull the Daughter.
 DIAC:059:000		I got Busy Worker.
 DIAC:060:000		I got Tug Boy.
-DIAC:061:000		I got Tairyou Fisher.
-DIAC:062:000		I got Adventure Nankyoku.
+DIAC:061:000		I got Big Haul Fisher.
+DIAC:062:000		I got Adventure Antarctica.
 DIAC:063:000		I got Mister Swan.
 DIAC:064:000		I got Jumbo Flighter.
 DIAC:065:000		I got Miss Propeller.
@@ -97,12 +98,12 @@ DIAC:085:000		The Spirit Tree is huge!
 DIAC:086:000		Taiyo became my rival.
 DIAC:087:000		I landed on Acchi Island for the first time.
 DIAC:088:000		I met Uncle at the shipyard.
-DIAC:089:000		I met Sayuri, who runs a bakery for goats.
-# UNSURE Boku hears 'publisher' as 'bakery' and Sayuri jokes that only goats eat what she makes (D09002:001:11-14); match the English pun chosen there
+DIAC:089:000		I met Sayuri, who makes pudding for goats.
+# JOKE Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks)
 DIAC:091:000		The flower's name is Fishy Crow TV.
-# NOTE pun: Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black
+# JOKE Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black
 DIAC:092:000		Walking with Sayuri was fun.
-DIAC:093:000		I met the postman.
+DIAC:093:000		I met the man from the post office.
 DIAC:094:000		I met Mayumi.
 DIAC:095:000		I found a suigun map.
 DIAC:100:000		I found out where the treasure is.
@@ -112,7 +113,7 @@ DIAC:103:000		There were lots of shrimp.
 DIAC:104:000		I'm taking on the drum contest.
 DIAC:105:000		I'm going on a date.
 DIAC:106:000		What was Goro again?
-# NOTE pun: gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06
+# JOKE gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06
 DIAC:107:000		I found the secret base.
 DIAC:109:000		Uncle looks kind of down.
 DIAC:111:000		I was mean to the girls.
@@ -130,7 +131,7 @@ DIAC:124:000		There's some kind of contest today, I hear.
 DIAC:125:000		Lots of shrimp again.
 DIAC:126:000		Aunt found out about yesterday's contest.
 DIAC:127:000		I went fishing at the breakwater at night.
-DIAC:129:000		Two grown-ups were talking at the store.
+DIAC:129:000		The two of them were talking at the store.
 DIAC:130:000		Sis is coming.
 DIAC:131:000		It was no good.
 DIAC:132:000		It was okay.
@@ -166,7 +167,7 @@ DIAC:164:000		I found it.
 DIAC:165:000		I got a tank.
 DIAC:166:000		Uncle is still young.
 DIAC:167:000		What about harusame?
-# NOTE pun: harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there
+# JOKE harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there
 DIAC:168:000		I won the championship and got praised.
 DIAC:169:000		The culprit was Ultra.
 DIAC:170:000		Everyone gets along at Yoshida's.
@@ -183,7 +184,7 @@ DIAC:180:000		I got praised for collecting Rubber-Monsters.
 DIAC:181:000		Farewell, Mr. Seventy-Five.
 # NOTE Nanajuugo-san: the diary adds -san at the farewell, so Mr.
 DIAC:182:000		At first I made a mistake and wrote "fartwell."
-# NOTE pun: the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
+# JOKE the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
 DIAC:183:000		I said the password.
 DIAC:184:000		The Yoshida brothers went to training camp.
 DIAC:185:000		The preliminary started.
@@ -195,7 +196,7 @@ DIAC:190:000		Mame is mysterious.
 DIAC:191:000		I took a photo to remember.
 DIAC:192:000		I told them straight.
 DIAC:194:000		What's King Ookuwa X?
-DIAC:195:000		Team contests are with teams.
+DIAC:195:000		For the team contest, you make a team.
 DIAC:196:000		Let's train with the training gear.
 DIAC:197:000		I finished my bug sumo lessons.
 DIAC:198:000		I beat Super Kabuton.
@@ -267,7 +268,7 @@ DIAC:284:000		I got Fat Boy XL.
 DIAC:285:000		I got Sea Worker.
 DIAC:286:000		I got Screw Submarine.
 DIAC:287:000		I got Ocean Holiday.
-DIAC:288:000		I got The Himawari.
+DIAC:288:000		I got The Sunflower.
 DIAC:289:000		I got Cessna the Oldie.
 DIAC:290:000		Nothing happened today. It was a pretty wonderful day.
 DIAC:310:000		I rode the bullet train and came to Uncle's house.
@@ -291,8 +292,8 @@ DIAC:326:000		I had my bug do Light the Bulb. It makes its Think Speed faster.
 DIAC:327:000		I had my bug try the Tank Spin. Stamina up!
 DIAC:328:000		Aunt made the horse mackerel I caught into a fish fry.
 DIAC:329:000		Aunt made the sardinella I caught into spicy pickles.
-DIAC:330:000		Aunt made the kisslip cuttlefish I caught into grilled squid.
-DIAC:331:000		Aunt made the spineless squid I caught into squid with liver sauce.
+DIAC:330:000		Aunt made the kisslip cuttlefish I caught into grilled cuttlefish.
+DIAC:331:000		Aunt made the spineless cuttlefish I caught into a dish with liver sauce.
 DIAC:332:000		Aunt made the bigfin reef squid I caught into sashimi.
 DIAC:333:000		Aunt made the bobtail squid I caught into tsukudani, simmered in sweet soy.
 DIAC:334:000		Aunt made the octopus I caught into sashimi.
@@ -312,12 +313,13 @@ DIAC:347:000		Aunt made the mullet I caught into curry-grilled fish.
 DIAC:348:000		Aunt made the gunnel I caught into tempura.
 DIAC:349:000		The rainbow wrasse I caught became wrasse in tomato sauce.
 DIAC:350:000		Aunt made the scorpionfish I caught into fried fish.
-DIAC:351:000		Aunt made the sea snake I caught into kabayaki, grilled like eel.
+DIAC:351:000		Aunt made the snake eel I caught into kabayaki, grilled with a sweet glaze.
 DIAC:352:000		Aunt made the mahi-mahi I caught into a whole roast.
 DIAC:353:000		Aunt made the gurnard I caught into sashimi with its liver.
 DIAC:354:000		The pomfret I caught became seared pomfret, Aunt-style.
 DIAC:355:000		The conger eel I caught became jumbo tempura.
-DIAC:356:000		The filefish I caught became horse-face stew.
+DIAC:356:000		The horse-face filefish I caught became horse-face stew.
+# JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
 DIAC:357:000		I got Rubber-Monster Collection (Rare) 01, Brightman!
 # NOTE the Japanese varies between the full name, monsutaa keshigomu, and the short mon-keshi; both are Rubber-Monster
 DIAC:358:000		Rubber-Monster Collection (Rare) 02: Mokumoku-jii.
@@ -328,13 +330,13 @@ DIAC:362:000		Rubber-Monster (Rare) 07: Fire Fighter.
 DIAC:363:000		Rubber-Monster Collection (Rare) 09: Tall Girl.
 DIAC:364:000		I got Rubber-Monster Collection (Rare) 10, Super Great.
 DIAC:365:000		Rubber-Monster Collection (Rare) 11: Autobai Joe.
-DIAC:366:000		Rubber-Monster (Rare) 14: Man of the Yatai.
+DIAC:366:000		Rubber-Monster (Rare) 14: Man of the Food Stall.
 DIAC:367:000		Rubber-Monster Collection (Rare) 15: Killer Shovel.
 DIAC:368:000		Rubber-Monster Collection (Rare) 16: Bull the Daughter.
 DIAC:369:000		Rubber-Monster Collection (Rare) 17: Busy Worker.
 DIAC:370:000		Rubber-Monster Collection (Rare) 18: Tug Boy.
-DIAC:371:000		Rubber-Monster (Rare) 22: Tairyou Fisher.
-DIAC:372:000		Rubber-Monster (Rare) 23: Adventure Nankyoku.
+DIAC:371:000		Rubber-Monster (Rare) 22: Big Haul Fisher.
+DIAC:372:000		Rubber-Monster (Rare) 23: Adventure Antarctica.
 DIAC:373:000		Rubber-Monster Collection (Rare) 26: Mister Swan.
 DIAC:374:000		Rubber-Monster (Rare) 28: Jumbo Flighter.
 DIAC:375:000		Rubber-Monster Collection (Rare) 29: Miss Propeller.
@@ -360,13 +362,13 @@ DIAC:395:000		The Spirit Tree is huge! Why is it called the Spirit Tree? I wonde
 DIAC:396:000		Taiyo showed me around town. At the end we had a fight and became rivals.
 DIAC:397:000		I landed on Acchi Island for the first time. Am I closer to the suigun's secret now?
 DIAC:398:000		I met Uncle at the shipyard. He works there.
-DIAC:399:000		I met Sayuri, who runs a bakery for goats. Next time she'll show me around the island.
+DIAC:399:000		I met Sayuri, who makes pudding for goats. Next time she'll show me around the island.
 DIAC:401:000		The flower's name is fushiguro sennou.
 # NOTE Lychnis miqueliana; no common English name, kept as Sayuri says it. Match D13000:000:08
 DIAC:402:000		I walked around Acchi Island with Sayuri. It was so much fun.
-DIAC:403:000		I met the postman. I named him Postal Beard.
-DIAC:404:000		I met Mayumi. The young lady came too.
-# UNSURE oneesan mo kita, 'the big sister came too': probably Sayuri with Mayumi (the poem caption has two women); or Mayumi's oneesan joke (bible)
+DIAC:403:000		I met the man from the post office. I named him Postal Beard.
+DIAC:404:000		I met Mayumi. Sayuri came too.
+# NOTE oneesan mo kita: the 'big sister' is Sayuri, whom Boku calls oneesan (D09002:001:06) and who joins this scene (D08000:015:09); the poem caption DIAC:714 has the two women
 DIAC:405:000		I found a suigun map. This is a map of the area near Uncle's house on Kocchi Island.
 DIAC:406:000		I found a suigun map. This is a map of the area near Shiomachi Pier.
 DIAC:407:000		I found a suigun map. This is a map of the Acchi Island area.
@@ -380,8 +382,8 @@ DIAC:414:000		I'm taking on Taiyo in the drum contest.
 DIAC:415:000		I'm going on a date with Big Sis.
 DIAC:416:000		The base is interesting, sure, but what was Goro again?
 DIAC:417:000		I found the secret base. It was next to the bridge.
-DIAC:419:000		Uncle looks kind of down. They say business is bad too.
-# NOTE the Japanese writes keiki (the economy) as keeki (cake), a child's slip; not copied (no deliberate misspellings)
+DIAC:419:000		Uncle looks kind of down. They say we're in a recess too.
+# JOKE Boku writes keiki (the economy) as keeki (cake), a child's slip; English slip: recession heard as recess. The slip is the original's, kept by an English equivalent (D-009.13)
 DIAC:421:000		Right away, I tried being mean to the girls.
 DIAC:422:000		Big Sis is a monster. What a surprise!
 DIAC:423:000		Kimiko does her own thing. Everybody just does whatever they want.
@@ -397,7 +399,7 @@ DIAC:434:000		What's the contest today? I didn't know anything about it.
 DIAC:435:000		There were lots of shrimp for dinner again.
 DIAC:436:000		Aunt totally knew about yesterday's bug sumo contest.
 DIAC:437:000		I went night fishing at the breakwater with Uncle and Taiyo.
-DIAC:439:000		Two grown-ups were talking at the store. The grown-up world is complicated.
+DIAC:439:000		The two of them were talking at the store. The grown-up world is complicated.
 DIAC:440:000		Sis is coming to this island.
 # NOTE imouto-sama, Boku's little sister: Sis (D-009.2)
 DIAC:441:000		Drum practice was no good.
@@ -485,7 +487,7 @@ DIAC:526:000		There's a legendary Rubber-Monster, I hear. I really want to know 
 DIAC:527:000		The bridge is all fixed.
 DIAC:528:000		I opened the door on Tonari Island. I hope I don't get in trouble.
 DIAC:532:000		Picture diary 222: detailed caption
-# NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
+# NOTE a developer's placeholder left in the original ('picture diary NNN, detailed text'); probably never shown
 DIAC:533:000		Picture diary 223: detailed caption
 DIAC:534:000		Picture diary 224: detailed caption
 DIAC:555:000		Picture diary 245: detailed caption
@@ -531,7 +533,7 @@ DIAC:594:000		Rubber-Monster Collection 19: Fat Boy XL.
 DIAC:595:000		Rubber-Monster Collection 20: Sea Worker.
 DIAC:596:000		Rubber-Monster Collection 21: Screw Submarine.
 DIAC:597:000		Rubber-Monster Collection 24: Ocean Holiday.
-DIAC:598:000		Rubber-Monster Collection 25: The Himawari.
+DIAC:598:000		Rubber-Monster Collection 25: The Sunflower.
 DIAC:599:000		Rubber-Monster Collection 27: Cessna the Oldie.
 DIAC:600:000		Nothing happened today. Nighty-night!
 DIAC:620:000		Zoom! The bullet train is so fast! It's called the Light, but it's like the wind!
@@ -543,7 +545,7 @@ DIAC:624:000		The waves went splish-splash. It felt so nice.
 DIAC:625:000		Someday, all the bugs on this island will be mine. It's my secret plan, and I won't tell anyone.
 DIAC:626:000		For now I'll play nice, but what I really think is a secret!
 DIAC:627:000		Find the suigun's treasure maps! Whatever treasure I find, I'll secretly keep it all to myself.
-DIAC:628:000		I tried playing the drum. It's so long and hard!
+DIAC:628:000		I tried playing the drum. It's really long, and it's tough!
 DIAC:629:000		I met Tomoko in the bamboo grove at night. In a place like that, the bugs must have bitten her all over!
 # NOTE the poem caption drops 'hime' (princess) here, so plain Tomoko
 DIAC:630:000		A girl cousin came. Does this mean I'll get less dinner?
@@ -558,49 +560,49 @@ DIAC:638:000		Horse mackerel's big makeover: fried horse mackerel! It was super 
 DIAC:639:000		Sardinella is also called mamakari. I'd never heard of that fish before.
 # NOTE mamakari, the Okayama name for sappa (sardinella)
 DIAC:640:000		Grilled kisslip cuttlefish. It's so good I could kiss it!
-# NOTE pun: kaminari ('thunder') ika, 'so good it's electrifying'; English plays on 'kisslip'
-DIAC:641:000		Spineless squid with liver sauce tastes like shiokara, salty squid guts.
+# JOKE kaminari ('thunder') ika, 'so good it's electrifying'; English plays on 'kisslip'
+DIAC:641:000		Spineless cuttlefish with liver sauce tastes like shiokara, salty squid guts.
 # NOTE shiokara, fermented salted squid
 DIAC:642:000		Bigfin reef squid... so where exactly is the big fin?
-# NOTE pun: aori has ao ('blue') in it: 'where on earth is it blue?'; English plays on 'bigfin' (as DIAS:004)
+# JOKE aori has ao ('blue') in it: 'where on earth is it blue?'; English plays on 'bigfin' (as DIAS:004)
 DIAC:643:000		Even as tsukudani, bobtail squid still has that same shape.
 DIAC:644:000		Its skin is red, but inside it's all white.
 DIAC:645:000		In Japanese it's called rice octopus, because its eggs look like rice.
-# NOTE pun: ii (cooked rice) in iidako; no English pun, so the meaning is said in the line
+# JOKE ii (cooked rice) in iidako; no English pun, so the meaning is said in the line
 DIAC:646:000		Long-arm octopus. Are those long arms or long legs? That's the big question.
 DIAC:647:000		If this is a tongue sole, is there a cheek sole too?
-# NOTE pun: ushi no shita (cow's tongue, also 'cow's underside') is gyutan; 'then what's ushi no ue (cow's top)?'
+# JOKE ushi no shita (cow's tongue, also 'cow's underside') is gyutan; 'then what's ushi no ue (cow's top)?'
 DIAC:648:000		Fried marbled flounder is crispy, crunchy and yummy!
 DIAC:649:000		Stone flounder. Its name says stone, but it was soft when I ate it.
 DIAC:650:000		Halibut on the left, flounder on the right. Do you know what that means?
 # NOTE the saying for telling them apart: halibut (hirame) have both eyes on the left, flounder (karei) on the right
 DIAC:651:000		Around here, black sea bream is called chinu. Did you know that?
 DIAC:652:000		"Head and all." So red sea bream have a head boss too. What a discovery!
-# NOTE pun: okashira-tsuki, 'with the head on'; okashira also means 'the boss'
+# JOKE okashira-tsuki, 'with the head on'; okashira also means 'the boss'
 DIAC:653:000		Aunt put on her apron and made striped beakfish with gravy.
-# NOTE pun: ankake (gravy) and maekake (apron); no English pun found, meaning kept
+# JOKE ankake (gravy) and maekake (apron); no English pun found, meaning kept
 DIAC:654:000		Mackerel simmered in miso comes in cans too. I've eaten that, haven't you?
 DIAC:655:000		Clear sea bass soup. Did a Mr. Clear invent it?
-# NOTE pun: ushio-jiru (clear salted soup): 'did a Mr. Ushio invent it?'
+# JOKE ushio-jiru (clear salted soup): 'did a Mr. Ushio invent it?'
 DIAC:656:000		Cutlassfish has a name like a sword. It even looks like one.
 DIAC:657:000		Are mullets big fibbers? I wouldn't want one for a friend.
-# NOTE pun: bora (mullet) and oobora-fuki (a big fibber)
+# JOKE bora (mullet) and oobora-fuki (a big fibber)
 DIAC:658:000		Knock, knock! It's a gunnel! ...No wait, that's a telegram.
-# NOTE pun: ginpo (gunnel) and denpo (telegram), with a knock at the door
+# JOKE ginpo (gunnel) and denpo (telegram), with a knock at the door
 DIAC:659:000		I want to catch a whole rainbow of rainbow wrasse!
-# NOTE pun: kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them'
+# JOKE kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them'
 DIAC:660:000		Scorpionfish have lots of spikes. Does it hurt to eat them?
-DIAC:661:000		It isn't an eel, but it's still kabayaki. Kaba means hippo, so where's the hippo?
+DIAC:661:000		It isn't a regular eel, but it's still kabayaki. Kaba means hippo, so where's the hippo?
 # NOTE kaba = hippo; the Japanese: 'what's a kaba?'
 DIAC:662:000		Whole roasted mahi-mahi. Not a mummy-mummy, a mahi-mahi!
-# NOTE pun: shiira (mahi-mahi) and miira (mummy)
+# JOKE shiira (mahi-mahi) and miira (mummy)
 DIAC:663:000		I looked all over for a gurnard and finally caught one. It's a rare fish.
-# NOTE pun: houbou (gurnard) and houbou ('everywhere'); English keeps the meaning
+# JOKE houbou (gurnard) and houbou ('everywhere'); English keeps the meaning
 DIAC:664:000		The pomfret became tataki. Tataki means pounded, but nobody pounded it.
 # NOTE tataki, lightly seared fish; the word means 'pounded'
 DIAC:665:000		It was a huge conger eel, so it made a huge tempura.
-DIAC:666:000		Filefish aren't for filing papers. Nothing to do with each other.
-# NOTE pun: umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'
+DIAC:666:000		Horse-face filefish sound like paper files, but they have nothing to do with each other.
+# JOKE umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English plays on file / filefish
 DIAC:667:000		I got the coolest Rubber-Monster of all, 01 Brightman!
 DIAC:668:000		I got the oldest Rubber-Monster of all, 02 Mokumoku-jii.
 DIAC:669:000		Found at the bottom of the deep sea: 04 Cable Master.
@@ -611,13 +613,13 @@ DIAC:672:000		Found near the graves: 07 Fire Fighter.
 DIAC:673:000		Mame had it: cute little 09 Tall Girl.
 DIAC:674:000		Taiyo gave me 10 Super Great.
 DIAC:675:000		I dug up 11 Autobai Joe on a little island.
-DIAC:676:000		Junior gave me 14 Man of the Yatai!
+DIAC:676:000		Junior gave me 14 Man of the Food Stall!
 DIAC:677:000		I finally beat Pettan and got the evil boss, 15 Killer Shovel.
 DIAC:678:000		16 Bull the Daughter is a hardworking Rubber-Monster.
 DIAC:679:000		It came out of the chocolate I bought: 17 Busy Worker.
 DIAC:680:000		I found 18 Tug Boy in the sea on the far side of the island.
-DIAC:681:000		Found 22 Tairyou Fisher in the sea off Acchi Island.
-DIAC:682:000		Found 23 Adventure Nankyoku in the sea on the far side of the island.
+DIAC:681:000		Found 22 Big Haul Fisher in the sea off Acchi Island.
+DIAC:682:000		Found 23 Adventure Antarctica in the sea on the far side of the island.
 DIAC:683:000		Found a weird man in the sea in front of the house: 26 Mister Swan.
 DIAC:684:000		Got 28 Jumbo Flighter out of the chocolate I bought.
 DIAC:685:000		A big find on a Wasure Island cliff: 29 Miss Propeller.
@@ -648,7 +650,7 @@ DIAC:709:000		I hear there are goats on the island. If I can't find the map, a g
 DIAC:711:000		The flower's name is Wild Boar Stampede.
 # NOTE inoshishi bakusou-chuu, 'a wild boar on a rampage': another garbled name, kept for meaning
 DIAC:712:000		Sun shining bright, the two of us walking, step by step, all over the island.
-DIAC:713:000		I met the postman. I gave him a secret name, so now he's my minion for sure.
+DIAC:713:000		I met the man from the post office. I gave him a secret name, so now he's my minion for sure.
 DIAC:714:000		There were two ladies. Which one should I marry?
 DIAC:715:000		I found a suigun map. World domination is really just a little way off now.
 DIAC:716:000		I found a suigun map. World domination is only one step away now.
@@ -680,10 +682,10 @@ DIAC:744:000		What's the contest today? I'll win it anyway.
 DIAC:745:000		There must be more of those shrimp than people in this whole country.
 DIAC:746:000		Aunt knew all about it. Did I say it in my sleep?
 DIAC:747:000		The breakwater is dark at night, so nobody will know if I pee.
-DIAC:749:000		From today, maybe I'll call Mr. Yoshida "Yoshida-kun."
-# UNSURE echoes Sayuri calling him Yoshida-kun (B05000:058:06); match how the map script renders it
+DIAC:749:000		From today, maybe I'll just call Mr. Yoshida "Yoshida."
+# NOTE Sayuri calls the shopkeeper Yoshida-kun, as in their school days (B05000:058:06); Boku copies her. Honorifics dropped (D-009.4), so the joke is dropping the Mr.
 DIAC:750:000		Sis is coming to this peaceful island. The King of Terror.
-DIAC:751:000		Drum practice was no good. It's so long and hard.
+DIAC:751:000		Drum practice was no good. It's really long, and it's tough.
 DIAC:752:000		Drum practice was okay. I could go for a high score.
 DIAC:753:000		I got a high score at drum practice. At the real thing, I'll be the perfect hero.
 DIAC:754:000		All the relatives are here. So many that I might get less dinner.
@@ -698,10 +700,10 @@ DIAC:762:000		I won the drum contest! Taiyo is officially my minion.
 DIAC:763:000		I lost the drum contest. Will they make me a minion?
 DIAC:764:000		The lantern floating is sad. It made me remember lots of things.
 DIAC:765:000		My family went home. Fartwell.
-# NOTE pun: the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
+# JOKE the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
 DIAC:767:000		Can parents and kids go on dates too? That's weird.
 DIAC:770:000		Kimiko and her sense of whatever. Nonsense!
-# NOTE pun: nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense')
+# JOKE nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense')
 DIAC:771:000		I secretly stole a side dish from lonely Kimiko.
 DIAC:772:000		The baby case. Maybe it isn't even a case.
 DIAC:773:000		Sayuri, where are you going without me?
@@ -766,13 +768,13 @@ DIAC:831:000		I lost at the singles contest. Too bad, so sad.
 DIAC:832:000		In Rubber-Monster sumo, just sneak a breath on them and knock them over.
 DIAC:833:000		In the sea? Just like Jet Cider bottle caps.
 DIAC:834:000		There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen.
-# NOTE pun: rea mon-keshi shortened to remon, 'lemon'
+# JOKE rea mon-keshi shortened to remon, 'lemon'
 DIAC:835:000		I finished my Rubber-Monster lessons. Now winning is a piece of cake.
 DIAC:836:000		A legendary Rubber-Monster? It'll be mine in no time.
 DIAC:837:000		The bridge is all fixed. It looks beautiful from every side.
 DIAC:838:000		I opened the door on Tonari Island. I opened it in a really cool way.
 DIAC:842:000		Picture diary 222: poem caption
-# NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
+# NOTE a developer's placeholder left in the original ('picture diary NNN, poem text'); probably never shown
 DIAC:843:000		Picture diary 223: poem caption
 DIAC:844:000		Picture diary 224: poem caption
 DIAC:865:000		Picture diary 245: poem caption
@@ -821,7 +823,6 @@ DIAC:905:000		It has a crane on it: 20 Sea Worker.
 DIAC:906:000		Always in a sumo stance: 21 Screw Submarine.
 # NOTE hakkeyoi, the sumo referee's call at the start of a bout
 DIAC:907:000		Always loses at rock-paper-scissors: 24 Ocean Holiday.
-DIAC:908:000		Its face is always smiling: 25 The Himawari.
-# NOTE himawari = sunflower
+DIAC:908:000		Its face is always smiling: 25 The Sunflower.
 DIAC:909:000		Zooming through the sky: 27 Cessna the Oldie.
 DIAC:910:000		Nothing happened today.

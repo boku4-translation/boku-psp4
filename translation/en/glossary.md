@@ -44,6 +44,14 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | zashiki-warashi | folklore | zashiki-warashi, a house spirit that appears as a child | A03000:025:08 | gloss on first use. Keep the word: it is the game's mystery |
 | Kaguya-hime | folklore | Princess Kaguya (from the moon) | A03000:021:06 | gloss: the moon princess found in bamboo, who returns at full moon |
 | tanuki | animal | tanuki | A03200:019:06 | folk-tale raccoon dog who drums its belly; gloss once (raccoon dog) |
+| oneechan (in the diary) | person | Big Sis | DIAC:102:000 | Noa, who calls herself oneechan; "Manga Big Sis" where the diary says manga-neechan (DIAC:071). Plain "Sis" stays Boku's little sister (D-009.2) |
+| Pajama-neechan | nickname | Pajama Big Sis | DIAC:691:000 | Boku's secret name for Noa (poem caption) |
+| Nanajuugo-san | address | Mr. Seventy-Five | DIAC:181:000 | the diary's farewell adds -san |
+| kyoufu no daiou | nickname | the King of Terror | DIAC:137:000 | Boku's name for Sis |
+| musimusi hakase | nickname | Professor Bug-Bug | DIAC:792:000 | what Boku calls himself after the insect medal |
+| mon-keshi hakase | nickname | Professor Rubber-Monster | DIAC:800:000 |  |
+| Kamekichi / Super Kametaro / Kimiko (turtles) | animal names | Kamekichi, Super Kametaro, Kimiko | DIAC:068:000 | the giant turtle's name, chosen at A03000:037:07 (kame = turtle); kept as names, the choice row must match |
+| Jumbo-kun / Janbo-kun | item (named) | Jumbo | INSE:004:005 | the big bug-storage case; -kun dropped (INSE, KAGO, JUMB) |
 
 ## Places
 
@@ -65,10 +73,10 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Kocchi-mori | forest | Kocchi Forest | B03000:018:65 | behind the school; secret flower garden, star field |
 | hoshi no harappa | place | the Star Field | B03000:018:66 | where a map lies (A03200:057) |
 | himitsu no hanazono | place | the secret flower garden | B03000:018:65 | |
-| Mukou-hama | beach | the Far Beach (UNSURE: "back beach") | B24000:000:10 | the island's back beach |
+| Mukou-hama | beach | the Far Beach | B24000:000:10 | the island's back beach; "Far Beach Swimming Area" in the diary list (DIAL:004:047). UNSURE settled in the S08 review |
 | kyoudou bochi | place | the village cemetery | B03000:018:51 | |
 | boubatei | place | the breakwater | B03000:018:52 | night fishing |
-| Ookochi-yama | hill | Mount Ookochi (UNSURE: "Big Kochi Hill") | A03200:055:07 | 176 m; summit sign is a joke (H06000:001:00) |
+| Ookochi-yama | hill | Mount Ookochi | A03200:055:07 | 176 m; summit sign is a joke (H06000:001:00). Japanese name kept like the islands (D-009.10); "Near the Top of Mount Ookochi" (DIAL:004:064). UNSURE settled in the S08 review |
 | Shiroya-san chi | house | the Shiroyas' house | B03000:018:76 | Acchi-jima mansion with a storehouse (kura) |
 | kura | building | storehouse | A03005:011:00 | traditional storehouse |
 | Acchi-ike | pond | Acchi Pond | B03000:018:80 | pun: "acchi ike" = "go away" (A07200:006, A15000:000) |
@@ -79,12 +87,33 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Dai-nanajuugo Ogo-maru | boat | the No. 75 Ogo Maru | C05000:001:11 | UNSURE reading of the first character pair (Ogo / Ogo-maru) |
 | Ogo / Ogo eki | town, station | Ogo, Ogo Station | D02000:000:04 | the mainland port town; UNSURE reading |
 | suigun-jou / natsukusa no shiro | ruin | the suigun castle, "the Castle of Summer Grasses" | A03200:058:05 | on Tonari-jima; poem and signpost (F10000:000) |
-| Asayake-misaki | cape | Sunrise Cape (UNSURE: "Dawn Cape") | F10000:000:00 | |
+| Asayake-misaki | cape | Sunrise Cape | F10000:000:00 | "Tonari Island Sunrise Cape" (DIAL:004:054). UNSURE settled in the S08 review |
 | seitetsujo | place | the steelworks | B13203:000:02 | on reclaimed land across the water |
 | bouringu-jou | place | the bowling alley | B03000:003:00 | closed down |
 | hamachi youshoku ikada | place | yellowtail fish-farm rafts | B13002:000:00 | |
 | Shounan | region | Shonan | I40007:000:01 | |
 | Hiroshima / Nagasaki | city | Hiroshima, Nagasaki | A07200:019:00 | |
+| ojichan-chi | place | Uncle's House | DIAL:004:000 | also "Beach by Uncle's House", "In Front of / Behind Uncle's House" |
+| ... fukin | pattern | Near ... | DIAL:004:002 | "Near Yoshida's", "Near the Post Office", "Near the Bus Stop" |
+| ohaka (bochi) | place | The Cemetery | DIAL:004:006 | diary location list; "the village cemetery" in dialogue (kyoudou bochi) |
+| ooki na oyashiki / ooki na ie | place | the Big Mansion / the Big House | DIAL:004:009 | the Shiroyas' house: "In Front of the Big Mansion", "Big House on Acchi Island" (029), "Inside the Big House's Storehouse" (040) |
+| o-jizou-sama | place | the Jizo Statue | DIAL:004:011 | roadside stone statue of the children's guardian |
+| mikan-batake | place | Mikan Orchard | DIAL:004:013 | Kocchi Island / Acchi Island Mikan Orchard |
+| shougakkou | place | the School | DIAL:004:014 | School Playground, Beside the School Field, Inside the School, School Rooftop (okujou), On the School Roof (yane), Out Behind the School |
+| Acchi-jima minato | place | Acchi Island Port | DIAL:004:026 | "Hill Above Acchi Port" |
+| Acchi-misaki | place | Acchi Cape | DIAL:004:031 |  |
+| onboro kuruma | place | the Junk Car | DIAL:004:032 | the old wreck full of cobwebs (D11000:000) |
+| kousoku douro | place | the Expressway | DIAL:004:034 | the Strait Bridge road: "Under the Expressway", "Kocchi Island Expressway" |
+| Acchi-mori | place | Acchi Forest | DIAL:004:035 |  |
+| Acchi-jima jinja | place | Acchi Island Shrine | DIAL:004:036 |  |
+| Wasure-jima himitsu irie | place | Wasure Island Secret Cove | DIAL:004:038 |  |
+| Kocchi-mori himitsu hanazono | place | Kocchi Forest Secret Garden | DIAL:004:043 | the secret flower garden, short form in the list |
+| suiden | place | Rice Paddies | DIAL:004:046 | "Kocchi Island Rice Paddies" |
+| Mukou-hama kaisuiyokujou | place | Far Beach Swimming Area | DIAL:004:047 |  |
+| Kodomo-jima saisekijou / iwa kaigan | place | Kodomo Island Quarry / Rocky Shore | DIAL:004:048 |  |
+| shiroheki ato | place | Castle Wall Ruins | DIAL:004:050 | Tonari Island |
+| Tonari-jima places | place | Tonari Island Cabbage Field, Meadow, Crossroads, Sunrise Cape, Deep Forest, High Cliff, Back Woods; Near Tonari Island's Summit | DIAL:004:051 |  |
+| furui oshiro / kojou | place | the Old Castle | DIAL:004:059 | the suigun castle on Tonari Island; kojou in the diary captions (DIAC:157) |
 
 ## Items and activities
 
@@ -106,8 +135,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | mon-keshi zumou | activity | Rubber-Monster sumo | C08005:001:24 | |
 | rea mon-keshi | item | rare Rubber-Monsters | C08000:165:02 | one per prefecture |
 | Suteeshon 21 | mon-keshi | Station 21 | C08000:133:00 | the legendary space station; uchuu kichi hikikaeken = Space Base voucher (H06000:001:01) |
-| mon-keshi names | items | keep the English-ish names, spelled in English: The Kaisoku, Small Carrier, Bus the Local, Space Express, Super Wanwan Nine, Cessna the Oldie, Miss Propeller, Bull the Daughter, Autobai Joe, Fire Fighter, Brightman, Mokumoku-jii, Cable Master, High Speed Linear, Patrol Kid, Tall Girl, Super Great, Man of the Yatai, Killer Shovel, Busy Worker, Tug Boy, Fat Boy XL, Sea Worker, Screw Submarine, Tairyou Fisher, Adventure Nankyoku, Ocean Holiday, The Himawari, Mister Swan, Jumbo Flighter | B10000:032:00 | puns: "Bull the Daughter" = bulldozer, "Autobai Joe" = motorbike; UNSURE: translate half-Japanese ones (Nankyoku = Antarctic, Himawari = Sunflower, Tairyou = big catch, Yatai = food stall) |
-| bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; Shitomeya = "the Finisher" (UNSURE) |
+| mon-keshi names | items | keep the English-ish names, spelled in English: The Kaisoku, Small Carrier, Bus the Local, Space Express, Super Wanwan Nine, Cessna the Oldie, Miss Propeller, Bull the Daughter, Autobai Joe, Fire Fighter, Brightman, Mokumoku-jii, Cable Master, High Speed Linear, Patrol Kid, Tall Girl, Super Great, Man of the Food Stall, Killer Shovel, Busy Worker, Tug Boy, Fat Boy XL, Sea Worker, Screw Submarine, Big Haul Fisher, Adventure Antarctica, Ocean Holiday, The Sunflower, Mister Swan, Jumbo Flighter, Station 21 | B10000:032:00 | puns: "Bull the Daughter" = bulldozer, "Autobai Joe" = motorbike. The four half-Japanese names are translated for meaning (yatai = food stall, tairyou = big haul, nankyoku = Antarctic, himawari = sunflower; MONK:031, S08); owner confirmation asked in QUESTIONS.md Q16. Order and numbers: MONK:031:000-030; "Rubber-Monster Collection (Rare) NN" in the diary |
+| bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Deadly Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; hissatsu no shitomeya = "the deadly finisher" (a nod to the Hissatsu hitman TV dramas), kept as the name with "Deadly" (BASE:022:037, DIAC:199); UNSURE settled in the S08 review |
 | hanmyou | insect | tiger beetle | A03000:023:08 | |
 | water bugs | insects | water strider, giant water strider, diving beetle (gengorou), striped diving beetle, water scavenger beetle, whirligig beetle, backswimmer, water scorpion, water mantis, giant water bug | B29000:001:02 | "gengorou" holds the boy's name Gorou: pun at B29000:000:03-06 |
 | ichigo no keesu | item | strawberry case | A03105:006:05 | serves as a water-bug tank |
@@ -149,8 +178,110 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | doma | house | the earthen-floor entry room | A10000:006:00 | pun doma/mado (window) |
 | engawa | house | the veranda | B03000:018:27 | |
 | butsudan | house | the family altar | A03000:046:01 | |
-| fish dishes (30) | food | aji (horse mackerel) fry; sappa / mamakari (sardinella) nanban pickle; kaminari / mongou squid; shiriyake squid; aori squid sashimi; mimi squid (bobtail); madako (octopus); iidako; tenagadako; ushinoshita (sole); makogarei, ishigarei (flounders); hirame (halibut); kurodai / chinu (black sea bream); madai (red sea bream); ishidai (striped beakfish); saba (mackerel); suzuki (sea bass); tachiuo (cutlassfish); bora (mullet); ginpo (gunnel); kyuusen (wrasse); kasago (scorpionfish); umihebi (sea snake); shiira (mahi-mahi); houbou (gurnard); managatsuo (pomfret); maanago (conger eel); umazurahagi (filefish) | A06000:002:08 | use English fish names; puns: bora/Boku, houbou ("all over"), ushinoshita = "cow's tongue", umazura = "horse face" (A06000:006). A06000:002:24 is a leftover "dummy" placeholder in the original |
+| fish dishes (30) | food | one dish per catch, fish names as the fish rows below: fried horse mackerel; sardinella nanban pickle; grilled kisslip cuttlefish; spineless cuttlefish with liver sauce; bigfin reef squid sashimi; bobtail squid tsukudani; octopus sashimi; simmered webfoot octopus; fried long-arm octopus; fried tongue sole; fried marbled flounder; simmered stone flounder; halibut sashimi; black sea bream with sudachi; whole red sea bream; striped beakfish with gravy; mackerel in miso; sea bass soup; butter-grilled cutlassfish; curry-grilled mullet; gunnel tempura; rainbow wrasse in tomato; fried scorpionfish; snake eel kabayaki; whole roast mahi-mahi; gurnard sashimi with liver; seared pomfret; jumbo conger eel tempura; horse-face filefish stew | A06000:002:08 | umihebi is the snake eel (a fish), never "sea snake" (S08 review). umazurahagi keeps "horse face" everywhere (owner, S08). Diary pattern: "Aunt made me <dish>." (DIAC:018-046), "Aunt made the <fish> I caught into <dish>." (DIAC:328-356); use English fish names; puns: bora/Boku, houbou ("all over"), ushinoshita = "cow's tongue", umazura = "horse face" (A06000:006). A06000:002:24 is a leftover "dummy" placeholder in the original |
 | natsubate | condition | heat exhaustion | SYS14:003:02 | |
+| nagai / sukoshi nagai / sukoshi mijikai / mijikai ita | item | Long Board / Longish Board / Shortish Board / Short Board | ITEM:028:012 |  |
+| nusunde kita doraibaa / tonkachi | item | Stolen Screwdriver / Stolen Hammer | ITEM:028:007 | "'Stolen' is such a nasty word" (ITEM:007, 016) |
+| rajio taisou kaado | item | Radio Exercise Card | ITEM:028:000 |  |
+| purasuchikku suisou | item | Plastic Tank | ITEM:028:010 |  |
+| mezamashi dokei | item | Alarm Clock | ITEM:028:008 | Grandma's |
+| mushimegane | item | Magnifying Glass | ITEM:028:009 |  |
+| hamigaki setto | item | Toothbrush Set | ITEM:028:018 |  |
+| osaifu | item | Wallet | ITEM:028:019 |  |
+| jousen kippu | item | Ferry Tickets | ITEM:028:020 | the 5-ride ticket book |
+| uchuu kichi hikikaeken | item | Space Base Voucher | ITEM:028:021 |  |
+| kinen no shashin | item | Souvenir Photo | ITEM:028:027 |  |
+| hontou no kochizu | item | The Real Old Map | ITEM:028:026 |  |
+| mochimono daihyakka | menu | My Stuff Guide | ITEM:030:000 | item screen title; also MEMO:003:026 |
+| mushikago | item | bug cage | INSE:004:003 |  |
+| kansatsu-bako | item | observation box | KAGO:002:009 |  |
+| konchuu saishuu setto | item | Bug-Catching Kit | MEMO:003:001 |  |
+| ryokou kaban | item | Travel Bag | MEMO:003:003 |  |
+| mushi koukan nooto | item | the Bug Swap Notebook | MSUM:004:011 |  |
+| fushiguro sennou | flower | fushiguro sennou | DIAC:401:000 | Lychnis miqueliana, no common English name; must match Sayuri's D13000:000:08 |
+| maaji | fish | Horse Mackerel | DIAL:001:000 | the fish names DIAL:001:000-029 are one row each, shared with the fishing log (FSHL) and the fish screen (FISH) |
+| sappa / mamakari | fish | Sardinella | DIAL:001:001 | mamakari is the local name (DIAC:639, FISH:001) |
+| kaminari-ika / mongou-ika | squid | Kisslip Cuttlefish | DIAL:001:002 | Sepia lycidas, literal "thunder squid"; also called mongo squid (FISH:002). The name fits the kiss-mark joke (DIAS:002, DIAC:640) |
+| shiriyake-ika | squid | Spineless Cuttlefish | DIAL:001:003 | Sepiella japonica, literal "burnt-bottom squid" (FISH:003). Never "Spineless Squid" (S08 review); FSHL widened |
+| aori-ika | squid | Bigfin Reef Squid | DIAL:001:004 | aori holds ao (blue): pun DIAS:004, DIAC:642 |
+| mimi-ika | squid | Bobtail Squid | DIAL:001:005 | mimi = ear (FISH:005) |
+| madako | octopus | Octopus | DIAL:001:006 |  |
+| iidako | octopus | Webfoot Octopus | DIAL:001:007 | ii = rice, its eggs (FISH:007, DIAC:645) |
+| tenagadako | octopus | Long-arm Octopus | DIAL:001:008 |  |
+| ushinoshita | fish | Tongue Sole | DIAL:001:009 | "cow's tongue"; pun at A06000:006, DIAS:009, DIAC:647 |
+| makogarei | fish | Marbled Flounder | DIAL:001:010 |  |
+| ishigarei | fish | Stone Flounder | DIAL:001:011 |  |
+| hirame | fish | Halibut | DIAL:001:012 |  |
+| kurodai / chinu | fish | Black Sea Bream | DIAL:001:013 | chinu is the local name (DIAC:651) |
+| madai | fish | Red Sea Bream | DIAL:001:014 |  |
+| ishidai | fish | Striped Beakfish | DIAL:001:015 |  |
+| shimafugu | fish | Striped Puffer | DIAL:001:016 | Takifugu xanthopterus; poisonous, no dish (FISH:053) |
+| masaba | fish | Mackerel | DIAL:001:017 |  |
+| suzuki | fish | Sea Bass | DIAL:001:018 | also a family name (DIAS:018) |
+| tachiuo | fish | Cutlassfish | DIAL:001:019 |  |
+| bora | fish | Mullet | DIAL:001:020 | bora also = a tall tale (DIAC:657) |
+| ginpo | fish | Gunnel | DIAL:001:021 |  |
+| kyuusen | fish | Rainbow Wrasse | DIAL:001:022 | Parajulis poecilepterus; kyuusen also = 9,000 (DIAC:659) |
+| kasago | fish | Scorpionfish | DIAL:001:023 |  |
+| umihebi | fish | Snake Eel | DIAL:001:024 | the fish, not the reptile (FISH:024); never "sea snake" (S08 review) |
+| shiira | fish | Mahi-mahi | DIAL:001:025 | also dolphinfish (FISH:025, DIAS:025) |
+| houbou | fish | Gurnard | DIAL:001:026 | houbou also = all over (DIAS:026, DIAC:663) |
+| managatsuo | fish | Pomfret | DIAL:001:027 |  |
+| maanago | fish | Conger Eel | DIAL:001:028 | Anago of Sazae-san (DIAS:028) |
+| umazurahagi | fish, joke | Horse-face Filefish (locked, D-010) | DIAL:001:029 | literal "horse-face filefish"; the horse face is a running joke (A06000:006, DIAS:029, DIAC:046, 356, 666): keep it everywhere (owner, S08). FSHL widened |
+| yadokari | sea life | Hermit Crab | DIAL:000:150 | last item of the insect list; Taiyo's sumo hermit crab (DIAC:203) |
+| beni-hon-yadokari | sea life | Red Hermit Crab | FSHL:000:030 | no common English name; descriptive |
+| isogani | sea life | Shore Crab | FSHL:000:031 |  |
+| gazami | sea life | Swimming Crab | FSHL:000:032 |  |
+| mizukurage | sea life | Moon Jellyfish | FSHL:000:033 |  |
+| aoumigame | sea life | Green Sea Turtle | FSHL:000:034 |  |
+| kabutogani | sea life | Horseshoe Crab | FSHL:000:035 |  |
+| hamachi | fish | Yellowtail | FSHL:000:036 | the fish-farm rafts' fish |
+| ama-aji | fish | Ama-aji (UNSURE) | FISH:035:000 | not one of the 30, no description; likely a leftover placeholder |
+| aji furai | food | fried horse mackerel / a fish fry | DIAC:018:000 |  |
+| nanban-zuke | food | spicy pickled (fried fish in chili vinegar) | DIAC:019:000 |  |
+| kimo-ae | food | with liver sauce | DIAC:021:000 |  |
+| tsukudani | food | tsukudani, simmered in sweet soy | DIAC:023:000 | glossed in the dish rows |
+| nitsuke | food | simmered | DIAC:025:000 |  |
+| karaage | food | fried | DIAC:026:000 |  |
+| otsukuri / osashimi | food | sashimi | DIAC:030:000 |  |
+| sudachi-ae | food | with sudachi lime | DIAC:031:000 | sudachi, a small green citrus |
+| okashira-tsuki | food | whole, head and all | DIAC:032:000 | okashira also = the boss (DIAC:652) |
+| wafuu ankake | food | with Japanese-style gravy | DIAC:033:000 |  |
+| misoni | food | simmered in miso | DIAC:034:000 |  |
+| ushio-jiru | food | clear soup | DIAC:035:000 |  |
+| kabayaki | food | kabayaki, grilled with a sweet glaze | DIAC:041:000 | the eel style; kaba = hippo joke (DIAC:661) |
+| tataki (obachan-fuu) | food | seared pomfret, Aunt-style | DIAC:044:000 | tataki means pounded (DIAC:664) |
+| umazura-ni | food | simmered horse-face style / horse-face stew | DIAC:046:000 |  |
+| shiokara | food | shiokara, salty squid guts | DIAC:641:000 |  |
+| harusame | food | harusame noodles | DIAC:477:000 | glass noodles holding same (shark): A03000:040:03, DIAC:167, 477, 787 |
+| ayashii onigiri | food | Dodgy Rice Ball | FOOD:003:001 |  |
+| abunai korokke | food | Risky Croquette | FOOD:003:003 |  |
+| amaai / yabaai ohagi | food | Sweeet Ohagi / Baaad Ohagi | FOOD:003:005 | stretched vowels as in the Japanese |
+| tabemono souko | menu | Food Pantry | FOOD:006:000 | food screen title; also MEMO:003:027 |
+| butterflies | insects | standard English common names (Asian Swallowtail, Spangle, Red Helen, Great Mormon, Chinese Peacock, Common Bluebottle, Cabbage White, Great Purple Emperor, Chestnut Tiger, Small Copper, Pale Grass Blue, Straight Swift ...) | DIAL:000:000 | descriptive names with a `# NOTE` where English has none |
+| kamemushi | insects | Red-striped Jewel Bug, Giant Jewel Bug, Brocade Jewel Bug, Green Stink Bug, Heart Shield Bug, Leaf-footed Bug | DIAL:000:064 |  |
+| tentou | insects | Seven-spot / Turtle / Two-spot / Black-bellied Ladybug | DIAL:000:070 |  |
+| tonbo | insects | Yellow / Feather-legged / Ruler / River Damselfly, Ancient Dragonfly, Lesser Emperor, Golden-ringed Dragonfly, Fan-tailed Dragonfly, White-tailed Skimmer, Butterfly Dragonfly, Autumn Darter, Dobsonfly | DIAL:000:094 |  |
+| semi | insects | Little Spring, Nii-nii, Evening, Tsuku-tsuku, Min-min, Ezo, Large Brown, Bear, Chi-chi Cicada; Cicada Shell | DIAL:000:106 | song-named cicadas keep their sound names |
+| hoppers and crickets | insects | Twig / Winged Stick Insect, Slant-faced Grasshopper, Migratory Locust, Wheel Grasshopper, Rice Grasshopper, Piggyback Grasshopper, Pygmy Grasshopper, Katydid, Bush / Conehead / Meadow / Horse-driver / Sickle / Bridle Katydid, Emma Field Cricket, Bell Cricket, Pine Cricket, Tree Cricket, Bell-ringer Cricket, Spotted Camel Cricket, Mole Cricket, Earwig, Pill Bug | DIAL:000:116 |  |
+| miyama(-kuwagata) | insect (sumo species) | Miyama Stag (sumo list) / Miyama Stag Beetle (diary list) | BASE:014:000 | the sumo list BASE:014 abbreviates; the diary list DIAL:000:076-093 has the full names |
+| ookuwa(-gata) | insect (sumo species) | Giant Stag / Giant Stag Beetle | BASE:014:001 |  |
+| kokuwa(-gata) | insect (sumo species) | Small Stag / Small Stag Beetle | BASE:014:002 |  |
+| nokogiri(-kuwagata) | insect (sumo species) | Saw Stag / Saw Stag Beetle | BASE:014:003 |  |
+| akaashi(-kuwagata) | insect (sumo species) | Red-Legged Stag / Red-Legged Stag Beetle | BASE:014:004 |  |
+| onikuwa(-gata) | insect (sumo species) | Oni Stag / Oni Stag Beetle | BASE:014:005 |  |
+| hirata(-kuwagata) | insect (sumo species) | Flat Stag / Flat Stag Beetle | BASE:014:006 |  |
+| kabuto(-mushi) | insect (sumo species) | Rhino Beetle / Rhinoceros Beetle; female "(F)" | BASE:014:007 | our font has no female sign |
+| (ao)kanabun | insect (sumo species) | Flower Chafer / Green Flower Chafer | BASE:014:009 |  |
+| shirosuji(-kamikiri) | insect (sumo species) | Striped Longhorn / White-Striped Longhorn | BASE:014:010 |  |
+| usuba(-kamikiri) | insect (sumo species) | Thinwing Longhorn | BASE:014:011 |  |
+| ruriboshi(-kamikiri) | insect (sumo species) | Rosalia Longhorn | BASE:014:012 |  |
+| (oo)osamushi | insect (sumo species) | Ground Beetle / Giant Ground Beetle | BASE:014:013 |  |
+| maimai(-kaburi) | insect (sumo species) | Snail Hunter | BASE:014:014 |  |
+| harabiro(-kamakiri) | insect (sumo species) | Asian Mantis / Giant Asian Mantis | BASE:014:016 |  |
+| oo-kama(kiri) | insect (sumo species) | Chinese Mantis | BASE:014:017 |  |
+| kuwagata / kamikiri / batta | insects | stag beetle / longhorn beetle / hopper | FAVO:001:000 | "hoppers" in the sort menu (JUMB:001:002) |
 
 ## Festivals and cultural terms
 
@@ -206,6 +337,18 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | otaku | address | "pardner" (D-009.7) | B10001:001:11 | Noa's word for "you", her attempt to start a trend. Must not read as "nerd" |
 | -hime / -kun / -chan / -sama | honorifics | drop except: Kayo-chan (one-time gloss), Ham-chan where its joke needs it; Mame without -chan; Princess Tomoko (D-009.5) | | charter: drop most; keep with a `# NOTE` |
 | oneesan vs obachan | address | "big sister" vs "auntie" (UNSURE: "miss" vs "ma'am") | D08000:015:04 | the Mayumi joke needs the contrast |
+| kerai | word | minion | DIAC:694:000 | the poem caption's running joke: everyone becomes Boku's minion |
+| teshita | word | henchman | DIAC:698:000 |  |
+| sekai seifuku / chikyuu seifuku | word | world domination, taking over the world / taking over the Earth | DIAC:692:000 | poem caption |
+| hitorijime | word | keep it all to myself | DIAC:627:000 | the treasure |
+| akachan jiken | event | the baby case | DIAC:152:000 | the baby misunderstanding (bible 4.3) |
+| rea mon-keshi > remon | pun | Rare-Mon ("sounds like ramen") | DIAC:834:000 | Japanese: shortened to remon, "lemon" |
+| sayo-onara | pun | Fartwell (for Farewell) | DIAC:765:000 | onara = fart; DIAC:182 owns up to it; DIAC:181, 455 say "Farewell" |
+| keeki (for keiki) | pun | recess (for recession) | DIAC:419:000 | Boku's child slip, cake for the economy; English: recess for recession (S08 review) |
+| shirokuro terebi | pun | Fishy Crow TV | DIAC:091:000 | Boku's garble of fushiguro sennou ("black-and-white TV") |
+| inoshishi bakusou-chuu | pun | Wild Boar Stampede | DIAC:711:000 | the poem caption's garbled flower name |
+| yagi no pan-ya | pun | pudding for goats | DIAC:089:000 | Boku hears "publisher" as "bakery" (D09002:001:11-14); English: "publishing" heard as "pudding"; the map scene must match (bible, Callbacks) |
+| Goro (gengorou) | pun | Goro | DIAC:106:000 | from gengorou, the diving beetle (B29000:000:03-06) |
 
 ## Onomatopoeia and sound words
 
@@ -234,3 +377,51 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | byuun | sound | "zoom" | A03000:036:05 | "go zooming with Taiyou" choice |
 | gaan | sound | "Gaaah!" (shock) | B03100:020:02 | Boku's "ga-n!" |
 | gyafun | sound | "Argh, got me!" | F01000:003:00 | on the quarry sign |
+
+## System text terms
+
+Menus, the bug-sumo screens and other system text (S08, `sys-*.tsv`). One row per term.
+
+| term (romaji) | kind | proposed English | first id | note |
+|---|---|---|---|---|
+| kantan / shikkari / poemu | menu | Simple / Detailed / Poem | DIAL:002:014 | the three diary caption styles: short; fuller; cheeky and fanciful |
+| subarashii / maamaa / tsumaranai | menu | Great! / Okay / Boring | DIAL:002:017 | how the day was |
+| bunshou o tsukemashou | menu | Now write / a caption. | DIAL:002:012 | two list items |
+| e-nikki NNN no ... bunshou | placeholder | Picture diary NNN: simple / detailed / poem caption | DIAC:222:000 | developer placeholders left in the original |
+| sabu-gamen | menu | sub-screen | DIAL:002:004 | BIKE:037:001 "Sub-screen" |
+| natsuyasumi no omoide | menu | Summer Memories | MEMO:003:000 | title-screen extras menu |
+| okiniiri | menu | Favorites ("Favorites" file) | SAVE:003:029 | the bugs carried over to the next game |
+| memorii sutikku | system | Memory Stick | SAVE:003:000 | no TM sign (not in our font) |
+| settei | menu | Settings | CONF:002:000 |  |
+| medaru (menu) | menu | Medals | MEDA:002:000 | Picture Diary, Bug Collecting, Fishing, Rubber-Monsters, Bug Sumo, Passwords, Empty Bottles, Suntan, Game |
+| hiyake levels | medal | Still Snow-White, Lightly Toasted, A Bit Golden, Crispy Brown, Nicely Tanned, Toasty Dark, Burnt to a Crisp, Black-Hole Class | MEDA:002:020 | suntan levels 1-8 |
+| chouka | fishing | Catch Log | FISH:034:001 | the fishing results screen |
+| sabiki / uki / myaku / nage | fishing rigs | sabiki rig / float / tight-line / casting | FISH:030:000 | FISH:034:010 "Rigs"; isome = ragworms |
+| toori-na | label | Alias | LABL:000:004 | the bug's "street name"; 80 px budget |
+| katsu / make (shou / hai) | label | W / L | LABL:000:002 |  |
+| renshuu / honki | eraser sumo | Practice / For Keeps | KESI:003:034 |  |
+| PSP buttons | controls | Circle, Cross, Square, Triangle, L, R, D-pad, Analog stick | CTRL:039:000 | button words, no symbols |
+| gomuhimo-hiki / daruma-taoshi / maruta tokkun / mame-denkyuu tsuke / sensha guruguru | training gear | Rubber Band Pull / Daruma Topple / Log Drill / Light the Bulb / Tank Spin | DIAC:013:000 | raise Push / Move Rate / Footing / Think Speed / Stamina |
+| gohan kyousou | event | the eating race | DIAC:001:000 |  |
+| taiko shoubu / taiko renshuu | event | the drum contest / drum practice | DIAC:104:000 |  |
+| yuushou / jun-yuushou | result | won / came in second | DIAC:204:000 |  |
+| gasshuku | event | training camp | DIAC:184:000 |  |
+| doujou / shiai / randori | game | Dojo / Match / Free Sparring | MSUM:004:000 |  |
+| keiko (aite) | game | sparring (partner) | KEIK:001:000 |  |
+| senpou, jihou, chuuken, fukushou, taishou | game | Lead, Second, Middle, Vice-Captain, Captain | KEIK:001:006 | team-match positions |
+| sutamina / osu chikara / funbari / shikou sokudo / wazadashi kaisuu | stat | Stamina / Push / Footing / Think Speed / Move Rate | VIEW:001:000 | bug stats |
+| seishitsu | stat | Nature: Very Passive, Passive, Normal, Aggressive, Very Aggressive | VIEW:001:005 |  |
+| waza types | game | Throw, Push, Grab, Karate, Damage, Light Damage, Dodge (sukashi), Counter (kaeshi), Boost, Weaken, Heal; levels "Lv1" | VIEW:002:212 | e.g. "Counter Lv2: Throw" |
+| utchari | move | Edge Flip | BASE:013:030 | the sumo backward pivot throw |
+| kaifuku no mai (ume, take, matsu, tokujou) | move | Healing Dance: Basic, Deluxe, Premium, Supreme | BASE:013:143 |  |
+| move names (162) | moves | as BASE:013:000-214 (shared with the VIEW move list): Forehead Flick, Scoop Throw, Blast Charge, Edge Flip, Palm Thrust, Lift Out ... | BASE:013:000 |  |
+| nickname parts | names | prefixes BASE:005:000-029 (each ends in a space), nouns 031-060, suffixes 141-163; team-name parts 062-091, 093-121, 123-135 | BASE:005:000 | joined in that order with no added spaces |
+| team names (preset) | names | Taiyo Level ... Mame Thinking, Big Heroes Squad, Stag Rangers, Greatman V, Cap'n Gang, The Deathstars, Pettan Fleet, Longhorn Samurai, Squeaky Division ... | BASE:015:000 |  |
+| bug names (preset) | names | as BASE:022:003-106 (Giras ... Bu-Bu-Bu-Bun); the kids' bugs as "bug names" above | BASE:022:003 |  |
+| Ryuushin Roku-seitai / Kyousou Roku-jadan | team | the Holy Six / the Wicked Six | MONK:000:000 | Rubber-Monster heroes and villains |
+| Enjeru Kyuugodan / Tsuki no Wa / Kaiheitai San-yuushi | team | the Angel Rescue Corps / the special unit "Moon Ring" / the Three Marine Heroes | MONK:008:000 |  |
+| U-taan Rasshu Daihangeki / Shin'ya Rainaa Dengekisen | event | the Great U-Turn Rush Counterattack / the Midnight Liner Blitz | MONK:000:000 | "the Great Counterattack", "the Blitz" for short |
+| choko denchi | item | choco batteries | MONK:002:000 |  |
+| Taiju no Mori / Sharin no Taiju | place | the Great Tree Forest / the Wheel Tree | MONK:006:000 |  |
+| Choushinsoku / Kussaku Tenshou | title | Super Godspeed / Heavenly General of Digging | MONK:000:000 | Brightman / Killer Shovel |
+| monsutaa keshigomu korekushon (rea) NN | item | Rubber-Monster Collection (Rare) NN | DIAC:357:000 | "Rubber-Monster (Rare) NN" for the shorter Japanese form |

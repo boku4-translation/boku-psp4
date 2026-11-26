@@ -83,3 +83,9 @@ Found statically (`boku4 dis`) and checked by polling the message object in PPSS
 ## Open
 - The sprite pool size (English pages carry about 3x more glyphs than Japanese ones).
 - What sets the shade's count `n` (+0x20), and whether any dialogue is shown without the shade.
+
+## Menu text (S08)
+Seen in PPSSPP on the English build (the diary's help box, `DIAL:002`):
+- Menu line lists are drawn by the same horizontal routine, so our Latin cells, `widths.bin` and the outline style work in menus as they are. The box holds 4 lines.
+- **Centring uses the cell count**, not the drawn width: each line's start x comes from its number of cells times the fixed advance, as for full-width Japanese. Proportional English lines therefore sit off-centre (long ones further right, up to the box edge). Needed: a hook where the menu centres a line, measuring with `widths.bin` (the same width the VWF advance hook uses). Not found yet; for the menu work (S08 part 3 or S12).
+- **Savestates go stale across builds:** a state holds the loaded disc index, so after a rebuild that moves files it loads wrong data (a black desk screen). Make test states on the same ISO that is tested.

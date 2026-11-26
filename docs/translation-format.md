@@ -48,6 +48,7 @@ A line starting with `#` belongs to the row above it:
 - `# UNSURE` doubt about the meaning, with the reason; questions for the owner also go to `QUESTIONS.md`
 - `# VOICE` something about the voice clip (it says more or less than the text)
 - `# EFFECT` why the line does not keep one of the Japanese effects
+- `# JOKE` the line's humour depends on wording: what the joke is in the Japanese and how the English keeps it (D-010)
 
 ## Status
 `undrafted` → `drafted` → `reviewed` → `checked` → `rendered` → `finalized`. Batch tools skip rows at `reviewed` or later unless given `--force`. Tag before any batch run.

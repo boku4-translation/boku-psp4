@@ -9,7 +9,7 @@ ITEM:005:000		A big juice bottle that looks like it'd fill you right up. Take it
 ITEM:006:000		The key that drains the reservoir pond, borrowed from the Shiroyas' house. Think really hard about where it's used.
 # NOTE the key's name stays literal (glossary; callback D06000:001:13 / G07000:000:29).
 ITEM:007:000		"Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car?
-# NOTE pun: "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver".
+# JOKE "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver".
 ITEM:008:000		Now I can always tell the time. Don't forget to put it back in Grandma's room before going home.
 ITEM:009:000		The magnifying glass that came with the bug-catching kit. With this, even the tiniest bug looks nice and big.
 ITEM:010:000		A super-amazing plastic tank made of deluxe plastic. I saved up and finally bought it. It's my real treasure!

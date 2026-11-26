@@ -58,7 +58,7 @@ max_px = 144   # S08: the longest Japanese row (9 cells x 16 px); not yet seen i
 [system.CONF]
 max_px = 112   # S08: the longest Japanese row (7 cells x 16 px); not yet seen in PPSSPP
 [system.FSHL]
-max_px = 128   # S08: the longest Japanese row (8 cells x 16 px); not yet seen in PPSSPP
+max_px = 144   # S08: widened for the full fish names ("Spineless Cuttlefish" 143 px); the Japanese row is 8 cells; not yet seen in PPSSPP
 [system.BIKE]
 max_px = 160   # S08: the longest Japanese row (10 cells x 16 px); not yet seen in PPSSPP
 [system.CTRL]

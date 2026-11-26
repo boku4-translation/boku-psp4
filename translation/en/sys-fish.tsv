@@ -1,6 +1,6 @@
 id	speaker	text
 FISH:000:000		A fish of the jack family. Lives in schools all around Japan. It's bait for other fish too, so you're happy to catch one.
-# NOTE 000-029 describe the 30 catches in list order: horse mackerel, sardinella, kisslip cuttlefish, spineless cuttlefish, bigfin reef squid, bobtail squid, common octopus, webfoot octopus, long-arm octopus, tongue sole, marbled flounder, stone flounder, halibut, black sea bream, red sea bream, striped beakfish, yellowfin puffer, chub mackerel, sea bass, cutlassfish, mullet, gunnel, wrasse, scorpionfish, snake eel, mahi-mahi, gurnard, silver pomfret, conger eel, filefish (names: work/s08/glossary-menus.md). The Japanese opens each with the order and family in scientific style; English keeps the family in plain words.
+# NOTE 000-029 describe the 30 catches in list order; names as DIAL:001 (glossary, Fish and sea life): horse mackerel, sardinella, kisslip cuttlefish, spineless cuttlefish, bigfin reef squid, bobtail squid, octopus, webfoot octopus, long-arm octopus, tongue sole, marbled flounder, stone flounder, halibut, black sea bream, red sea bream, striped beakfish, striped puffer, mackerel, sea bass, cutlassfish, mullet, gunnel, rainbow wrasse, scorpionfish, snake eel, mahi-mahi, gurnard, pomfret, conger eel, horse-face filefish. The Japanese opens each with the order and family in scientific style; English keeps the family in plain words.
 FISH:001:000		A fish of the herring family, also called mamakari. Lives in bays and in brackish river mouths, where fresh water mixes with the sea.
 FISH:002:000		A cuttlefish. It's usually called by its other name, mongo squid. It has bruise-like spots all over its body.
 FISH:003:000		A cuttlefish that lives on shallow rocky shores. Its Japanese name, shiriyake, "burnt bottom", seems to come from its rear looking scorched.
@@ -14,7 +14,7 @@ FISH:009:000		A fish of the tonguefish family. Lives on sandy bay floors. It's t
 # NOTE geta (wooden clog) and zori (sandal) are the local nicknames.
 FISH:010:000		A flounder. Lives on muddy sand. Flounder are mostly caught by casting with ragworms. Only the halibut needs smarter bait.
 FISH:011:000		A flounder. Lives on sandy, muddy bottoms. It has stony bumps and protects itself by matching the color of the sand (camouflage).
-FISH:012:000		A halibut. Likes sandy, muddy bottoms near the shore and is active at night. Its big mouth and sharp teeth even eat hard crabs and shrimp.
+FISH:012:000		A halibut. Likes sandy, muddy bottoms near the shore and is active at night. With its big mouth and sharp teeth, it even eats hard crabs and shrimp.
 FISH:013:000		A sea bream. Hides out in all kinds of spots along the coast. Study the sea bream family with tight-line fishing or casting.
 FISH:014:000		A sea bream. Lives on sand near seaweed beds and rocks, with strong jaws and teeth. Goes around alone, not in schools.
 FISH:015:000		A fish of the beakfish family. Lives on rocky reefs in shallow seas facing warm currents. Its jaw is shaped like a beak.
@@ -28,11 +28,11 @@ FISH:022:000		A wrasse. Lives near rocky and sandy shores. At night it burrows i
 FISH:023:000		A scorpionfish. Lives among coastal reefs and loose rocks. Shaped like a sculpin, with a big mouth and a knobbly head.
 FISH:024:000		A snake eel. Some sea snakes are reptiles and some are fish; this one is a fish. By day it lives with just its face poking out of the sand.
 FISH:025:000		A mahi-mahi, also called dolphinfish, but no relation to dolphins. Tough-skinned and a very strong swimmer. Sometimes it leaps out of the water.
-# NOTE pun: the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up.
+# JOKE the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up.
 FISH:026:000		A gurnard. Lives on the seabed in fairly deep water. Known for its big pectoral fins, and it can make sounds with its swim bladder.
 FISH:027:000		A pomfret. Lives near the bottom of the open sea. Known for its rounded diamond-shaped body and its small mouth.
 FISH:028:000		A conger eel. Lives on muddy bottoms where the current is gentle, like inside fishing harbors. Long and thin, like an eel.
-FISH:029:000		A filefish. Lives in schools on the seabed and around rocks. Rare fish are often caught by casting. Try all kinds of things!
+FISH:029:000		A fish of the filefish family. Lives in schools on the seabed and around rocks. Rare fish are often caught by casting. Try all kinds of things!
 FISH:030:000		A rig of lures dressed in shiny fish skin. Use it in the harbor or off the breakwater to go after shiny fish like mackerel and horse mackerel.
 # NOTE 030-033 describe the four rigs: sabiki, float, tight-line (myaku, feeling the bite by hand) and casting (nage).
 FISH:031:000		You can see the bite, so it's easy. Handy on rocks and breakwaters that tight-line fishing can't reach.

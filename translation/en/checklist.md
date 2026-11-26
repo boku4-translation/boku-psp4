@@ -14,7 +14,7 @@ Run through this for every row before moving it to `drafted` (translator) or `re
 - [ ] **Names and terms:** spelled as in the glossary; honorific kept only with a `# NOTE`.
 - [ ] **Callbacks:** if the line is in the bible's Callbacks table, the other end matches.
 - [ ] **Stock lines:** identical to their earlier uses.
-- [ ] **Wordplay:** replaced by English wordplay with `# NOTE pun:`, or the meaning plus a note.
+- [ ] **Jokes (D-010):** every joke, pun and funny name survives; `# JOKE` on the row; no joke name "corrected" to the real term; locked joke names unchanged.
 - [ ] **Effects:** every Japanese effect tag is kept in place, or `# EFFECT` explains.
 - [ ] **Choices:** same row count and option order.
 - [ ] **Punctuation:** no quote marks around speech, `...` for trailing off, one `!`.

@@ -1,45 +1,45 @@
 id	speaker	text
-BASE:005:000		Justice
+BASE:005:000		Justice 
 # NOTE list 1 of 6 in child 5 (items 000-029): bug-nickname PREFIXES (naming screen, NAME). Assumed join: prefix + noun (031-060) + suffix (141-163), no spaces added by the game, Japanese order kept. So every prefix ends in a space and every noun has none: "Crimson " + "Hunter" + " Mask".
 # UNSURE which lists combine is inferred from content and position (blank separators at 030, 061, 092, 122, 136-137); not seen in PPSSPP. Lists 3-5 (062-135) look like the team-name parts (TEAM "team name").
-BASE:005:001		Dream
-BASE:005:002		Crimson
-BASE:005:003		Jittery
+BASE:005:001		Dream 
+BASE:005:002		Crimson 
+BASE:005:003		Jittery 
 # NOTE munasawagi no: "heart-fluttering, uneasy".
-BASE:005:004		Klutzy
-BASE:005:005		Breezy
+BASE:005:004		Klutzy 
+BASE:005:005		Breezy 
 # NOTE sawayaka: fresh, refreshing.
-BASE:005:006		Twilight
-BASE:005:007		Shutout
-BASE:005:008		Moonlight
-BASE:005:009		Dashing
+BASE:005:006		Twilight 
+BASE:005:007		Shutout 
+BASE:005:008		Moonlight 
+BASE:005:009		Dashing 
 # NOTE kaiketsu: "dashing hero", as in Kaiketsu Zorro.
-BASE:005:010		Shaolin
-BASE:005:011		Bullet-Train
+BASE:005:010		Shaolin 
+BASE:005:011		Bullet-Train 
 # NOTE choutokkyuu: super express.
-BASE:005:012		Fully Auto
-BASE:005:013		Model-Kit
+BASE:005:012		Fully Auto 
+BASE:005:013		Model-Kit 
 # NOTE puramo: plastic model kit.
-BASE:005:014		Dark
-BASE:005:015		Macho
-BASE:005:016		Cutie
-BASE:005:017		Red-Hot
-BASE:005:018		Laid-Back
-BASE:005:019		Gushing
+BASE:005:014		Dark 
+BASE:005:015		Macho 
+BASE:005:016		Cutie 
+BASE:005:017		Red-Hot 
+BASE:005:018		Laid-Back 
+BASE:005:019		Gushing 
 # NOTE dabadaba: the sound of gushing (tears, drool).
-BASE:005:020		Jet-Black
-BASE:005:021		Love
-BASE:005:022		Natural
+BASE:005:020		Jet-Black 
+BASE:005:021		Love 
+BASE:005:022		Natural 
 # NOTE tennen no: "natural", also slang for a born airhead.
-BASE:005:023		Miracle
-BASE:005:024		Mini
-BASE:005:025		Ultimate
-BASE:005:026		Radio-Wave
+BASE:005:023		Miracle 
+BASE:005:024		Mini 
+BASE:005:025		Ultimate 
+BASE:005:026		Radio-Wave 
 # NOTE denpa: radio waves, also slang for a weirdo "receiving signals".
-BASE:005:027		Sacred
-BASE:005:028		Wrecking
+BASE:005:027		Sacred 
+BASE:005:028		Wrecking 
 # NOTE hakai: destruction.
-BASE:005:029		Super
+BASE:005:029		Super 
 BASE:005:031		Hunter
 # NOTE list 2 of 6 (031-060): bug-nickname NOUNS, the middle part. No spaces: the prefix brings its trailing space and the suffix its leading one.
 BASE:005:032		Gunslinger
@@ -82,44 +82,44 @@ BASE:005:058		King
 BASE:005:059		God
 BASE:005:060		Fiend
 # NOTE ma: demon, evil.
-BASE:005:062		Red
+BASE:005:062		Red 
 # NOTE list 3 of 6 (062-091): TEAM-NAME PREFIXES. Assumed join: prefix + team noun (093-121) + team suffix (123-135), Japanese order, no spaces added. Prefixes end in a space: "Red " + "Lion" + " Squad".
 # UNSURE that these lists build team names (inferred: the suffixes 123-135 are group words, and default team names follow at 138-140).
-BASE:005:063		Blue
-BASE:005:064		White
-BASE:005:065		Black
-BASE:005:066		Gold
-BASE:005:067		Great
-BASE:005:068		Force
-BASE:005:069		King
-BASE:005:070		Iron
-BASE:005:071		Battle
-BASE:005:072		Game
-BASE:005:073		Tiger
-BASE:005:074		Hawk
-BASE:005:075		Sun
+BASE:005:063		Blue 
+BASE:005:064		White 
+BASE:005:065		Black 
+BASE:005:066		Gold 
+BASE:005:067		Great 
+BASE:005:068		Force 
+BASE:005:069		King 
+BASE:005:070		Iron 
+BASE:005:071		Battle 
+BASE:005:072		Game 
+BASE:005:073		Tiger 
+BASE:005:074		Hawk 
+BASE:005:075		Sun 
 # NOTE taiyou no: "of the sun" (also Taiyo's name).
-BASE:005:076		Flame
-BASE:005:077		Light
-BASE:005:078		Mushroom
-BASE:005:079		Watermelon
-BASE:005:080		Strawberry
-BASE:005:081		Tomato
-BASE:005:082		Good-Beats-Evil
+BASE:005:076		Flame 
+BASE:005:077		Light 
+BASE:005:078		Mushroom 
+BASE:005:079		Watermelon 
+BASE:005:080		Strawberry 
+BASE:005:081		Tomato 
+BASE:005:082		Good-Beats-Evil 
 # NOTE kanzen choaku: reward good, punish evil.
-BASE:005:083		One-Hit KO
+BASE:005:083		One-Hit KO 
 # NOTE ichigeki hissatsu: one blow, certain kill.
-BASE:005:084		Lightning
+BASE:005:084		Lightning 
 # NOTE denkou sekka: lightning-fast.
-BASE:005:085		Good-Deed
+BASE:005:085		Good-Deed 
 # NOTE ichinichi ichizen: one good deed a day.
-BASE:005:086		Wobbly
-BASE:005:087		Chewy
-BASE:005:088		Fluffy
-BASE:005:089		Buddy
+BASE:005:086		Wobbly 
+BASE:005:087		Chewy 
+BASE:005:088		Fluffy 
+BASE:005:089		Buddy 
 # NOTE tomodachi: friends.
-BASE:005:090		Mellow
-BASE:005:091		Big
+BASE:005:090		Mellow 
+BASE:005:091		Big 
 BASE:005:093		Alliance
 # NOTE list 4 of 6 (093-121): TEAM-NAME NOUNS, the middle part. No spaces.
 BASE:005:094		All-Star
@@ -361,7 +361,7 @@ BASE:013:150		Hip Thrust
 BASE:013:152		Belly Push
 BASE:013:153		Back Bomber
 BASE:013:154		Pathfinder Throw
-# NOTE pun: michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path.
+# JOKE michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path.
 BASE:013:155		Jab-Jab Push
 BASE:013:156		Healing Dance: Supreme
 BASE:013:159		One-Two Headbutt
@@ -469,7 +469,7 @@ BASE:015:011		Mame Thinking
 BASE:015:012		Big Heroes Squad
 # NOTE dai-katsuyaku tai: "big-success squad".
 BASE:015:013		Stag Rangers
-# NOTE pun: kuwa (stag beetle) + Ranger, the sentai hero teams.
+# JOKE kuwa (stag beetle) + Ranger, the sentai hero teams.
 BASE:015:014		Greatman V
 BASE:015:015		Cap'n Gang
 # NOTE kyapuchin: a childish "captain".
@@ -478,7 +478,7 @@ BASE:015:017		Pettan Fleet
 BASE:015:018		Longhorn Samurai
 # NOTE kamikiri shinsengumi: the Shinsengumi, the famous samurai police corps.
 BASE:015:019		Squeaky Division
-# NOTE pun: kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out".
+# JOKE kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out".
 BASE:015:020		Tiny Tots Crew
 BASE:015:021		Workout Crew
 BASE:015:022		Go-For-It Crew
@@ -504,8 +504,7 @@ BASE:022:035		Mame
 BASE:022:036		Super Kabuton
 # NOTE 036-040: the kids' pet bugs (glossary).
 BASE:022:037		Deadly Shitomeya
-# NOTE hissatsu no shitomeya: "the deadly finisher", Pettan's bug. Glossary: Shitomeya.
-# UNSURE glossary also offers "the Finisher"; kept the glossary name with "Deadly" for hissatsu.
+# NOTE hissatsu no shitomeya: "the deadly finisher", Pettan's bug (a nod to the Hissatsu hitman TV dramas). Kept as the name Shitomeya with "Deadly" for hissatsu, as in the diary (DIAC:199) and the glossary.
 BASE:022:038		Myomyomyon
 BASE:022:039		Hiratan
 BASE:022:040		King Ookuwa X
