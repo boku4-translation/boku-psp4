@@ -1,11 +1,13 @@
 id	speaker	text
-JUMB:001:000		
-JUMB:001:001		
-JUMB:001:002		
-JUMB:001:003		
-JUMB:001:004		
-JUMB:001:005		
-JUMB:001:006		
-JUMB:001:007		
-JUMB:001:008		
-JUMB:001:009		
+JUMB:001:000		By date caught (oldest first)
+# NOTE the Japanese parentheses are the font's full-width cells (G:5D7, G:5D8); plain ASCII parentheses here, as they are punctuation, not an effect. 000-006 are the sort options ("sort by ...").
+JUMB:001:001		By date caught (newest first)
+JUMB:001:002		By kind (beetles, butterflies, hoppers, other)
+# NOTE batta: grasshoppers.
+JUMB:001:003		By kind (butterflies, beetles, hoppers, other)
+JUMB:001:004		By size (biggest first)
+JUMB:001:005		By size (smallest first)
+JUMB:001:006		Original order
+JUMB:001:007		Your bugs have been re-sorted.
+JUMB:001:008		In training
+JUMB:001:009		In a tournament

@@ -1,12 +1,16 @@
 id	speaker	text
-CONF:002:000		
-CONF:002:001		
-CONF:002:003		
-CONF:002:004		
-CONF:002:006		
-CONF:002:007		
-CONF:002:008		
-CONF:002:009		
-CONF:002:010		
-CONF:002:011		
-CONF:002:012		
+CONF:002:000		Settings
+CONF:002:001		Time Speed
+# NOTE "how fast time passes" in the game day.
+CONF:002:003		Tank
+CONF:002:004		Passwords
+CONF:002:006		50-Yen Game 1
+# UNSURE the Japanese reads "0-yen game 1": the "5" is missing from the string (maybe drawn separately, or a slip). The game elsewhere has only the 50-yen game at Yoshida's. If the 5 is drawn by the menu, this should be "0-Yen Game 1".
+CONF:002:007		50-Yen Game 2
+# UNSURE same as 006.
+CONF:002:008		N
+# NOTE 008-010 spell "NEW" one letter per item (a new-option marker, by the look of it).
+CONF:002:009		E
+CONF:002:010		W
+CONF:002:011		Bug Marks
+CONF:002:012		Messages

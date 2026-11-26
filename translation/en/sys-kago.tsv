@@ -1,17 +1,22 @@
 id	speaker	text
-KAGO:002:001		
-KAGO:002:002		
-KAGO:002:003		
-KAGO:002:004		
-KAGO:002:005		
-KAGO:002:006		
-KAGO:002:007		
-KAGO:002:008		
-KAGO:002:009		
-KAGO:002:010		
-KAGO:002:011		
-KAGO:002:012		
-KAGO:002:013		
-KAGO:002:014		
-KAGO:002:015		
-KAGO:002:021		
+KAGO:002:001		Keep
+KAGO:002:002		Cancel
+KAGO:002:003		Your bug cage is full.
+KAGO:002:004		Let this bug go
+KAGO:002:005		Put it in Jumbo
+# NOTE Jumbo-kun: the big bug storage box (honorific dropped, D-009.4 spirit); glossary-sumo.
+KAGO:002:006		Your bug cage and Jumbo
+# NOTE 006-007 one message; 007 also follows 015 (the same Japanese line, one row).
+KAGO:002:007		are both full.
+KAGO:002:008		Pocket it for now
+KAGO:002:009		Clear the observation box
+# NOTE kansatsu-bako ni okarete iru mushi o shuunou shite: put away the bug sitting in the observation box.
+# NOTE 009-011 one message; 010-011 also follow MSUM:004:045 (shared rows).
+KAGO:002:010		first, and then
+KAGO:002:011		try again.
+KAGO:002:012		The tank is full.
+KAGO:002:013		No room on the water,
+# NOTE 013-014 one message.
+KAGO:002:014		so it can't go in the tank.
+KAGO:002:015		Your tank and Jumbo
+KAGO:002:021		Can do bug sumo

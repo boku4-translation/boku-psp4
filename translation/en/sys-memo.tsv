@@ -1,22 +1,24 @@
 id	speaker	text
-MEMO:003:000		
-MEMO:003:001		
-MEMO:003:003		
-MEMO:003:004		
-MEMO:003:006		
-MEMO:003:008		
-MEMO:003:009		
-MEMO:003:010		
-MEMO:003:011		
-MEMO:003:012		
-MEMO:003:013		
-MEMO:003:014		
-MEMO:003:015		
-MEMO:003:016		
-MEMO:003:017		
-MEMO:003:018		
-MEMO:003:019		
-MEMO:003:020		
-MEMO:003:024		
-MEMO:003:025		
-MEMO:003:028		
+MEMO:003:000		Summer Memories
+MEMO:003:001		Bug-Catching Kit
+MEMO:003:003		Travel Bag
+MEMO:003:004		Endings
+MEMO:003:006		Favorites
+MEMO:003:008		Choose Favorites
+MEMO:003:009		View Favorites
+MEMO:003:010		Delete Favorites
+MEMO:003:011		Pick 3 favorite
+# NOTE 011-016 are one help message, one item per line: "Pick 3 favorite beetles and make a file so you can take them along on your next playthrough."
+MEMO:003:012		beetles and make
+MEMO:003:013		a file so you
+MEMO:003:014		can take them
+MEMO:003:015		along on your
+MEMO:003:016		next playthrough.
+MEMO:003:017		The file with your
+# NOTE 017-019 are shared: + 020 is the "View" help, + 024 the "Delete" help. "The file with your saved favorites: its contents will be shown / be deleted."
+MEMO:003:018		saved favorites:
+MEMO:003:019		its contents will
+MEMO:003:020		be shown.
+MEMO:003:024		be deleted.
+MEMO:003:025		Picture Diary
+MEMO:003:028		Rubber-Monsters

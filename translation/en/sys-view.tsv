@@ -1,76 +1,89 @@
 id	speaker	text
-VIEW:001:000		
-VIEW:001:001		
-VIEW:001:002		
-VIEW:001:003		
-VIEW:001:004		
-VIEW:001:005		
-VIEW:001:007		
-VIEW:001:008		
-VIEW:001:009		
-VIEW:001:010		
-VIEW:001:011		
-VIEW:001:012		
-VIEW:001:013		
-VIEW:001:014		
-VIEW:002:000		
-VIEW:002:211		
-VIEW:002:212		
-VIEW:002:213		
-VIEW:002:214		
-VIEW:002:215		
-VIEW:002:216		
-VIEW:002:217		
-VIEW:002:219		
-VIEW:002:220		
-VIEW:002:221		
-VIEW:002:222		
-VIEW:002:223		
-VIEW:002:229		
-VIEW:002:230		
-VIEW:002:233		
-VIEW:002:234		
-VIEW:002:236		
-VIEW:002:237		
-VIEW:002:239		
-VIEW:002:241		
-VIEW:002:242		
-VIEW:002:245		
-VIEW:002:246		
-VIEW:002:248		
-VIEW:002:249		
-VIEW:002:250		
-VIEW:002:251		
-VIEW:002:253		
-VIEW:002:254		
-VIEW:002:259		
-VIEW:002:266		
-VIEW:002:270		
-VIEW:002:271		
-VIEW:002:272		
-VIEW:002:276		
-VIEW:002:285		
-VIEW:002:290		
-VIEW:002:294		
-VIEW:002:319		
-VIEW:002:323		
-VIEW:002:325		
-VIEW:002:326		
-VIEW:002:327		
-VIEW:002:328		
-VIEW:002:330		
-VIEW:002:333		
-VIEW:002:334		
-VIEW:002:340		
-VIEW:002:350		
-VIEW:002:353		
-VIEW:002:358		
-VIEW:002:373		
-VIEW:002:374		
-VIEW:002:384		
-VIEW:002:385		
-VIEW:002:386		
-VIEW:002:392		
-VIEW:002:393		
-VIEW:002:410		
-VIEW:002:421		
+VIEW:001:000		Stamina
+# NOTE 000-004: the bug's stats on the status screen (the training-gym parameters).
+VIEW:001:001		Push
+# NOTE osu chikara: pushing power.
+VIEW:001:002		Footing
+# NOTE funbari: digging in, holding your ground.
+VIEW:001:003		Think Speed
+# NOTE shikou sokudo: thinking speed.
+VIEW:001:004		Move Rate
+# NOTE wazadashi kaisuu: how often it uses moves.
+VIEW:001:005		Nature:
+# NOTE seishitsu: temperament (008-012), changed by dojo bouts (C08000:146).
+VIEW:001:007		Moves Learned
+VIEW:001:008		Very Passive
+VIEW:001:009		Passive
+VIEW:001:010		Normal
+VIEW:001:011		Aggressive
+VIEW:001:012		Very Aggressive
+VIEW:001:013		Not on a team
+VIEW:001:014		-
+VIEW:002:000		?????
+# NOTE child 2: the move names (items 001-210 share their rows with BASE child 13), then one move-type line per move (211-421).
+VIEW:002:211		None
+VIEW:002:212		Light Damage Lv1
+VIEW:002:213		Throw Lv1
+# NOTE move types: Throw, Push, Grab, Karate, Damage, Dodge (sukashi), Counter (kaeshi) + what it counters, Boost/Weaken/Heal (stat).
+VIEW:002:214		Boost (Push)
+VIEW:002:215		Damage Lv1
+VIEW:002:216		Throw Lv2
+VIEW:002:217		Damage Lv2
+VIEW:002:219		Push Lv2
+VIEW:002:220		Counter Lv2: Throw
+VIEW:002:221		Damage Lv3
+VIEW:002:222		Push Lv3
+VIEW:002:223		Throw Lv4
+VIEW:002:229		Counter Lv1: Lt. Damage
+# NOTE ko-dame: small damage.
+VIEW:002:230		Dodge Lv2
+VIEW:002:233		Light Damage Lv2
+VIEW:002:234		Dodge Lv3
+VIEW:002:236		Counter Lv3: Damage
+VIEW:002:237		Dodge Lv4
+VIEW:002:239		Boost (Hide)
+# NOTE kakure: hiding (the shell moves).
+VIEW:002:241		Dodge Lv1
+VIEW:002:242		Counter Lv2: Push
+VIEW:002:245		Counter Lv3: Push
+VIEW:002:246		Boost (Stamina)
+VIEW:002:248		Grab Lv3
+VIEW:002:249		Heal (Stamina)
+VIEW:002:250		Push Lv1
+VIEW:002:251		Boost (Footing)
+VIEW:002:253		Grab Lv2
+VIEW:002:254		Boost (Defense)
+VIEW:002:259		Counter Lv3: Karate+
+# NOTE karate hoka: karate and others.
+VIEW:002:266		Throw Lv3
+VIEW:002:270		Counter Lv1: Karate
+VIEW:002:271		Counter Lv1: Push
+VIEW:002:272		Grab Lv1
+VIEW:002:276		Counter Lv1: Damage
+VIEW:002:285		Grab Lv4
+VIEW:002:290		Counter Lv2: Thr/Grab/Push
+# NOTE nage tsukami oshi: throw, grab, push.
+# NOTE long: 198 px against 176; the three types can't be cut further and stay readable.
+VIEW:002:294		Counter Lv3: Dodge
+VIEW:002:319		Weaken (Footing)
+VIEW:002:323		Weaken (Move Rate)
+VIEW:002:325		Counter Lv2: Grab
+VIEW:002:326		Push Lv4
+VIEW:002:327		Weaken (Push)
+VIEW:002:328		Karate Lv1
+VIEW:002:330		Karate Lv2
+VIEW:002:333		Counter Lv2: Damage
+VIEW:002:334		Karate Lv3
+VIEW:002:340		Counter Lv2: Karate+
+VIEW:002:350		Counter Lv1: Dodge
+VIEW:002:353		Karate Lv4
+VIEW:002:358		Counter Lv2: Karate
+VIEW:002:373		Boost (Move Rate)
+VIEW:002:374		Boost (Speed)
+VIEW:002:384		Counter Lv3: Throw
+VIEW:002:385		Counter Lv3: Karate
+VIEW:002:386		Counter Lv3: Grab
+VIEW:002:392		Counter Lv1: Grab
+VIEW:002:393		Counter Lv1: Throw
+VIEW:002:410		Counter Lv2: Dodge
+VIEW:002:421		Damage Lv4

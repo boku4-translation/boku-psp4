@@ -1,17 +1,24 @@
 id	speaker	text
-MSUM:004:000		
-MSUM:004:001		
-MSUM:004:002		
-MSUM:004:003		
-MSUM:004:004		
-MSUM:004:005		
-MSUM:004:006		
-MSUM:004:007		
-MSUM:004:011		
-MSUM:004:012		
-MSUM:004:013		
-MSUM:004:025		
-MSUM:004:026		
-MSUM:004:045		
-MSUM:004:048		
-MSUM:004:049		
+MSUM:004:000		Dojo
+MSUM:004:001		Match
+MSUM:004:002		Free Sparring
+# NOTE randori.
+MSUM:004:003		Same Opponent Again
+MSUM:004:004		Team Contest
+# NOTE dantai-sen (glossary: the team contest).
+MSUM:004:005		Strong
+MSUM:004:006		Weak
+MSUM:004:007		Nudge Your Bug
+# NOTE mushi no senaka o osu: push the bug's back.
+MSUM:004:011		The Bug Swap Notebook
+# NOTE 011-013 one message.
+MSUM:004:012		swaps one sumo bug
+MSUM:004:013		for another.
+MSUM:004:025		Stop practicing
+# NOTE 025-026 one message.
+MSUM:004:026		for the team contest?
+MSUM:004:045		Put away the bug on the ring
+# NOTE continues with KAGO:002:010-011 (shared rows): "first, and then / try again."
+MSUM:004:048		until it finishes training.
+# UNSURE kitae owaru made: "until training is done"; the line that follows it was not identified (maybe a shared row such as "please wait").
+MSUM:004:049		Please wait until this bout is over.

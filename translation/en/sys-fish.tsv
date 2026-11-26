@@ -1,78 +1,88 @@
 id	speaker	text
-FISH:000:000		
-FISH:001:000		
-FISH:002:000		
-FISH:003:000		
-FISH:004:000		
-FISH:005:000		
-FISH:006:000		
-FISH:007:000		
-FISH:008:000		
-FISH:009:000		
-FISH:010:000		
-FISH:011:000		
-FISH:012:000		
-FISH:013:000		
-FISH:014:000		
-FISH:015:000		
-FISH:016:000		
-FISH:017:000		
-FISH:018:000		
-FISH:019:000		
-FISH:020:000		
-FISH:021:000		
-FISH:022:000		
-FISH:023:000		
-FISH:024:000		
-FISH:025:000		
-FISH:026:000		
-FISH:027:000		
-FISH:028:000		
-FISH:029:000		
-FISH:030:000		
-FISH:031:000		
-FISH:032:000		
-FISH:033:000		
-FISH:037:000		
-FISH:038:000		
-FISH:039:000		
-FISH:040:000		
-FISH:041:000		
-FISH:042:000		
-FISH:043:000		
-FISH:044:000		
-FISH:045:000		
-FISH:046:000		
-FISH:047:000		
-FISH:048:000		
-FISH:050:000		
-FISH:051:000		
-FISH:052:000		
-FISH:053:000		
-FISH:054:000		
-FISH:055:000		
-FISH:056:000		
-FISH:057:000		
-FISH:058:000		
-FISH:059:000		
-FISH:060:000		
-FISH:062:000		
-FISH:063:000		
-FISH:064:000		
-FISH:065:000		
-FISH:066:000		
-FISH:034:000		
-FISH:034:001		
-FISH:034:002		
-FISH:034:003		
-FISH:034:004		
-FISH:034:005		
-FISH:034:008		
-FISH:034:009		
-FISH:034:010		
-FISH:034:011		
-FISH:034:012		
-FISH:034:013		
-FISH:034:014		
-FISH:034:015		
-FISH:035:000		
+FISH:000:000		A fish of the jack family. Lives in schools all around Japan. It's bait for other fish too, so you're happy to catch one.
+# NOTE 000-029 describe the 30 catches in list order: horse mackerel, sardinella, kisslip cuttlefish, spineless cuttlefish, bigfin reef squid, bobtail squid, common octopus, webfoot octopus, long-arm octopus, tongue sole, marbled flounder, stone flounder, halibut, black sea bream, red sea bream, striped beakfish, yellowfin puffer, chub mackerel, sea bass, cutlassfish, mullet, gunnel, wrasse, scorpionfish, snake eel, mahi-mahi, gurnard, silver pomfret, conger eel, filefish (names: work/s08/glossary-menus.md). The Japanese opens each with the order and family in scientific style; English keeps the family in plain words.
+FISH:001:000		A fish of the herring family, also called mamakari. Lives in bays and in brackish river mouths, where fresh water mixes with the sea.
+FISH:002:000		A cuttlefish. It's usually called by its other name, mongo squid. It has bruise-like spots all over its body.
+FISH:003:000		A cuttlefish that lives on shallow rocky shores. Its Japanese name, shiriyake, "burnt bottom", seems to come from its rear looking scorched.
+# NOTE the name's meaning is the point of the line, so the Japanese name is given with its meaning.
+FISH:004:000		A squid of the pencil-squid family. Active on shallow rocky shores. For squid around here, try float fishing with ragworms at night.
+FISH:005:000		A small squid of the bobtail family. It comes out at night and lives near the shore. Its name, mimi ("ear"), comes from its ear-shaped body.
+FISH:006:000		An octopus. Lives on rocky and sandy shores all over Japan. For octopus, cast with ragworms for bait and be patient.
+FISH:007:000		An octopus that likes calm bays. It lays eggs shaped like grains of rice (ii), so it's called iidako, "rice octopus".
+FISH:008:000		An octopus named for its arms, which are long for the size of its head. It often burrows into the mud of tidal flats.
+FISH:009:000		A fish of the tonguefish family. Lives on sandy bay floors. It's the fish called sole, but on the Seto Inland Sea people call it "clog" or "sandal".
+# NOTE geta (wooden clog) and zori (sandal) are the local nicknames.
+FISH:010:000		A flounder. Lives on muddy sand. Flounder are mostly caught by casting with ragworms. Only the halibut needs smarter bait.
+FISH:011:000		A flounder. Lives on sandy, muddy bottoms. It has stony bumps and protects itself by matching the color of the sand (camouflage).
+FISH:012:000		A halibut. Likes sandy, muddy bottoms near the shore and is active at night. Its big mouth and sharp teeth even eat hard crabs and shrimp.
+FISH:013:000		A sea bream. Hides out in all kinds of spots along the coast. Study the sea bream family with tight-line fishing or casting.
+FISH:014:000		A sea bream. Lives on sand near seaweed beds and rocks, with strong jaws and teeth. Goes around alone, not in schools.
+FISH:015:000		A fish of the beakfish family. Lives on rocky reefs in shallow seas facing warm currents. Its jaw is shaped like a beak.
+FISH:016:000		A pufferfish. Its body has black-and-white stripes and its fins are yellow. Lives around rocks. Its guts and skin are poisonous.
+FISH:017:000		A mackerel. Swims around in schools; you can catch it with a float or a sabiki rig. Its Japanese name, saba, is said to come from "small teeth".
+FISH:018:000		A sea bass. Lives around coastal rocks and sandy bottoms and gets moving at night. It's a "promotion fish": its name changes as it grows.
+FISH:019:000		A cutlassfish. Lives in schools over mud. There are many ideas about its name, tachiuo: tachi might mean "long sword", or "standing up".
+FISH:020:000		A mullet. Gathers in schools over sandy bottoms near the shore. Try switching your bait to crab or horse mackerel sometimes, and study which fish bite.
+FISH:021:000		A gunnel. Lives in coastal bays and seaweed beds. Its body is so wriggly it looks hard to grab.
+FISH:022:000		A wrasse. Lives near rocky and sandy shores. At night it burrows into the sand to sleep, and starts moving again at dawn.
+FISH:023:000		A scorpionfish. Lives among coastal reefs and loose rocks. Shaped like a sculpin, with a big mouth and a knobbly head.
+FISH:024:000		A snake eel. Some sea snakes are reptiles and some are fish; this one is a fish. By day it lives with just its face poking out of the sand.
+FISH:025:000		A mahi-mahi, also called dolphinfish, but no relation to dolphins. Tough-skinned and a very strong swimmer. Sometimes it leaps out of the water.
+# NOTE pun: the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up.
+FISH:026:000		A gurnard. Lives on the seabed in fairly deep water. Known for its big pectoral fins, and it can make sounds with its swim bladder.
+FISH:027:000		A pomfret. Lives near the bottom of the open sea. Known for its rounded diamond-shaped body and its small mouth.
+FISH:028:000		A conger eel. Lives on muddy bottoms where the current is gentle, like inside fishing harbors. Long and thin, like an eel.
+FISH:029:000		A filefish. Lives in schools on the seabed and around rocks. Rare fish are often caught by casting. Try all kinds of things!
+FISH:030:000		A rig of lures dressed in shiny fish skin. Use it in the harbor or off the breakwater to go after shiny fish like mackerel and horse mackerel.
+# NOTE 030-033 describe the four rigs: sabiki, float, tight-line (myaku, feeling the bite by hand) and casting (nage).
+FISH:031:000		You can see the bite, so it's easy. Handy on rocks and breakwaters that tight-line fishing can't reach.
+FISH:032:000		The simplest way to fish: you feel the bite right in your hand. Good for fish with gentle bites, like mullet.
+FISH:033:000		For fish living on the seabed over sand or rocks away from shore. You might hook a surprisingly big one, like a flounder.
+FISH:037:000		If you have 10 or more, Aunt will fry them for you.
+# NOTE 037-066 are Aunt's cooking hints, one per catch; the cooking words follow the fish-dish list in the glossary.
+FISH:038:000		If you have 10 or more, Aunt will fry them and pickle them in vinegar.
+FISH:039:000		Aunt will grill it with a sweet glaze.
+FISH:040:000		If it's 15 cm or more, Aunt will serve it raw, dressed with its liver.
+FISH:041:000		If it's 20 cm or more, Aunt will make it into sashimi.
+FISH:042:000		If you have 3 or more, Aunt will simmer them in sweet soy sauce.
+FISH:043:000		Aunt will make it into sashimi.
+FISH:044:000		If you have 10 or more, Aunt will simmer them in broth.
+FISH:045:000		Aunt will deep-fry it.
+FISH:046:000		If it's 15 cm or more, Aunt will fry it whole.
+FISH:047:000		If you have 10 or more, Aunt will deep-fry them.
+FISH:048:000		If it's 25 cm or more, Aunt will simmer it in broth.
+FISH:050:000		If you have 5 or more, Aunt will sear them and dress them with sudachi lime.
+FISH:051:000		If it's 18 cm or more, Aunt will salt-grill it whole.
+FISH:052:000		Aunt will steam it whole and pour a thick sauce over it.
+FISH:053:000		This one is poisonous, so you can't eat it.
+FISH:054:000		If it's 20 cm or more, Aunt will simmer it in miso.
+FISH:055:000		If it's 28 cm or more, Aunt will make it into a Japanese-style soup.
+FISH:056:000		Aunt will fry it in butter.
+FISH:057:000		If it's 23 cm or more, Aunt will coat it in curry powder and grill it.
+FISH:058:000		If you have 3 or more, Aunt will clean them and make tempura.
+FISH:059:000		If you have 10 or more, Aunt will make them into a tomato soup.
+FISH:060:000		If you have 3 or more, Aunt will batter them and deep-fry them.
+FISH:062:000		If it's 30 cm or more, Aunt will grill it whole.
+FISH:063:000		If it's 30 cm or more, Aunt will make it into sashimi, with the liver.
+FISH:064:000		If it's 20 cm or more, Aunt will lightly sear it and make sashimi.
+FISH:065:000		If you have 5 or more, Aunt will make tempura out of them whole.
+FISH:066:000		If it's 25 cm or more, Aunt will simmer it in soy sauce.
+FISH:034:000		Fishing Gear
+FISH:034:001		Catch
+# NOTE 001 + 002 make the title "Catch Log"; 001 + 011 make "Catch Log (Total)". The Japanese splits the word choka (catch) the same way.
+FISH:034:002		 Log
+FISH:034:003		Total
+FISH:034:004		Recent
+FISH:034:005		{G:5D7}last 
+# NOTE 005, number, 008, 009 make "(last 24 hours)"; the brackets are the game's own cells.
+FISH:034:008		 hours
+FISH:034:009		{G:5D8}
+FISH:034:010		Rigs
+FISH:034:011		 Log {G:5D7}Total{G:5D8}
+FISH:034:012		 caught
+# NOTE 012-014 are counters after a number (Japanese bi for fish, hai for squid and octopus, mai for flat fish); English needs one word for all three. Shared with FSHL:000:037-039.
+FISH:034:013		 caught
+FISH:034:014		 caught
+FISH:034:015		Use this fish and this recipe?
+FISH:035:000		Ama-aji
+# UNSURE "ama-aji" (literally "sweet horse mackerel") is not one of the 30 catches and has no description; it looks like a leftover placeholder, like the "dummy" fish dish (glossary, A06000:002:24). Left in romaji.

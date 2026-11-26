@@ -1,58 +1,67 @@
 id	speaker	text
-ITEM:000:000		
-ITEM:001:000		
-ITEM:002:000		
-ITEM:003:000		
-ITEM:004:000		
-ITEM:005:000		
-ITEM:006:000		
-ITEM:007:000		
-ITEM:008:000		
-ITEM:009:000		
-ITEM:010:000		
-ITEM:011:000		
-ITEM:012:000		
-ITEM:013:000		
-ITEM:014:000		
-ITEM:015:000		
-ITEM:016:000		
-ITEM:017:000		
-ITEM:018:000		
-ITEM:019:000		
-ITEM:020:000		
-ITEM:021:000		
-ITEM:022:000		
-ITEM:023:000		
-ITEM:024:000		
-ITEM:025:000		
-ITEM:026:000		
-ITEM:027:000		
-ITEM:028:000		
-ITEM:028:001		
-ITEM:028:002		
-ITEM:028:003		
-ITEM:028:004		
-ITEM:028:005		
-ITEM:028:006		
-ITEM:028:007		
-ITEM:028:008		
-ITEM:028:009		
-ITEM:028:010		
-ITEM:028:011		
-ITEM:028:012		
-ITEM:028:013		
-ITEM:028:014		
-ITEM:028:015		
-ITEM:028:016		
-ITEM:028:017		
-ITEM:028:018		
-ITEM:028:019		
-ITEM:028:020		
-ITEM:028:021		
-ITEM:028:022		
-ITEM:028:023		
-ITEM:028:024		
-ITEM:028:025		
-ITEM:028:026		
-ITEM:028:027		
-ITEM:030:000		
+ITEM:000:000		Always go to the radio exercises (morning exercises in the park) during summer break! Kids who stay up till 11 at night oversleep and can't make it.
+# NOTE rajio taiso glossed once, per the glossary.
+ITEM:001:000		A handout from school that gets a mark each time you brush your teeth. You can brush at the bathroom sink. Do your best: three times a day, morning, noon and night!
+ITEM:002:000		They're supposed to be old maps the suigun hid, but somehow they're always in places people long ago wouldn't hide things. Weird, huh?
+ITEM:003:000		A beer bottle I picked up in the sea or by the road. It's made of brown glass. Take it to the store and it's worth 5 yen.
+ITEM:004:000		A Jet Cider bottle. The clear glass is really pretty. Take it to the store and it's worth 10 yen.
+ITEM:005:000		A big juice bottle that looks like it'd fill you right up. Take it to the store and it's worth 30 yen.
+ITEM:006:000		The key that drains the reservoir pond, borrowed from the Shiroyas' house. Think really hard about where it's used.
+# NOTE the key's name stays literal (glossary; callback D06000:001:13 / G07000:000:29).
+ITEM:007:000		"Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car?
+# NOTE pun: "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver".
+ITEM:008:000		Now I can always tell the time. Don't forget to put it back in Grandma's room before going home.
+ITEM:009:000		The magnifying glass that came with the bug-catching kit. With this, even the tiniest bug looks nice and big.
+ITEM:010:000		A super-amazing plastic tank made of deluxe plastic. I saved up and finally bought it. It's my real treasure!
+ITEM:011:000		A strawberry case from Tomoko that works as a tank too. It crackles when you touch it. Look inside and you see sparkly light.
+ITEM:012:000		A long, long board from the hill behind the school. Carrying a board this long around... I'm surprisingly tough and strong.
+ITEM:013:000		A longish board I found by the stream at school. It's just the right length, but it smells a little moldy.
+ITEM:014:000		A shortish board I found behind the school. Picking up stuff like this... what am I even going to do with it?
+ITEM:015:000		A short board I found on the hill behind the school. If Aunt ever loses her cutting board, I'll give her this one instead!
+ITEM:016:000		"Stolen" is such a nasty word. I just borrowed it without asking. I'll totally give it back someday. But sorry if I forget.
+ITEM:017:000		Nails for something important, bought at Yoshida's. With these I can fix the bridge... Are they good for anything else?
+ITEM:018:000		With this, your teeth will sparkle. A toothbrush set that gets you ready for a date. I kind of love these little travel ones.
+ITEM:019:000		My very, very important wallet. I keep it on me all the time. When I swim in the sea, the inside gets a little wet sometimes.
+ITEM:020:000		A ferry ticket book from Yoshida's. 150 yen is a lot, but it's good for 5 rides. So how much is one ride?
+ITEM:021:000		I found it at the top of the mountain. It says "Voucher for a dreamy space station." Amazing, huh?
+# NOTE the Space Base voucher (glossary, H06000:001:01), exchanged for Station 21.
+ITEM:022:000		I found it near the post office. You'd be in trouble without this in math class. I should give it back to Tomoko soon.
+ITEM:023:000		A letter for Uncle's house that the post office gave me to bring. Postal code 714-77, 1 Maehama, Kocchi Island, Ogo City. To Mr. Yukio Shimanami.
+# NOTE the address uses the kochi-fish spelling of Kocchi (glossary). Ogo is the glossary's reading of the city (UNSURE there).
+ITEM:024:000		A letter for Manga Big Sis that the post office gave me to bring. 1 Maehama, Kocchi Island. To Miss Noa Shimanami. Is it about some kind of prize draw?
+ITEM:025:000		A letter for Kimiko that the post office gave me to bring. The sender is... it might be a secret, so let's not read it.
+ITEM:026:000		The real old map, found at last. "Join the power, heart and weight of seven and the door will open. That is the proof of friendship."
+# NOTE callback: must match F08000:000:19 and F24000:000:11 (bible), not drafted yet; this wording is the proposal.
+ITEM:027:000		A photo we took to remember everyone's summer. I'll never, ever, for sure, probably forget that summer.
+# NOTE "zettai kitto, tabun wasurenai": the joke is the slide from "definitely" to "probably". Callback C08004:000:10 ("for everyone's summer memories").
+ITEM:028:000		Radio Exercise Card
+ITEM:028:001		Toothbrushing Calendar
+ITEM:028:002		Old Map
+ITEM:028:003		Beer Bottle
+ITEM:028:004		Juice Bottle
+ITEM:028:005		Juice Bottle (Big)
+ITEM:028:006		Key That Drains the Reservoir Pond
+ITEM:028:007		Stolen Screwdriver
+ITEM:028:008		Alarm Clock
+ITEM:028:009		Magnifying Glass
+ITEM:028:010		Plastic Tank
+ITEM:028:011		Strawberry Case
+ITEM:028:012		Long Board
+ITEM:028:013		Longish Board
+ITEM:028:014		Shortish Board
+ITEM:028:015		Short Board
+ITEM:028:016		Stolen Hammer
+ITEM:028:017		Nails
+ITEM:028:018		Toothbrush Set
+ITEM:028:019		Wallet
+ITEM:028:020		Ferry Tickets
+# NOTE josen kippu, "boarding ticket": the 5-ride ticket book (ITEM:020:000).
+ITEM:028:021		Space Base Voucher
+ITEM:028:022		Tomoko's Ruler Set
+ITEM:028:023		Letter for Uncle's House
+ITEM:028:024		Letter for Manga Big Sis
+ITEM:028:025		Letter for Kimiko
+ITEM:028:026		The Real Old Map
+ITEM:028:027		Souvenir Photo
+ITEM:030:000		My Stuff Guide
+# NOTE mochimono daihyakka, "belongings encyclopedia": the item screen title, also used in the Summer Memories menu (MEMO:003:026, 144 px), so kept short.

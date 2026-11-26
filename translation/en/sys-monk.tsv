@@ -1,64 +1,68 @@
 id	speaker	text
-MONK:000:000		
-MONK:001:000		
-MONK:002:000		
-MONK:003:000		
-MONK:004:000		
-MONK:005:000		
-MONK:006:000		
-MONK:007:000		
-MONK:008:000		
-MONK:009:000		
-MONK:010:000		
-MONK:011:000		
-MONK:012:000		
-MONK:013:000		
-MONK:014:000		
-MONK:015:000		
-MONK:016:000		
-MONK:017:000		
-MONK:018:000		
-MONK:019:000		
-MONK:020:000		
-MONK:021:000		
-MONK:022:000		
-MONK:023:000		
-MONK:024:000		
-MONK:025:000		
-MONK:026:000		
-MONK:027:000		
-MONK:028:000		
-MONK:029:000		
-MONK:030:000		
-MONK:031:000		
-MONK:031:001		
-MONK:031:002		
-MONK:031:003		
-MONK:031:004		
-MONK:031:005		
-MONK:031:006		
-MONK:031:007		
-MONK:031:008		
-MONK:031:009		
-MONK:031:010		
-MONK:031:011		
-MONK:031:012		
-MONK:031:013		
-MONK:031:014		
-MONK:031:015		
-MONK:031:016		
-MONK:031:017		
-MONK:031:018		
-MONK:031:019		
-MONK:031:020		
-MONK:031:021		
-MONK:031:022		
-MONK:031:023		
-MONK:031:024		
-MONK:031:025		
-MONK:031:026		
-MONK:031:027		
-MONK:031:028		
-MONK:031:029		
-MONK:031:030		
-MONK:033:000		
+MONK:000:000		Leader of the Holy Six. He pulled off the Great U-Turn Rush Counterattack. They call him "Super Godspeed".
+# NOTE 000-030 are the bios of the 31 Rubber-Monsters, in the order of the names (031). The Japanese set them as narrow vertical columns; English is plain running text. Team names: Ryushin Roku-seitai = "the Holy Six" (heroes), Kyoso Roku-jadan = "the Wicked Six" (villains); "U-turn rush" is the holiday traffic jam home, used as a battle name.
+MONK:001:000		A stubborn old hermit hiding deep in the forest. He hates dealing with others, but this is no time for that.
+MONK:002:000		He didn't join the Great Counterattack, but he won't forgive anyone who uses the chaos to steal choco batteries!
+# NOTE choko denchi: the chocolate batteries that power the Rubber-Monsters (a nod to Monster Chocolate).
+MONK:003:000		One of the Wicked Six. He lost to High Speed Linear in the Great Counterattack and can't stop thinking about him.
+MONK:004:000		Vice-captain of the Holy Six and Super Godspeed Brightman's little buddy. A big hero of the Great Counterattack on the Wicked Six.
+MONK:005:000		One of the Holy Six. Has a strong sense of justice and never bends the rules. Bull the Daughter's little brother.
+MONK:006:000		One of the Holy Six. A firefighting expert who saved the Great Tree Forest from burning down. He's courting Tall Girl.
+MONK:007:000		One of the Holy Six. He's No. 1 at carrying the hurt and the sick. Secretly has a crush on Tall Girl.
+MONK:008:000		Does high-up rescues for the Angel Rescue Corps. She has a cute face, but rumor says she's murky inside.
+MONK:009:000		In real strength, the No. 2 of the Wicked Six. Full of ambition, he's after the top spot.
+MONK:010:000		A fickle lone wolf who sides with the Holy Six or the Wicked Six, depending on his mood.
+MONK:011:000		One of the Wicked Six. A big eater who loves choco batteries. He joined the Blitz because chocolate lured him in.
+MONK:012:000		Despite his looks he's a peace-lover who hates fighting, but he shows no mercy to anyone who gets in the way of his work.
+MONK:013:000		Member No. 1 of the special unit "Moon Ring". Spying is his real job, but he serves a meal to anyone who's hungry.
+MONK:014:000		The evil boss who led the Wicked Six in the Midnight Liner Blitz. He holds the title "Heavenly General of Digging".
+MONK:015:000		Member No. 2 of the special unit "Moon Ring". Unlike her little brother, she's a big sis who doesn't sweat the small stuff.
+MONK:016:000		Gentle and strong. A hard worker who's happiest when he's plowing the land on the farm.
+MONK:017:000		Carries the wounded for the Angel Rescue Corps. Innocent and easygoing, so everyone loves him.
+MONK:018:000		One of the Wicked Six. Great at hauling: he carries loads of the choco batteries harvested from the Wheel Tree.
+MONK:019:000		One of the Wicked Six. His attacks from the water are strong, but his belly is his weak spot, so Screw Submarine is his natural enemy.
+MONK:020:000		One of the Three Marine Heroes. Moves underwater without being spotted, then lands a crushing blow.
+MONK:021:000		One of the Three Marine Heroes. In the Great Counterattack he fought Fat Boy XL for half a day, and neither one won.
+MONK:022:000		Member No. 3 of the special unit "Moon Ring". Can explore to the ends of the earth. Very tough in the cold.
+MONK:023:000		An optimist to the core. He had fun watching both the takeover of the Great Tree Forest and the Holy Six's Great Counterattack.
+MONK:024:000		One of the Three Marine Heroes. Fights with unbeatable defense and huge strength. But his hobby is napping.
+MONK:025:000		A who-knows-who guy who does who-knows-what in who-knows-where.
+# NOTE the Japanese repeats "yoku wakaranai" (no idea) three times; English keeps the triple.
+MONK:026:000		One of the Holy Six. Great at scouting. His little sister went missing in the Blitz, and he's been searching ever since.
+MONK:027:000		Hauls huge loads through the sky. Always coolly weighs profit and loss, so he rarely joins the fighting.
+MONK:028:000		A mysterious beauty on transport duty for the Angel Rescue Corps. She was hurt in the Blitz and lost her memory.
+MONK:029:000		A legend who is hardly ever seen. Some say his power doesn't even come from choco batteries.
+MONK:030:000		A supreme being who lives in the heavens, beyond all things. They say it appears when the fighting on the ground gets out of hand.
+MONK:031:000		Brightman
+# NOTE 031 names follow the glossary (D-009.12 family), except the four the glossary marks UNSURE as half Japanese, translated here for meaning: Man of the Food Stall (yatai), Big Haul Fisher (tairyo), Adventure Antarctica (nankyoku), The Sunflower (himawari). Shared with the eraser-sumo list KESI:003:000-030 (176 px).
+MONK:031:001		Mokumoku-jii
+MONK:031:002		The Kaisoku
+MONK:031:003		Cable Master
+MONK:031:004		High Speed Linear
+MONK:031:005		Patrol Kid
+MONK:031:006		Fire Fighter
+MONK:031:007		Super Wanwan Nine
+MONK:031:008		Tall Girl
+MONK:031:009		Super Great
+MONK:031:010		Autobai Joe
+MONK:031:011		Bus the Local
+MONK:031:012		Small Carrier
+MONK:031:013		Man of the Food Stall
+MONK:031:014		Killer Shovel
+MONK:031:015		Bull the Daughter
+MONK:031:016		Busy Worker
+MONK:031:017		Tug Boy
+MONK:031:018		Fat Boy XL
+MONK:031:019		Sea Worker
+MONK:031:020		Screw Submarine
+MONK:031:021		Big Haul Fisher
+MONK:031:022		Adventure Antarctica
+MONK:031:023		Ocean Holiday
+MONK:031:024		The Sunflower
+MONK:031:025		Mister Swan
+MONK:031:026		Cessna the Oldie
+MONK:031:027		Jumbo Flighter
+MONK:031:028		Miss Propeller
+MONK:031:029		Space Express
+MONK:031:030		Station 21
+MONK:033:000		Rubber-Monsters

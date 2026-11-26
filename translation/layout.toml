@@ -88,7 +88,7 @@ max_px = 336   # S08: the longest Japanese row (21 cells x 16 px); not yet seen 
 [system.TRAD]
 max_px = 64   # S08: the longest Japanese row (2 cells x 16 px); not yet seen in PPSSPP
 [system.VIEW]
-max_px = 176   # S08: the longest Japanese row (11 cells x 16 px); not yet seen in PPSSPP
+max_px = 208   # S08: widened for "Counter Lv2: Thr/Grab/Push" (198 px); the Japanese row is 11 cells; not yet seen in PPSSPP
 [system.MSUM]
 max_px = 288   # S08: the longest Japanese row (18 cells x 16 px); not yet seen in PPSSPP
 [system.KESI]

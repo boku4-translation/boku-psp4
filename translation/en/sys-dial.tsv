@@ -1,270 +1,335 @@
 id	speaker	text
-DIAL:000:000		
-DIAL:000:001		
-DIAL:000:002		
-DIAL:000:003		
-DIAL:000:004		
-DIAL:000:005		
-DIAL:000:006		
-DIAL:000:007		
-DIAL:000:008		
-DIAL:000:009		
-DIAL:000:010		
-DIAL:000:011		
-DIAL:000:012		
-DIAL:000:013		
-DIAL:000:014		
-DIAL:000:015		
-DIAL:000:016		
-DIAL:000:017		
-DIAL:000:018		
-DIAL:000:019		
-DIAL:000:020		
-DIAL:000:021		
-DIAL:000:022		
-DIAL:000:023		
-DIAL:000:024		
-DIAL:000:025		
-DIAL:000:026		
-DIAL:000:027		
-DIAL:000:028		
-DIAL:000:029		
-DIAL:000:030		
-DIAL:000:031		
-DIAL:000:032		
-DIAL:000:033		
-DIAL:000:034		
-DIAL:000:035		
-DIAL:000:036		
-DIAL:000:037		
-DIAL:000:038		
-DIAL:000:039		
-DIAL:000:040		
-DIAL:000:041		
-DIAL:000:042		
-DIAL:000:043		
-DIAL:000:044		
-DIAL:000:045		
-DIAL:000:046		
-DIAL:000:047		
-DIAL:000:048		
-DIAL:000:049		
-DIAL:000:050		
-DIAL:000:051		
-DIAL:000:052		
-DIAL:000:053		
-DIAL:000:054		
-DIAL:000:055		
-DIAL:000:056		
-DIAL:000:057		
-DIAL:000:058		
-DIAL:000:059		
-DIAL:000:060		
-DIAL:000:061		
-DIAL:000:062		
-DIAL:000:063		
-DIAL:000:064		
-DIAL:000:065		
-DIAL:000:066		
-DIAL:000:067		
-DIAL:000:068		
-DIAL:000:069		
-DIAL:000:070		
-DIAL:000:071		
-DIAL:000:072		
-DIAL:000:073		
-DIAL:000:074		
-DIAL:000:075		
-DIAL:000:076		
-DIAL:000:077		
-DIAL:000:078		
-DIAL:000:079		
-DIAL:000:080		
-DIAL:000:081		
-DIAL:000:082		
-DIAL:000:083		
-DIAL:000:084		
-DIAL:000:085		
-DIAL:000:086		
-DIAL:000:087		
-DIAL:000:088		
-DIAL:000:089		
-DIAL:000:090		
-DIAL:000:091		
-DIAL:000:092		
-DIAL:000:093		
-DIAL:000:094		
-DIAL:000:095		
-DIAL:000:096		
-DIAL:000:097		
-DIAL:000:098		
-DIAL:000:099		
-DIAL:000:100		
-DIAL:000:101		
-DIAL:000:102		
-DIAL:000:103		
-DIAL:000:104		
-DIAL:000:105		
-DIAL:000:106		
-DIAL:000:107		
-DIAL:000:108		
-DIAL:000:109		
-DIAL:000:110		
-DIAL:000:111		
-DIAL:000:112		
-DIAL:000:113		
-DIAL:000:114		
-DIAL:000:115		
-DIAL:000:116		
-DIAL:000:117		
-DIAL:000:118		
-DIAL:000:119		
-DIAL:000:120		
-DIAL:000:121		
-DIAL:000:122		
-DIAL:000:123		
-DIAL:000:124		
-DIAL:000:125		
-DIAL:000:126		
-DIAL:000:127		
-DIAL:000:128		
-DIAL:000:129		
-DIAL:000:130		
-DIAL:000:131		
-DIAL:000:132		
-DIAL:000:133		
-DIAL:000:134		
-DIAL:000:135		
-DIAL:000:136		
-DIAL:000:137		
-DIAL:000:138		
-DIAL:000:139		
-DIAL:000:140		
-DIAL:000:141		
-DIAL:000:142		
-DIAL:000:143		
-DIAL:000:144		
-DIAL:000:145		
-DIAL:000:146		
-DIAL:000:147		
-DIAL:000:148		
-DIAL:000:149		
-DIAL:000:150		
-DIAL:001:000		
-DIAL:001:001		
-DIAL:001:002		
-DIAL:001:003		
-DIAL:001:004		
-DIAL:001:005		
-DIAL:001:006		
-DIAL:001:007		
-DIAL:001:008		
-DIAL:001:009		
-DIAL:001:010		
-DIAL:001:011		
-DIAL:001:012		
-DIAL:001:013		
-DIAL:001:014		
-DIAL:001:015		
-DIAL:001:016		
-DIAL:001:017		
-DIAL:001:018		
-DIAL:001:019		
-DIAL:001:020		
-DIAL:001:021		
-DIAL:001:022		
-DIAL:001:023		
-DIAL:001:024		
-DIAL:001:025		
-DIAL:001:026		
-DIAL:001:027		
-DIAL:001:028		
-DIAL:001:029		
-DIAL:002:000		
-DIAL:002:001		
-DIAL:002:002		
-DIAL:002:003		
-DIAL:002:004		
-DIAL:002:005		
-DIAL:002:006		
-DIAL:002:007		
-DIAL:002:008		
-DIAL:002:009		
-DIAL:002:010		
-DIAL:002:011		
-DIAL:002:012		
-DIAL:002:013		
-DIAL:002:014		
-DIAL:002:015		
-DIAL:002:016		
-DIAL:002:017		
-DIAL:002:018		
-DIAL:002:019		
-DIAL:003:000		
-DIAL:003:001		
-DIAL:003:002		
-DIAL:003:003		
-DIAL:003:004		
-DIAL:003:005		
-DIAL:003:006		
-DIAL:003:007		
-DIAL:003:008		
-DIAL:003:009		
-DIAL:004:000		
-DIAL:004:001		
-DIAL:004:002		
-DIAL:004:003		
-DIAL:004:004		
-DIAL:004:006		
-DIAL:004:007		
-DIAL:004:008		
-DIAL:004:009		
-DIAL:004:010		
-DIAL:004:011		
-DIAL:004:012		
-DIAL:004:013		
-DIAL:004:014		
-DIAL:004:016		
-DIAL:004:017		
-DIAL:004:018		
-DIAL:004:020		
-DIAL:004:021		
-DIAL:004:022		
-DIAL:004:023		
-DIAL:004:026		
-DIAL:004:027		
-DIAL:004:028		
-DIAL:004:029		
-DIAL:004:030		
-DIAL:004:031		
-DIAL:004:032		
-DIAL:004:034		
-DIAL:004:035		
-DIAL:004:036		
-DIAL:004:037		
-DIAL:004:038		
-DIAL:004:039		
-DIAL:004:040		
-DIAL:004:041		
-DIAL:004:042		
-DIAL:004:043		
-DIAL:004:045		
-DIAL:004:046		
-DIAL:004:047		
-DIAL:004:048		
-DIAL:004:049		
-DIAL:004:050		
-DIAL:004:051		
-DIAL:004:052		
-DIAL:004:053		
-DIAL:004:054		
-DIAL:004:055		
-DIAL:004:056		
-DIAL:004:057		
-DIAL:004:058		
-DIAL:004:059		
-DIAL:004:060		
-DIAL:004:061		
-DIAL:004:062		
-DIAL:004:063		
-DIAL:004:064		
+DIAL:000:000		Asian Swallowtail
+DIAL:000:001		Yellow Swallowtail
+DIAL:000:002		Spangle
+DIAL:000:003		Red Helen
+DIAL:000:004		Great Mormon
+DIAL:000:005		Long-tailed Swallowtail
+# NOTE no common English name (Papilio macilentus); descriptive, literal 'long-tail swallowtail'
+DIAL:000:006		Chinese Peacock
+DIAL:000:007		Alpine Black Swallowtail
+DIAL:000:008		Chinese Windmill
+DIAL:000:009		Common Bluebottle
+DIAL:000:010		Common Jay
+DIAL:000:011		Dragon Swallowtail
+# NOTE Sericinus montela; 'dragontail' names are used for it; literal 'thin-tail butterfly'
+DIAL:000:012		Cabbage White
+DIAL:000:013		Gray-veined White
+DIAL:000:014		Common Grass Yellow
+DIAL:000:015		Pale Clouded Yellow
+DIAL:000:016		Great Orange Tip
+DIAL:000:017		Dryad
+DIAL:000:018		Bushbrown
+DIAL:000:019		Woodland Brown
+DIAL:000:020		Black Treebrown
+# NOTE Lethe diana; no settled English name, literal 'black shade butterfly'
+DIAL:000:021		Japanese Labyrinth
+# NOTE Neope goschkevitschii; literal 'village yellow-dappled shade'
+DIAL:000:022		Scarlet Ringlet
+# NOTE Erebia neriene; literal 'red shade butterfly'
+DIAL:000:023		Asian Comma
+DIAL:000:024		Indian Red Admiral
+DIAL:000:025		Blue Admiral
+DIAL:000:026		Comma
+DIAL:000:027		Mourning Cloak
+DIAL:000:028		Peacock Butterfly
+DIAL:000:029		Dead Leaf Butterfly
+DIAL:000:030		Map Butterfly
+# NOTE Araschnia burejana, the Asian cousin of the European map butterfly
+DIAL:000:031		Scarce Tortoiseshell
+DIAL:000:032		Great Purple Emperor
+DIAL:000:033		Hestina Siren
+# NOTE Hestina persimilis; literal 'sesame-dappled butterfly'
+DIAL:000:034		Lesser Purple Emperor
+DIAL:000:035		Common Map
+DIAL:000:036		Constable
+DIAL:000:037		Indian Fritillary
+DIAL:000:038		Silver-washed Fritillary
+DIAL:000:039		White Admiral
+DIAL:000:040		Three-lined Sailer
+# NOTE Neptis philyra; literal 'three-stripe butterfly'
+DIAL:000:041		Starry Sailer
+# NOTE Neptis pryeri; literal 'star three-stripe'
+DIAL:000:042		Common Sailer
+DIAL:000:043		Snout Butterfly
+DIAL:000:044		Paper Kite
+DIAL:000:045		Chestnut Tiger
+DIAL:000:046		Forest Pierrot
+DIAL:000:047		Angled Sunbeam
+DIAL:000:048		Small Copper
+DIAL:000:049		Pale Grass Blue
+DIAL:000:050		Holly Blue
+DIAL:000:051		Short-tailed Blue
+DIAL:000:052		Brilliant Green Hairstreak
+# NOTE Chrysozephyrus brillantinus
+DIAL:000:053		Japanese Oakblue
+DIAL:000:054		Orange Hairstreak
+# NOTE Japonica lutea; literal 'red little blue'
+DIAL:000:055		Pea Blue
+DIAL:000:056		Oriental Green Hairstreak
+# NOTE Favonius orientalis; literal 'big green little blue'
+DIAL:000:057		Japanese Elfin
+# NOTE Callophrys ferrea; literal 'little swallow'
+DIAL:000:058		Powdered Oakblue
+DIAL:000:059		Long-tailed Hairstreak
+# NOTE Araragi enthea; literal 'long-tail little blue'
+DIAL:000:060		Loomis's Blue
+# NOTE Panchala ganesa loomisi, named after Loomis
+DIAL:000:061		Daimyo Skipper
+# NOTE Daimio tethys (pied flat); daimyo = feudal lord
+DIAL:000:062		Awlking
+DIAL:000:063		Straight Swift
+DIAL:000:064		Red-striped Jewel Bug
+# NOTE Poecilocoris lewisi; jewel bugs are shield bugs
+DIAL:000:065		Giant Jewel Bug
+# NOTE Eucorysses grandis
+DIAL:000:066		Brocade Jewel Bug
+# NOTE Poecilocoris splendidulus; literal 'brocade golden stink bug'
+DIAL:000:067		Green Stink Bug
+DIAL:000:068		Heart Shield Bug
+# NOTE Sastragala esakii, which has a heart mark on its back
+DIAL:000:069		Leaf-footed Bug
+# NOTE Homoeocerus unipunctatus; literal 'big cloud-edge stink bug'
+DIAL:000:070		Seven-spot Ladybug
+DIAL:000:071		Turtle Ladybug
+# NOTE Aiolocaria hexaspilota; literal 'turtle-shell ladybug'
+DIAL:000:072		Two-spot Ladybug
+DIAL:000:073		Black-bellied Ladybug
+# NOTE Callicaria superba; literal 'black-belly big ladybug'
+DIAL:000:074		Giant Weevil
+DIAL:000:075		Heike Firefly
+DIAL:000:076		Miyama Stag Beetle
+# NOTE Lucanus maculifemoratus; miyama = deep mountains, the usual English name keeps it
+DIAL:000:077		Giant Stag Beetle
+# NOTE ookuwagata, Dorcus hopei; the kids' bug King Ookuwa X is named after it
+DIAL:000:078		Small Stag Beetle
+DIAL:000:079		Saw Stag Beetle
+DIAL:000:080		Red-Legged Stag Beetle
+DIAL:000:081		Oni Stag Beetle
+# NOTE Prismognathus angularis; oni = ogre. Names 076-093 match the sumo list (work/s08/glossary-sumo.md)
+DIAL:000:082		Flat Stag Beetle
+# NOTE hiratakuwagata; the kids' bug Hiratan is named after it
+DIAL:000:083		Rhinoceros Beetle
+DIAL:000:084		Rhinoceros Beetle (F)
+# NOTE the Japanese uses the female sign, which our font lacks; matches the sumo list's 'Rhino Beetle (F)'
+DIAL:000:085		Green Flower Chafer
+DIAL:000:086		White-Striped Longhorn
+DIAL:000:087		Thinwing Longhorn
+# NOTE Megopis sinica; literal 'thin-wing longhorn'
+DIAL:000:088		Rosalia Longhorn
+# NOTE Rosalia batesi; literal 'blue-star longhorn'
+DIAL:000:089		Giant Ground Beetle
+DIAL:000:090		Snail Hunter
+# NOTE Damaster blaptoides, a ground beetle; literal 'snail wearer', it pushes its head into snail shells
+DIAL:000:091		Tiger Beetle
+DIAL:000:092		Giant Asian Mantis
+DIAL:000:093		Chinese Mantis
+DIAL:000:094		Yellow Damselfly
+DIAL:000:095		Feather-legged Damselfly
+# NOTE Platycnemis; literal 'sumo-referee-fan dragonfly', for its flat legs
+DIAL:000:096		Ruler Damselfly
+# NOTE Copera annulata; its banded body looks like a ruler (monosashi)
+DIAL:000:097		River Damselfly
+DIAL:000:098		Ancient Dragonfly
+# NOTE Epiophlebia superstes, the relict dragonfly; literal 'old-times dragonfly'
+DIAL:000:099		Lesser Emperor
+DIAL:000:100		Golden-ringed Dragonfly
+DIAL:000:101		Fan-tailed Dragonfly
+# NOTE Sinictinogomphus clavatus; literal 'hand-fan dragonfly'
+DIAL:000:102		White-tailed Skimmer
+DIAL:000:103		Butterfly Dragonfly
+DIAL:000:104		Autumn Darter
+DIAL:000:105		Dobsonfly
+DIAL:000:106		Little Spring Cicada
+# NOTE Euterpnosia chibensis
+DIAL:000:107		Nii-nii Cicada
+# NOTE Platypleura kaempferi; named for its song, as English sources do
+DIAL:000:108		Evening Cicada
+# NOTE higurashi, Tanna japonensis, sings at dusk
+DIAL:000:109		Tsuku-tsuku Cicada
+# NOTE tsukutsukuboushi, Meimuna opalifera, named for its song
+DIAL:000:110		Min-min Cicada
+# NOTE Hyalessa maculaticollis, named for its song
+DIAL:000:111		Ezo Cicada
+# NOTE Lyristes japonicus; Ezo = old name for Hokkaido
+DIAL:000:112		Large Brown Cicada
+DIAL:000:113		Bear Cicada
+DIAL:000:114		Chi-chi Cicada
+# NOTE Kosemia radiator, named for its song
+DIAL:000:115		Cicada Shell
+DIAL:000:116		Twig Stick Insect
+# NOTE Phraortes illepidus; literal 'branch stick insect'
+DIAL:000:117		Winged Stick Insect
+# NOTE Micadina; literal 'flying stick insect'
+DIAL:000:118		Slant-faced Grasshopper
+DIAL:000:119		Migratory Locust
+DIAL:000:120		Wheel Grasshopper
+# NOTE Gastrimargus marmoratus; literal 'wheel grasshopper' (the rings on its wings)
+DIAL:000:121		Rice Grasshopper
+DIAL:000:122		Piggyback Grasshopper
+# NOTE Atractomorpha lata; literal, the small male rides on the female's back
+DIAL:000:123		Pygmy Grasshopper
+DIAL:000:124		Katydid
+DIAL:000:125		Bush Katydid
+# NOTE Tettigonia orientalis; literal 'thicket cutter'
+DIAL:000:126		Conehead Katydid
+# NOTE Ruspolia lineosa; literal 'grass cutter'
+DIAL:000:127		Meadow Katydid
+# NOTE Conocephalus; literal 'bamboo-grass cutter'
+DIAL:000:128		Horse-driver Katydid
+# NOTE Hexacentrus japonicus; literal 'horse chaser', its song sounds like a horse driver's call
+DIAL:000:129		Sickle Katydid
+# NOTE Phaneroptera falcata, the sickle-bearing bush cricket; literal 'dew bug'
+DIAL:000:130		Bridle Katydid
+# NOTE Mecopoda niponensis; literal 'horse-bit bug', its song clanks like a bridle
+DIAL:000:131		Emma Field Cricket
+DIAL:000:132		Bell Cricket
+DIAL:000:133		Pine Cricket
+DIAL:000:134		Tree Cricket
+DIAL:000:135		Bell-ringer Cricket
+# NOTE Ornebius kanetataki; literal 'bell tapper'
+DIAL:000:136		Spotted Camel Cricket
+DIAL:000:137		Mole Cricket
+DIAL:000:138		Earwig
+DIAL:000:139		Pill Bug
+DIAL:000:140		Water Strider
+DIAL:000:141		Giant Water Strider
+DIAL:000:142		Diving Beetle
+DIAL:000:143		Striped Diving Beetle
+DIAL:000:144		Water Scavenger Beetle
+DIAL:000:145		Whirligig Beetle
+DIAL:000:146		Backswimmer
+DIAL:000:147		Water Scorpion
+DIAL:000:148		Water Mantis
+DIAL:000:149		Giant Water Bug
+DIAL:000:150		Hermit Crab
+DIAL:001:000		Horse Mackerel
+DIAL:001:001		Sardinella
+DIAL:001:002		Kisslip Cuttlefish
+# NOTE kaminari-ika (Sepia lycidas), literal 'thunder squid'; the English name fits the 'kiss mark' joke at DIAS:002
+DIAL:001:003		Spineless Squid
+# NOTE shiriyake-ika (Sepiella japonica, the Japanese spineless cuttlefish), literal 'burnt-bottom squid'; 'Spineless Cuttlefish' is 143px, over the fishing log's 128px (FSHL), so squid; restore it if FSHL is widened
+DIAL:001:004		Bigfin Reef Squid
+DIAL:001:005		Bobtail Squid
+DIAL:001:006		Octopus
+DIAL:001:007		Webfoot Octopus
+DIAL:001:008		Long-arm Octopus
+DIAL:001:009		Tongue Sole
+DIAL:001:010		Marbled Flounder
+DIAL:001:011		Stone Flounder
+DIAL:001:012		Halibut
+DIAL:001:013		Black Sea Bream
+DIAL:001:014		Red Sea Bream
+DIAL:001:015		Striped Beakfish
+DIAL:001:016		Striped Puffer
+# NOTE shimafugu (Takifugu xanthopterus)
+DIAL:001:017		Mackerel
+DIAL:001:018		Sea Bass
+DIAL:001:019		Cutlassfish
+DIAL:001:020		Mullet
+DIAL:001:021		Gunnel
+DIAL:001:022		Rainbow Wrasse
+# NOTE kyuusen (Parajulis poecilepterus), the multicolorfin rainbowfish, a wrasse
+DIAL:001:023		Scorpionfish
+DIAL:001:024		Sea Snake
+DIAL:001:025		Mahi-mahi
+DIAL:001:026		Gurnard
+DIAL:001:027		Pomfret
+DIAL:001:028		Conger Eel
+DIAL:001:029		Filefish
+# NOTE umazurahagi (black scraper), literal 'horse-face filefish'; the horse face is said in DIAS:029 and the dish rows. 'Horse-face Filefish' (136px) does not fit FSHL 128px
+DIAL:002:000		You can write in your picture diary
+DIAL:002:001		as many times a day as you like.
+DIAL:002:002		When something comes up to write about,
+DIAL:002:003		try writing it down right away!
+DIAL:002:004		You can also open the diary from the sub-screen.
+DIAL:002:005		If you think of something while you're out,
+DIAL:002:006		you can write it anytime, anywhere you like.
+DIAL:002:007		But there doesn't seem to be anything
+DIAL:002:008		to write about right now.
+DIAL:002:009		Write in your picture diary and go to bed?
+DIAL:002:010		Yes
+DIAL:002:011		No
+DIAL:002:012		Now write
+DIAL:002:013		a caption.
+DIAL:002:014		Simple
+# NOTE caption style: the short version
+DIAL:002:015		Detailed
+# NOTE caption style shikkari ('properly'): the longer, fuller version
+DIAL:002:016		Poem
+# NOTE caption style poemu: the cheeky, fanciful version
+DIAL:002:017		Great!
+DIAL:002:018		Okay
+DIAL:002:019		Boring
+DIAL:003:000		0
+DIAL:003:001		1
+DIAL:003:002		2
+DIAL:003:003		3
+DIAL:003:004		4
+DIAL:003:005		5
+DIAL:003:006		6
+DIAL:003:007		7
+DIAL:003:008		8
+DIAL:003:009		9
+DIAL:004:000		Uncle's House
+DIAL:004:001		Beach by Uncle's House
+DIAL:004:002		Near Yoshida's
+DIAL:004:003		In Front of Uncle's House
+DIAL:004:004		Fork Behind the House
+DIAL:004:006		The Graves (Cemetery)
+DIAL:004:007		Kocchi Island Breakwater
+DIAL:004:008		Road to the Breakwater
+DIAL:004:009		In Front of the Big Mansion
+DIAL:004:010		Near the Post Office
+DIAL:004:011		Near the Jizo Statue
+# NOTE o-jizou-sama, the roadside stone statue of the children's guardian
+DIAL:004:012		Behind Uncle's House
+DIAL:004:013		Kocchi Island Mikan Orchard
+DIAL:004:014		School Playground
+DIAL:004:016		Beside the School Field
+DIAL:004:017		Beside the School
+DIAL:004:018		Inside the School
+DIAL:004:020		By the Bridge
+DIAL:004:021		Shiomachi Pier
+DIAL:004:022		Near the Bus Stop
+DIAL:004:023		The Secret Base
+DIAL:004:026		Acchi Island Port
+DIAL:004:027		Hill Above Acchi Port
+DIAL:004:028		Near Acchi Pond
+DIAL:004:029		Big House on Acchi Island
+DIAL:004:030		Acchi Island Mikan Orchard
+DIAL:004:031		Acchi Cape on Acchi Island
+DIAL:004:032		By the Junk Car
+DIAL:004:034		Under the Expressway
+DIAL:004:035		Acchi Forest
+DIAL:004:036		Acchi Island Shrine
+DIAL:004:037		Cape Facing Tonari Island
+DIAL:004:038		Wasure Island Secret Cove
+DIAL:004:039		Wasure Island
+DIAL:004:040		Inside the Big House's Storehouse
+DIAL:004:041		Kocchi Island Expressway
+DIAL:004:042		Kocchi Forest
+DIAL:004:043		Kocchi Forest Secret Garden
+DIAL:004:045		The Star Field
+DIAL:004:046		Kocchi Island Rice Paddies
+DIAL:004:047		Far Beach Swimming Area
+# UNSURE glossary has 'the Far Beach' as UNSURE for Mukou-hama; follow its final ruling
+DIAL:004:048		Kodomo Island Quarry
+DIAL:004:049		Kodomo Island Rocky Shore
+DIAL:004:050		Tonari Island Castle Wall Ruins
+DIAL:004:051		Tonari Island Cabbage Field
+DIAL:004:052		Tonari Island Meadow
+DIAL:004:053		Tonari Island Crossroads
+DIAL:004:054		Tonari Island Sunrise Cape
+# UNSURE glossary has 'Sunrise Cape' as UNSURE for Asayake-misaki; follow its final ruling
+DIAL:004:055		Near Tonari Island's Summit
+DIAL:004:056		Tonari Island Deep Forest
+DIAL:004:057		Tonari Island High Cliff
+DIAL:004:058		Tonari Island Back Woods
+DIAL:004:059		In Front of the Old Castle
+DIAL:004:060		Inside the Old Castle
+DIAL:004:061		School Rooftop
+DIAL:004:062		On the School Roof
+DIAL:004:063		Out Behind the School
+DIAL:004:064		Near the Top of Mount Ookochi
+# UNSURE glossary has 'Mount Ookochi' as UNSURE; follow its final ruling

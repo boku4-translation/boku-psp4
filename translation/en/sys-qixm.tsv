@@ -1,9 +1,10 @@
 id	speaker	text
-QIXM:002:000		
-QIXM:002:001		
-QIXM:002:002		
-QIXM:002:003		
-QIXM:002:004		
-QIXM:002:005		
-QIXM:002:006		
-QIXM:002:007		
+QIXM:002:000		How many 50-yen
+# NOTE 000-001 are one question on two lines.
+QIXM:002:001		coins will you use?
+QIXM:002:002		0 coins
+QIXM:002:003		1 coin
+QIXM:002:004		2 coins
+QIXM:002:005		3 coins
+QIXM:002:006		4 coins
+QIXM:002:007		5 coins

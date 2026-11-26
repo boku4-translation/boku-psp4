@@ -1,9 +1,11 @@
 id	speaker	text
-KEIK:001:000		
-KEIK:001:001		
-KEIK:001:003		
-KEIK:001:006		
-KEIK:001:007		
-KEIK:001:008		
-KEIK:001:009		
-KEIK:001:010		
+KEIK:001:000		Sparring Partner
+# NOTE keiko: sumo practice.
+KEIK:001:001		Sparring Team
+KEIK:001:003		Use this team?
+KEIK:001:006		Lead
+# NOTE 006-010: the five team-match positions (senpou, jihou, chuuken, fukushou, taishou).
+KEIK:001:007		Second
+KEIK:001:008		Middle
+KEIK:001:009		Vice-Captain
+KEIK:001:010		Captain

@@ -1,11 +1,16 @@
 id	speaker	text
-KESI:003:033		
-KESI:003:034		
-KESI:003:035		
-KESI:003:036		
-KESI:003:037		
-KESI:003:038		
-KESI:003:039		
-KESI:003:040		
-KESI:003:041		
-KESI:003:042		
+KESI:003:033		Press a button
+KESI:003:034		Practice
+KESI:003:035		For Keeps
+# NOTE honki, "for real": the bout where the loser's Rubber-Monster is taken.
+KESI:003:036		You won the match!
+# NOTE join: the Japanese builds the result as [036 or 037] [eraser name + 038] [039, 040, 041 or 042], in that order. English: "You won the match! / Brightman is / yours!" (or "yours for the first time!", "yours again!"); "You lost the match... / Brightman is / theirs now..."
+KESI:003:037		You lost the match...
+KESI:003:038		 is
+# NOTE follows the eraser name (Japanese object particle "o").
+KESI:003:039		yours!
+KESI:003:040		yours for the first time!
+KESI:003:041		yours again!
+# NOTE torikaeshita, "won it back".
+KESI:003:042		theirs now...
+# NOTE torarete shimatta, "it got taken".

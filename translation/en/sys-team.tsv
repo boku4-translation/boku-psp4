@@ -1,15 +1,17 @@
 id	speaker	text
-TEAM:001:000		
-TEAM:001:001		
-TEAM:001:002		
-TEAM:001:003		
-TEAM:001:004		
-TEAM:001:005		
-TEAM:001:006		
-TEAM:001:007		
-TEAM:001:008		
-TEAM:001:009		
-TEAM:001:013		
-TEAM:001:015		
-TEAM:001:034		
-TEAM:001:035		
+TEAM:001:000		Make a Bug Team
+TEAM:001:001		(No bugs registered)
+TEAM:001:002		Add Members
+TEAM:001:003		Change Order
+TEAM:001:004		Team Name
+TEAM:001:005		Disband Team
+TEAM:001:006		Let's make a bug team!
+TEAM:001:007		Is this OK?
+TEAM:001:008		Disband the team?
+# NOTE 008-009 one message ("disband / is that OK?").
+TEAM:001:009		Are you sure?
+TEAM:001:013		----v-----v----
+# NOTE a divider with two down-pointing triangles; ASCII v for the triangles, which our font lacks.
+TEAM:001:015		None
+TEAM:001:034		Choose a Bug Team
+TEAM:001:035		(You need 5 bugs)

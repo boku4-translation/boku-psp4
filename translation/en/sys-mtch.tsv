@@ -1,10 +1,13 @@
 id	speaker	text
-MTCH:001:000		
-MTCH:001:001		
-MTCH:001:003		
-MTCH:001:005		
-MTCH:001:006		
-MTCH:001:007		
-MTCH:001:008		
-MTCH:001:009		
-MTCH:001:010		
+MTCH:001:000		Past
+MTCH:001:001		Match Record
+MTCH:001:003		S
+MTCH:001:005		Wins by Kind
+# NOTE mushi shurui-betsu shouritsu: win rate by kind of bug.
+MTCH:001:006		0%
+# UNSURE wari is a tenth (3 wari = 30%); assumed the game draws a single digit before it, so "0%" makes "30%". If a second digit and bu (hundredths) follow, this breaks.
+MTCH:001:007		D
+# UNSURE bun: read as "draws" in a win/loss/draw record; it could instead be bu (hundredths of the win rate), with 006.
+MTCH:001:008		(
+MTCH:001:009		)
+MTCH:001:010		----

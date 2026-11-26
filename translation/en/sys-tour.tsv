@@ -1,15 +1,18 @@
 id	speaker	text
-TOUR:001:000		
-TOUR:001:001		
-TOUR:001:002		
-TOUR:001:005		
-TOUR:001:006		
-TOUR:001:008		
-TOUR:001:027		
-TOUR:001:028		
-TOUR:001:029		
-TOUR:001:030		
-TOUR:001:031		
-TOUR:001:032		
-TOUR:001:033		
-TOUR:001:034		
+TOUR:001:000		Choose a bug for the tournament.
+TOUR:001:001		Choose a team for the tournament.
+TOUR:001:002		Start this bout?
+TOUR:001:005		What will you do?
+TOUR:001:006		Choose a Team
+TOUR:001:008		*
+# NOTE the Japanese is a star, which our font lacks.
+TOUR:001:027		Watch
+TOUR:001:028		Just See the Results
+TOUR:001:029		Take a break from the tournament?
+TOUR:001:030		To sit out the tournament, register no bug,
+# NOTE 030 or 031, then 032: one message.
+# UNSURE 032 reads "select (something) and confirm"; the thing to select may be drawn between the lines. Not seen in PPSSPP.
+TOUR:001:031		To sit out the tournament, register no team,
+TOUR:001:032		then select and confirm.
+TOUR:001:033		Remove the registered team?
+TOUR:001:034		Remove the registered bug?

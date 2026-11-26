@@ -1,9 +1,12 @@
 id	speaker	text
-INSE:004:000		
-INSE:004:001		
-INSE:004:002		
-INSE:004:003		
-INSE:004:004		
-INSE:004:005		
-INSE:004:007		
-INSE:004:009		
+INSE:004:000		Release the bug?
+INSE:004:001		        Yes
+# NOTE the Japanese indents the choices by two full-width spaces (room for the cursor); eight of our spaces give the same 32 px. Shared with BIKE:037:003-004 (the bike prompt's Yes/No).
+INSE:004:002		        No
+INSE:004:003		The bug cage
+# NOTE 003, 005, 007 and 009 each come before 004 ("is full."): bug cage, Jumbo, tank, the tank's water surface (for water striders).
+INSE:004:004		is full.
+INSE:004:005		Jumbo
+# NOTE "Jumbo-kun", the big bug-storage case (the JUMB sort screen); -kun dropped. Must match the insect-sumo files' name for it.
+INSE:004:007		The tank
+INSE:004:009		The water surface

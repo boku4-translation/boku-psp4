@@ -1,27 +1,37 @@
 id	speaker	text
-FOOD:002:000		
-FOOD:002:001		
-FOOD:002:002		
-FOOD:002:003		
-FOOD:002:004		
-FOOD:002:005		
-FOOD:002:006		
-FOOD:002:007		
-FOOD:002:008		
-FOOD:003:000		
-FOOD:003:001		
-FOOD:003:002		
-FOOD:003:003		
-FOOD:003:004		
-FOOD:003:005		
-FOOD:003:006		
-FOOD:003:007		
-FOOD:003:008		
+FOOD:002:000		Yoshida's tasty rice ball. Eat it to restore energy!
+FOOD:002:001		Once a Yoshida's rice ball. Honestly? It's rotten!
+FOOD:002:002		A hot snack made for summer beaches. Beats the heat!
+# NOTE "natsubate taisaku": against heat exhaustion (glossary natsubate).
+FOOD:002:003		A dangerous summer snack. Eat it and you go right home!
+# NOTE the spoiled croquette sends Boku home sick (SYS14 food-poisoning scenes).
+FOOD:002:004		A baby mikan that isn't ripe yet. When you eat it, it tastes
+# NOTE continues in FOOD:005:004 (second line of the same description).
+FOOD:002:005		Grandma's sweet ohagi rice balls: a sure sign of obon.
+# NOTE "kyubon no koro no fubutsushi": a seasonal sight around the old-calendar obon.
+FOOD:002:006		Grandma's ohagi went bad. What do I do now?
+FOOD:002:007		I got it for the Rubber-Monster, but it's tasty too.
+# NOTE continues in FOOD:005:005.
+FOOD:002:008		Fizz and fly away with Jet Cider! A soda with a bittersweet
+# NOTE continues in FOOD:005:006. "setsunai aji": a wistful, bittersweet taste.
+FOOD:003:000		Rice Ball
+FOOD:003:001		Dodgy Rice Ball
+FOOD:003:002		Croquette
+FOOD:003:003		Risky Croquette
+FOOD:003:004		Green Mikan
+FOOD:003:005		Sweeet Ohagi
+# NOTE the Japanese stretches the vowel ("ama-ai"), and in 006 ("yaba-ai", "dangerous", slang); English stretches the vowel too.
+FOOD:003:006		Baaad Ohagi
+FOOD:003:007		Monster Chocolate
+FOOD:003:008		Jet Cider
 FOOD:005:000		
-FOOD:005:001		
-FOOD:005:002		
-FOOD:005:003		
-FOOD:005:004		
-FOOD:005:005		
-FOOD:005:006		
-FOOD:006:000		
+# NOTE blank in the Japanese (one full-width space). The same blank is the closing item of several AQ files (AQ:018:007 and others).
+FOOD:005:001		— Some food is about to go bad —
+# NOTE "shomi kigen": best-before date; the Japanese frames these notices with long dashes.
+FOOD:005:002		— Best before: today only —
+FOOD:005:003		— Past its best-before date —
+FOOD:005:004		sour. The sourness gives you back a little energy!
+FOOD:005:005		This is what you'd call a big hit, huh.
+FOOD:005:006		taste. Take the empty bottle to the store for 10 yen.
+FOOD:006:000		Food Pantry
+# NOTE tabemono soko, "food storehouse": the food screen title, also used in the Summer Memories menu (MEMO:003:027).

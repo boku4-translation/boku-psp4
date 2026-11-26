@@ -1,9 +1,12 @@
 id	speaker	text
-FSHL:000:030		
-FSHL:000:031		
-FSHL:000:032		
-FSHL:000:033		
-FSHL:000:034		
-FSHL:000:035		
-FSHL:000:036		
-FSHL:000:040		
+FSHL:000:030		Red Hermit Crab
+# NOTE 030-036 are the sea life caught besides the 30 fish (beni-hon-yadokari, "crimson hermit crab"; the species has no common English name, so a short descriptive one).
+FSHL:000:031		Shore Crab
+FSHL:000:032		Swimming Crab
+FSHL:000:033		Moon Jellyfish
+FSHL:000:034		Green Sea Turtle
+FSHL:000:035		Horseshoe Crab
+FSHL:000:036		Yellowtail
+# NOTE hamachi, the young yellowtail of the fish-farm rafts (glossary).
+FSHL:000:040		 caught
+# NOTE counter after a number (Japanese hiki, for animals), like FISH:034:012-014.

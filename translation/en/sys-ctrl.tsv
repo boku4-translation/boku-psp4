@@ -1,18 +1,25 @@
 id	speaker	text
-CTRL:039:000		
-CTRL:039:001		
-CTRL:039:002		
-CTRL:039:003		
-CTRL:039:004		
-CTRL:039:005		
-CTRL:039:006		
-CTRL:039:007		
-CTRL:039:008		
-CTRL:039:009		
-CTRL:039:010		
-CTRL:039:011		
-CTRL:039:012		
-CTRL:039:013		
-CTRL:039:014		
-CTRL:039:015		
-CTRL:039:016		
+CTRL:039:000		D-pad
+CTRL:039:001		Up: Not used
+CTRL:039:002		Left/Right: Turn
+CTRL:039:003		Down: Turn around
+# NOTE "180-degree turn".
+CTRL:039:004		Analog stick
+CTRL:039:005		: Move
+# NOTE follows the "Analog stick" label (004) on the same row, as in the Japanese.
+CTRL:039:006		R: Ready/put away bug net
+CTRL:039:007		L: Look in bug cage
+CTRL:039:008		Circle: Talk, swing bug net,
+# NOTE 008-010 are the Circle button's three lines; written as the button word, our font has no button symbols.
+CTRL:039:009		examine, use,
+CTRL:039:010		skip voice
+CTRL:039:011		Cross: Run, swim, voice back on
+# NOTE "onsei fukkatsu": turns the voice clips back on (after Circle skipped them).
+# UNSURE whether it replays the skipped line or only re-enables voice; not tested in PPSSPP.
+CTRL:039:012		Square: Open sub-screen
+CTRL:039:013		{G:033}
+# NOTE a down arrow, kept as the game's own glyph cell.
+CTRL:039:014		{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}
+# NOTE a rule line of full-width dashes, kept as the game's own cells; 24 instead of 28 so it fits 448 px at our cell advance.
+CTRL:039:015		Sub-screen: Bug-catching kit / Fishing gear / Write in diary
+CTRL:039:016		Items / Food / Rubber-Monsters / Medals / Settings

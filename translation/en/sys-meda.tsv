@@ -1,29 +1,35 @@
 id	speaker	text
-MEDA:002:000		
-MEDA:002:001		
-MEDA:002:002		
-MEDA:002:003		
-MEDA:002:004		
-MEDA:002:005		
-MEDA:002:006		
-MEDA:002:007		
-MEDA:002:008		
-MEDA:002:009		
-MEDA:002:010		
-MEDA:002:011		
-MEDA:002:012		
-MEDA:002:013		
-MEDA:002:014		
-MEDA:002:015		
-MEDA:002:016		
-MEDA:002:017		
-MEDA:002:018		
-MEDA:002:019		
-MEDA:002:020		
-MEDA:002:021		
-MEDA:002:022		
-MEDA:002:023		
-MEDA:002:024		
-MEDA:002:025		
-MEDA:002:026		
-MEDA:002:027		
+MEDA:002:000		Medals
+MEDA:002:001		{G:65E}Picture Diary
+# NOTE the star is the game's own star glyph (our font has none), kept as its cell in 001-009.
+MEDA:002:002		{G:65E}Bug Collecting
+MEDA:002:003		{G:65E}Fishing
+MEDA:002:004		{G:65E}Rubber-Monsters
+MEDA:002:005		{G:65E}Bug Sumo
+MEDA:002:006		{G:65E}Passwords
+MEDA:002:007		{G:65E}Empty Bottles
+MEDA:002:008		{G:65E}Suntan
+MEDA:002:009		{G:65E}Game
+# NOTE the 50-yen game at Yoshida's.
+MEDA:002:010		High Score
+MEDA:002:011		pages done!
+# NOTE 011-019 follow a number: "12 pages done!" (diary), "kinds found!" (insects), "kinds caught!" (fish), "kinds collected!" (Rubber-Monsters), "learned!" (passwords), "yen earned!" (bottles), "pts" (game).
+MEDA:002:012		kinds found!
+MEDA:002:013		kinds caught!
+MEDA:002:014		kinds collected!
+MEDA:002:015		Team Champion
+MEDA:002:016		Singles
+# NOTE kojin, "individual": the singles contest, set beside "Team Champion".
+# UNSURE whether "Champion" is meant to carry over to this row; not seen in PPSSPP.
+MEDA:002:017		learned!
+MEDA:002:018		yen earned!
+MEDA:002:019		pts
+MEDA:002:020		Still Snow-White 1
+# NOTE 020-027 are the eight suntan levels; the Japanese uses cooking words (lightly toasted, fox-brown like fried tofu, well browned, burnt), kept as toast and frying words. The level number ends each item, as in the Japanese.
+MEDA:002:021		Lightly Toasted 2
+MEDA:002:022		A Bit Golden 3
+MEDA:002:023		Crispy Brown 4
+MEDA:002:024		Nicely Tanned 5
+MEDA:002:025		Toasty Dark 6
+MEDA:002:026		Burnt to a Crisp 7
+MEDA:002:027		Black-Hole Class 8

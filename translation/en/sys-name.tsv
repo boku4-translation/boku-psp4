@@ -1,7 +1,9 @@
 id	speaker	text
-NAME:001:000		
-NAME:001:001		
-NAME:001:002		
-NAME:001:005		
-NAME:001:010		
-NAME:001:011		
+NAME:001:000		Don't Name
+NAME:001:001		Let's name your bug!
+NAME:001:002		Is this name OK?
+NAME:001:005		You've named 10 bugs, so you get more words!
+# NOTE the naming words are the BASE child 5 lists.
+NAME:001:010		Leave this bug
+# NOTE 010-011 one message.
+NAME:001:011		without a name?

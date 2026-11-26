@@ -1,7 +1,11 @@
 id	speaker	text
-LABL:000:000		
-LABL:000:001		
-LABL:000:002		
-LABL:000:003		
-LABL:000:004		
-LABL:000:005		
+LABL:000:000		Caught
+# NOTE label for the date a bug was caught (saishu, "collected").
+LABL:000:001		/
+LABL:000:002		W
+# NOTE wins and losses on the nickname sheet: W / L.
+LABL:000:003		L
+LABL:000:004		{G:5D7}Alias/
+# NOTE toori-na, the bug's "street name" (nickname); "Nickname" is 90 px, over the 80 px budget, so "Alias"; must match the insect-sumo files (BASE "street names"), which another translator owns.
+LABL:000:005		{G:5D8}
+# NOTE a closing bracket, kept as the game's own cell.

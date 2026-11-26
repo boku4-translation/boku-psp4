@@ -1,442 +1,599 @@
 id	speaker	text
-BASE:005:000		
-BASE:005:001		
-BASE:005:002		
-BASE:005:003		
-BASE:005:004		
-BASE:005:005		
-BASE:005:006		
-BASE:005:007		
-BASE:005:008		
-BASE:005:009		
-BASE:005:010		
-BASE:005:011		
-BASE:005:012		
-BASE:005:013		
-BASE:005:014		
-BASE:005:015		
-BASE:005:016		
-BASE:005:017		
-BASE:005:018		
-BASE:005:019		
-BASE:005:020		
-BASE:005:021		
-BASE:005:022		
-BASE:005:023		
-BASE:005:024		
-BASE:005:025		
-BASE:005:026		
-BASE:005:027		
-BASE:005:028		
-BASE:005:029		
-BASE:005:031		
-BASE:005:032		
-BASE:005:033		
-BASE:005:034		
-BASE:005:035		
-BASE:005:036		
-BASE:005:037		
-BASE:005:038		
-BASE:005:039		
-BASE:005:040		
-BASE:005:041		
-BASE:005:042		
-BASE:005:043		
-BASE:005:044		
-BASE:005:045		
-BASE:005:046		
-BASE:005:047		
-BASE:005:048		
-BASE:005:049		
-BASE:005:050		
-BASE:005:051		
-BASE:005:052		
-BASE:005:053		
-BASE:005:054		
-BASE:005:055		
-BASE:005:056		
-BASE:005:057		
-BASE:005:058		
-BASE:005:059		
-BASE:005:060		
-BASE:005:062		
-BASE:005:063		
-BASE:005:064		
-BASE:005:065		
-BASE:005:066		
-BASE:005:067		
-BASE:005:068		
-BASE:005:069		
-BASE:005:070		
-BASE:005:071		
-BASE:005:072		
-BASE:005:073		
-BASE:005:074		
-BASE:005:075		
-BASE:005:076		
-BASE:005:077		
-BASE:005:078		
-BASE:005:079		
-BASE:005:080		
-BASE:005:081		
-BASE:005:082		
-BASE:005:083		
-BASE:005:084		
-BASE:005:085		
-BASE:005:086		
-BASE:005:087		
-BASE:005:088		
-BASE:005:089		
-BASE:005:090		
-BASE:005:091		
-BASE:005:093		
-BASE:005:094		
-BASE:005:095		
-BASE:005:096		
-BASE:005:097		
-BASE:005:098		
-BASE:005:099		
-BASE:005:100		
-BASE:005:101		
-BASE:005:102		
-BASE:005:103		
-BASE:005:104		
-BASE:005:105		
-BASE:005:106		
-BASE:005:107		
-BASE:005:108		
-BASE:005:109		
-BASE:005:110		
-BASE:005:111		
-BASE:005:112		
-BASE:005:113		
-BASE:005:114		
-BASE:005:115		
-BASE:005:116		
-BASE:005:117		
-BASE:005:118		
-BASE:005:119		
-BASE:005:120		
-BASE:005:121		
-BASE:005:123		
-BASE:005:124		
-BASE:005:125		
-BASE:005:127		
-BASE:005:128		
-BASE:005:129		
-BASE:005:130		
-BASE:005:131		
-BASE:005:132		
-BASE:005:133		
-BASE:005:134		
-BASE:005:135		
-BASE:005:138		
-BASE:005:139		
-BASE:005:140		
-BASE:005:141		
-BASE:005:142		
-BASE:005:143		
-BASE:005:144		
-BASE:005:145		
-BASE:005:146		
-BASE:005:147		
-BASE:005:148		
-BASE:005:150		
-BASE:005:151		
-BASE:005:152		
-BASE:005:153		
-BASE:005:154		
-BASE:005:155		
-BASE:005:156		
-BASE:005:157		
-BASE:005:158		
-BASE:005:159		
-BASE:005:160		
-BASE:005:162		
-BASE:005:163		
-BASE:013:000		
-BASE:013:001		
-BASE:013:002		
-BASE:013:003		
-BASE:013:004		
-BASE:013:005		
-BASE:013:006		
-BASE:013:007		
-BASE:013:008		
-BASE:013:009		
-BASE:013:010		
-BASE:013:011		
-BASE:013:012		
-BASE:013:013		
-BASE:013:015		
-BASE:013:017		
-BASE:013:018		
-BASE:013:019		
-BASE:013:020		
-BASE:013:021		
-BASE:013:022		
-BASE:013:023		
-BASE:013:024		
-BASE:013:025		
-BASE:013:026		
-BASE:013:027		
-BASE:013:028		
-BASE:013:029		
-BASE:013:030		
-BASE:013:031		
-BASE:013:032		
-BASE:013:034		
-BASE:013:035		
-BASE:013:037		
-BASE:013:038		
-BASE:013:040		
-BASE:013:041		
-BASE:013:042		
-BASE:013:043		
-BASE:013:044		
-BASE:013:045		
-BASE:013:046		
-BASE:013:047		
-BASE:013:048		
-BASE:013:049		
-BASE:013:053		
-BASE:013:054		
-BASE:013:055		
-BASE:013:056		
-BASE:013:057		
-BASE:013:058		
-BASE:013:059		
-BASE:013:061		
-BASE:013:064		
-BASE:013:065		
-BASE:013:067		
-BASE:013:072		
-BASE:013:073		
-BASE:013:074		
-BASE:013:078		
-BASE:013:079		
-BASE:013:082		
-BASE:013:083		
-BASE:013:084		
-BASE:013:087		
-BASE:013:088		
-BASE:013:089		
-BASE:013:090		
-BASE:013:091		
-BASE:013:092		
-BASE:013:093		
-BASE:013:094		
-BASE:013:098		
-BASE:013:100		
-BASE:013:101		
-BASE:013:102		
-BASE:013:103		
-BASE:013:105		
-BASE:013:106		
-BASE:013:107		
-BASE:013:108		
-BASE:013:109		
-BASE:013:110		
-BASE:013:111		
-BASE:013:112		
-BASE:013:114		
-BASE:013:115		
-BASE:013:116		
-BASE:013:117		
-BASE:013:118		
-BASE:013:119		
-BASE:013:120		
-BASE:013:121		
-BASE:013:122		
-BASE:013:123		
-BASE:013:124		
-BASE:013:126		
-BASE:013:127		
-BASE:013:128		
-BASE:013:130		
-BASE:013:131		
-BASE:013:132		
-BASE:013:133		
-BASE:013:136		
-BASE:013:138		
-BASE:013:139		
-BASE:013:141		
-BASE:013:142		
-BASE:013:143		
-BASE:013:144		
-BASE:013:146		
-BASE:013:147		
-BASE:013:149		
-BASE:013:150		
-BASE:013:152		
-BASE:013:153		
-BASE:013:154		
-BASE:013:155		
-BASE:013:156		
-BASE:013:159		
-BASE:013:162		
-BASE:013:163		
-BASE:013:165		
-BASE:013:166		
-BASE:013:167		
-BASE:013:168		
-BASE:013:170		
-BASE:013:173		
-BASE:013:175		
-BASE:013:177		
-BASE:013:178		
-BASE:013:179		
-BASE:013:180		
-BASE:013:181		
-BASE:013:182		
-BASE:013:183		
-BASE:013:185		
-BASE:013:186		
-BASE:013:187		
-BASE:013:188		
-BASE:013:189		
-BASE:013:190		
-BASE:013:191		
-BASE:013:195		
-BASE:013:196		
-BASE:013:197		
-BASE:013:199		
-BASE:013:200		
-BASE:013:201		
-BASE:013:202		
-BASE:013:203		
-BASE:013:204		
-BASE:013:205		
-BASE:013:206		
-BASE:013:207		
-BASE:013:208		
-BASE:013:209		
-BASE:013:210		
-BASE:013:211		
-BASE:013:212		
-BASE:013:213		
-BASE:013:214		
-BASE:014:000		
-BASE:014:001		
-BASE:014:002		
-BASE:014:003		
-BASE:014:004		
-BASE:014:005		
-BASE:014:006		
-BASE:014:007		
-BASE:014:008		
-BASE:014:009		
-BASE:014:010		
-BASE:014:011		
-BASE:014:012		
-BASE:014:013		
-BASE:014:014		
-BASE:014:015		
-BASE:014:016		
-BASE:014:017		
-BASE:015:000		
-BASE:015:001		
-BASE:015:002		
-BASE:015:003		
-BASE:015:004		
-BASE:015:005		
-BASE:015:006		
-BASE:015:007		
-BASE:015:008		
-BASE:015:009		
-BASE:015:010		
-BASE:015:011		
-BASE:015:012		
-BASE:015:013		
-BASE:015:014		
-BASE:015:015		
-BASE:015:016		
-BASE:015:017		
-BASE:015:018		
-BASE:015:019		
-BASE:015:020		
-BASE:015:021		
-BASE:015:022		
-BASE:015:023		
-BASE:015:024		
-BASE:015:025		
-BASE:015:026		
-BASE:015:027		
-BASE:015:028		
-BASE:022:003		
-BASE:022:004		
-BASE:022:032		
-BASE:022:033		
-BASE:022:034		
-BASE:022:035		
-BASE:022:036		
-BASE:022:037		
-BASE:022:038		
-BASE:022:039		
-BASE:022:040		
-BASE:022:041		
-BASE:022:042		
-BASE:022:043		
-BASE:022:044		
-BASE:022:045		
-BASE:022:046		
-BASE:022:047		
-BASE:022:048		
-BASE:022:049		
-BASE:022:050		
-BASE:022:051		
-BASE:022:052		
-BASE:022:053		
-BASE:022:054		
-BASE:022:055		
-BASE:022:056		
-BASE:022:057		
-BASE:022:058		
-BASE:022:059		
-BASE:022:060		
-BASE:022:061		
-BASE:022:062		
-BASE:022:063		
-BASE:022:064		
-BASE:022:065		
-BASE:022:066		
-BASE:022:067		
-BASE:022:068		
-BASE:022:069		
-BASE:022:070		
-BASE:022:071		
-BASE:022:072		
-BASE:022:073		
-BASE:022:074		
-BASE:022:075		
-BASE:022:076		
-BASE:022:077		
-BASE:022:078		
-BASE:022:079		
-BASE:022:080		
-BASE:022:081		
-BASE:022:082		
-BASE:022:083		
-BASE:022:084		
-BASE:022:085		
-BASE:022:086		
-BASE:022:087		
-BASE:022:088		
-BASE:022:089		
-BASE:022:090		
-BASE:022:091		
-BASE:022:092		
-BASE:022:093		
-BASE:022:094		
-BASE:022:095		
-BASE:022:096		
-BASE:022:097		
-BASE:022:098		
-BASE:022:099		
-BASE:022:100		
-BASE:022:101		
-BASE:022:102		
-BASE:022:103		
-BASE:022:104		
-BASE:022:105		
-BASE:022:106		
+BASE:005:000		Justice
+# NOTE list 1 of 6 in child 5 (items 000-029): bug-nickname PREFIXES (naming screen, NAME). Assumed join: prefix + noun (031-060) + suffix (141-163), no spaces added by the game, Japanese order kept. So every prefix ends in a space and every noun has none: "Crimson " + "Hunter" + " Mask".
+# UNSURE which lists combine is inferred from content and position (blank separators at 030, 061, 092, 122, 136-137); not seen in PPSSPP. Lists 3-5 (062-135) look like the team-name parts (TEAM "team name").
+BASE:005:001		Dream
+BASE:005:002		Crimson
+BASE:005:003		Jittery
+# NOTE munasawagi no: "heart-fluttering, uneasy".
+BASE:005:004		Klutzy
+BASE:005:005		Breezy
+# NOTE sawayaka: fresh, refreshing.
+BASE:005:006		Twilight
+BASE:005:007		Shutout
+BASE:005:008		Moonlight
+BASE:005:009		Dashing
+# NOTE kaiketsu: "dashing hero", as in Kaiketsu Zorro.
+BASE:005:010		Shaolin
+BASE:005:011		Bullet-Train
+# NOTE choutokkyuu: super express.
+BASE:005:012		Fully Auto
+BASE:005:013		Model-Kit
+# NOTE puramo: plastic model kit.
+BASE:005:014		Dark
+BASE:005:015		Macho
+BASE:005:016		Cutie
+BASE:005:017		Red-Hot
+BASE:005:018		Laid-Back
+BASE:005:019		Gushing
+# NOTE dabadaba: the sound of gushing (tears, drool).
+BASE:005:020		Jet-Black
+BASE:005:021		Love
+BASE:005:022		Natural
+# NOTE tennen no: "natural", also slang for a born airhead.
+BASE:005:023		Miracle
+BASE:005:024		Mini
+BASE:005:025		Ultimate
+BASE:005:026		Radio-Wave
+# NOTE denpa: radio waves, also slang for a weirdo "receiving signals".
+BASE:005:027		Sacred
+BASE:005:028		Wrecking
+# NOTE hakai: destruction.
+BASE:005:029		Super
+BASE:005:031		Hunter
+# NOTE list 2 of 6 (031-060): bug-nickname NOUNS, the middle part. No spaces: the prefix brings its trailing space and the suffix its leading one.
+BASE:005:032		Gunslinger
+BASE:005:033		Clown
+BASE:005:034		Onion
+BASE:005:035		Pumpkin
+BASE:005:036		Kitty
+BASE:005:037		Master
+BASE:005:038		Captain
+BASE:005:039		Thief
+# NOTE kaitou: phantom thief.
+BASE:005:040		Boss
+# NOTE banchou: schoolyard gang boss.
+BASE:005:041		Explorer
+BASE:005:042		Idol
+# NOTE ninkimono: the popular one.
+BASE:005:043		New Breed
+# NOTE shinjinrui: "new human race", 1980s slang for the young generation.
+BASE:005:044		Magma
+BASE:005:045		Ghost
+BASE:005:046		Bad Girl
+# NOTE sukeban: delinquent girl-gang boss.
+BASE:005:047		Kaiser
+BASE:005:048		Big Bro
+# NOTE senpai: senior schoolmate.
+BASE:005:049		Maestro
+BASE:005:050		Elder
+# NOTE rouju: the shogun's senior councillor.
+BASE:005:051		Prince
+# NOTE kikoushi: young noble, a prince charming.
+BASE:005:052		Savior
+BASE:005:053		Water Imp
+# NOTE kappa: the river imp of folklore.
+BASE:005:054		Ninja
+BASE:005:055		Comet
+BASE:005:056		Whatsit
+# NOTE are: "that thing, you know".
+BASE:005:057		Emperor
+BASE:005:058		King
+BASE:005:059		God
+BASE:005:060		Fiend
+# NOTE ma: demon, evil.
+BASE:005:062		Red
+# NOTE list 3 of 6 (062-091): TEAM-NAME PREFIXES. Assumed join: prefix + team noun (093-121) + team suffix (123-135), Japanese order, no spaces added. Prefixes end in a space: "Red " + "Lion" + " Squad".
+# UNSURE that these lists build team names (inferred: the suffixes 123-135 are group words, and default team names follow at 138-140).
+BASE:005:063		Blue
+BASE:005:064		White
+BASE:005:065		Black
+BASE:005:066		Gold
+BASE:005:067		Great
+BASE:005:068		Force
+BASE:005:069		King
+BASE:005:070		Iron
+BASE:005:071		Battle
+BASE:005:072		Game
+BASE:005:073		Tiger
+BASE:005:074		Hawk
+BASE:005:075		Sun
+# NOTE taiyou no: "of the sun" (also Taiyo's name).
+BASE:005:076		Flame
+BASE:005:077		Light
+BASE:005:078		Mushroom
+BASE:005:079		Watermelon
+BASE:005:080		Strawberry
+BASE:005:081		Tomato
+BASE:005:082		Good-Beats-Evil
+# NOTE kanzen choaku: reward good, punish evil.
+BASE:005:083		One-Hit KO
+# NOTE ichigeki hissatsu: one blow, certain kill.
+BASE:005:084		Lightning
+# NOTE denkou sekka: lightning-fast.
+BASE:005:085		Good-Deed
+# NOTE ichinichi ichizen: one good deed a day.
+BASE:005:086		Wobbly
+BASE:005:087		Chewy
+BASE:005:088		Fluffy
+BASE:005:089		Buddy
+# NOTE tomodachi: friends.
+BASE:005:090		Mellow
+BASE:005:091		Big
+BASE:005:093		Alliance
+# NOTE list 4 of 6 (093-121): TEAM-NAME NOUNS, the middle part. No spaces.
+BASE:005:094		All-Star
+BASE:005:095		Hobby
+# NOTE doukou: like-minded hobby group.
+BASE:005:096		Joint
+BASE:005:097		Lion
+BASE:005:098		Dino
+BASE:005:099		Hope
+BASE:005:100		Future
+BASE:005:101		Detective
+BASE:005:102		Knight
+BASE:005:103		Magic
+BASE:005:104		Secret
+BASE:005:105		Blitz
+# NOTE dengeki: electric shock, blitz.
+BASE:005:106		Claw
+# NOTE the Japanese is the single kanji tsume (claw), stored as a raw glyph cell (G:672); translated as a word.
+BASE:005:107		Fang
+BASE:005:108		Horn
+BASE:005:109		Eye
+BASE:005:110		War
+BASE:005:111		Army
+BASE:005:112		Brawl
+BASE:005:113		Dream
+BASE:005:114		Eggplant
+BASE:005:115		Squish
+# NOTE puni: squishy-soft sound.
+BASE:005:116		Chin-Chin
+# NOTE chin: a cute sound syllable.
+BASE:005:117		Bean
+BASE:005:118		Poof
+# NOTE pou: a cute sound syllable.
+BASE:005:119		Cha-Cha
+# NOTE cha: a cute sound syllable.
+BASE:005:120		Five-Link
+# NOTE goren: five in a row.
+BASE:005:121		Five-Man
+# NOTE gonin: five people, as in sentai hero teams.
+BASE:005:123		 Squad
+# NOTE list 5 of 6 (123-135): TEAM-NAME SUFFIXES. Each starts with its own space, except the plural endings (133, 134) that attach directly.
+BASE:005:124		 Gang
+BASE:005:125		 Crew
+BASE:005:127		 Swarm
+BASE:005:128		 Club
+BASE:005:129		 Inc.
+BASE:005:130		 League
+BASE:005:131		s
+# NOTE tachi: plural "and company"; English plural ending, attaches directly ("Red Lions").
+BASE:005:132		 Mob
+BASE:005:133		 & Pals
+# NOTE ra: plural "and pals".
+BASE:005:134		z
+# NOTE zu: the English plural "-z" in katakana; attaches directly ("Red Lionz").
+BASE:005:135		 V
+BASE:005:138		Team 1
+# NOTE 138-140: default team names.
+BASE:005:139		Team 2
+BASE:005:140		Team 3
+BASE:005:141		 Mask
+# NOTE list 6 of 6 (141-163): bug-nickname SUFFIXES, the last part after prefix + noun. Each starts with its own space, except the name endings (143, 153, 158-160, 162, 163) that attach directly ("Hunterkins").
+BASE:005:142		 Star
+BASE:005:143		bert
+# NOTE bee: old-fashioned name ending (Gonbee); an English old-fashioned ending instead ("Hunterbert").
+BASE:005:144		 Jet
+BASE:005:145		 Robo Mk
+BASE:005:146		 Taro
+# NOTE taro, jiro: classic boys' names (first son, second son), kept as names.
+BASE:005:147		 Monster
+# NOTE kaijin: the masked villain-monster of hero shows.
+BASE:005:148		 Genie
+# NOTE majin: demon, djinn.
+BASE:005:150		 Devil
+BASE:005:151		 Comrade
+BASE:005:152		 Jiro
+BASE:005:153		kins
+# NOTE -chan: the cute honorific; an English pet-name ending instead ("Hunterkins").
+BASE:005:154		 Jr.
+# NOTE -kun: boys' honorific.
+BASE:005:155		 Esq.
+# NOTE -dono: old formal honorific (lord).
+BASE:005:156		 Sr.
+# NOTE -shi: formal "Mr.".
+BASE:005:157		 Cadet
+# NOTE taiin: squad member.
+BASE:005:158		zilla
+# NOTE kai: a cool-sounding name ending.
+BASE:005:159		ette
+# NOTE -tto: a cute name ending.
+BASE:005:160		poo
+# NOTE -ppi: a cute name ending.
+BASE:005:162		ling
+# NOTE -rin: a cute name ending.
+BASE:005:163		ina
+# NOTE -ko: the classic girls' name ending.
+BASE:013:000		(None)
+# NOTE child 13 (and VIEW child 2, sumodata): the move names. Same names in the VIEW move list; listed in work/s08/glossary-sumo.md.
+BASE:013:001		Forehead Flick
+BASE:013:002		Scoop Throw
+# NOTE sukuinage, the sumo beltless arm throw.
+BASE:013:003		Mini Power Charge
+BASE:013:004		Blast Charge
+# NOTE butchikamashi: the head-on charge at the tachiai.
+BASE:013:005		Back Throw
+BASE:013:006		Guillotine Drop
+BASE:013:007		Mountain Storm
+# NOTE yama-arashi, the judo throw.
+BASE:013:008		Bait and Pull
+BASE:013:009		Circle Throw
+# NOTE tomoe-nage, the judo circle throw.
+BASE:013:010		Tornado Uppercut
+BASE:013:011		Belly Drive
+# NOTE gaburi-yori, the sumo bellying force-out.
+BASE:013:012		Vacuum Throw
+BASE:013:013		Ankle Sweep
+BASE:013:015		Self Bomber
+BASE:013:017		Spin Throw
+BASE:013:018		Sidestep
+# NOTE inashi, the sumo sidestep.
+BASE:013:019		Tandem Edge Flip
+# NOTE "Edge Flip" for utchari, the sumo backward pivot throw at the ring's edge; issho = together.
+BASE:013:020		Spin Attack
+BASE:013:021		Giant Swing Throw
+BASE:013:022		Swallow Counter
+# NOTE tsubame-gaeshi, the swallow-turn sword cut.
+BASE:013:023		True Edge Flip
+BASE:013:024		Giant Swing Attack
+BASE:013:025		Giant Swing Block
+BASE:013:026		Super Edge Flip
+BASE:013:027		Leg Pull
+BASE:013:028		Iron Guard
+BASE:013:029		Power Charge
+BASE:013:030		Edge Flip
+BASE:013:031		Back Step
+BASE:013:032		Jumping Uppercut
+BASE:013:034		Super Dig-In
+# NOTE funbari: digging in, bracing (the "Footing" stat).
+BASE:013:035		Stamina Up
+BASE:013:037		Horn Bridge
+BASE:013:038		Stamina Recovery
+BASE:013:040		Footing Boost
+BASE:013:041		Counter
+BASE:013:042		Horn Cross Armlock
+# NOTE tsuno-hishigi juji-gatame: horn-crushing cross armlock.
+BASE:013:043		Defense Up
+BASE:013:044		Lift Out
+# NOTE tsuridashi, the sumo frontal lift-out.
+BASE:013:045		Full Clash
+# NOTE gachinko: an all-out head-on clash.
+BASE:013:046		Jumping Ram
+BASE:013:047		Horn Lock
+BASE:013:048		Triple Cross
+BASE:013:049		Overarm Throw
+# NOTE uwatenage, the sumo overarm throw.
+BASE:013:053		Super Blast Charge
+BASE:013:054		Palm Thrust
+# NOTE tsuppari, sumo thrusting slaps.
+BASE:013:055		Horn Throw
+BASE:013:056		Pincer Topple
+BASE:013:057		Drill Block
+BASE:013:058		Drill Attack
+BASE:013:059		Jump Evade
+BASE:013:061		Octopus Hold
+# NOTE manji-gatame, the pro-wrestling octopus hold.
+BASE:013:064		Ram
+BASE:013:065		Jump Counter
+BASE:013:067		Horn Pinch
+BASE:013:072		Big Defense Up
+BASE:013:073		Neck Throw
+BASE:013:074		Giant Spin Cradle
+# NOTE dai-kaiten ebi-gatame: big spinning "shrimp hold".
+BASE:013:078		Brainbuster
+BASE:013:079		Parry
+BASE:013:082		Palm Thrust Throw
+BASE:013:083		Down Together
+# NOTE michizure: taking the other one down with you.
+BASE:013:084		Horn Hang
+BASE:013:087		Horn Slash
+# NOTE tsuno ichimonji: horn straight-line strike.
+BASE:013:088		Shoulder Throw
+# NOTE ippon-seoi, the judo shoulder throw.
+BASE:013:089		Umbrella Spin
+# NOTE kasa-mawashi, the street act of spinning things on a parasol.
+BASE:013:090		Super Palm Thrust
+BASE:013:091		Horn Spear
+BASE:013:092		Dash Thrust-Out
+# NOTE tsukidashi, the sumo frontal thrust-out.
+BASE:013:093		Horn Wedge
+BASE:013:094		Super Flip-Over
+BASE:013:098		Hip Attack
+BASE:013:100		Thrust-Out
+BASE:013:101		Pull Down
+# NOTE hikiotoshi, the sumo hand pull-down.
+BASE:013:102		Let It Pass
+BASE:013:103		Prima Donna
+BASE:013:105		Trampoline Escape
+BASE:013:106		Dazzle Dance: Mini
+BASE:013:107		Trampoline Trip
+# NOTE ketaguri, the sumo kick-trip.
+BASE:013:108		Weak-Knee Dance
+# NOTE funbaranai dance: a dance that stops the foe digging in.
+BASE:013:109		Dazzle Dance
+BASE:013:110		Reverse Trampoline
+BASE:013:111		Lightning Escape
+BASE:013:112		Move-Seal Dance
+BASE:013:114		Tantrum
+BASE:013:115		Dung Roll
+# NOTE funkorogashi: dung beetle, the dung-rolling.
+BASE:013:116		Power-Down Dance
+BASE:013:117		Karate Chop
+BASE:013:118		Bite
+BASE:013:119		Meteor Kick
+BASE:013:120		Roundhouse Kick
+BASE:013:121		Triple Punch
+BASE:013:122		Cross Counter
+BASE:013:123		Flying Kick
+BASE:013:124		Somersault Kick
+BASE:013:126		Karate Kick
+BASE:013:127		Superhuman Slide
+BASE:013:128		Uppercut
+BASE:013:130		Super Bite
+BASE:013:131		Double Spin Kick
+BASE:013:132		Eight-Hit Punch
+BASE:013:133		Two-Step Punch
+BASE:013:136		Triangle Kick
+BASE:013:138		Full-Body Bite
+BASE:013:139		Homing Kick
+BASE:013:141		Triple Spin Kick
+BASE:013:142		Vacuum Flying Knee
+BASE:013:143		Healing Dance: Basic
+# NOTE the four healing-dance grades are ume, take, matsu, tokujou (plum, bamboo, pine, premium: the Japanese menu ranks); English menu grades Basic, Deluxe, Premium, Supreme.
+BASE:013:144		Headbutt
+BASE:013:146		Mini Belly Drive
+BASE:013:147		Heave-Ho
+# NOTE hoisa: a work-chant yell; 173 arayo and 175 korasa likewise.
+BASE:013:149		Dodge
+# NOTE sukashi: slipping past an attack (VIEW "Dodge" moves).
+BASE:013:150		Hip Thrust
+BASE:013:152		Belly Push
+BASE:013:153		Back Bomber
+BASE:013:154		Pathfinder Throw
+# NOTE pun: michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path.
+BASE:013:155		Jab-Jab Push
+BASE:013:156		Healing Dance: Supreme
+BASE:013:159		One-Two Headbutt
+BASE:013:162		Move-Rate Dance
+# NOTE wazadashi no mai: raises the "Move Rate" stat.
+BASE:013:163		Wind Footwork
+BASE:013:165		Power Dance
+BASE:013:166		Healing Dance: Premium
+BASE:013:167		Healing Dance: Deluxe
+BASE:013:168		Rocket Headbutt
+BASE:013:170		Push Back
+BASE:013:173		Alley-Oop
+BASE:013:175		Upsy-Daisy
+BASE:013:177		Sickle Jab
+# NOTE kama: the mantis's sickle forelegs; all the "Sickle" moves.
+BASE:013:178		Toss
+BASE:013:179		Vacuum Line Slash
+BASE:013:180		Sickle Slip-Through
+BASE:013:181		Sickle Wedge
+BASE:013:182		Sickle Hold
+BASE:013:183		Sickle Counter
+BASE:013:185		Open-Hand Slap
+# NOTE harite, the sumo slap.
+BASE:013:186		Sickle Guillotine
+BASE:013:187		Pull-In
+BASE:013:188		Sickle Squats
+# NOTE kama kusshin: sickle knee-bends.
+BASE:013:189		Lever Throw
+BASE:013:190		Sickle Cross Chop
+BASE:013:191		Sickle Tractor
+BASE:013:195		Edge-Flip Throw
+BASE:013:196		Steel-Cutter Sickle
+BASE:013:197		Vacuum X-Slash
+BASE:013:199		Sickle Capture
+BASE:013:200		Mantis Fist
+# NOTE toro-ken: short for tourou-ken, praying-mantis kung fu.
+BASE:013:201		Mantis Buster
+BASE:013:202		Shell Hideout
+BASE:013:203		Pincer Jab
+BASE:013:204		Shell Bomber
+BASE:013:205		Pincer Snip-Snip
+BASE:013:206		Shell-Shed Escape
+BASE:013:207		Knock Away
+BASE:013:208		Shell Throw
+BASE:013:209		Hole-Up Heal
+BASE:013:210		Flaming Top
+# NOTE koma: spinning top.
+BASE:013:211		Won on Stamina
+# NOTE 211-214 read as bout results (win on stamina, draw, push-out, self-destruct).
+BASE:013:212		Draw
+BASE:013:213		Push Out
+# NOTE oshidashi, the sumo frontal push-out.
+BASE:013:214		Self-Destruct
+BASE:014:000		Miyama Stag
+# NOTE child 14: the sumo species (types), abbreviated in the Japanese. Full English: Miyama stag beetle (Lucanus maculifemoratus).
+BASE:014:001		Giant Stag
+# NOTE ookuwagata: Japanese giant stag beetle (Dorcus hopei).
+BASE:014:002		Small Stag
+# NOTE kokuwagata: small stag beetle (Dorcus rectus).
+BASE:014:003		Saw Stag
+# NOTE nokogiri-kuwagata: saw-toothed stag beetle (Prosopocoilus inclinatus).
+BASE:014:004		Red-Legged Stag
+# NOTE akaashi-kuwagata: red-legged stag beetle (Dorcus rubrofemoratus).
+BASE:014:005		Oni Stag
+# NOTE onikuwagata: oni stag beetle (Prismognathus angularis).
+BASE:014:006		Flat Stag
+# NOTE hiratakuwagata: flat stag beetle (Dorcus titanus).
+BASE:014:007		Rhino Beetle
+# NOTE kabutomushi: Japanese rhinoceros beetle (Trypoxylus dichotomus).
+BASE:014:008		Rhino Beetle (F)
+# NOTE the Japanese uses the female sign, which our font lacks; "(F)" for female.
+BASE:014:009		Flower Chafer
+# NOTE kanabun: the green flower chafer (Rhomborrhina japonica).
+BASE:014:010		Striped Longhorn
+# NOTE shirosuji-kamikiri: white-striped longhorn beetle (Batocera lineolata).
+BASE:014:011		Thinwing Longhorn
+# NOTE usuba-kamikiri: thin-winged longhorn beetle (Aegosoma sinicum), a sawyer.
+BASE:014:012		Rosalia Longhorn
+# NOTE ruriboshi-kamikiri: Rosalia longhorn (Rosalia batesi).
+BASE:014:013		Ground Beetle
+# NOTE osamushi.
+BASE:014:014		Snail Hunter
+# NOTE maimaikaburi: snail-eating ground beetle (Damaster blaptoides).
+BASE:014:015		Tiger Beetle
+# NOTE hanmyou (glossary).
+BASE:014:016		Asian Mantis
+# NOTE harabiro-kamakiri: giant Asian mantis, "wide-bellied mantis" (Hierodula patellifera).
+BASE:014:017		Chinese Mantis
+# NOTE ookamakiri: Chinese mantis (Tenodera sinensis).
+BASE:015:000		Taiyo Level
+# NOTE 000-011 read as the base kids' sparring-team names, each named for the stat it trains; 012-027 more team names; 028 a spare slot.
+BASE:015:001		Taiyo Stamina
+BASE:015:002		Taiyo Wins
+BASE:015:003		Pettan Level
+BASE:015:004		Pettan Power
+BASE:015:005		Pettan Spare
+# UNSURE "yobi" in kana: read as yobi (spare, reserve) like 028; could also be "calling".
+BASE:015:006		Junior Level
+BASE:015:007		Junior Moves
+# NOTE waza-suu: number of moves.
+BASE:015:008		Junior Speed
+BASE:015:009		Mame Stamina
+BASE:015:010		Mame Defense
+BASE:015:011		Mame Thinking
+BASE:015:012		Big Heroes Squad
+# NOTE dai-katsuyaku tai: "big-success squad".
+BASE:015:013		Stag Rangers
+# NOTE pun: kuwa (stag beetle) + Ranger, the sentai hero teams.
+BASE:015:014		Greatman V
+BASE:015:015		Cap'n Gang
+# NOTE kyapuchin: a childish "captain".
+BASE:015:016		The Deathstars
+BASE:015:017		Pettan Fleet
+BASE:015:018		Longhorn Samurai
+# NOTE kamikiri shinsengumi: the Shinsengumi, the famous samurai police corps.
+BASE:015:019		Squeaky Division
+# NOTE pun: kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out".
+BASE:015:020		Tiny Tots Crew
+BASE:015:021		Workout Crew
+BASE:015:022		Go-For-It Crew
+BASE:015:023		The Copycats
+# NOTE manemane-zu: "the imitators".
+BASE:015:024		Best Buddies Club
+BASE:015:025		Saw Stag Go
+# NOTE nokogiri go: nokogiri (saw) is the saw stag beetle.
+BASE:015:026		Storehouse Imps
+# NOTE kurabokko: a storehouse spirit of folklore, a cousin of the zashiki-warashi.
+BASE:015:027		Floppy Pals
+# NOTE honyan nakama: honyan is a soft, limp, cutesy word.
+BASE:015:028		Spare
+BASE:022:003		Giras
+# NOTE child 22: preset bug names (the kids' bugs and the opponents'). Giras: a monster name (Ultra Seven).
+BASE:022:004		MK
+BASE:022:032		Taiyo
+# NOTE 032-035: the base kids, abbreviated in the Japanese (Taiyo, Peta, Ju, Mame); written out here.
+# UNSURE a short owner column may need the abbreviations (e.g. "Pet", "Jr").
+BASE:022:033		Pettan
+BASE:022:034		Junior
+BASE:022:035		Mame
+BASE:022:036		Super Kabuton
+# NOTE 036-040: the kids' pet bugs (glossary).
+BASE:022:037		Deadly Shitomeya
+# NOTE hissatsu no shitomeya: "the deadly finisher", Pettan's bug. Glossary: Shitomeya.
+# UNSURE glossary also offers "the Finisher"; kept the glossary name with "Deadly" for hissatsu.
+BASE:022:038		Myomyomyon
+BASE:022:039		Hiratan
+BASE:022:040		King Ookuwa X
+BASE:022:041		Red-Leg Burn
+BASE:022:042		Kabuto Cross
+BASE:022:043		Miyama Tyrant
+BASE:022:044		Zeta Mazinger
+BASE:022:045		Mega Kabuton
+# NOTE dekabuton: deka (huge) + kabuton.
+BASE:022:046		Galvion
+BASE:022:047		Gobarian
+BASE:022:048		Sky Kabuto
+BASE:022:049		Sun King Louie-Louie
+# NOTE taiyou-ou rui-rui: Louis XIV, the Sun King, doubled.
+BASE:022:050		Amiba
+# NOTE 050-054: Fist of the North Star characters.
+BASE:022:051		Jagi
+BASE:022:052		Toki
+BASE:022:053		Kenshiro
+BASE:022:054		Raoh
+BASE:022:055		Gregorio
+BASE:022:056		George Washington
+BASE:022:057		Ronald Reagan
+BASE:022:058		Amadeus
+BASE:022:059		Ptolemy
+BASE:022:060		Kierkegaard
+BASE:022:061		Longhorn's Ambition
+# NOTE usuba no yabou: parody of the game Nobunaga's Ambition.
+BASE:022:062		Two-Gun Stripes
+# NOTE shirosuji nichou-kenjuu: "white-stripe two-gun".
+BASE:022:063		Andropov
+BASE:022:064		Gorbachev
+BASE:022:065		Agape
+BASE:022:066		Bohemian
+BASE:022:067		Tigris-Euphrates
+BASE:022:068		Goseibai Shikimoku
+# NOTE the samurai law code of 1232.
+BASE:022:069		Agamemnon
+BASE:022:070		Calico Watson
+# NOTE parody of the Calico Cat Holmes mystery novels.
+BASE:022:071		For Real?
+# NOTE honma kaina: Kansai "for real?"; pairs with 073 sou kaina, "is that so?".
+BASE:022:072		Cosmo Hoshimaru
+# NOTE the Expo '85 mascot.
+BASE:022:073		Is That So?
+BASE:022:074		Kakefu
+# NOTE 074-076: the 1985 Hanshin Tigers sluggers; 077-078: Joyner, (Carl) Lewis.
+BASE:022:075		Okada
+BASE:022:076		Bass
+BASE:022:077		Joyner
+BASE:022:078		Carl
+BASE:022:079		Go, Gen!
+# NOTE ganbare gen-san: "hang in there, Gen".
+BASE:022:080		Miyammoth
+# NOTE miyama + mammoth.
+BASE:022:081		I Reckon So Too
+# NOTE washi mo sou omou: an old man's "I think so too".
+BASE:022:082		Natsume Soseki
+# NOTE 082-086: people and pictures on the 1980s banknotes and coins.
+BASE:022:083		Nitobe Inazo
+BASE:022:084		Byodoin
+BASE:022:085		Yaezakura
+BASE:022:086		Fukuzawa Yukichi
+BASE:022:087		Bunchan
+BASE:022:088		Yamato Nadeshiko
+BASE:022:089		Osamuppy
+# NOTE osamushi (ground beetle) + a cute ending.
+BASE:022:090		Miotsukushi
+BASE:022:091		Okkanapun
+# NOTE okkana: scary.
+BASE:022:092		Bukko
+BASE:022:093		Nyoru-Nyoru
+BASE:022:094		Harabirori
+# NOTE harabiro (the mantis) + a cute ending.
+BASE:022:095		Pirapiro
+BASE:022:096		Oshin
+# NOTE the 1983 TV drama heroine.
+BASE:022:097		Taiyo's Own Hermit Crab
+BASE:022:098		Super Saw
+BASE:022:099		Kabu Jumbo
+BASE:022:100		God Ookuwa Z
+BASE:022:101		Starving Mantis
+# NOTE harapeko kamakiri: "starving mantis" (harapeko echoes harabiro).
+BASE:022:102		Dark Trapper
+# NOTE kurayami shikakeshi: "trap-setter of the dark".
+BASE:022:103		Hanmyoban
+# NOTE hanmyou (tiger beetle) + myouban (alum) word play.
+BASE:022:104		Hiratam
+BASE:022:105		Mai Mai Mayim
+# NOTE maimai (the snail hunter) + Mayim Mayim, the folk dance.
+BASE:022:106		Bu-Bu-Bu-Bun

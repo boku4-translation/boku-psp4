@@ -1,768 +1,827 @@
 id	speaker	text
-DIAC:000:000		
-DIAC:001:000		
-DIAC:002:000		
-DIAC:003:000		
-DIAC:004:000		
-DIAC:005:000		
-DIAC:006:000		
-DIAC:007:000		
-DIAC:008:000		
-DIAC:009:000		
-DIAC:010:000		
-DIAC:011:000		
-DIAC:012:000		
-DIAC:013:000		
-DIAC:014:000		
-DIAC:015:000		
-DIAC:016:000		
-DIAC:017:000		
-DIAC:018:000		
-DIAC:019:000		
-DIAC:020:000		
-DIAC:021:000		
-DIAC:022:000		
-DIAC:023:000		
-DIAC:024:000		
-DIAC:025:000		
-DIAC:026:000		
-DIAC:027:000		
-DIAC:028:000		
-DIAC:029:000		
-DIAC:030:000		
-DIAC:031:000		
-DIAC:032:000		
-DIAC:033:000		
-DIAC:034:000		
-DIAC:035:000		
-DIAC:036:000		
-DIAC:037:000		
-DIAC:038:000		
-DIAC:039:000		
-DIAC:040:000		
-DIAC:041:000		
-DIAC:042:000		
-DIAC:043:000		
-DIAC:044:000		
-DIAC:045:000		
-DIAC:046:000		
-DIAC:047:000		
-DIAC:048:000		
-DIAC:049:000		
-DIAC:050:000		
-DIAC:051:000		
-DIAC:052:000		
-DIAC:053:000		
-DIAC:054:000		
-DIAC:055:000		
-DIAC:056:000		
-DIAC:057:000		
-DIAC:058:000		
-DIAC:059:000		
-DIAC:060:000		
-DIAC:061:000		
-DIAC:062:000		
-DIAC:063:000		
-DIAC:064:000		
-DIAC:065:000		
-DIAC:066:000		
-DIAC:067:000		
-DIAC:068:000		
-DIAC:069:000		
-DIAC:070:000		
-DIAC:071:000		
-DIAC:072:000		
-DIAC:073:000		
-DIAC:074:000		
-DIAC:075:000		
-DIAC:077:000		
-DIAC:078:000		
-DIAC:079:000		
-DIAC:080:000		
-DIAC:081:000		
-DIAC:082:000		
-DIAC:083:000		
-DIAC:084:000		
-DIAC:085:000		
-DIAC:086:000		
-DIAC:087:000		
-DIAC:088:000		
-DIAC:089:000		
-DIAC:091:000		
-DIAC:092:000		
-DIAC:093:000		
-DIAC:094:000		
-DIAC:095:000		
-DIAC:100:000		
-DIAC:101:000		
-DIAC:102:000		
-DIAC:103:000		
-DIAC:104:000		
-DIAC:105:000		
-DIAC:106:000		
-DIAC:107:000		
-DIAC:109:000		
-DIAC:111:000		
-DIAC:112:000		
-DIAC:113:000		
-DIAC:114:000		
-DIAC:115:000		
-DIAC:116:000		
-DIAC:117:000		
-DIAC:119:000		
-DIAC:121:000		
-DIAC:122:000		
-DIAC:123:000		
-DIAC:124:000		
-DIAC:125:000		
-DIAC:126:000		
-DIAC:127:000		
-DIAC:129:000		
-DIAC:130:000		
-DIAC:131:000		
-DIAC:132:000		
-DIAC:133:000		
-DIAC:134:000		
-DIAC:135:000		
-DIAC:136:000		
-DIAC:137:000		
-DIAC:138:000		
-DIAC:139:000		
-DIAC:140:000		
-DIAC:141:000		
-DIAC:142:000		
-DIAC:143:000		
-DIAC:144:000		
-DIAC:145:000		
-DIAC:147:000		
-DIAC:150:000		
-DIAC:151:000		
-DIAC:152:000		
-DIAC:153:000		
-DIAC:154:000		
-DIAC:155:000		
-DIAC:156:000		
-DIAC:157:000		
-DIAC:158:000		
-DIAC:159:000		
-DIAC:160:000		
-DIAC:161:000		
-DIAC:162:000		
-DIAC:163:000		
-DIAC:164:000		
-DIAC:165:000		
-DIAC:166:000		
-DIAC:167:000		
-DIAC:168:000		
-DIAC:169:000		
-DIAC:170:000		
-DIAC:171:000		
-DIAC:172:000		
-DIAC:173:000		
-DIAC:174:000		
-DIAC:175:000		
-DIAC:176:000		
-DIAC:177:000		
-DIAC:178:000		
-DIAC:179:000		
-DIAC:180:000		
-DIAC:181:000		
-DIAC:182:000		
-DIAC:183:000		
-DIAC:184:000		
-DIAC:185:000		
-DIAC:186:000		
-DIAC:187:000		
-DIAC:188:000		
-DIAC:189:000		
-DIAC:190:000		
-DIAC:191:000		
-DIAC:192:000		
-DIAC:194:000		
-DIAC:195:000		
-DIAC:196:000		
-DIAC:197:000		
-DIAC:198:000		
-DIAC:199:000		
-DIAC:200:000		
-DIAC:201:000		
-DIAC:202:000		
-DIAC:203:000		
-DIAC:204:000		
-DIAC:205:000		
-DIAC:206:000		
-DIAC:207:000		
-DIAC:208:000		
-DIAC:209:000		
-DIAC:210:000		
-DIAC:211:000		
-DIAC:212:000		
-DIAC:213:000		
-DIAC:214:000		
-DIAC:215:000		
-DIAC:216:000		
-DIAC:217:000		
-DIAC:218:000		
-DIAC:222:000		
-DIAC:223:000		
-DIAC:224:000		
-DIAC:245:000		
-DIAC:246:000		
-DIAC:247:000		
-DIAC:248:000		
-DIAC:249:000		
-DIAC:250:000		
-DIAC:251:000		
-DIAC:252:000		
-DIAC:253:000		
-DIAC:254:000		
-DIAC:255:000		
-DIAC:256:000		
-DIAC:257:000		
-DIAC:258:000		
-DIAC:259:000		
-DIAC:260:000		
-DIAC:261:000		
-DIAC:262:000		
-DIAC:263:000		
-DIAC:264:000		
-DIAC:265:000		
-DIAC:266:000		
-DIAC:267:000		
-DIAC:268:000		
-DIAC:269:000		
-DIAC:270:000		
-DIAC:271:000		
-DIAC:272:000		
-DIAC:273:000		
-DIAC:274:000		
-DIAC:275:000		
-DIAC:276:000		
-DIAC:277:000		
-DIAC:278:000		
-DIAC:279:000		
-DIAC:280:000		
-DIAC:281:000		
-DIAC:282:000		
-DIAC:283:000		
-DIAC:284:000		
-DIAC:285:000		
-DIAC:286:000		
-DIAC:287:000		
-DIAC:288:000		
-DIAC:289:000		
-DIAC:290:000		
-DIAC:310:000		
-DIAC:311:000		
-DIAC:312:000		
-DIAC:313:000		
-DIAC:314:000		
-DIAC:315:000		
-DIAC:316:000		
-DIAC:317:000		
-DIAC:318:000		
-DIAC:319:000		
-DIAC:320:000		
-DIAC:321:000		
-DIAC:322:000		
-DIAC:323:000		
-DIAC:324:000		
-DIAC:325:000		
-DIAC:326:000		
-DIAC:327:000		
-DIAC:328:000		
-DIAC:329:000		
-DIAC:330:000		
-DIAC:331:000		
-DIAC:332:000		
-DIAC:333:000		
-DIAC:334:000		
-DIAC:335:000		
-DIAC:336:000		
-DIAC:337:000		
-DIAC:338:000		
-DIAC:339:000		
-DIAC:340:000		
-DIAC:341:000		
-DIAC:342:000		
-DIAC:343:000		
-DIAC:344:000		
-DIAC:345:000		
-DIAC:346:000		
-DIAC:347:000		
-DIAC:348:000		
-DIAC:349:000		
-DIAC:350:000		
-DIAC:351:000		
-DIAC:352:000		
-DIAC:353:000		
-DIAC:354:000		
-DIAC:355:000		
-DIAC:356:000		
-DIAC:357:000		
-DIAC:358:000		
-DIAC:359:000		
-DIAC:360:000		
-DIAC:361:000		
-DIAC:362:000		
-DIAC:363:000		
-DIAC:364:000		
-DIAC:365:000		
-DIAC:366:000		
-DIAC:367:000		
-DIAC:368:000		
-DIAC:369:000		
-DIAC:370:000		
-DIAC:371:000		
-DIAC:372:000		
-DIAC:373:000		
-DIAC:374:000		
-DIAC:375:000		
-DIAC:376:000		
-DIAC:377:000		
-DIAC:378:000		
-DIAC:379:000		
-DIAC:380:000		
-DIAC:381:000		
-DIAC:382:000		
-DIAC:383:000		
-DIAC:384:000		
-DIAC:385:000		
-DIAC:387:000		
-DIAC:388:000		
-DIAC:389:000		
-DIAC:390:000		
-DIAC:391:000		
-DIAC:392:000		
-DIAC:393:000		
-DIAC:394:000		
-DIAC:395:000		
-DIAC:396:000		
-DIAC:397:000		
-DIAC:398:000		
-DIAC:399:000		
-DIAC:401:000		
-DIAC:402:000		
-DIAC:403:000		
-DIAC:404:000		
-DIAC:405:000		
-DIAC:406:000		
-DIAC:407:000		
-DIAC:408:000		
-DIAC:409:000		
-DIAC:410:000		
-DIAC:411:000		
-DIAC:412:000		
-DIAC:413:000		
-DIAC:414:000		
-DIAC:415:000		
-DIAC:416:000		
-DIAC:417:000		
-DIAC:419:000		
-DIAC:421:000		
-DIAC:422:000		
-DIAC:423:000		
-DIAC:424:000		
-DIAC:425:000		
-DIAC:426:000		
-DIAC:427:000		
-DIAC:429:000		
-DIAC:431:000		
-DIAC:432:000		
-DIAC:433:000		
-DIAC:434:000		
-DIAC:435:000		
-DIAC:436:000		
-DIAC:437:000		
-DIAC:439:000		
-DIAC:440:000		
-DIAC:441:000		
-DIAC:442:000		
-DIAC:443:000		
-DIAC:444:000		
-DIAC:445:000		
-DIAC:446:000		
-DIAC:447:000		
-DIAC:448:000		
-DIAC:449:000		
-DIAC:450:000		
-DIAC:451:000		
-DIAC:452:000		
-DIAC:453:000		
-DIAC:454:000		
-DIAC:455:000		
-DIAC:457:000		
-DIAC:460:000		
-DIAC:461:000		
-DIAC:462:000		
-DIAC:463:000		
-DIAC:464:000		
-DIAC:465:000		
-DIAC:466:000		
-DIAC:467:000		
-DIAC:468:000		
-DIAC:469:000		
-DIAC:470:000		
-DIAC:471:000		
-DIAC:472:000		
-DIAC:473:000		
-DIAC:474:000		
-DIAC:475:000		
-DIAC:476:000		
-DIAC:477:000		
-DIAC:478:000		
-DIAC:479:000		
-DIAC:480:000		
-DIAC:481:000		
-DIAC:482:000		
-DIAC:483:000		
-DIAC:484:000		
-DIAC:485:000		
-DIAC:486:000		
-DIAC:487:000		
-DIAC:488:000		
-DIAC:489:000		
-DIAC:490:000		
-DIAC:491:000		
-DIAC:493:000		
-DIAC:494:000		
-DIAC:495:000		
-DIAC:496:000		
-DIAC:497:000		
-DIAC:498:000		
-DIAC:499:000		
-DIAC:500:000		
-DIAC:501:000		
-DIAC:502:000		
-DIAC:503:000		
-DIAC:504:000		
-DIAC:505:000		
-DIAC:506:000		
-DIAC:507:000		
-DIAC:508:000		
-DIAC:509:000		
-DIAC:510:000		
-DIAC:511:000		
-DIAC:512:000		
-DIAC:513:000		
-DIAC:514:000		
-DIAC:515:000		
-DIAC:516:000		
-DIAC:517:000		
-DIAC:518:000		
-DIAC:519:000		
-DIAC:520:000		
-DIAC:521:000		
-DIAC:522:000		
-DIAC:523:000		
-DIAC:524:000		
-DIAC:525:000		
-DIAC:526:000		
-DIAC:527:000		
-DIAC:528:000		
-DIAC:532:000		
-DIAC:533:000		
-DIAC:534:000		
-DIAC:555:000		
-DIAC:556:000		
-DIAC:557:000		
-DIAC:558:000		
-DIAC:559:000		
-DIAC:560:000		
-DIAC:561:000		
-DIAC:562:000		
-DIAC:563:000		
-DIAC:564:000		
-DIAC:565:000		
-DIAC:566:000		
-DIAC:567:000		
-DIAC:568:000		
-DIAC:569:000		
-DIAC:570:000		
-DIAC:571:000		
-DIAC:572:000		
-DIAC:573:000		
-DIAC:574:000		
-DIAC:575:000		
-DIAC:576:000		
-DIAC:577:000		
-DIAC:578:000		
-DIAC:579:000		
-DIAC:580:000		
-DIAC:581:000		
-DIAC:582:000		
-DIAC:583:000		
-DIAC:584:000		
-DIAC:585:000		
-DIAC:586:000		
-DIAC:587:000		
-DIAC:588:000		
-DIAC:589:000		
-DIAC:590:000		
-DIAC:591:000		
-DIAC:592:000		
-DIAC:593:000		
-DIAC:594:000		
-DIAC:595:000		
-DIAC:596:000		
-DIAC:597:000		
-DIAC:598:000		
-DIAC:599:000		
-DIAC:600:000		
-DIAC:620:000		
-DIAC:621:000		
-DIAC:622:000		
-DIAC:623:000		
-DIAC:624:000		
-DIAC:625:000		
-DIAC:626:000		
-DIAC:627:000		
-DIAC:628:000		
-DIAC:629:000		
-DIAC:630:000		
-DIAC:631:000		
-DIAC:632:000		
-DIAC:633:000		
-DIAC:634:000		
-DIAC:635:000		
-DIAC:636:000		
-DIAC:637:000		
-DIAC:638:000		
-DIAC:639:000		
-DIAC:640:000		
-DIAC:641:000		
-DIAC:642:000		
-DIAC:643:000		
-DIAC:644:000		
-DIAC:645:000		
-DIAC:646:000		
-DIAC:647:000		
-DIAC:648:000		
-DIAC:649:000		
-DIAC:650:000		
-DIAC:651:000		
-DIAC:652:000		
-DIAC:653:000		
-DIAC:654:000		
-DIAC:655:000		
-DIAC:656:000		
-DIAC:657:000		
-DIAC:658:000		
-DIAC:659:000		
-DIAC:660:000		
-DIAC:661:000		
-DIAC:662:000		
-DIAC:663:000		
-DIAC:664:000		
-DIAC:665:000		
-DIAC:666:000		
-DIAC:667:000		
-DIAC:668:000		
-DIAC:669:000		
-DIAC:670:000		
-DIAC:671:000		
-DIAC:672:000		
-DIAC:673:000		
-DIAC:674:000		
-DIAC:675:000		
-DIAC:676:000		
-DIAC:677:000		
-DIAC:678:000		
-DIAC:679:000		
-DIAC:680:000		
-DIAC:681:000		
-DIAC:682:000		
-DIAC:683:000		
-DIAC:684:000		
-DIAC:685:000		
-DIAC:686:000		
-DIAC:687:000		
-DIAC:688:000		
-DIAC:689:000		
-DIAC:690:000		
-DIAC:691:000		
-DIAC:692:000		
-DIAC:693:000		
-DIAC:694:000		
-DIAC:695:000		
-DIAC:697:000		
-DIAC:698:000		
-DIAC:699:000		
-DIAC:700:000		
-DIAC:701:000		
-DIAC:702:000		
-DIAC:703:000		
-DIAC:704:000		
-DIAC:705:000		
-DIAC:706:000		
-DIAC:707:000		
-DIAC:708:000		
-DIAC:709:000		
-DIAC:711:000		
-DIAC:712:000		
-DIAC:713:000		
-DIAC:714:000		
-DIAC:715:000		
-DIAC:716:000		
-DIAC:717:000		
-DIAC:718:000		
-DIAC:719:000		
-DIAC:720:000		
-DIAC:721:000		
-DIAC:722:000		
-DIAC:723:000		
-DIAC:724:000		
-DIAC:725:000		
-DIAC:726:000		
-DIAC:727:000		
-DIAC:729:000		
-DIAC:731:000		
-DIAC:732:000		
-DIAC:733:000		
-DIAC:734:000		
-DIAC:735:000		
-DIAC:736:000		
-DIAC:737:000		
-DIAC:739:000		
-DIAC:741:000		
-DIAC:742:000		
-DIAC:743:000		
-DIAC:744:000		
-DIAC:745:000		
-DIAC:746:000		
-DIAC:747:000		
-DIAC:749:000		
-DIAC:750:000		
-DIAC:751:000		
-DIAC:752:000		
-DIAC:753:000		
-DIAC:754:000		
-DIAC:755:000		
-DIAC:756:000		
-DIAC:757:000		
-DIAC:758:000		
-DIAC:759:000		
-DIAC:760:000		
-DIAC:761:000		
-DIAC:762:000		
-DIAC:763:000		
-DIAC:764:000		
-DIAC:765:000		
-DIAC:767:000		
-DIAC:770:000		
-DIAC:771:000		
-DIAC:772:000		
-DIAC:773:000		
-DIAC:774:000		
-DIAC:775:000		
-DIAC:776:000		
-DIAC:777:000		
-DIAC:778:000		
-DIAC:779:000		
-DIAC:780:000		
-DIAC:781:000		
-DIAC:782:000		
-DIAC:783:000		
-DIAC:784:000		
-DIAC:785:000		
-DIAC:786:000		
-DIAC:787:000		
-DIAC:788:000		
-DIAC:789:000		
-DIAC:790:000		
-DIAC:791:000		
-DIAC:792:000		
-DIAC:793:000		
-DIAC:794:000		
-DIAC:795:000		
-DIAC:796:000		
-DIAC:797:000		
-DIAC:798:000		
-DIAC:799:000		
-DIAC:800:000		
-DIAC:801:000		
-DIAC:803:000		
-DIAC:804:000		
-DIAC:805:000		
-DIAC:806:000		
-DIAC:807:000		
-DIAC:808:000		
-DIAC:809:000		
-DIAC:810:000		
-DIAC:811:000		
-DIAC:812:000		
-DIAC:813:000		
-DIAC:814:000		
-DIAC:815:000		
-DIAC:816:000		
-DIAC:817:000		
-DIAC:818:000		
-DIAC:819:000		
-DIAC:820:000		
-DIAC:821:000		
-DIAC:822:000		
-DIAC:823:000		
-DIAC:824:000		
-DIAC:825:000		
-DIAC:826:000		
-DIAC:827:000		
-DIAC:828:000		
-DIAC:829:000		
-DIAC:830:000		
-DIAC:831:000		
-DIAC:832:000		
-DIAC:833:000		
-DIAC:834:000		
-DIAC:835:000		
-DIAC:836:000		
-DIAC:837:000		
-DIAC:838:000		
-DIAC:842:000		
-DIAC:843:000		
-DIAC:844:000		
-DIAC:865:000		
-DIAC:866:000		
-DIAC:867:000		
-DIAC:868:000		
-DIAC:869:000		
-DIAC:870:000		
-DIAC:871:000		
-DIAC:872:000		
-DIAC:873:000		
-DIAC:874:000		
-DIAC:875:000		
-DIAC:876:000		
-DIAC:877:000		
-DIAC:878:000		
-DIAC:879:000		
-DIAC:880:000		
-DIAC:881:000		
-DIAC:882:000		
-DIAC:883:000		
-DIAC:884:000		
-DIAC:885:000		
-DIAC:886:000		
-DIAC:887:000		
-DIAC:888:000		
-DIAC:889:000		
-DIAC:890:000		
-DIAC:891:000		
-DIAC:892:000		
-DIAC:893:000		
-DIAC:894:000		
-DIAC:895:000		
-DIAC:896:000		
-DIAC:897:000		
-DIAC:898:000		
-DIAC:899:000		
-DIAC:900:000		
-DIAC:901:000		
-DIAC:902:000		
-DIAC:903:000		
-DIAC:904:000		
-DIAC:905:000		
-DIAC:906:000		
-DIAC:907:000		
-DIAC:908:000		
-DIAC:909:000		
-DIAC:910:000		
+DIAC:000:000		Zoom! I rode the bullet train!
+DIAC:001:000		I won the eating race!
+DIAC:002:000		I lost the eating race.
+DIAC:003:000		I dove in the sea for the first time.
+DIAC:004:000		I went fishing for the first time.
+DIAC:005:000		I caught bugs at the roots of a big tree!
+DIAC:006:000		The Boys' Alliance is born!
+DIAC:007:000		We're going to look for the suigun's treasure maps.
+DIAC:008:000		I tried playing the drum.
+DIAC:009:000		I met Princess Tomoko in the bamboo grove at night.
+DIAC:010:000		A girl cousin came.
+DIAC:011:000		I tried bug sumo for the first time.
+DIAC:012:000		I tried trading bugs for the first time.
+DIAC:013:000		I had my bug try the Rubber Band Pull.
+# NOTE bug training gear; names in work/s08/glossary-diary.md, effects match the bug stats (Push, Move Rate, Footing, Think Speed, Stamina)
+DIAC:014:000		I had my bug try the Daruma Topple.
+DIAC:015:000		I had my bug try the Log Drill.
+DIAC:016:000		I had my bug try Light the Bulb.
+DIAC:017:000		I had my bug try the Tank Spin.
+DIAC:018:000		Aunt made me fried horse mackerel.
+# NOTE dish template: simple 'Aunt made me <dish>.'; detailed 'Aunt made the <fish> I caught into <dish>.' (or 'The <fish> I caught became <dish>.' where the Japanese says it 'became'); fish names as DIAL:001
+DIAC:019:000		Aunt made me spicy pickled sardinella.
+# NOTE nanban-zuke, fried fish pickled in chili vinegar
+DIAC:020:000		Aunt made me grilled kisslip cuttlefish.
+DIAC:021:000		Aunt made me spineless squid with liver sauce.
+DIAC:022:000		Aunt made me bigfin reef squid sashimi.
+DIAC:023:000		Aunt made me bobtail squid tsukudani, simmered in sweet soy.
+# NOTE tsukudani glossed once, here and at 333
+DIAC:024:000		Aunt made me octopus sashimi.
+DIAC:025:000		Aunt made me simmered webfoot octopus.
+DIAC:026:000		Aunt made me fried long-arm octopus.
+DIAC:027:000		Aunt made me fried tongue sole.
+DIAC:028:000		Aunt made me fried marbled flounder.
+DIAC:029:000		Aunt made me simmered stone flounder.
+DIAC:030:000		Aunt made me halibut sashimi.
+DIAC:031:000		Aunt made me black sea bream with sudachi lime.
+# NOTE sudachi, a small green citrus
+DIAC:032:000		Aunt made me a whole red sea bream, head and all.
+DIAC:033:000		Aunt made me striped beakfish with Japanese-style gravy.
+DIAC:034:000		Aunt made me mackerel simmered in miso.
+DIAC:035:000		Aunt made me clear sea bass soup.
+DIAC:036:000		Aunt made me cutlassfish grilled in butter.
+DIAC:037:000		Aunt made me curry-grilled mullet.
+DIAC:038:000		Aunt made me gunnel tempura.
+DIAC:039:000		Aunt made me rainbow wrasse in tomato sauce.
+DIAC:040:000		Aunt made me fried scorpionfish.
+DIAC:041:000		Aunt made me sea snake kabayaki, grilled like eel.
+# NOTE kabayaki, the sweet grilled-eel style, glossed once here and at 351
+DIAC:042:000		Aunt made me a whole roasted mahi-mahi.
+DIAC:043:000		Aunt made me gurnard sashimi with its liver.
+DIAC:044:000		Aunt made me seared pomfret, Aunt-style.
+DIAC:045:000		Aunt made me jumbo conger eel tempura.
+DIAC:046:000		Aunt made me filefish, simmered horse-face style.
+# NOTE umazura-ni; umazura ('horse face') is the filefish's name
+DIAC:047:000		I got Brightman.
+# NOTE Rubber-Monster names as in the glossary (mon-keshi names row; several are UNSURE there); 'Rubber-Monster Collection (Rare) 01' keeps the Japanese numbering
+DIAC:048:000		I got Mokumoku-jii.
+DIAC:049:000		I got Cable Master.
+DIAC:050:000		I got High Speed Linear.
+DIAC:051:000		I got Patrol Kid.
+DIAC:052:000		I got Fire Fighter.
+DIAC:053:000		I got Tall Girl.
+DIAC:054:000		I got Super Great.
+DIAC:055:000		I got Autobai Joe.
+DIAC:056:000		I got Man of the Yatai.
+DIAC:057:000		I got Killer Shovel.
+DIAC:058:000		I got Bull the Daughter.
+DIAC:059:000		I got Busy Worker.
+DIAC:060:000		I got Tug Boy.
+DIAC:061:000		I got Tairyou Fisher.
+DIAC:062:000		I got Adventure Nankyoku.
+DIAC:063:000		I got Mister Swan.
+DIAC:064:000		I got Jumbo Flighter.
+DIAC:065:000		I got Miss Propeller.
+DIAC:066:000		I found Space Express.
+DIAC:067:000		I got Station 21.
+DIAC:068:000		I met Kamekichi in the sea.
+# NOTE turtle names from the A03000:037:07 choice, kept as names: Kamekichi (kame = turtle), Super Kametaro, Kimiko (named after the cousin); see work/s08/glossary-diary.md
+DIAC:069:000		I met Super Kametaro in the sea.
+DIAC:070:000		I met Kimiko in the sea. Kimiko is a turtle.
+DIAC:071:000		Manga Big Sis is a funny person.
+DIAC:072:000		I wrote down something important.
+DIAC:073:000		I found a secret passage.
+DIAC:074:000		What was that dog's name again?
+DIAC:075:000		I went to Yoshida's.
+DIAC:077:000		I met Princess Tomoko.
+DIAC:078:000		I met Mame.
+DIAC:079:000		I rode a boat for the first time. There was a dog.
+DIAC:080:000		I asked for a fish dish for the first time.
+DIAC:081:000		We took a bath together.
+DIAC:082:000		I took a bath with Taiyo.
+DIAC:083:000		I helped with the evening prayers.
+# NOTE otsutome, the evening prayers at the family altar (glossary)
+DIAC:084:000		I got pocket money.
+DIAC:085:000		The Spirit Tree is huge!
+DIAC:086:000		Taiyo became my rival.
+DIAC:087:000		I landed on Acchi Island for the first time.
+DIAC:088:000		I met Uncle at the shipyard.
+DIAC:089:000		I met Sayuri, who runs a bakery for goats.
+# UNSURE Boku hears 'publisher' as 'bakery' and Sayuri jokes that only goats eat what she makes (D09002:001:11-14); match the English pun chosen there
+DIAC:091:000		The flower's name is Fishy Crow TV.
+# NOTE pun: Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black
+DIAC:092:000		Walking with Sayuri was fun.
+DIAC:093:000		I met the postman.
+DIAC:094:000		I met Mayumi.
+DIAC:095:000		I found a suigun map.
+DIAC:100:000		I found out where the treasure is.
+DIAC:101:000		We took a bath together.
+DIAC:102:000		I had a contest with Big Sis.
+DIAC:103:000		There were lots of shrimp.
+DIAC:104:000		I'm taking on the drum contest.
+DIAC:105:000		I'm going on a date.
+DIAC:106:000		What was Goro again?
+# NOTE pun: gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06
+DIAC:107:000		I found the secret base.
+DIAC:109:000		Uncle looks kind of down.
+DIAC:111:000		I was mean to the girls.
+DIAC:112:000		Big Sis is a monster.
+DIAC:113:000		Kimiko does her own thing.
+DIAC:114:000		I talked with Seventy-Five.
+DIAC:115:000		I lost the race.
+DIAC:116:000		I won the race.
+DIAC:117:000		I always knew this day would come.
+DIAC:119:000		They say there's a zashiki-warashi, a house spirit, here.
+DIAC:121:000		I was given an important letter to deliver.
+DIAC:122:000		She went off alone.
+DIAC:123:000		I looked at the starry sky with Kimiko.
+DIAC:124:000		There's some kind of contest today, I hear.
+DIAC:125:000		Lots of shrimp again.
+DIAC:126:000		Aunt found out about yesterday's contest.
+DIAC:127:000		I went fishing at the breakwater at night.
+DIAC:129:000		Two grown-ups were talking at the store.
+DIAC:130:000		Sis is coming.
+DIAC:131:000		It was no good.
+DIAC:132:000		It was okay.
+DIAC:133:000		I got a high score.
+DIAC:134:000		All the relatives are here.
+DIAC:135:000		I learned a name.
+DIAC:136:000		Did I get taller?
+DIAC:137:000		The King of Terror.
+DIAC:138:000		I visited the graves.
+DIAC:139:000		I heard about Grandpa.
+DIAC:140:000		Father and Mother had a suspicious talk.
+DIAC:141:000		The contest is starting!
+DIAC:142:000		I won.
+DIAC:143:000		I lost.
+DIAC:144:000		I saw the lantern floating.
+DIAC:145:000		Everyone went home.
+DIAC:147:000		They were on a date.
+DIAC:150:000		She's staying with us till the end.
+DIAC:151:000		She looked lonely.
+DIAC:152:000		The baby case is a mystery.
+DIAC:153:000		Sayuri is gone.
+DIAC:154:000		They were talking about their mom.
+DIAC:155:000		I decided to go.
+DIAC:156:000		I found the real one.
+DIAC:157:000		We got into the old castle!
+DIAC:158:000		A shortcut opened!
+DIAC:159:000		I'm about to remember...
+DIAC:160:000		What she was looking for.
+DIAC:161:000		I finally got the key.
+DIAC:162:000		I opened the lock.
+DIAC:163:000		Water came out.
+DIAC:164:000		I found it.
+DIAC:165:000		I got a tank.
+DIAC:166:000		Uncle is still young.
+DIAC:167:000		What about harusame?
+# NOTE pun: harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there
+DIAC:168:000		I won the championship and got praised.
+DIAC:169:000		The culprit was Ultra.
+DIAC:170:000		Everyone gets along at Yoshida's.
+DIAC:171:000		Goodbye.
+DIAC:172:000		I got praised for catching bugs.
+DIAC:173:000		My picture diary got praised.
+DIAC:174:000		Taiyo was crying.
+DIAC:175:000		Kimiko praised my tan.
+DIAC:176:000		She says she feels weird.
+DIAC:177:000		Kimiko seems to like me.
+DIAC:178:000		Grandma praised me for picking up empty bottles.
+DIAC:179:000		I said goodbye to the two of them.
+DIAC:180:000		I got praised for collecting Rubber-Monsters.
+DIAC:181:000		Farewell, Mr. Seventy-Five.
+# NOTE Nanajuugo-san: the diary adds -san at the farewell, so Mr.
+DIAC:182:000		At first I made a mistake and wrote "fartwell."
+# NOTE pun: the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
+DIAC:183:000		I said the password.
+DIAC:184:000		The Yoshida brothers went to training camp.
+DIAC:185:000		The preliminary started.
+DIAC:186:000		Taiyo went to training camp.
+DIAC:187:000		The team contest started.
+DIAC:188:000		Big discovery!
+DIAC:189:000		The singles contest started.
+DIAC:190:000		Mame is mysterious.
+DIAC:191:000		I took a photo to remember.
+DIAC:192:000		I told them straight.
+DIAC:194:000		What's King Ookuwa X?
+DIAC:195:000		Team contests are with teams.
+DIAC:196:000		Let's train with the training gear.
+DIAC:197:000		I finished my bug sumo lessons.
+DIAC:198:000		I beat Super Kabuton.
+# NOTE the kids' bugs as in the glossary; 'Deadly Shitomeya' as in the sumo list
+DIAC:199:000		I beat Deadly Shitomeya.
+DIAC:200:000		I beat Myomyomyon.
+DIAC:201:000		I beat Hiratan.
+DIAC:202:000		I beat King Ookuwa X.
+DIAC:203:000		I beat the hermit crab.
+DIAC:204:000		I won the preliminary.
+DIAC:205:000		I came in second at the preliminary.
+DIAC:206:000		I lost at the preliminary.
+DIAC:207:000		I came in second at the team contest.
+DIAC:208:000		I lost at the team contest.
+DIAC:209:000		I won the singles contest.
+DIAC:210:000		I came in second at the singles contest.
+DIAC:211:000		I lost at the singles contest.
+DIAC:212:000		Rubber-Monster sumo is amazing.
+DIAC:213:000		There are Rubber-Monsters in the sea too.
+DIAC:214:000		There are rare Rubber-Monsters, I hear.
+DIAC:215:000		I finished my Rubber-Monster lessons.
+DIAC:216:000		There's a legendary Rubber-Monster, I hear.
+DIAC:217:000		The bridge is done.
+DIAC:218:000		I opened the door on Tonari Island.
+DIAC:222:000		Picture diary 222: simple caption
+# NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
+DIAC:223:000		Picture diary 223: simple caption
+DIAC:224:000		Picture diary 224: simple caption
+DIAC:245:000		Picture diary 245: simple caption
+DIAC:246:000		Picture diary 246: simple caption
+DIAC:247:000		Picture diary 247: simple caption
+DIAC:248:000		Picture diary 248: simple caption
+DIAC:249:000		Picture diary 249: simple caption
+DIAC:250:000		Picture diary 250: simple caption
+DIAC:251:000		Picture diary 251: simple caption
+DIAC:252:000		Picture diary 252: simple caption
+DIAC:253:000		Picture diary 253: simple caption
+DIAC:254:000		Picture diary 254: simple caption
+DIAC:255:000		Picture diary 255: simple caption
+DIAC:256:000		Picture diary 256: simple caption
+DIAC:257:000		Picture diary 257: simple caption
+DIAC:258:000		Picture diary 258: simple caption
+DIAC:259:000		Picture diary 259: simple caption
+DIAC:260:000		Picture diary 260: simple caption
+DIAC:261:000		Picture diary 261: simple caption
+DIAC:262:000		Picture diary 262: simple caption
+DIAC:263:000		Picture diary 263: simple caption
+DIAC:264:000		Picture diary 264: simple caption
+DIAC:265:000		Picture diary 265: simple caption
+DIAC:266:000		Picture diary 266: simple caption
+DIAC:267:000		Picture diary 267: simple caption
+DIAC:268:000		Picture diary 268: simple caption
+DIAC:269:000		Picture diary 269: simple caption
+DIAC:270:000		Picture diary 270: simple caption
+DIAC:271:000		Picture diary 271: simple caption
+DIAC:272:000		Picture diary 272: simple caption
+DIAC:273:000		Picture diary 273: simple caption
+DIAC:274:000		Picture diary 274: simple caption
+DIAC:275:000		Picture diary 275: simple caption
+DIAC:276:000		Picture diary 276: simple caption
+DIAC:277:000		Picture diary 277: simple caption
+DIAC:278:000		Picture diary 278: simple caption
+DIAC:279:000		Picture diary 279: simple caption
+DIAC:280:000		I got The Kaisoku.
+DIAC:281:000		I got Super Wanwan Nine.
+DIAC:282:000		I got Bus the Local.
+DIAC:283:000		I got Small Carrier.
+DIAC:284:000		I got Fat Boy XL.
+DIAC:285:000		I got Sea Worker.
+DIAC:286:000		I got Screw Submarine.
+DIAC:287:000		I got Ocean Holiday.
+DIAC:288:000		I got The Himawari.
+DIAC:289:000		I got Cessna the Oldie.
+DIAC:290:000		Nothing happened today. It was a pretty wonderful day.
+DIAC:310:000		I rode the bullet train and came to Uncle's house.
+DIAC:311:000		We raced to see who could eat faster. I won! I tried hard!
+DIAC:312:000		I ate as hard as I could, but I lost. Too bad.
+DIAC:313:000		I dove in the sea for the first time. There were so many really pretty fish.
+DIAC:314:000		I went fishing for the first time. I wonder what kinds of fish there are.
+DIAC:315:000		I caught bugs at the roots of a big tree! Somehow it made me really happy.
+DIAC:316:000		The Boys' Alliance is born! Now we won't lose to the girls!
+DIAC:317:000		Find the suigun's treasure maps! That's the homework Uncle gave me.
+# NOTE suigun, the old sea clans (glossary); the gloss is given in the map script
+DIAC:318:000		I played the drum. I'm going to learn it by the night of the 15th.
+DIAC:319:000		I met Princess Tomoko in the bamboo grove at night. What was she doing in a place like that?
+DIAC:320:000		A girl cousin came. Do I have to be nice to her?
+DIAC:321:000		I tried bug sumo for the first time. I'll work hard and raise a bug that can win the championship!
+DIAC:322:000		I tried trading bugs. Their bug becomes my bug.
+DIAC:323:000		I had my bug try the Rubber Band Pull. It builds Push.
+DIAC:324:000		I had my bug do the Daruma Topple. Its Move Rate goes up.
+DIAC:325:000		I had my bug do the Log Drill. Footing up!
+DIAC:326:000		I had my bug do Light the Bulb. It makes its Think Speed faster.
+DIAC:327:000		I had my bug try the Tank Spin. Stamina up!
+DIAC:328:000		Aunt made the horse mackerel I caught into a fish fry.
+DIAC:329:000		Aunt made the sardinella I caught into spicy pickles.
+DIAC:330:000		Aunt made the kisslip cuttlefish I caught into grilled squid.
+DIAC:331:000		Aunt made the spineless squid I caught into squid with liver sauce.
+DIAC:332:000		Aunt made the bigfin reef squid I caught into sashimi.
+DIAC:333:000		Aunt made the bobtail squid I caught into tsukudani, simmered in sweet soy.
+DIAC:334:000		Aunt made the octopus I caught into sashimi.
+DIAC:335:000		Aunt made the webfoot octopus I caught into a simmered dish.
+DIAC:336:000		Aunt made the long-arm octopus I caught into fried octopus.
+DIAC:337:000		The tongue sole I caught became a fish fry.
+DIAC:338:000		Aunt made the marbled flounder I caught into fried flounder.
+DIAC:339:000		Aunt made the stone flounder I caught into a simmered dish.
+DIAC:340:000		Aunt made the halibut I caught into sashimi.
+DIAC:341:000		The black sea bream I caught became bream dressed with sudachi lime.
+DIAC:342:000		The red sea bream I caught got salt-grilled whole.
+DIAC:343:000		Aunt made the striped beakfish I caught into a dish with Japanese-style gravy.
+DIAC:344:000		Aunt made the mackerel I caught into mackerel simmered in miso.
+DIAC:345:000		Aunt made the sea bass I caught into clear soup.
+DIAC:346:000		Aunt made the cutlassfish I caught into butter-grilled fish.
+DIAC:347:000		Aunt made the mullet I caught into curry-grilled fish.
+DIAC:348:000		Aunt made the gunnel I caught into tempura.
+DIAC:349:000		The rainbow wrasse I caught became wrasse in tomato sauce.
+DIAC:350:000		Aunt made the scorpionfish I caught into fried fish.
+DIAC:351:000		Aunt made the sea snake I caught into kabayaki, grilled like eel.
+DIAC:352:000		Aunt made the mahi-mahi I caught into a whole roast.
+DIAC:353:000		Aunt made the gurnard I caught into sashimi with its liver.
+DIAC:354:000		The pomfret I caught became seared pomfret, Aunt-style.
+DIAC:355:000		The conger eel I caught became jumbo tempura.
+DIAC:356:000		The filefish I caught became horse-face stew.
+DIAC:357:000		I got Rubber-Monster Collection (Rare) 01, Brightman!
+# NOTE the Japanese varies between the full name, monsutaa keshigomu, and the short mon-keshi; both are Rubber-Monster
+DIAC:358:000		Rubber-Monster Collection (Rare) 02: Mokumoku-jii.
+DIAC:359:000		Rubber-Monster Collection (Rare) 04: Cable Master.
+DIAC:360:000		I got Rubber-Monster Collection (Rare) 05, High Speed Linear.
+DIAC:361:000		Rubber-Monster Collection (Rare) 06: Patrol Kid.
+DIAC:362:000		Rubber-Monster (Rare) 07: Fire Fighter.
+DIAC:363:000		Rubber-Monster Collection (Rare) 09: Tall Girl.
+DIAC:364:000		I got Rubber-Monster Collection (Rare) 10, Super Great.
+DIAC:365:000		Rubber-Monster Collection (Rare) 11: Autobai Joe.
+DIAC:366:000		Rubber-Monster (Rare) 14: Man of the Yatai.
+DIAC:367:000		Rubber-Monster Collection (Rare) 15: Killer Shovel.
+DIAC:368:000		Rubber-Monster Collection (Rare) 16: Bull the Daughter.
+DIAC:369:000		Rubber-Monster Collection (Rare) 17: Busy Worker.
+DIAC:370:000		Rubber-Monster Collection (Rare) 18: Tug Boy.
+DIAC:371:000		Rubber-Monster (Rare) 22: Tairyou Fisher.
+DIAC:372:000		Rubber-Monster (Rare) 23: Adventure Nankyoku.
+DIAC:373:000		Rubber-Monster Collection (Rare) 26: Mister Swan.
+DIAC:374:000		Rubber-Monster (Rare) 28: Jumbo Flighter.
+DIAC:375:000		Rubber-Monster Collection (Rare) 29: Miss Propeller.
+DIAC:376:000		I found Rubber-Monster Collection (Rare) 30, Space Express.
+DIAC:377:000		I got Rubber-Monster Collection (Rare) 31, Station 21.
+DIAC:378:000		I met a turtle in the sea. I named it Kamekichi.
+DIAC:379:000		I met a turtle in the sea. Its name is Super Kametaro.
+DIAC:380:000		I met a turtle in the sea. I named it Kimiko.
+DIAC:381:000		Manga Big Sis is funny. And a little weird.
+DIAC:382:000		I wrote down something important. Now I won't forget it for sure!
+DIAC:383:000		I found a secret passage. The closet connects to the room next door.
+DIAC:384:000		What was that dog's name again? I just can't remember.
+DIAC:385:000		I went to Yoshida's. Hello, cheerful mister!
+DIAC:387:000		I met Princess Tomoko. She has long hair. She seemed like a lady, a bit older than me.
+DIAC:388:000		I met Mame, a mysterious girl who makes prophecies.
+DIAC:389:000		I rode a boat for the first time, and a dog came over. It surprised me!
+DIAC:390:000		I asked Aunt to cook a fish I caught.
+DIAC:391:000		I took a bath with Uncle for the first time.
+DIAC:392:000		I took a bath with Taiyo. City versus country, a showdown!
+DIAC:393:000		I helped with the evening prayers. Grandma tells me stories about people from long ago.
+DIAC:394:000		I kept up the prayers and got 50 yen pocket money.
+DIAC:395:000		The Spirit Tree is huge! Why is it called the Spirit Tree? I wonder.
+DIAC:396:000		Taiyo showed me around town. At the end we had a fight and became rivals.
+DIAC:397:000		I landed on Acchi Island for the first time. Am I closer to the suigun's secret now?
+DIAC:398:000		I met Uncle at the shipyard. He works there.
+DIAC:399:000		I met Sayuri, who runs a bakery for goats. Next time she'll show me around the island.
+DIAC:401:000		The flower's name is fushiguro sennou.
+# NOTE Lychnis miqueliana; no common English name, kept as Sayuri says it. Match D13000:000:08
+DIAC:402:000		I walked around Acchi Island with Sayuri. It was so much fun.
+DIAC:403:000		I met the postman. I named him Postal Beard.
+DIAC:404:000		I met Mayumi. The young lady came too.
+# UNSURE oneesan mo kita, 'the big sister came too': probably Sayuri with Mayumi (the poem caption has two women); or Mayumi's oneesan joke (bible)
+DIAC:405:000		I found a suigun map. This is a map of the area near Uncle's house on Kocchi Island.
+DIAC:406:000		I found a suigun map. This is a map of the area near Shiomachi Pier.
+DIAC:407:000		I found a suigun map. This is a map of the Acchi Island area.
+DIAC:408:000		I found a suigun map. This is a map of the far side of Kocchi Island.
+DIAC:409:000		I found a suigun map. This is a map of the Tonari Island area.
+DIAC:410:000		I found out where the treasure is. It's at the red X.
+DIAC:411:000		I took a bath with Big Sis.
+DIAC:412:000		I had a contest with Big Sis, and I lost.
+DIAC:413:000		There were lots of shrimp for dinner.
+DIAC:414:000		I'm taking on Taiyo in the drum contest.
+DIAC:415:000		I'm going on a date with Big Sis.
+DIAC:416:000		The base is interesting, sure, but what was Goro again?
+DIAC:417:000		I found the secret base. It was next to the bridge.
+DIAC:419:000		Uncle looks kind of down. They say business is bad too.
+# NOTE the Japanese writes keiki (the economy) as keeki (cake), a child's slip; not copied (no deliberate misspellings)
+DIAC:421:000		Right away, I tried being mean to the girls.
+DIAC:422:000		Big Sis is a monster. What a surprise!
+DIAC:423:000		Kimiko does her own thing. Everybody just does whatever they want.
+DIAC:424:000		I talked with Seventy-Five. He seems kind of sad.
+DIAC:425:000		I lost the race. I didn't cheat, and I lost.
+DIAC:426:000		I raced Kimiko and won.
+DIAC:427:000		I knew this day would come. The Boys' Alliance is finished.
+DIAC:429:000		They say there's a zashiki-warashi, a house spirit, here. It's kind of scary.
+DIAC:431:000		I was given an important letter to deliver. It's a big job. I'll do my best.
+DIAC:432:000		Kimiko went into the dark forest all alone.
+DIAC:433:000		I saw an amazing starry sky with Kimiko. Girls have cold hands.
+DIAC:434:000		What's the contest today? I didn't know anything about it.
+DIAC:435:000		There were lots of shrimp for dinner again.
+DIAC:436:000		Aunt totally knew about yesterday's bug sumo contest.
+DIAC:437:000		I went night fishing at the breakwater with Uncle and Taiyo.
+DIAC:439:000		Two grown-ups were talking at the store. The grown-up world is complicated.
+DIAC:440:000		Sis is coming to this island.
+# NOTE imouto-sama, Boku's little sister: Sis (D-009.2)
+DIAC:441:000		Drum practice was no good.
+DIAC:442:000		Drum practice was okay.
+DIAC:443:000		I got a high score at drum practice. I'll keep it up until the real thing.
+DIAC:444:000		All the relatives are here. How many are there altogether?
+DIAC:445:000		I learned Kayo-chan's name. I said it lots of times.
+DIAC:446:000		Did I get taller? Or did Father get smaller?
+DIAC:447:000		Sis really is the King of Terror.
+DIAC:448:000		I visited the graves with all the relatives.
+DIAC:449:000		I heard about Grandpa. He went to the war.
+DIAC:450:000		Father and Mother had a suspicious talk. About me becoming a kid of this house.
+DIAC:451:000		Bon dance: the drum contest is starting!
+DIAC:452:000		Bon dance: I won the drum contest!
+DIAC:453:000		Bon dance: I lost the drum contest!
+DIAC:454:000		I saw the lantern floating at the beach. It was beautiful.
+DIAC:455:000		My family went home. Farewell.
+DIAC:457:000		Kimiko and her papa were on a date.
+DIAC:460:000		Kimiko is staying with us till the end too.
+DIAC:461:000		Kimiko looked lonely after her parents went home.
+DIAC:462:000		The baby case is a mystery. Nobody knows anything.
+DIAC:463:000		Sayuri seems to have left the island.
+DIAC:464:000		The two of them were talking about their mom. It's kind of complicated.
+DIAC:465:000		I decided to go to the treasure spot.
+DIAC:466:000		I found the real old map!
+DIAC:467:000		We put everyone's weight together and got into the old castle!
+DIAC:468:000		A shortcut opened inside the old castle!
+DIAC:469:000		I'm about to remember something.
+DIAC:470:000		What Princess Tomoko was looking for in the bamboo grove at night was...
+DIAC:471:000		I raced Uncle and got the key.
+DIAC:472:000		I unlocked the door deep in the old castle. What's past it?
+DIAC:473:000		Water came out and we ended up in a pond. I thought I was going to drown.
+DIAC:474:000		I found Princess Tomoko's ruler set.
+DIAC:475:000		Princess Tomoko gave me a great tank.
+DIAC:476:000		Uncle is still young. He gets along with Aunt too.
+DIAC:477:000		Which part of a shark are harusame noodles? Maybe the eyeballs.
+DIAC:478:000		I won the contest and got praised a whole lot.
+DIAC:479:000		The baby turned out to be puppies.
+DIAC:480:000		Everyone gets along. Yoshida's is a happy family.
+DIAC:481:000		Goodbye, Manga Big Sis.
+DIAC:482:000		Uncle praised me for catching bugs.
+DIAC:483:000		Aunt praised my picture diary. I wrote lots, and I wrote it properly.
+DIAC:484:000		Taiyo was crying. He was trying his hardest to beat me.
+DIAC:485:000		Kimiko praised my tan. I got a little darker without noticing.
+DIAC:486:000		Kimiko says she feels weird.
+DIAC:487:000		Kimiko seems to like me. How do I feel, I wonder...
+DIAC:488:000		Grandma praised me for picking up empty bottles. I'm a good boy.
+DIAC:489:000		I said goodbye to the two from Yoshida's.
+DIAC:490:000		The Yoshida brothers praised me for collecting Rubber-Monsters.
+DIAC:491:000		Farewell, Mr. Seventy-Five. Until the day we meet again.
+DIAC:493:000		I said the password perfectly.
+DIAC:494:000		The Yoshida brothers went to training camp for the bug sumo preliminary.
+DIAC:495:000		The bug sumo preliminary started.
+DIAC:496:000		Taiyo went to training camp for the bug sumo contest.
+DIAC:497:000		The bug sumo team contest started.
+DIAC:498:000		I won and made a big discovery! They showed me the way to the school roof.
+DIAC:499:000		The bug sumo singles contest started.
+DIAC:500:000		Mame is a mysterious girl. Nobody knows where she lives.
+DIAC:501:000		I took a photo for everyone's summer memories.
+DIAC:502:000		I told them straight. I don't want a gloomy goodbye.
+DIAC:503:000		I told them straight. I really love everyone.
+DIAC:504:000		I want to know. What is King Ookuwa X?
+DIAC:505:000		In bug sumo, the team contest starts with making a team.
+DIAC:506:000		You can also train bugs with training gear.
+DIAC:507:000		I finished my bug sumo lessons. Thanks for all your hard work.
+DIAC:508:000		I tried hard and beat Super Kabuton.
+DIAC:509:000		I hung in there and beat Deadly Shitomeya.
+DIAC:510:000		I worked hard and beat Myomyomyon.
+DIAC:511:000		It was tough, but I beat Hiratan.
+DIAC:512:000		I tried hard and beat King Ookuwa X.
+DIAC:513:000		It was tough, but I finally beat the hermit crab.
+DIAC:514:000		I won the bug sumo preliminary.
+DIAC:515:000		I came in second at the bug sumo preliminary.
+DIAC:516:000		I lost at the bug sumo preliminary. Too bad.
+DIAC:517:000		I came in second at the bug sumo team contest.
+DIAC:518:000		I lost at the bug sumo team contest.
+DIAC:519:000		I won the bug sumo singles contest.
+DIAC:520:000		I came in second at the bug sumo singles contest.
+DIAC:521:000		I lost at the bug sumo singles contest. Too bad.
+DIAC:522:000		Rubber-Monster sumo is amazing. We fight with our lives on the line!
+DIAC:523:000		There are Rubber-Monsters in the sea too. Weird, huh?
+DIAC:524:000		There are rare Rubber-Monsters, I hear. I'll search hard.
+DIAC:525:000		I finished my Rubber-Monster lessons. Thank you.
+DIAC:526:000		There's a legendary Rubber-Monster, I hear. I really want to know about it.
+DIAC:527:000		The bridge is all fixed.
+DIAC:528:000		I opened the door on Tonari Island. I hope I don't get in trouble.
+DIAC:532:000		Picture diary 222: detailed caption
+# NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
+DIAC:533:000		Picture diary 223: detailed caption
+DIAC:534:000		Picture diary 224: detailed caption
+DIAC:555:000		Picture diary 245: detailed caption
+DIAC:556:000		Picture diary 246: detailed caption
+DIAC:557:000		Picture diary 247: detailed caption
+DIAC:558:000		Picture diary 248: detailed caption
+DIAC:559:000		Picture diary 249: detailed caption
+DIAC:560:000		Picture diary 250: detailed caption
+DIAC:561:000		Picture diary 251: detailed caption
+DIAC:562:000		Picture diary 252: detailed caption
+DIAC:563:000		Picture diary 253: detailed caption
+DIAC:564:000		Picture diary 254: detailed caption
+DIAC:565:000		Picture diary 255: detailed caption
+DIAC:566:000		Picture diary 256: detailed caption
+DIAC:567:000		Picture diary 257: detailed caption
+DIAC:568:000		Picture diary 258: detailed caption
+DIAC:569:000		Picture diary 259: detailed caption
+DIAC:570:000		Picture diary 260: detailed caption
+DIAC:571:000		Picture diary 261: detailed caption
+DIAC:572:000		Picture diary 262: detailed caption
+DIAC:573:000		Picture diary 263: detailed caption
+DIAC:574:000		Picture diary 264: detailed caption
+DIAC:575:000		Picture diary 265: detailed caption
+DIAC:576:000		Picture diary 266: detailed caption
+DIAC:577:000		Picture diary 267: detailed caption
+DIAC:578:000		Picture diary 268: detailed caption
+DIAC:579:000		Picture diary 269: detailed caption
+DIAC:580:000		Picture diary 270: detailed caption
+DIAC:581:000		Picture diary 271: detailed caption
+DIAC:582:000		Picture diary 272: detailed caption
+DIAC:583:000		Picture diary 273: detailed caption
+DIAC:584:000		Picture diary 274: detailed caption
+DIAC:585:000		Picture diary 275: detailed caption
+DIAC:586:000		Picture diary 276: detailed caption
+DIAC:587:000		Picture diary 277: detailed caption
+DIAC:588:000		Picture diary 278: detailed caption
+DIAC:589:000		Picture diary 279: detailed caption
+DIAC:590:000		Rubber-Monster Collection 03: The Kaisoku.
+DIAC:591:000		Rubber-Monster Collection 08: Super Wanwan Nine.
+DIAC:592:000		Rubber-Monster Collection 12: Bus the Local.
+DIAC:593:000		Rubber-Monster Collection 13: Small Carrier.
+DIAC:594:000		Rubber-Monster Collection 19: Fat Boy XL.
+DIAC:595:000		Rubber-Monster Collection 20: Sea Worker.
+DIAC:596:000		Rubber-Monster Collection 21: Screw Submarine.
+DIAC:597:000		Rubber-Monster Collection 24: Ocean Holiday.
+DIAC:598:000		Rubber-Monster Collection 25: The Himawari.
+DIAC:599:000		Rubber-Monster Collection 27: Cessna the Oldie.
+DIAC:600:000		Nothing happened today. Nighty-night!
+DIAC:620:000		Zoom! The bullet train is so fast! It's called the Light, but it's like the wind!
+# NOTE hikari ('light') is the bullet-train service name (glossary: shinkansen)
+DIAC:621:000		I won! He had a big mouth, but he was all talk!
+DIAC:622:000		If it had been bread, I'd have won for sure!
+DIAC:623:000		I dove in the sea for the first time. There was rainbow-colored seaweed and sparkly fish.
+DIAC:624:000		The waves went splish-splash. It felt so nice.
+DIAC:625:000		Someday, all the bugs on this island will be mine. It's my secret plan, and I won't tell anyone.
+DIAC:626:000		For now I'll play nice, but what I really think is a secret!
+DIAC:627:000		Find the suigun's treasure maps! Whatever treasure I find, I'll secretly keep it all to myself.
+DIAC:628:000		I tried playing the drum. It's so long and hard!
+DIAC:629:000		I met Tomoko in the bamboo grove at night. In a place like that, the bugs must have bitten her all over!
+# NOTE the poem caption drops 'hime' (princess) here, so plain Tomoko
+DIAC:630:000		A girl cousin came. Does this mean I'll get less dinner?
+DIAC:631:000		I tried bug sumo. I thought the bugs and I would have to fight, so I was relieved.
+DIAC:632:000		I traded a bug for a bug. Someday they'll all be mine!
+DIAC:633:000		I had my bug do the Rubber Band Pull. Will it get stronger than me?
+DIAC:634:000		I had my bug do the Daruma Topple. Bugs are smarter than you'd think.
+DIAC:635:000		I had my bug do the Log Drill. It wasn't a log, it was a pen.
+DIAC:636:000		I had my bug do Light the Bulb. Will it get smarter?
+DIAC:637:000		With the Tank Spin, will its stamina get stronger than mine?
+DIAC:638:000		Horse mackerel's big makeover: fried horse mackerel! It was super yummy.
+DIAC:639:000		Sardinella is also called mamakari. I'd never heard of that fish before.
+# NOTE mamakari, the Okayama name for sappa (sardinella)
+DIAC:640:000		Grilled kisslip cuttlefish. It's so good I could kiss it!
+# NOTE pun: kaminari ('thunder') ika, 'so good it's electrifying'; English plays on 'kisslip'
+DIAC:641:000		Spineless squid with liver sauce tastes like shiokara, salty squid guts.
+# NOTE shiokara, fermented salted squid
+DIAC:642:000		Bigfin reef squid... so where exactly is the big fin?
+# NOTE pun: aori has ao ('blue') in it: 'where on earth is it blue?'; English plays on 'bigfin' (as DIAS:004)
+DIAC:643:000		Even as tsukudani, bobtail squid still has that same shape.
+DIAC:644:000		Its skin is red, but inside it's all white.
+DIAC:645:000		In Japanese it's called rice octopus, because its eggs look like rice.
+# NOTE pun: ii (cooked rice) in iidako; no English pun, so the meaning is said in the line
+DIAC:646:000		Long-arm octopus. Are those long arms or long legs? That's the big question.
+DIAC:647:000		If this is a tongue sole, is there a cheek sole too?
+# NOTE pun: ushi no shita (cow's tongue, also 'cow's underside') is gyutan; 'then what's ushi no ue (cow's top)?'
+DIAC:648:000		Fried marbled flounder is crispy, crunchy and yummy!
+DIAC:649:000		Stone flounder. Its name says stone, but it was soft when I ate it.
+DIAC:650:000		Halibut on the left, flounder on the right. Do you know what that means?
+# NOTE the saying for telling them apart: halibut (hirame) have both eyes on the left, flounder (karei) on the right
+DIAC:651:000		Around here, black sea bream is called chinu. Did you know that?
+DIAC:652:000		"Head and all." So red sea bream have a head boss too. What a discovery!
+# NOTE pun: okashira-tsuki, 'with the head on'; okashira also means 'the boss'
+DIAC:653:000		Aunt put on her apron and made striped beakfish with gravy.
+# NOTE pun: ankake (gravy) and maekake (apron); no English pun found, meaning kept
+DIAC:654:000		Mackerel simmered in miso comes in cans too. I've eaten that, haven't you?
+DIAC:655:000		Clear sea bass soup. Did a Mr. Clear invent it?
+# NOTE pun: ushio-jiru (clear salted soup): 'did a Mr. Ushio invent it?'
+DIAC:656:000		Cutlassfish has a name like a sword. It even looks like one.
+DIAC:657:000		Are mullets big fibbers? I wouldn't want one for a friend.
+# NOTE pun: bora (mullet) and oobora-fuki (a big fibber)
+DIAC:658:000		Knock, knock! It's a gunnel! ...No wait, that's a telegram.
+# NOTE pun: ginpo (gunnel) and denpo (telegram), with a knock at the door
+DIAC:659:000		I want to catch a whole rainbow of rainbow wrasse!
+# NOTE pun: kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them'
+DIAC:660:000		Scorpionfish have lots of spikes. Does it hurt to eat them?
+DIAC:661:000		It isn't an eel, but it's still kabayaki. Kaba means hippo, so where's the hippo?
+# NOTE kaba = hippo; the Japanese: 'what's a kaba?'
+DIAC:662:000		Whole roasted mahi-mahi. Not a mummy-mummy, a mahi-mahi!
+# NOTE pun: shiira (mahi-mahi) and miira (mummy)
+DIAC:663:000		I looked all over for a gurnard and finally caught one. It's a rare fish.
+# NOTE pun: houbou (gurnard) and houbou ('everywhere'); English keeps the meaning
+DIAC:664:000		The pomfret became tataki. Tataki means pounded, but nobody pounded it.
+# NOTE tataki, lightly seared fish; the word means 'pounded'
+DIAC:665:000		It was a huge conger eel, so it made a huge tempura.
+DIAC:666:000		Filefish aren't for filing papers. Nothing to do with each other.
+# NOTE pun: umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'
+DIAC:667:000		I got the coolest Rubber-Monster of all, 01 Brightman!
+DIAC:668:000		I got the oldest Rubber-Monster of all, 02 Mokumoku-jii.
+DIAC:669:000		Found at the bottom of the deep sea: 04 Cable Master.
+DIAC:670:000		I got a funny little guy, 05 High Speed Linear.
+DIAC:671:000		It came out of the chocolate I bought: 06 Patrol Kid.
+# NOTE the Monster Chocolate (glossary) comes with a Rubber-Monster
+DIAC:672:000		Found near the graves: 07 Fire Fighter.
+DIAC:673:000		Mame had it: cute little 09 Tall Girl.
+DIAC:674:000		Taiyo gave me 10 Super Great.
+DIAC:675:000		I dug up 11 Autobai Joe on a little island.
+DIAC:676:000		Junior gave me 14 Man of the Yatai!
+DIAC:677:000		I finally beat Pettan and got the evil boss, 15 Killer Shovel.
+DIAC:678:000		16 Bull the Daughter is a hardworking Rubber-Monster.
+DIAC:679:000		It came out of the chocolate I bought: 17 Busy Worker.
+DIAC:680:000		I found 18 Tug Boy in the sea on the far side of the island.
+DIAC:681:000		Found 22 Tairyou Fisher in the sea off Acchi Island.
+DIAC:682:000		Found 23 Adventure Nankyoku in the sea on the far side of the island.
+DIAC:683:000		Found a weird man in the sea in front of the house: 26 Mister Swan.
+DIAC:684:000		Got 28 Jumbo Flighter out of the chocolate I bought.
+DIAC:685:000		A big find on a Wasure Island cliff: 29 Miss Propeller.
+DIAC:686:000		Guess what was hidden at the bottom of the drained pond: 30 Space Express!
+DIAC:687:000		I went and got the legendary rare Rubber-Monster, 31 Station 21.
+DIAC:688:000		Aunt can talk with Kamekichi, I think.
+DIAC:689:000		Aunt can talk with Super Kametaro, it seems.
+DIAC:690:000		Aunt can talk with Kimiko the turtle, it seems.
+DIAC:691:000		I secretly gave her a name: Pajama Big Sis.
+DIAC:692:000		I wrote down something important. One more step to taking over the world!
+DIAC:693:000		Big discovery: a secret passage! One closet connects to another, just like a tunnel.
+DIAC:694:000		I made the dog my minion. It's my first step to taking over the Earth.
+DIAC:695:000		I went to Yoshida's. Looks like I'm getting more minions!
+DIAC:697:000		I met Princess Tomoko, a princess with long hair. If we got married, I'd be the lord.
+# NOTE tono, the lord; Tomoko says she'd be tono if she were a boy (glossary)
+DIAC:698:000		She knows what's going to happen. She'd make the perfect henchman for me.
+DIAC:699:000		A dog got on the boat. That dog didn't buy a ticket. Not allowed!
+DIAC:700:000		I asked for a dish, but what if they make me pay?
+DIAC:701:000		I farted twice, but nobody noticed at all.
+DIAC:702:000		Taiyo and me in the bath, crackle crackle! Rival sparks flew.
+DIAC:703:000		I helped with the evening prayers. If I keep it up every night, maybe I'll get pocket money!
+DIAC:704:000		I got 50 yen. The story went back to the beginning again.
+DIAC:705:000		The Spirit Tree is a magic tree. Lights came twinkling by, and the wind went rustle, rustle.
+DIAC:706:000		My rival got beaten by my last-minute comeback and ran away.
+DIAC:707:000		I landed on Acchi Island. Right away, I took over the whole island.
+DIAC:708:000		At the shipyard, I taught Uncle how to read kanji.
+DIAC:709:000		I hear there are goats on the island. If I can't find the map, a goat must have eaten it.
+DIAC:711:000		The flower's name is Wild Boar Stampede.
+# NOTE inoshishi bakusou-chuu, 'a wild boar on a rampage': another garbled name, kept for meaning
+DIAC:712:000		Sun shining bright, the two of us walking, step by step, all over the island.
+DIAC:713:000		I met the postman. I gave him a secret name, so now he's my minion for sure.
+DIAC:714:000		There were two ladies. Which one should I marry?
+DIAC:715:000		I found a suigun map. World domination is really just a little way off now.
+DIAC:716:000		I found a suigun map. World domination is only one step away now.
+DIAC:717:000		I found a suigun map. World domination is right before my eyes.
+DIAC:718:000		I found a suigun map. The countdown to world domination has begun.
+DIAC:719:000		I found a suigun map. World domination is as good as done.
+DIAC:720:000		I found out where the treasure is. To keep it all to myself, what comes next is the important part.
+DIAC:721:000		I took off my clothes and got in the bath, and Big Sis was already there!
+# NOTE oneechan in the diary is Noa (she calls herself that); Big Sis here, Manga Big Sis where the Japanese says manga-neechan. Sis alone is Boku's little sister (D-009.2)
+DIAC:722:000		This feeling must be what they call solidarity, right?
+DIAC:723:000		There were more of those shrimp than there are people on this island.
+DIAC:724:000		The drum contest has started. I'll do my best and win.
+DIAC:725:000		I'm going on a date. What if we have to get married?
+DIAC:726:000		Goro must be a cute guy who lives in the water!
+DIAC:727:000		I found the secret base. Now everyone's my minion.
+DIAC:729:000		Uncle looks kind of down. Pull yourself together, you're a man!
+DIAC:731:000		I tried being mean to a girl, but she's kind of cute.
+DIAC:732:000		A monster! My very first monster minion.
+DIAC:733:000		Kimiko does her own thing. What's going to happen to the Boys' Alliance?
+DIAC:734:000		I talked with Seventy-Five. We talked about farts.
+DIAC:735:000		I lost the race. No excuses. I'm a man.
+DIAC:736:000		I won the race. I cheated a little and won.
+DIAC:737:000		Next, maybe I'll make an alliance with the girls?
+DIAC:739:000		They say there's a zashiki-warashi, a house spirit, here. Could I make it my minion?
+DIAC:741:000		I was given an important letter to deliver. Maybe I'll get something as thanks.
+DIAC:742:000		Running off without warning is against the racing rules!
+DIAC:743:000		I looked at the starry sky with Kimiko. My heart was pounding. Am I sick?
+DIAC:744:000		What's the contest today? I'll win it anyway.
+DIAC:745:000		There must be more of those shrimp than people in this whole country.
+DIAC:746:000		Aunt knew all about it. Did I say it in my sleep?
+DIAC:747:000		The breakwater is dark at night, so nobody will know if I pee.
+DIAC:749:000		From today, maybe I'll call Mr. Yoshida "Yoshida-kun."
+# UNSURE echoes Sayuri calling him Yoshida-kun (B05000:058:06); match how the map script renders it
+DIAC:750:000		Sis is coming to this peaceful island. The King of Terror.
+DIAC:751:000		Drum practice was no good. It's so long and hard.
+DIAC:752:000		Drum practice was okay. I could go for a high score.
+DIAC:753:000		I got a high score at drum practice. At the real thing, I'll be the perfect hero.
+DIAC:754:000		All the relatives are here. So many that I might get less dinner.
+DIAC:755:000		I learned her name, but whose mom was she again?
+DIAC:756:000		Did I get taller? Is it because I ate lots of fish?
+DIAC:757:000		Kimiko can get along with Sis. She might be amazing.
+DIAC:758:000		Everyone got together on a summer day and remembered a winter day.
+DIAC:759:000		The grandpa here... could he be my grandpa?
+DIAC:760:000		Why do grown-ups say stuff like that?
+DIAC:761:000		When my rival and I lock eyes, sparks fly!
+DIAC:762:000		I won the drum contest! Taiyo is officially my minion.
+DIAC:763:000		I lost the drum contest. Will they make me a minion?
+DIAC:764:000		The lantern floating is sad. It made me remember lots of things.
+DIAC:765:000		My family went home. Fartwell.
+# NOTE pun: the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
+DIAC:767:000		Can parents and kids go on dates too? That's weird.
+DIAC:770:000		Kimiko and her sense of whatever. Nonsense!
+# NOTE pun: nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense')
+DIAC:771:000		I secretly stole a side dish from lonely Kimiko.
+DIAC:772:000		The baby case. Maybe it isn't even a case.
+DIAC:773:000		Sayuri, where are you going without me?
+DIAC:774:000		They were talking about their mom. I'd lend them my Mother.
+DIAC:775:000		My plan: hurry there and keep it all to myself.
+DIAC:776:000		My friends saw the real map too. Oops.
+DIAC:777:000		We put everyone's weight together and got into the old castle! How many kilos are we all together?
+DIAC:778:000		A shortcut opened. I was totally flabbergasted.
+DIAC:779:000		I'm about to remember something. Was it gourd sushi rolls?
+# NOTE kanpyou-maki, sushi rolls with dried gourd
+DIAC:780:000		What a fuss over nothing.
+DIAC:781:000		I got the key. Lots of people are racing this year.
+DIAC:782:000		I unlocked the old castle. It's almost all mine.
+DIAC:783:000		For the first time in my life, I thought I was going to drown.
+DIAC:784:000		I found Princess Kaguya's ruler set.
+DIAC:785:000		What, I'm supposed to use a strawberry case as a tank?
+DIAC:786:000		Uncle is still young. I'll make him my minion.
+DIAC:787:000		Which part of a shark are harusame noodles? I can't sleep wondering.
+DIAC:788:000		I won the contest, and now everyone's my fan.
+DIAC:789:000		Ultra got caught riding the ferry without a ticket.
+DIAC:790:000		Everyone gets along and looks happy. I want to wreck the peace at Yoshida's somehow.
+DIAC:791:000		Manga Big Sis, next time we meet, let's eat together.
+DIAC:792:000		Uncle praised me for catching bugs. Now I'm Professor Bug-Bug.
+DIAC:793:000		Aunt praised my picture diary. Will she get mad if I don't draw her pretty?
+DIAC:794:000		Taiyo was recklessly trying to beat me, it seems.
+DIAC:795:000		Kimiko praised my tan. If I get any darker, will nobody see me at night?
+DIAC:796:000		What's weird isn't her feelings. It's her personality.
+DIAC:797:000		Does Kimiko really like me...? Or is this a hidden-camera TV show?
+DIAC:798:000		Grandma praised me for picking up empty bottles. But I won't give her any pocket money.
+DIAC:799:000		I said goodbye to the two of them. I'm a teeny bit jealous.
+DIAC:800:000		From today, call me Professor Rubber-Monster.
+DIAC:801:000		Farewell, Mr. Seventy-Five. Sorry I called you old man. Even though you are one.
+DIAC:803:000		Passwords are easy. I know everything.
+DIAC:804:000		Training camp? What do they even do there?
+DIAC:805:000		A preliminary? What do they even do there?
+DIAC:806:000		Training camp? What do they even do there?
+DIAC:807:000		Lots of bugs come out for the team contest.
+DIAC:808:000		I won and made a big discovery! Now world domination will really come true.
+DIAC:809:000		The singles contest started with sparks flying.
+DIAC:810:000		Mame is a mysterious girl. Maybe she's an alien.
+DIAC:811:000		I took a photo, but I might have closed my eyes.
+DIAC:812:000		I told them straight. Now they're all crazy about me!
+DIAC:813:000		I told them straight. Really, I can't stand any of them!
+DIAC:814:000		King Ookuwa X must be a masked wrestler.
+DIAC:815:000		The team contest is with teams. Can I enter too?
+DIAC:816:000		If I train it with training gear, will it get stronger than me?
+DIAC:817:000		Bug sumo lessons over! Now everything's mine!
+DIAC:818:000		I beat Super Kabuton. It was all talk.
+DIAC:819:000		I beat Deadly Shitomeya. It's no match for me.
+DIAC:820:000		I beat Myomyomyon. Well, that was over in a flash.
+DIAC:821:000		I beat Hiratan. A hundred years too early to challenge me.
+DIAC:822:000		I beat King Ookuwa X. Over in a flash.
+DIAC:823:000		I beat the hermit crab, but a hermit crab isn't even a bug.
+DIAC:824:000		I won the preliminary. That's how good I really am.
+DIAC:825:000		I came in second at the preliminary. So close.
+DIAC:826:000		I lost at the preliminary. Maybe I took it too easy.
+DIAC:827:000		I came in second at the team contest. So close.
+DIAC:828:000		I lost at the team contest. A little slip.
+DIAC:829:000		I won the singles contest. This is the real me.
+DIAC:830:000		I came in second at the singles contest. So close.
+DIAC:831:000		I lost at the singles contest. Too bad, so sad.
+DIAC:832:000		In Rubber-Monster sumo, just sneak a breath on them and knock them over.
+DIAC:833:000		In the sea? Just like Jet Cider bottle caps.
+DIAC:834:000		There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen.
+# NOTE pun: rea mon-keshi shortened to remon, 'lemon'
+DIAC:835:000		I finished my Rubber-Monster lessons. Now winning is a piece of cake.
+DIAC:836:000		A legendary Rubber-Monster? It'll be mine in no time.
+DIAC:837:000		The bridge is all fixed. It looks beautiful from every side.
+DIAC:838:000		I opened the door on Tonari Island. I opened it in a really cool way.
+DIAC:842:000		Picture diary 222: poem caption
+# NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
+DIAC:843:000		Picture diary 223: poem caption
+DIAC:844:000		Picture diary 224: poem caption
+DIAC:865:000		Picture diary 245: poem caption
+DIAC:866:000		Picture diary 246: poem caption
+DIAC:867:000		Picture diary 247: poem caption
+DIAC:868:000		Picture diary 248: poem caption
+DIAC:869:000		Picture diary 249: poem caption
+DIAC:870:000		Picture diary 250: poem caption
+DIAC:871:000		Picture diary 251: poem caption
+DIAC:872:000		Picture diary 252: poem caption
+DIAC:873:000		Picture diary 253: poem caption
+DIAC:874:000		Picture diary 254: poem caption
+DIAC:875:000		Picture diary 255: poem caption
+DIAC:876:000		Picture diary 256: poem caption
+DIAC:877:000		Picture diary 257: poem caption
+DIAC:878:000		Picture diary 258: poem caption
+DIAC:879:000		Picture diary 259: poem caption
+DIAC:880:000		Picture diary 260: poem caption
+DIAC:881:000		Picture diary 261: poem caption
+DIAC:882:000		Picture diary 262: poem caption
+DIAC:883:000		Picture diary 263: poem caption
+DIAC:884:000		Picture diary 264: poem caption
+DIAC:885:000		Picture diary 265: poem caption
+DIAC:886:000		Picture diary 266: poem caption
+DIAC:887:000		Picture diary 267: poem caption
+DIAC:888:000		Picture diary 268: poem caption
+DIAC:889:000		Picture diary 269: poem caption
+DIAC:890:000		Picture diary 270: poem caption
+DIAC:891:000		Picture diary 271: poem caption
+DIAC:892:000		Picture diary 272: poem caption
+DIAC:893:000		Picture diary 273: poem caption
+DIAC:894:000		Picture diary 274: poem caption
+DIAC:895:000		Picture diary 275: poem caption
+DIAC:896:000		Picture diary 276: poem caption
+DIAC:897:000		Picture diary 277: poem caption
+DIAC:898:000		Picture diary 278: poem caption
+DIAC:899:000		Picture diary 279: poem caption
+DIAC:900:000		Slower than the express, but still fast: 03 The Kaisoku.
+# NOTE kaisoku = 'rapid', the train class below the express
+DIAC:901:000		It's not a dog! 08 Super Wanwan Nine.
+# NOTE wanwan = woof woof
+DIAC:902:000		Its fangs are scary: 12 Bus the Local.
+DIAC:903:000		It's got a heavy back: 13 Small Carrier.
+DIAC:904:000		A little bit chubby: 19 Fat Boy XL.
+DIAC:905:000		It has a crane on it: 20 Sea Worker.
+DIAC:906:000		Always in a sumo stance: 21 Screw Submarine.
+# NOTE hakkeyoi, the sumo referee's call at the start of a bout
+DIAC:907:000		Always loses at rock-paper-scissors: 24 Ocean Holiday.
+DIAC:908:000		Its face is always smiling: 25 The Himawari.
+# NOTE himawari = sunflower
+DIAC:909:000		Zooming through the sky: 27 Cessna the Oldie.
+DIAC:910:000		Nothing happened today.

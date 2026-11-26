@@ -1,47 +1,61 @@
 id	speaker	text
-SAVE:003:000		
-SAVE:003:001		
-SAVE:003:002		
-SAVE:003:006		
-SAVE:003:007		
-SAVE:003:008		
-SAVE:003:009		
-SAVE:003:010		
-SAVE:003:011		
-SAVE:003:012		
-SAVE:003:013		
-SAVE:003:014		
-SAVE:003:015		
-SAVE:003:016		
-SAVE:003:017		
-SAVE:003:018		
-SAVE:003:019		
-SAVE:003:020		
-SAVE:003:021		
-SAVE:003:022		
-SAVE:003:023		
-SAVE:003:024		
-SAVE:003:025		
-SAVE:003:026		
-SAVE:003:027		
-SAVE:003:028		
-SAVE:003:029		
-SAVE:003:030		
-SAVE:003:031		
-SAVE:003:032		
-SAVE:003:033		
-SAVE:003:034		
-SAVE:003:035		
-SAVE:003:036		
-SAVE:003:037		
-SAVE:003:038		
-SAVE:003:039		
-SAVE:003:040		
-SAVE:003:041		
-SAVE:003:042		
-SAVE:003:043		
-SAVE:003:044		
-SAVE:003:045		
-SAVE:003:046		
-SAVE:003:047		
-SAVE:003:048		
+SAVE:003:000		Save your summer so far to the Memory Stick?
+# NOTE 000-001 are one message on two lines. The Japanese writes "Memory Stick(TM)"; our font has no TM sign, so it is dropped here and in 009 and 012.
+SAVE:003:001		At least 544 KB of free space is needed.
+SAVE:003:002		DUMMY
+# NOTE a leftover placeholder in the original (romaji "DUMY"); probably never shown.
+SAVE:003:006		Which file do you want to save to?
+SAVE:003:007		Use this file?
+SAVE:003:008		Saving data...
+SAVE:003:009		Do not remove the Memory Stick.
+# NOTE the Japanese sets this in heavy lenticular brackets as a warning; dropped, the sentence stands alone.
+SAVE:003:010		Save complete.
+SAVE:003:011		Continue playing?
+SAVE:003:012		Checking the Memory Stick...
+SAVE:003:013		New File
+SAVE:003:014		's Memories
+# NOTE follows the player's name in the file title ("Boku's Memories"); "no omoide", memories of.
+SAVE:003:015		August
+# NOTE the save date is built as "August" + day number + 016.
+SAVE:003:016		 
+# NOTE 016 is the day counter after the number (Japanese "nichi"); English needs nothing after "August 12", so this is a single space (an empty row would leave the Japanese).
+SAVE:003:017		Which file do you want to load?
+SAVE:003:018		Loading data...
+SAVE:003:019		Load complete.
+SAVE:003:020		There are no save files for this game.
+SAVE:003:021		Continue loading the file?
+SAVE:003:022		There are no files for a finished game.
+SAVE:003:023		Insect Collection Log
+SAVE:003:024		Fishing Log
+SAVE:003:025		Rubber-Monster Collection
+SAVE:003:026		 collected
+# NOTE counter after a number (Japanese "ko", pieces), likely the Rubber-Monster count on the file screen.
+# UNSURE not seen in PPSSPP; if it also follows the insect or fish counts, " found" would read better.
+SAVE:003:027		Damaged File
+SAVE:003:028		Choose the data to carry over.
+SAVE:003:029		Bring your "Favorite" bugs along this summer?
+SAVE:003:030		Choose the "Favorites" file to bring.
+SAVE:003:031		Loading the "Favorites" file...
+SAVE:003:032		Loaded the "Favorites" file.
+SAVE:003:033		There is no "Favorites" file.
+SAVE:003:034		) Favorites/Boku Natsu 4
+# NOTE part of the PSP save-file title; the opening bracket comes before it. "Boku Natsu" is the game's own short name.
+SAVE:003:035		If you have data from a finished game, you can carry over
+# NOTE 035 + 047 are one message (the Japanese splits a word between them).
+SAVE:003:036		On the title screen, choose [Summer Memories] and add the
+# NOTE 036-038 are one message on three lines; the Japanese lenticular brackets become square brackets.
+SAVE:003:037		sumo bugs you like to a {G:60B}Favorites{G:60C} file, and you can
+SAVE:003:038		bring those bugs with you next time you play.
+SAVE:003:039		Continue saving the "Favorites" file?
+SAVE:003:040		At least 512 KB of free space is needed.
+SAVE:003:041		Choose the "Favorites" file you want to view.
+SAVE:003:042		Choose the "Favorites" file you want to delete.
+SAVE:003:043		Favorites/Boku Natsu 4 
+# NOTE the file name; a number or name may follow, then 044, 045 or 046. Trailing space as in the Japanese.
+SAVE:003:044		 will be deleted. OK?
+# NOTE 044-046 follow the file name (043), so English puts the verb after it.
+SAVE:003:045		 is being deleted...
+SAVE:003:046		 has been deleted.
+SAVE:003:047		your play results. Load that data now?
+SAVE:003:048		Check the things you want to carry over.
+# NOTE the Japanese says "put a circle on" the contents; English "check".

@@ -1,507 +1,595 @@
 id	speaker	text
-AQ:000:000		
-AQ:000:001		
-AQ:000:002		
-AQ:000:003		
-AQ:000:004		
-AQ:000:005		
-AQ:000:006		
-AQ:000:007		
-AQ:001:001		
-AQ:001:002		
-AQ:001:003		
-AQ:001:004		
-AQ:001:005		
-AQ:001:006		
-AQ:001:007		
-AQ:002:001		
-AQ:002:002		
-AQ:002:003		
-AQ:002:004		
-AQ:002:005		
-AQ:002:006		
-AQ:003:001		
-AQ:003:002		
-AQ:003:003		
-AQ:003:004		
-AQ:003:005		
-AQ:003:006		
-AQ:004:001		
-AQ:004:002		
-AQ:004:003		
-AQ:004:004		
-AQ:004:005		
-AQ:004:006		
-AQ:005:001		
-AQ:005:002		
-AQ:005:003		
-AQ:005:004		
-AQ:005:005		
-AQ:005:006		
-AQ:006:001		
-AQ:006:002		
-AQ:006:003		
-AQ:006:004		
-AQ:006:005		
-AQ:006:006		
-AQ:007:001		
-AQ:007:002		
-AQ:007:003		
-AQ:007:004		
-AQ:007:005		
-AQ:007:006		
-AQ:008:001		
-AQ:008:002		
-AQ:008:003		
-AQ:008:004		
-AQ:008:005		
-AQ:008:006		
-AQ:009:001		
-AQ:009:002		
-AQ:009:003		
-AQ:009:004		
-AQ:009:005		
-AQ:009:006		
-AQ:010:001		
-AQ:010:002		
-AQ:010:003		
-AQ:010:004		
-AQ:010:005		
-AQ:010:006		
-AQ:011:001		
-AQ:011:002		
-AQ:011:003		
-AQ:011:004		
-AQ:011:005		
-AQ:011:006		
-AQ:012:001		
-AQ:012:002		
-AQ:012:003		
-AQ:012:004		
-AQ:012:005		
-AQ:012:006		
-AQ:013:001		
-AQ:013:002		
-AQ:013:003		
-AQ:013:004		
-AQ:013:005		
-AQ:013:006		
-AQ:014:001		
-AQ:014:002		
-AQ:014:003		
-AQ:014:004		
-AQ:014:005		
-AQ:014:006		
-AQ:015:001		
-AQ:015:002		
-AQ:015:003		
-AQ:015:004		
-AQ:015:005		
-AQ:015:006		
-AQ:016:001		
-AQ:016:002		
-AQ:016:003		
-AQ:016:004		
-AQ:016:005		
-AQ:016:006		
-AQ:017:001		
-AQ:017:002		
-AQ:017:003		
-AQ:017:004		
-AQ:017:005		
-AQ:017:006		
-AQ:017:007		
-AQ:018:001		
-AQ:018:002		
-AQ:018:003		
-AQ:018:004		
-AQ:018:005		
-AQ:018:006		
-AQ:019:001		
-AQ:019:002		
-AQ:019:003		
-AQ:019:004		
-AQ:019:005		
-AQ:019:006		
-AQ:020:001		
-AQ:020:002		
-AQ:020:003		
-AQ:020:004		
-AQ:020:005		
-AQ:020:006		
-AQ:021:001		
-AQ:021:002		
-AQ:021:003		
-AQ:021:004		
-AQ:021:005		
-AQ:021:006		
-AQ:022:001		
-AQ:022:002		
-AQ:022:003		
-AQ:022:004		
-AQ:022:005		
-AQ:022:006		
-AQ:023:001		
-AQ:023:002		
-AQ:023:003		
-AQ:023:004		
-AQ:023:005		
-AQ:023:006		
-AQ:024:001		
-AQ:024:002		
-AQ:024:003		
-AQ:024:004		
-AQ:024:005		
-AQ:024:006		
-AQ:025:001		
-AQ:025:002		
-AQ:025:003		
-AQ:025:004		
-AQ:025:005		
-AQ:025:006		
-AQ:026:001		
-AQ:026:002		
-AQ:026:003		
-AQ:026:004		
-AQ:026:005		
-AQ:026:006		
-AQ:027:001		
-AQ:027:002		
-AQ:027:003		
-AQ:027:004		
-AQ:027:005		
-AQ:027:006		
-AQ:028:001		
-AQ:028:002		
-AQ:028:003		
-AQ:028:004		
-AQ:028:005		
-AQ:028:006		
-AQ:029:001		
-AQ:029:002		
-AQ:029:003		
-AQ:029:004		
-AQ:029:005		
-AQ:029:006		
-AQ:030:001		
-AQ:030:002		
-AQ:030:003		
-AQ:030:004		
-AQ:030:005		
-AQ:030:006		
-AQ:031:001		
-AQ:031:002		
-AQ:031:003		
-AQ:031:004		
-AQ:031:005		
-AQ:031:006		
-AQ:031:007		
-AQ:032:001		
-AQ:032:002		
-AQ:032:003		
-AQ:032:004		
-AQ:032:005		
-AQ:032:006		
-AQ:033:001		
-AQ:033:002		
-AQ:033:003		
-AQ:033:004		
-AQ:033:005		
-AQ:033:006		
-AQ:034:001		
-AQ:034:002		
-AQ:034:003		
-AQ:034:004		
-AQ:034:005		
-AQ:034:006		
-AQ:035:001		
-AQ:035:002		
-AQ:035:003		
-AQ:035:004		
-AQ:035:005		
-AQ:035:006		
-AQ:036:001		
-AQ:036:002		
-AQ:036:003		
-AQ:036:004		
-AQ:036:005		
-AQ:036:006		
-AQ:037:001		
-AQ:037:002		
-AQ:037:003		
-AQ:037:004		
-AQ:037:005		
-AQ:037:006		
-AQ:037:007		
-AQ:038:001		
-AQ:038:002		
-AQ:038:003		
-AQ:038:004		
-AQ:038:005		
-AQ:038:006		
-AQ:039:001		
-AQ:039:002		
-AQ:039:003		
-AQ:039:004		
-AQ:039:005		
-AQ:039:006		
-AQ:040:001		
-AQ:040:002		
-AQ:040:003		
-AQ:040:004		
-AQ:040:005		
-AQ:040:006		
-AQ:040:007		
-AQ:041:001		
-AQ:041:002		
-AQ:041:003		
-AQ:041:004		
-AQ:041:005		
-AQ:041:006		
-AQ:042:001		
-AQ:042:002		
-AQ:042:003		
-AQ:042:004		
-AQ:042:005		
-AQ:042:006		
-AQ:043:001		
-AQ:043:002		
-AQ:043:003		
-AQ:043:004		
-AQ:043:005		
-AQ:043:006		
-AQ:044:001		
-AQ:044:002		
-AQ:044:003		
-AQ:044:004		
-AQ:044:005		
-AQ:044:006		
-AQ:045:001		
-AQ:045:002		
-AQ:045:003		
-AQ:045:004		
-AQ:045:005		
-AQ:045:006		
-AQ:046:001		
-AQ:046:002		
-AQ:046:003		
-AQ:046:004		
-AQ:046:005		
-AQ:046:006		
-AQ:047:001		
-AQ:047:002		
-AQ:047:003		
-AQ:047:004		
-AQ:047:005		
-AQ:047:006		
-AQ:048:001		
-AQ:048:002		
-AQ:048:003		
-AQ:048:004		
-AQ:048:005		
-AQ:048:006		
-AQ:049:001		
-AQ:049:002		
-AQ:049:003		
-AQ:049:004		
-AQ:049:005		
-AQ:049:006		
-AQ:049:007		
-AQ:050:001		
-AQ:050:002		
-AQ:050:003		
-AQ:050:004		
-AQ:050:005		
-AQ:050:006		
-AQ:051:001		
-AQ:051:002		
-AQ:051:003		
-AQ:051:004		
-AQ:051:005		
-AQ:051:006		
-AQ:052:001		
-AQ:052:002		
-AQ:052:003		
-AQ:052:004		
-AQ:052:005		
-AQ:052:006		
-AQ:053:001		
-AQ:053:002		
-AQ:053:003		
-AQ:053:004		
-AQ:053:005		
-AQ:053:006		
-AQ:054:001		
-AQ:054:002		
-AQ:054:003		
-AQ:054:004		
-AQ:054:005		
-AQ:054:006		
-AQ:055:001		
-AQ:055:002		
-AQ:055:003		
-AQ:055:004		
-AQ:055:005		
-AQ:055:006		
-AQ:056:001		
-AQ:056:002		
-AQ:056:003		
-AQ:056:004		
-AQ:056:005		
-AQ:056:006		
-AQ:057:001		
-AQ:057:002		
-AQ:057:003		
-AQ:057:004		
-AQ:057:005		
-AQ:057:006		
-AQ:057:007		
-AQ:058:001		
-AQ:058:002		
-AQ:058:003		
-AQ:058:004		
-AQ:058:005		
-AQ:058:006		
-AQ:059:001		
-AQ:059:002		
-AQ:059:003		
-AQ:059:004		
-AQ:059:005		
-AQ:059:006		
-AQ:059:007		
-AQ:059:008		
-AQ:060:001		
-AQ:060:002		
-AQ:060:003		
-AQ:060:004		
-AQ:060:005		
-AQ:060:006		
-AQ:060:007		
-AQ:061:001		
-AQ:061:002		
-AQ:061:003		
-AQ:061:004		
-AQ:061:005		
-AQ:061:006		
-AQ:062:001		
-AQ:062:002		
-AQ:062:003		
-AQ:062:004		
-AQ:062:005		
-AQ:062:006		
-AQ:063:001		
-AQ:063:002		
-AQ:063:003		
-AQ:063:004		
-AQ:063:005		
-AQ:063:006		
-AQ:064:001		
-AQ:064:002		
-AQ:064:003		
-AQ:064:004		
-AQ:064:005		
-AQ:064:006		
-AQ:065:001		
-AQ:065:002		
-AQ:065:003		
-AQ:065:004		
-AQ:065:005		
-AQ:065:006		
-AQ:066:001		
-AQ:066:002		
-AQ:066:003		
-AQ:066:004		
-AQ:066:005		
-AQ:066:006		
-AQ:067:001		
-AQ:067:002		
-AQ:067:003		
-AQ:067:004		
-AQ:067:005		
-AQ:067:006		
-AQ:067:007		
-AQ:068:001		
-AQ:068:002		
-AQ:068:003		
-AQ:068:004		
-AQ:068:005		
-AQ:068:006		
-AQ:069:001		
-AQ:069:002		
-AQ:069:003		
-AQ:069:004		
-AQ:069:005		
-AQ:069:006		
-AQ:070:001		
-AQ:070:002		
-AQ:070:003		
-AQ:070:004		
-AQ:070:005		
-AQ:070:006		
-AQ:070:007		
-AQ:071:001		
-AQ:071:002		
-AQ:071:003		
-AQ:071:004		
-AQ:071:005		
-AQ:071:006		
-AQ:072:001		
-AQ:072:002		
-AQ:072:004		
-AQ:072:005		
-AQ:072:006		
-AQ:072:007		
-AQ:073:001		
-AQ:073:002		
-AQ:073:003		
-AQ:073:004		
-AQ:073:005		
-AQ:073:006		
-AQ:074:001		
-AQ:074:002		
-AQ:074:003		
-AQ:074:004		
-AQ:074:005		
-AQ:074:006		
-AQ:075:001		
-AQ:075:002		
-AQ:075:003		
-AQ:075:004		
-AQ:075:005		
-AQ:075:006		
-AQ:076:001		
-AQ:076:002		
-AQ:076:003		
-AQ:076:004		
-AQ:076:005		
-AQ:076:006		
-AQ:077:001		
-AQ:077:002		
-AQ:077:003		
-AQ:077:004		
-AQ:077:005		
-AQ:077:006		
-AQ:078:001		
-AQ:078:002		
-AQ:078:003		
-AQ:078:004		
-AQ:078:005		
-AQ:078:006		
-AQ:079:001		
-AQ:079:002		
-AQ:079:003		
-AQ:079:004		
-AQ:079:005		
-AQ:079:006		
-AQ:080:001		
-AQ:080:002		
-AQ:080:003		
-AQ:080:004		
-AQ:080:005		
-AQ:080:006		
-AQ:081:001		
-AQ:081:002		
-AQ:081:003		
-AQ:081:004		
-AQ:081:005		
-AQ:081:006		
+AQ:000:000		What's today's password?
+# NOTE shared by all 82 files. Each file: this question, three answers (the game decides which slot is right; it is always the one Boku says), then Junior's call, Boku's answer, Pettan's wrong guess, and a closing mark. Junior keeps the base password (bible); the call-and-response is the base's password.
+AQ:000:001		Liver
+# NOTE pun: the Japanese answers are three look-alike kanji, shu (province), kawa (river), you (use); the call "yama" (mountain) / "kawa" (river) is the classic Japanese password. English keeps Mountain/River and uses rhyming look-alikes.
+AQ:000:002		River
+AQ:000:003		Rover
+AQ:000:004	Junior	Mountain
+AQ:000:005	Boku	River
+AQ:000:006	Pettan	Heh heh, it's "sea", right? Sea!
+AQ:000:007		,
+# NOTE a closing mark (a Japanese comma), written as its ASCII equivalent. Most other files share this mark, AQ:001:007 or the blank FOOD:005:000.
+AQ:001:001		Hudson
+# NOTE the Japanese answers rhyme on -son (Hudson, marathon, Edison).
+AQ:001:002		Marathon
+AQ:001:003		Edison
+AQ:001:004	Junior	The king of inventors
+AQ:001:005	Boku	Edison
+AQ:001:006	Pettan	Eleking!
+# NOTE Eleking, an electric monster from Ultraseven; Pettan grabs a name that sounds electric.
+AQ:001:007		.
+AQ:002:001		crying.
+# NOTE Fist of the North Star's "Omae wa mou shindeiru", known in English as "You are already dead."
+AQ:002:002		finished.
+AQ:002:003		dead.
+AQ:002:004	Junior	You are already...
+AQ:002:005	Boku	dead.
+AQ:002:006	Pettan	crazy about me!
+AQ:003:001		Sun Tribe
+# NOTE the comedy TV show "Oretachi Hyokin-zoku" ("We're the Joker Tribe", 1981-89); the decoys are real youth "tribes" (Taiyo-zoku of the 1950s, Takenoko-zoku street dancers of the early 80s).
+AQ:003:002		Bamboo Shoot Tribe
+AQ:003:003		Joker Tribe
+AQ:003:004	Junior	We're the...
+AQ:003:005	Boku	Joker Tribe
+AQ:003:006	Pettan	biggest dummies!
+AQ:004:001		yelps
+# NOTE pun: proverb "chiri mo tsumoreba yama to naru" (even dust piles up into a mountain); the decoys were look-alike kanji for "mountain" (sen, toge). English proverb with sound-alike decoys.
+AQ:004:002		melts
+AQ:004:003		helps
+AQ:004:004	Junior	Every little bit...
+AQ:004:005	Boku	helps
+AQ:004:006	Pettan	goes in my lunch box!
+# NOTE Pettan: "okazu ni naru", it becomes a side dish.
+AQ:005:001		before they scratch
+# NOTE pun: proverb "toranu tanuki no kawazanyo" (counting the pelts of tanuki you haven't caught); the decoys played on -yo ("for men", "for women"). English uses the same-meaning proverb and rhymes; Pettan's "tanuki soup" becomes chicken soup.
+AQ:005:002		before they match
+AQ:005:003		before they hatch
+AQ:005:004	Junior	Don't count your chickens...
+AQ:005:005	Boku	before they hatch
+AQ:005:006	Pettan	Chicken soup!
+AQ:006:001		in the can
+# NOTE pun: proverb "atama kakushite shiri kakusazu" (hide your head, leave your butt showing); decoys were one-kana changes ("your butt stinks", "doesn't hide the nun"). English: the ostrich's head in the sand.
+AQ:006:002		on the land
+AQ:006:003		in the sand
+AQ:006:004	Junior	Bury your head...
+AQ:006:005	Boku	in the sand
+AQ:006:006	Pettan	and your butt sticks out a bit!
+AQ:007:001		The hare wins
+# NOTE the third answer was a sound-alike ("yome no ayamachi", the bride's mistake, for "kame no kachi"); English: porpoise for tortoise.
+AQ:007:002		The tortoise wins
+AQ:007:003		The porpoise sins
+AQ:007:004	Junior	The Tortoise and the Hare...
+AQ:007:005	Boku	The tortoise wins
+AQ:007:006	Pettan	The Giraffe and the Elephant!
+AQ:008:001		laughs at you
+# NOTE pun: proverb "warau kado ni wa fuku kitaru" (good luck comes to the house that laughs); Pettan's "bump your head" played on kado (gate, corner). English uses "Laugh and the world laughs with you"; Pettan gets a new silly ending.
+AQ:008:002		laughs with you
+AQ:008:003		leaves without you
+AQ:008:004	Junior	Laugh, and the world...
+AQ:008:005	Boku	laughs with you
+AQ:008:006	Pettan	sees milk come out your nose!
+AQ:009:001		is overflowing
+# NOTE the 1985 C-C-B hit "Romantic ga Tomaranai" ("Romantic Won't Stop"); the second decoy split ro-man-tick into "Tick and Tack".
+AQ:009:002		Tick and Tack
+AQ:009:003		won't stop
+AQ:009:004	Junior	Romantic...
+AQ:009:005	Boku	won't stop
+AQ:009:006	Pettan	looks good on me!
+AQ:010:001		fly
+# NOTE pun: proverb "sawaranu kami ni tatari nashi" (an untouched god sends no curse); decoys changed one kana. English: "Let sleeping dogs lie" with rhymes.
+AQ:010:002		dry
+AQ:010:003		lie
+AQ:010:004	Junior	Let sleeping dogs...
+AQ:010:005	Boku	lie
+AQ:010:006	Pettan	stay untouched!
+AQ:011:001		Aoyama
+# NOTE the 1985 comedy song "Ame no Nishi-Azabu" ("Rainy Nishi-Azabu"); the answers are Tokyo districts, Pettan's a racecourse. Kept as names.
+AQ:011:002		Nishi-Azabu
+AQ:011:003		Higashi-Murayama
+AQ:011:004	Junior	Rainy...
+AQ:011:005	Boku	Nishi-Azabu
+AQ:011:006	Pettan	Nakayama Racecourse!
+AQ:012:001		to those who skate
+# NOTE pun: proverb "mateba kairo no hiyori ari" (wait, and fair sailing weather comes); decoys were hi- words (eclipse, class duty), Pettan's "Mohammed Ali" played on "ari". English: "Good things come to those who wait"; Muhammad Ali kept as the non sequitur.
+AQ:012:002		to those who wait
+AQ:012:003		to those who bait
+AQ:012:004	Junior	Good things come...
+AQ:012:005	Boku	to those who wait
+AQ:012:006	Pettan	to Muhammad Ali!
+AQ:013:001		on its toes
+# NOTE proverb "hara ga hette wa ikusa wa dekinu" (you can't fight on an empty stomach) = "An army marches on its stomach".
+AQ:013:002		on its knees
+AQ:013:003		on its stomach
+AQ:013:004	Junior	An army marches...
+AQ:013:005	Boku	on its stomach
+AQ:013:006	Pettan	I'll eat anything!
+AQ:014:001		still picks his ears
+# NOTE proverb "bushi wa kuwanedo takayoji" (a samurai picks his teeth even when he hasn't eaten: pride). Decoys: ear cleaning, nose cleaning; kept as is.
+AQ:014:002		still picks his nose
+AQ:014:003		still picks his teeth
+AQ:014:004	Junior	A samurai who hasn't eaten...
+AQ:014:005	Boku	still picks his teeth
+AQ:014:006	Pettan	eats anyway!
+AQ:015:001		its eyes
+# NOTE proverb "no aru taka wa tsume o kakusu" (a clever hawk hides its talons); kept as is.
+AQ:015:002		its talons
+AQ:015:003		everything
+AQ:015:004	Junior	A clever hawk hides...
+AQ:015:005	Boku	its talons
+AQ:015:006	Pettan	That's me, all right!
+AQ:016:001		what you mow
+# NOTE pun: proverb "mi kara deta sabi" (rust from your own body: your own fault); decoys saba (mackerel), sara (plate); Pettan's "snot" also comes out of your body. English: "You reap what you sow", Pettan "sneeze".
+AQ:016:002		what you sow
+AQ:016:003		what you owe
+AQ:016:004	Junior	You reap...
+AQ:016:005	Boku	what you sow
+AQ:016:006	Pettan	what you sneeze!
+AQ:017:001		bed
+# NOTE pun: "atama-dekkachi" (big-headed, all brains); decoys rhymed on -kachi (tonkachi hammer, sekkachi impatient). Pettan twists "head" into "the smartest head". English "swelled head" with rhymes.
+AQ:017:002		bread
+AQ:017:003		head
+AQ:017:004	Junior	Swelled...
+AQ:017:005	Boku	head
+AQ:017:006	Pettan	The smartest head around
+AQ:017:007		belongs to the great me!
+AQ:018:001		million years
+# NOTE pun: "shoshi senban" (utterly laughable); the answers were look-alike kanji (sen "thousand", hoshi-imo "dried sweet potato"), and Pettan counts up the units after senban (ten million). English: "Not in a million years", with Pettan counting up.
+AQ:018:002		thousand years
+AQ:018:003		billion yams
+AQ:018:004	Junior	Not in a...
+AQ:018:005	Boku	million years
+AQ:018:006	Pettan	million, billion, trillion, zillion years!
+AQ:019:001		has run up
+# NOTE pun: "kannin-bukuro no o ga kireru" (the string of the patience bag snaps); decoys changed one kana. English: "My patience has run out"; Pettan's bag "has no bottom" becomes bottomless patience.
+AQ:019:002		has run off
+AQ:019:003		has run out
+AQ:019:004	Junior	My patience...
+AQ:019:005	Boku	has run out
+AQ:019:006	Pettan	is bottomless!
+AQ:020:001		Yoshiba's Store
+# NOTE decoys were look-alike kanji of the shop's name (Yoshiguchi, Yoshida South Branch).
+AQ:020:002		Yoshida's South Branch
+AQ:020:003		Yoshida's Store
+AQ:020:004	Junior	Number one in Japan...
+AQ:020:005	Boku	Yoshida's Store
+AQ:020:006	Pettan	is the great me!
+AQ:021:001		Salty rice cake
+# NOTE shio-daifuku, a rice cake with bean paste and a pinch of salt.
+AQ:021:002		Spicy cod roe
+AQ:021:003		Chocolate
+AQ:021:004	Junior	White and salty...
+AQ:021:005	Boku	Salty rice cake
+AQ:021:006	Pettan	Mayonnaise pudding!
+AQ:022:001		Playing card
+# NOTE the third answer rhymed (rekuhon, a Leghorn hen's egg, with terehon, telephone).
+AQ:022:002		Phone card
+AQ:022:003		Phony card
+AQ:022:004	Junior	For pay phones...
+AQ:022:005	Boku	Phone card
+AQ:022:006	Pettan	They never give change!
+AQ:023:001		till you've fried it
+# NOTE pun: "kuwazu-girai" (hating a food without tasting it); decoys changed one kana. Pettan made "kuwazu ni itara" (if you don't eat, you get hungry). English: "Don't knock it till you've tried it", with rhymes.
+AQ:023:002		till you've dried it
+AQ:023:003		till you've tried it
+AQ:023:004	Junior	Don't knock it...
+AQ:023:005	Boku	till you've tried it
+AQ:023:006	Pettan	Just eat it, I'm starving!
+AQ:024:001		the fifth month
+# NOTE Nostradamus's prophecy for "1999, the seventh month"; Pettan mangles the name.
+AQ:024:002		the seventh month
+AQ:024:003		the ninth month
+AQ:024:004	Junior	In 1999...
+AQ:024:005	Boku	the seventh month
+AQ:024:006	Pettan	Nostra-dumbus!
+AQ:025:001		a gold bar
+# NOTE proverb "oni ni kanabo" (give an ogre an iron club: strength on strength); decoys a gold bar and the Monkey King's magic staff. Kept as is.
+AQ:025:002		an iron club
+AQ:025:003		a magic staff
+AQ:025:004	Junior	Give an ogre...
+AQ:025:005	Boku	an iron club
+AQ:025:006	Pettan	a figure-four leglock!
+AQ:026:001		Monchhichi
+# NOTE the TV quiz show "Sekai Marugoto How Much?" ("The Whole World: How Much?"); the decoys rhymed on -chi (Monchhichi the toy, "acchicchi", ouch-hot). Pettan names another quiz show, Quiz Derby.
+AQ:026:002		Ouch-Hot-Hot
+AQ:026:003		How Much?
+AQ:026:004	Junior	The Whole World...
+AQ:026:005	Boku	How Much?
+AQ:026:006	Pettan	Quiz Derby!
+AQ:027:001		wine
+# NOTE pun: proverb "neko ni koban" (gold coins to a cat); decoys pearls (shinju) and a seal of approval (taikoban), and Pettan would have the cat support him. English: "Pearls before swine".
+AQ:027:002		swine
+AQ:027:003		twine
+AQ:027:004	Junior	Pearls before...
+AQ:027:005	Boku	swine
+AQ:027:006	Pettan	me, so I'm set for life!
+AQ:028:001		a cat cough
+# NOTE pun: "heso ga cha o wakasu" (so funny your belly button boils tea); decoys rhymed on -kasu. English: "enough to make a cat laugh".
+AQ:028:002		a cat laugh
+AQ:028:003		a cat's bath
+AQ:028:004	Junior	It's enough to make...
+AQ:028:005	Boku	a cat laugh
+AQ:028:006	Pettan	a cat do a backflip!
+AQ:029:001		get up early
+# NOTE proverb "nanakorobi yaoki" (fall seven times, get up eight); decoys sounded alike (hayaoki, early rising; hikkoshi, moving house).
+AQ:029:002		move house
+AQ:029:003		get up eight
+AQ:029:004	Junior	Fall down seven times...
+AQ:029:005	Boku	get up eight
+AQ:029:006	Pettan	compound fracture!
+AQ:030:001		than too tall
+# NOTE pun: proverb "dai wa sho o kaneru" (the big can do the small's job); decoys rhymed on -neru. English: "Better too big than too small", with rhymes.
+AQ:030:002		than too small
+AQ:030:003		than a ball
+AQ:030:004	Junior	Better too big...
+AQ:030:005	Boku	than too small
+AQ:030:006	Pettan	Big kicks small!
+AQ:031:001		Ramen
+# NOTE nagashi-somen: somen noodles sent flowing down a bamboo chute; decoys are other noodles. Pettan sings "flowing, shoo-shoo-shoo".
+AQ:031:002		Somen
+AQ:031:003		Kishimen
+AQ:031:004	Junior	Flowing...
+AQ:031:005	Boku	Somen
+AQ:031:006	Pettan	Flowing down the stream,
+AQ:031:007		shoo-shoo-shoo!
+AQ:032:001		Flower, Garden
+# NOTE the war banner "Fu-Rin-Ka-Zan" (Wind, Forest, Fire, Mountain); the decoys were look-alike kanji (kadan, flower bed; taisen, big mountain), and Pettan rings on "rin" (forest). Kept as is.
+AQ:032:002		Fire, Mountain
+AQ:032:003		Big, Mountain
+AQ:032:004	Junior	Wind, Forest...
+AQ:032:005	Boku	Fire, Mountain
+AQ:032:006	Pettan	Ring-a-ling-a-ling!
+AQ:033:001		pilot
+# NOTE pun: "suisen benjo" (flush toilet); the decoys were look-alike kanji (benri, handy; shiyo, use). English rhymes.
+AQ:033:002		violet
+AQ:033:003		toilet
+AQ:033:004	Junior	Flush...
+AQ:033:005	Boku	toilet
+AQ:033:006	Pettan	The Great Toilet Flood!
+AQ:034:001		leash
+# NOTE pun: "shinki itten" (a fresh start); decoys were number words (gorin, sanryo); Pettan counts "one point, two points" on itten. English: "turn over a new leaf", Pettan counts leaves.
+AQ:034:002		leak
+AQ:034:003		leaf
+AQ:034:004	Junior	Turn over a new...
+AQ:034:005	Boku	leaf
+AQ:034:006	Pettan	leaf, two leaves, three leaves!
+AQ:035:001		three inches
+# NOTE "isseki nicho" (one stone, two birds); the decoys keep the number pattern. Pettan recites the lucky New Year dream ("one Fuji, two hawks, three eggplants").
+AQ:035:002		two birds
+AQ:035:003		seven tails
+AQ:035:004	Junior	One stone...
+AQ:035:005	Boku	two birds
+AQ:035:006	Pettan	two hawks, three eggplants!
+AQ:036:001		bird
+# NOTE pun: "hakoiri musume" (a boxed-in daughter, a sheltered girl); decoys suzume (sparrow), musuko (son). Pettan thinks of a boxed snack (Angel Pie). English: "Daddy's little girl".
+AQ:036:002		girl
+AQ:036:003		boy
+AQ:036:004	Junior	Daddy's little...
+AQ:036:005	Boku	girl
+AQ:036:006	Pettan	box of deluxe Angel Pies!
+AQ:037:001		Gamba
+# NOTE the 1984 anime "Gu-Gu Ganmo"; the decoys rhyme (Gamba, ganko "stubborn"). Pettan hears "guu guu" as snoring.
+AQ:037:002		Ganmo
+AQ:037:003		Ganko
+AQ:037:004	Junior	Gu-Gu...
+AQ:037:005	Boku	Ganmo
+AQ:037:006	Pettan	Snoozing...
+AQ:037:007		that's my dad!
+AQ:038:001		factor
+# NOTE pun: "daikon yakusha" (radish actor = a ham actor); decoys were look-alike kanji. Pettan would swing the radish like a bat. English: "ham actor", Pettan swings a ham bone.
+AQ:038:002		actor
+AQ:038:003		tractor
+AQ:038:004	Junior	Ham...
+AQ:038:005	Boku	actor
+AQ:038:006	Pettan	bone! Swing it for a homer!
+AQ:039:001		for haste
+# NOTE pun: proverb "tade kuu mushi mo sukizuki" (some bugs even eat bitter knotweed: to each his own); decoys changed one sound (suki-suki, zuki-zuki). English: "There's no accounting for taste".
+AQ:039:002		for taste
+AQ:039:003		for paste
+AQ:039:004	Junior	There's no accounting...
+AQ:039:005	Boku	for taste
+AQ:039:006	Pettan	for my dance moves!
+AQ:040:001		an implosion
+# NOTE the artist Taro Okamoto's "Art is an explosion!"; decoys rhymed (bohatsu misfire, shihatsu first train).
+AQ:040:002		an explosion
+AQ:040:003		an exposition
+AQ:040:004	Junior	Art is...
+AQ:040:005	Boku	an explosion
+AQ:040:006	Pettan	something nobody gets
+AQ:040:007		except the great me!
+AQ:041:001		Spider-Man
+# NOTE Suppaman from Dr. Slump, who gets his powers from sour pickled plums (suppai = sour). Kept as the name.
+AQ:041:002		Suppaman
+AQ:041:003		Slipper Man
+AQ:041:004	Junior	Eat a pickled plum and it's...
+AQ:041:005	Boku	Suppaman
+AQ:041:006	Pettan	three more bowls of rice!
+AQ:042:001		it's tough!
+# NOTE a 1980s TV catchphrase, "kurai yo, semai yo, kowai yo".
+AQ:042:002		it's scary!
+AQ:042:003		it's amazing!
+AQ:042:004	Junior	It's dark, it's cramped...
+AQ:042:005	Boku	it's scary!
+AQ:042:006	Pettan	Turn on the light!
+AQ:043:001		Piggyback time!
+# NOTE Dokurobee, the boss in Time Bokan's Yatterman, and his "oshioki da bee" ("punishment time"); decoys rhymed on -da bee, Pettan's "akkanbee" (sticking out his tongue) too.
+AQ:043:002		Punishment time!
+AQ:043:003		Baby time!
+AQ:043:004	Junior	Dokurobee says...
+AQ:043:005	Boku	Punishment time!
+AQ:043:006	Pettan	Nyah-nyah-bee!
+AQ:044:001		is Dutch
+# NOTE Kinnikuman's nonsense phrase "he no tsuppari wa iran desu yo" ("no need for a fart's push"); decoys were sound-alikes (Oranda, Holland; Iraku, Iraq). English keeps the meaning, with rhymes.
+AQ:044:002		isn't needed
+AQ:044:003		is kneaded
+AQ:044:004	Junior	A fart's push...
+AQ:044:005	Boku	isn't needed
+AQ:044:006	Pettan	makes poop come out!
+AQ:045:001		Barabanba
+# NOTE a magical-girl anime spell ("Pipiruma pipiruma puririnpa"); decoys and Pettan's answer are other made-up spell words (Pam Poppun, also AQ:064). Kept as sounds.
+AQ:045:002		Geldorba
+AQ:045:003		Puririnpa
+AQ:045:004	Junior	Pipiruma Pipiruma...
+AQ:045:005	Boku	Puririnpa
+AQ:045:006	Pettan	Pam Poppun!
+AQ:046:001		Sasare-gumi
+# NOTE the 1985 idol group "Ushiro Yubi Sasare-gumi" ("the gang people point at behind their backs"); decoys rhymed (kusare-en, a rotten bond; shidare-yanagi, weeping willow). Pettan's "Hyakutaro" is the manga "Ushiro no Hyakutaro". Kept as names.
+AQ:046:002		Kusare-en
+AQ:046:003		Shidare-yanagi
+AQ:046:004	Junior	Ushiro Yubi...
+AQ:046:005	Boku	Sasare-gumi
+AQ:046:006	Pettan	Hyakutaro!
+AQ:047:001		you're so-so!
+# NOTE Sukeban Deka's line "Omanra, yurusan zeyo!" ("You lot, I won't forgive you!").
+AQ:047:002		I won't forgive you!
+AQ:047:003		I read it all!
+AQ:047:004	Junior	You lot...
+AQ:047:005	Boku	I won't forgive you!
+AQ:047:006	Pettan	you're the best!
+AQ:048:001		Ubeshi!
+# NOTE death cries from Fist of the North Star ("Hidebu!", "Abeshi!"), known by those sounds in English too; Pettan does Kenshiro's "Atatata!".
+AQ:048:002		Wabeshi!
+AQ:048:003		Abeshi!
+AQ:048:004	Junior	Hidebu!
+AQ:048:005	Boku	Abeshi!
+AQ:048:006	Pettan	Atatatata!
+AQ:049:001		Mr. Suzuki
+# NOTE Mr. Koike, the ramen-loving neighbour in Fujiko Fujio's manga; Fujimoto is one of the artists' real name.
+AQ:049:002		Mr. Koike
+AQ:049:003		Mr. Fujimoto
+AQ:049:004	Junior	Ramen-lovin'...
+AQ:049:005	Boku	Mr. Koike
+AQ:049:006	Pettan	Extra-large,
+AQ:049:007		with roast pork!
+AQ:050:001		I have taken.
+# NOTE Goemon's line in Lupin III: "Once again, I have cut a worthless thing."
+AQ:050:002		I have cut.
+AQ:050:003		I have handed out.
+AQ:050:004	Junior	Once again, a worthless thing...
+AQ:050:005	Boku	I have cut.
+AQ:050:006	Pettan	I have eaten.
+AQ:051:001		Granny
+# NOTE "Amida Babaa" (Granny Amida), a character on the comedy show Oretachi Hyokin-zoku; decoys "bakaa", "obaka" (dummy, big dummy). Pettan names another character from the show, Adamo-ste.
+AQ:051:002		Dummy
+AQ:051:003		Big Dummy
+AQ:051:004	Junior	Amida...
+AQ:051:005	Boku	Granny
+AQ:051:006	Pettan	Adamo-ste!
+AQ:052:001		Skylab Hurricane
+# NOTE the Tachibana twins' move in Captain Tsubasa; decoys are other comic-book moves. Pettan means himself and Junior.
+AQ:052:002		Razor Shoot
+AQ:052:003		Muscle Driver
+AQ:052:004	Junior	The Tachibana brothers...
+AQ:052:005	Boku	Skylab Hurricane
+AQ:052:006	Pettan	The Yoshida brothers!
+AQ:053:001		Cocoa Bin
+# NOTE "Who Killed Cock Robin?" (the Patalliro! anime song, from the nursery rhyme); decoys rhymed (mahobin, thermos; kitchy kitchen).
+AQ:053:002		Cock Robin
+AQ:053:003		Kitchy Kitchen
+AQ:053:004	Junior	Who killed...
+AQ:053:005	Boku	Cock Robin
+AQ:053:006	Pettan	My little brother!
+AQ:054:001		Baratack
+# NOTE O-Jiro, the little ghost in Obake no Q-Taro, only ever says "Bakeratta"; Pettan rhymes it with "haratatta" (I'm mad).
+AQ:054:002		Barracuda
+AQ:054:003		Bakeratta
+AQ:054:004	Junior	What O-chan always says...
+AQ:054:005	Boku	Bakeratta
+AQ:054:006	Pettan	Makes-me-madda!
+AQ:055:001		Dalgaan
+# NOTE the robot anime "Ginga Hyoryu Vifam" (Galactic Drifter Vifam); decoys other 80s robot shows. Pettan names the horror artist Kazuo Umezu.
+AQ:055:002		Vifam
+AQ:055:003		Votoms
+AQ:055:004	Junior	Galactic Drifter...
+AQ:055:005	Boku	Vifam
+AQ:055:006	Pettan	Kazuo Umezu!
+AQ:056:001		Otasukeman
+# NOTE the Time Bokan show "Gyakuten! Ippatsuman" ("Turnaround! Ippatsuman"); decoys are other Time Bokan heroes. Pettan's turnaround is a grand slam.
+AQ:056:002		Itadakiman
+AQ:056:003		Ippatsuman
+AQ:056:004	Junior	Turnaround...
+AQ:056:005	Boku	Ippatsuman
+AQ:056:006	Pettan	Grand slam home run!
+AQ:057:001		Sam's Diner
+# NOTE pun: the sutra phrase "anokutara sanmyaku sanbodai" (Sanskrit anuttara samyak sambodhi, supreme enlightenment); decoys Jurakudai (a palace) and kuihodai (all-you-can-eat). Pettan hears sanmyaku as "mountain range" (Southern Alps); English Pettan hears "Sam's yak".
+AQ:057:002		Sambodhi
+AQ:057:003		Sam's Buffet
+AQ:057:004	Junior	Anuttara
+AQ:057:005		samyak...
+AQ:057:006	Boku	Sambodhi
+AQ:057:007	Pettan	Sam's yak!
+AQ:058:001		Secchaku!
+# NOTE the Space Sheriff transformation calls: Sharivan's "Sekisha!", Gavan's "Jochaku!", Shaider's "Shoketsu!". Decoys were real words (secchaku, glueing; tofu, coating). Kept as the shouts.
+AQ:058:002		Jochaku!
+AQ:058:003		Tofu!
+AQ:058:004	Junior	Sekisha!
+AQ:058:005	Boku	Jochaku!
+AQ:058:006	Pettan	Shoketsu!
+AQ:059:001		The sword of justice strikes down evil!
+# NOTE the robot anime "Ginga Senpu Braiger" (Galaxy Whirlwind Braiger) and its "Call and we're there at once"; Pettan does Hakushon Daimao's genie entrance.
+AQ:059:002		We'll teach the bad guys a lesson!
+AQ:059:003		Just call, and we're there at once!
+AQ:059:004	Junior	Galaxy Whirlwind
+AQ:059:005		Braiger...
+AQ:059:006	Boku	Just call, and we're there at once!
+AQ:059:007	Pettan	You called, so out I pop,
+AQ:059:008		ta-da-da-daaa!
+AQ:060:001		A tough, gutsy tiger
+# NOTE the 1983 TV drama "Stewardess Monogatari" and its famous insult "doji de noroma na kame" (clumsy, slowpoke turtle). Pettan names an older stewardess drama, "Attention Please".
+AQ:060:002		A cool, dashing hippo
+AQ:060:003		A clumsy, slowpoke turtle
+AQ:060:004	Junior	Stewardess Story...
+AQ:060:005	Boku	A clumsy, slowpoke turtle
+AQ:060:006	Pettan	Attention,
+AQ:060:007		please!
+AQ:061:001		Changeman
+# NOTE Super Sentai shows (Dengeki Sentai Changeman, 1985); Pettan names the idol group Shojo-tai.
+AQ:061:002		Dynaman
+AQ:061:003		Bioman
+AQ:061:004	Junior	Dengeki Sentai...
+AQ:061:005	Boku	Changeman
+AQ:061:006	Pettan	Shojo-tai!
+AQ:062:001		Juohmaru
+# NOTE the anime "Plawres Sanshiro" (Juohmaru is its robot); the singer Goro Noguchi rhymes. Pettan names the wrestling manga "Superstar Retsuden".
+AQ:062:002		Sanshiro
+AQ:062:003		Goro Noguchi
+AQ:062:004	Junior	Plawres...
+AQ:062:005	Boku	Sanshiro
+AQ:062:006	Pettan	Superstar Retsuden!
+AQ:063:001		Magical Emi
+# NOTE the magical-girl anime "Mahou no Tenshi Creamy Mami" (Magical Angel Creamy Mami); decoys Magical Emi and Persia.
+AQ:063:002		Persia
+AQ:063:003		Creamy Mami
+AQ:063:004	Junior	Magical Angel...
+AQ:063:005	Boku	Creamy Mami
+AQ:063:006	Pettan	Creamy stew!
+AQ:064:001		Tondemo Happun
+# NOTE Minky Momo's spell "Pampuru Pimpuru Pam Poppun"; decoys rhyme (Pucchin Purin is a pudding brand). Pettan answers with the spell from AQ:045.
+AQ:064:002		Pam Poppun
+AQ:064:003		Pucchin Pudding
+AQ:064:004	Junior	Pampuru Pimpuru...
+AQ:064:005	Boku	Pam Poppun
+AQ:064:006	Pettan	Puririnpa!
+AQ:065:001		Ultraman
+# NOTE the anime "Mirai Keisatsu Urashiman" (Future Police Urashiman); Pettan names Takeshi Kitano's comedy hero Take-chan Man.
+AQ:065:002		Urashiman
+AQ:065:003		Mirrorman
+AQ:065:004	Junior	Future Police...
+AQ:065:005	Boku	Urashiman
+AQ:065:006	Pettan	Take-chan Man!
+AQ:066:001		Caw Caw
+# NOTE the 1985 TV show "Yuyake Nyan Nyan" ("Sunset Meow Meow"); Pettan finishes the children's song "Yuyake Koyake" instead.
+AQ:066:002		Woof Woof
+AQ:066:003		Meow Meow
+AQ:066:004	Junior	Sunset...
+AQ:066:005	Boku	Meow Meow
+AQ:066:006	Pettan	glow, and the day is done!
+AQ:067:001		Daiohja
+# NOTE shared with AQ:072:003 (there it is the right answer). The robot anime "Sento Meka Xabungle" (Combat Mecha Xabungle); Pettan quotes its world's law that a criminal who escapes for three days goes free.
+AQ:067:002		Xabungle
+AQ:067:003		L-Gaim
+AQ:067:004	Junior	Combat Mecha...
+AQ:067:005	Boku	Xabungle
+AQ:067:006	Pettan	Get away for three days
+AQ:067:007		and you go free!
+AQ:068:001		Deppa!
+# NOTE the Zen call and answer "Somosan!" "Seppa!" from the anime Ikkyu-san; decoys rhyme (deppa, buck teeth; kappa). Pettan rhymes on -san.
+AQ:068:002		Seppa!
+AQ:068:003		Kappa!
+AQ:068:004	Junior	Somosan!
+AQ:068:005	Boku	Seppa!
+AQ:068:006	Pettan	Elephant-san, Giraffe-san!
+AQ:069:001		Science Patrol
+# NOTE the 1984 idol song "Isshin Dotai Shojo-tai" ("One Heart, One Body: Shojo-tai"); decoys rhyme on -tai (Ultraman's Science Patrol, fire brigade). Pettan names a rival group, Saint Four.
+AQ:069:002		Fire Brigade
+AQ:069:003		Shojo-tai
+AQ:069:004	Junior	One Heart, One Body...
+AQ:069:005	Boku	Shojo-tai
+AQ:069:006	Pettan	Saint Four!
+AQ:070:001		Ashuraman
+# NOTE Buffaloman's move in Kinnikuman.
+AQ:070:002		Terryman
+AQ:070:003		Buffaloman
+AQ:070:004	Junior	Hurricane
+AQ:070:005		Mixer...
+AQ:070:006	Boku	Buffaloman
+AQ:070:007	Pettan	...is my move!
+AQ:071:001		15 years
+# NOTE a famous TV teacher's opener, "kyoshi seikatsu nijugo-nen" ("in my 25 years of teaching").
+AQ:071:002		25 years
+AQ:071:003		40 years
+AQ:071:004	Junior	Teaching for...
+AQ:071:005	Boku	25 years
+AQ:071:006	Pettan	30,000 years!
+AQ:072:001		Gingaizer
+# NOTE the third answer is shared with AQ:067:001 (Daiohja).
+AQ:072:002		Danguard Ace
+AQ:072:004	Junior	The strongest robot...
+AQ:072:005	Boku	Daiohja
+AQ:072:006	Pettan	If you think it over calmly,
+AQ:072:007		it's Ideon!
+AQ:073:001		to where hands clap
+# NOTE decoys: "te no naru ho e" (from the tag call "Oni-san kochira, te no naru ho e"), "hikari yo" (O light).
+# UNSURE the source of "Hoshi yo, michibiki tamae" (O stars, guide me) was not identified; translated literally.
+AQ:073:002		O light
+AQ:073:003		guide me
+AQ:073:004	Junior	O stars...
+AQ:073:005	Boku	guide me
+AQ:073:006	Pettan	No way!
+AQ:074:001		Muscle Revenger
+# NOTE Kinnikuman Zebra's finishing move (Muscle Inferno); Pettan wants Kinnikuman's favourite beef bowl.
+AQ:074:002		Muscle Spark
+AQ:074:003		Muscle Inferno
+AQ:074:004	Junior	Kinnikuman Zebra...
+AQ:074:005	Boku	Muscle Inferno
+AQ:074:006	Pettan	I want a beef bowl!
+AQ:075:001		Tiger Drop
+# NOTE Kojiro Hyuga's Tiger Shot in Captain Tsubasa; Tiger Balm is the ointment.
+AQ:075:002		Tiger Shot
+AQ:075:003		Tiger Balm
+AQ:075:004	Junior	Kojiro Hyuga...
+AQ:075:005	Boku	Tiger Shot
+AQ:075:006	Pettan	Nice shot!
+AQ:076:001		Pin Pon Pan
+# NOTE the NHK kids' news show "600 Kochira Johobu" ("600: This Is the Info Desk"); decoys other kids' TV. Pettan turns "600" into a doodle song (a circle, a fat little piglet).
+# UNSURE the exact doodle song Pettan quotes was not identified.
+AQ:076:002		This Is the Info Desk
+AQ:076:003		Kids' Show
+AQ:076:004	Junior	600...
+AQ:076:005	Boku	This Is the Info Desk
+AQ:076:006	Pettan	Round and round, a fat little piglet!
+AQ:077:001		Don't wash it
+# NOTE Onyanko Club's 1985 song "Sera-fuku o Nugasanaide" ("Don't Take Off My Sailor Suit").
+AQ:077:002		Don't take it off
+AQ:077:003		Don't change it
+AQ:077:004	Junior	My sailor suit...
+AQ:077:005	Boku	Don't take it off
+AQ:077:006	Pettan	I wanna try it on!
+AQ:078:001		Danguard
+# NOTE the robot anime "Aura Battler Dunbine"; the decoys rhyme (Danguard, combine harvester). Pettan rhymes "batoraa" with "bakaraa" (dumb-ler).
+AQ:078:002		Dunbine
+AQ:078:003		Combine
+AQ:078:004	Junior	Aura Battler...
+AQ:078:005	Boku	Dunbine
+AQ:078:006	Pettan	I'm a Dumb Battler!
+AQ:079:001		Today
+# NOTE the anime "Tokimeki Tonight"; Pettan rhymes "tonight" with "ammonite".
+AQ:079:002		Tomorrow
+AQ:079:003		Tonight
+AQ:079:004	Junior	Tokimeki...
+AQ:079:005	Boku	Tonight
+AQ:079:006	Pettan	Ammonite!
+AQ:080:001		Mr. Boo
+# NOTE the 1983 film "Merry Christmas, Mr. Lawrence"; decoys the Hong Kong comedy "Mr. Boo" and "Mr. Baseball".
+AQ:080:002		Mr. Lawrence
+AQ:080:003		Mr. Baseball
+AQ:080:004	Junior	Merry Christmas...
+AQ:080:005	Boku	Mr. Lawrence
+AQ:080:006	Pettan	Gimme a present!
+AQ:081:001		South China Sea
+# NOTE Fist of the North Star's two schools, Hokuto Shinken and Nanto Seiken; decoys start with "nan" (south): the South China Sea and the anime "Lucy of the Southern Rainbow". Pettan does a bare-handed sword catch (shirahadori).
+AQ:081:002		Nanto Seiken
+AQ:081:003		Lucy of the Southern Rainbow
+AQ:081:004	Junior	Hokuto Shinken...
+AQ:081:005	Boku	Nanto Seiken
+AQ:081:006	Pettan	Catch the sword bare-handed!

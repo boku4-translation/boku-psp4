@@ -1,7 +1,8 @@
 id	speaker	text
-FAVO:001:000		
-FAVO:001:001		
-FAVO:001:002		
-FAVO:001:003		
-FAVO:001:004		
-FAVO:001:005		
+FAVO:001:000		From the sumo bugs you had (stag beetles,
+# NOTE 000-002 are one message over three lines; 003-004 another.
+FAVO:001:001		longhorns and so on), choose 3 Favorites.
+FAVO:001:002		You can take them along into your next game.
+FAVO:001:003		Create a Favorites file
+FAVO:001:004		with this lineup?
+FAVO:001:005		Keep choosing Favorites?
