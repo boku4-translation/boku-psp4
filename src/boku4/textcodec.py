@@ -5,8 +5,11 @@
   {G:5E9}       any other cell, by hex index (higher duplicates, unlabeled cells, 0x625+)
   {n}           0x8001 newline
   {p:120}       0x8002 page break with its parameter word (decimal)
+  {color} {/color}   0x8008 / 0x8009 second colour (research/text-effects.md)
+  {num:8007}    0x8007 / 0x800A runtime number fields
   {X:8007}      any other control word, by hex value
 decode(encode(s)) == s and encode(decode(w)) == w for every word list.
+The tags are the effect tags translators write (docs/translation-format.md).
 """
 
 from __future__ import annotations
@@ -15,8 +18,29 @@ import re
 
 from boku4.events import NEWLINE, PAGE
 
-_TOKEN = re.compile(r"\{(G|X):([0-9A-Fa-f]+)\}|\{n\}|\{p:(\d+)\}|.", re.S)
+COLOR_ON, COLOR_OFF = 0x8008, 0x8009
+NUMBER_FIELDS = (0x8007, 0x800A)
+
+_TOKEN = re.compile(
+    r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{p:(\d+)\}|\{color\}|\{/color\}|.", re.S)
 _RESERVED = set("{}\t\r\n")
+EFFECT = re.compile(r"\{color\}|\{/color\}|\{(?:num|X):([0-9A-Fa-f]+)\}")
+
+
+def control_name(w: int) -> str:
+    """Notation for a control word other than newline / page."""
+    if w == COLOR_ON:
+        return "{color}"
+    if w == COLOR_OFF:
+        return "{/color}"
+    if w in NUMBER_FIELDS:
+        return f"{{num:{w:04X}}}"
+    return f"{{X:{w:04X}}}"
+
+
+def effects(s: str) -> list[str]:
+    """The effect tags in a notation string, in order (lint compares Japanese and English)."""
+    return [control_name(int(m.group(1), 16)) if m.group(1) else m.group(0) for m in EFFECT.finditer(s)]
 
 
 class Codec:
@@ -39,7 +63,7 @@ class Codec:
                 out.append(f"{{p:{words[i + 1]}}}")
                 i += 1
             elif w >= 0x8000:
-                out.append(f"{{X:{w:04X}}}")
+                out.append(control_name(w))
             else:
                 out.append(self.char.get(w) or f"{{G:{w:03X}}}")
             i += 1
@@ -55,6 +79,10 @@ class Codec:
                 out.append(NEWLINE)
             elif m.group(3) is not None:
                 out += [PAGE, int(m.group(3))]
+            elif tok == "{color}":
+                out.append(COLOR_ON)
+            elif tok == "{/color}":
+                out.append(COLOR_OFF)
             elif tok in self.index:
                 out.append(self.index[tok])
             else:

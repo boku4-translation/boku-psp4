@@ -52,6 +52,9 @@ Natural, light-touch English:
 ### Fit rule
 Engineer first: proportional font (VWF), extra pages, bigger boxes. Light condensing is the last resort, and every condensed line gets an entry in `translation/condense-log.tsv` for the owner to review.
 
+### Visual fidelity
+English must be readable and true to the original's look: fonts, colours, shadows, outlines and above all **text effects** (shake, size, colour, typewriter speed and pauses, fades, handwritten styles). Every effect the original uses gets an English equivalent, or a DECISIONS ruling that drops it. Never drop one silently. The inventory is [research/text-effects.md](research/text-effects.md); add every effect you find there. In the TSVs effects are inline tags, and a line that can't keep one carries a `# EFFECT` note.
+
 ### Uncertainty
 Use `# UNSURE` with a reason. Questions for the owner go to `QUESTIONS.md`. Never guess silently.
 

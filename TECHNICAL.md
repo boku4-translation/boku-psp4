@@ -15,15 +15,16 @@ boku-psp4/
                     scriptpack.py (`script-pack`: game-order script, scene/day table) - research/surfaces.md
                     latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
                     mirror: wrap, pages, render) - research/renderer.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm
+                    translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
-                    en/ translation TSVs (S07+)
+                    en/ translation TSVs: dayNN.tsv, any.tsv, status.tsv, locked.tsv (ids and our English only)
   textures/en/    texture specs and our own PNGs (S12+)
   font/           our Latin font: latin.txt (glyphs + widths), compose.tsv (accents), charmap.tsv (char -> cell)
   research/       reverse-engineering notes
   tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
-  docs/           contributor docs (testing-learnings.md, adding-a-language.md later)
+  docs/           contributor docs (translation-format.md, testing-learnings.md, adding-a-language.md later)
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
@@ -54,7 +55,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; voiced-line display time and the 0x8002 parameter move to S07 | S06 |
 | Dialogue look (D-008): bold outlined glyphs with split palettes, horizontal shade band (`asm/shade.asm`) | done; checked in PPSSPP | S06 |
 | `boku4 vwf-check` (30 rows, mirror `vwf.draw` vs PPSSPP at 1x, pixel for pixel), `boku4 dis` | done; passes (worst difference 1) | S06 |
-| All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
+| All other verbs | stubs ("not implemented (Sxx)") | S05â€“S16 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -121,6 +122,11 @@ Latin font and VWF (research/renderer.md):
 ```
 uv run boku4 font [--inject]            # build/font/widths.bin (+ fonts with our cells), work/font/latin-preview.png
 uv run boku4 build --null --eboot --font --text my.tsv   # asm/vwf.asm reads build/font/widths.bin
+```n
+Translation (docs/translation-format.md):
+```nuv run boku4 extract; uv run boku4 script-pack   # the local Japanese index (work/, never committed)
+uv run boku4 tl-init --lang en           # stub rows for lines not covered yet
+uv run boku4 build --lang en [--fill id]  # build/boku4-en.iso (runs `font --inject` itself)
 ```
 
 Text inventory (research/surfaces.md):

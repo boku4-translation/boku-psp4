@@ -1,0 +1,252 @@
+"""Translation files and `build --lang` (format: docs/translation-format.md).
+
+translation/<lang>/
+  dayNN.tsv, any.tsv   id <TAB> speaker <TAB> text, one row per distinct Japanese line (our English only)
+  status.tsv           id <TAB> status  (undrafted -> drafted -> reviewed -> checked -> rendered -> finalized)
+  locked.tsv           id <TAB> digest <TAB> ruling  (owner-locked wording: the digest of speaker+text)
+
+A row's id names a text; the row translates every text with the same Japanese (the same hash in
+the local work/text/ja.tsv). A later row whose id is in the same group overrides only its own id.
+The Japanese is joined in at run time from the user's import and is never written here.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import re
+import tomllib
+from collections import defaultdict
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from boku4 import config, textcodec, vwf
+
+ROOT = config.REPO / "translation"
+HEADER = "id\tspeaker\ttext"
+STATUSES = ("undrafted", "drafted", "reviewed", "checked", "rendered", "finalized")
+COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT")
+PAGE_SEP = " // "
+_TAG = re.compile(r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{color\}|\{/color\}|.", re.S)
+
+
+@dataclass
+class Row:
+    id: str
+    speaker: str
+    text: str
+    file: str
+    line: int
+    comments: list[tuple[str, str]] = field(default_factory=list)   # (kind, text)
+
+    def digest(self) -> str:
+        return hashlib.sha1(f"{self.speaker}\t{self.text}".encode("utf-8")).hexdigest()[:12]
+
+
+def lang_dir(lang: str) -> Path:
+    return ROOT / lang
+
+
+def text_files(lang: str) -> list[Path]:
+    return sorted(p for p in lang_dir(lang).glob("*.tsv") if p.stem not in ("status", "locked"))
+
+
+def parse(path: Path) -> list[Row]:
+    """Rows of one translation file. `# KIND text` lines attach to the row above them."""
+    rows: list[Row] = []
+    lines = path.read_text(encoding="utf-8").splitlines()
+    if not lines or lines[0] != HEADER:
+        raise ValueError(f"{path.name}: first line must be {HEADER!r}")
+    for n, line in enumerate(lines[1:], start=2):
+        if not line.strip():
+            continue
+        if line.startswith("#"):
+            body = line[1:].strip()
+            kind, _, rest = body.partition(" ")
+            if rows and kind in COMMENT_KINDS:
+                rows[-1].comments.append((kind, rest.strip()))
+            continue
+        f = line.split("\t")
+        if len(f) != 3:
+            raise ValueError(f"{path.name}:{n}: expected 3 tab-separated fields, got {len(f)}")
+        rows.append(Row(f[0], f[1], f[2], path.name, n))
+    return rows
+
+
+def load(lang: str) -> list[Row]:
+    out: list[Row] = []
+    for p in text_files(lang):
+        out += parse(p)
+    return out
+
+
+def load_status(lang: str) -> dict[str, str]:
+    p = lang_dir(lang) / "status.tsv"
+    if not p.is_file():
+        return {}
+    out = {}
+    for line in p.read_text(encoding="utf-8").splitlines()[1:]:
+        if line and not line.startswith("#"):
+            i, s = line.split("\t")[:2]
+            out[i] = s
+    return out
+
+
+def write_status(lang: str, status: dict[str, str], order: list[str]) -> None:
+    rows = ["id\tstatus"] + [f"{i}\t{status[i]}" for i in order if i in status]
+    (lang_dir(lang) / "status.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+
+
+def load_locked(lang: str) -> dict[str, tuple[str, str]]:
+    p = lang_dir(lang) / "locked.tsv"
+    if not p.is_file():
+        return {}
+    out = {}
+    for line in p.read_text(encoding="utf-8").splitlines()[1:]:
+        if line and not line.startswith("#"):
+            i, d, r = (line.split("\t") + ["", ""])[:3]
+            out[i] = (d, r)
+    return out
+
+
+# --- the Japanese side (local only) ------------------------------------------------------
+
+@dataclass
+class Japanese:
+    """The user's local text table: ids, groups of identical lines, and game order."""
+    text: dict[str, str]          # id -> Japanese notation (never written to the repo)
+    voice: dict[str, str]
+    group: dict[str, str]         # id -> hash
+    members: dict[str, list[str]] # hash -> ids
+    order: list[str]              # canonical ids (first of each group) in game order
+    day: dict[str, str]           # canonical id -> "01".."32" or "any"
+
+    @classmethod
+    def load(cls, ja_tsv: Path | None = None, scenes_tsv: Path | None = None) -> "Japanese":
+        ja_tsv = ja_tsv or config.WORK / "text" / "ja.tsv"
+        scenes_tsv = scenes_tsv or config.WORK / "text" / "scenes.tsv"
+        for p, verb in ((ja_tsv, "extract"), (scenes_tsv, "script-pack")):
+            if not p.is_file():
+                raise FileNotFoundError(f"{p} missing: run `boku4 {verb}` first")
+        text, voice, group, members = {}, {}, {}, defaultdict(list)
+        for line in ja_tsv.read_text(encoding="utf-8").splitlines()[1:]:
+            i, h, v, t = line.split("\t")
+            text[i], voice[i], group[i] = t, v, h
+            members[h].append(i)
+        order, day = [], {}
+        for line in scenes_tsv.read_text(encoding="utf-8").splitlines()[1:]:
+            i, d, _src, _scene, _voiced, dup = line.split("\t")
+            if not dup and i in group:
+                order.append(i)
+                day[i] = d if d == "any" else f"{int(d):02d}"
+        return cls(text, voice, group, dict(members), order, day)
+
+
+def init(lang: str, ja: Japanese, log=print) -> int:
+    """Add a stub row (no text) for every Japanese group no file covers yet. Never touches existing rows."""
+    d = lang_dir(lang)
+    d.mkdir(parents=True, exist_ok=True)
+    covered = {ja.group[r.id] for r in load(lang) if r.id in ja.group}
+    new: dict[str, list[str]] = defaultdict(list)
+    for i in ja.order:
+        if ja.group[i] not in covered:
+            new[ja.day[i]].append(i)
+    added = 0
+    for day, ids in sorted(new.items()):
+        p = d / ("any.tsv" if day == "any" else f"day{day}.tsv")
+        body = p.read_text(encoding="utf-8") if p.is_file() else HEADER + "\n"
+        body += "".join(f"{i}\t\t\n" for i in ids)
+        p.write_text(body, encoding="utf-8", newline="\n")
+        added += len(ids)
+    status = load_status(lang)
+    rows = load(lang)
+    for r in rows:
+        status.setdefault(r.id, "undrafted")
+    write_status(lang, status, [r.id for r in rows])
+    lk = d / "locked.tsv"
+    if not lk.is_file():
+        lk.write_text("id\tdigest\truling\n", encoding="utf-8", newline="\n")
+    log(f"tl-init: {added} stub rows added in {d} ({len(rows)} rows, {len(ja.members)} Japanese groups)")
+    return added
+
+
+# --- English -> words ---------------------------------------------------------------------
+
+def speaker_format(lang: str = "en") -> str:
+    d = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))["dialogue"][lang]
+    return d.get("speaker_format", "{speaker}: {text}")
+
+
+def compose(speaker: str, text: str, fmt: str) -> str:
+    return fmt.format(speaker=speaker, text=text) if speaker else text
+
+
+def cells(text: str, charmap: dict[str, int]) -> list[int]:
+    """English with tags -> cells and control words. ` // ` becomes a bare PAGE (a forced page)."""
+    out: list[int] = []
+    for k, seg in enumerate(text.split(PAGE_SEP)):
+        if k:
+            out.append(vwf.PAGE)
+        for m in _TAG.finditer(seg):
+            tok = m.group(0)
+            if m.group(1):
+                out.append(int(m.group(2), 16))
+            elif tok == "{n}":
+                out.append(vwf.NEWLINE)
+            elif tok == "{color}":
+                out.append(textcodec.COLOR_ON)
+            elif tok == "{/color}":
+                out.append(textcodec.COLOR_OFF)
+            elif tok in charmap:
+                out.append(charmap[tok])
+            else:
+                raise ValueError(f"no Latin glyph for {tok!r} (U+{ord(tok):04X})")
+    return out
+
+
+@dataclass
+class Layout:
+    charmap: dict[str, int]
+    widths: vwf.Widths
+    box: vwf.Box
+    fmt: str
+
+    @classmethod
+    def load(cls, lang: str = "en") -> "Layout":
+        from boku4 import latinfont
+        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=lang), speaker_format(lang))
+
+    def words(self, row: Row) -> list[int]:
+        c = cells(compose(row.speaker, row.text, self.fmt), self.charmap)
+        return vwf.wrap(c, self.charmap[" "], self.widths, self.box)
+
+
+def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
+                    log=print) -> dict[str, str]:
+    """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
+    rows = [r for r in load(lang) if r.text or r.speaker]
+    by_group: dict[str, Row] = {}
+    override: dict[str, Row] = {}
+    for r in rows:
+        if r.id not in ja.group:
+            raise ValueError(f"{r.file}:{r.line}: unknown id {r.id}")
+        g = ja.group[r.id]
+        if g in by_group:
+            override[r.id] = r
+        else:
+            by_group[g] = r
+    out: dict[str, str] = {}
+    for g, r in by_group.items():
+        note = vwf.notation(layout.words(r))
+        for i in ja.members[g]:
+            out[i] = note
+    for i, r in override.items():
+        out[i] = vwf.notation(layout.words(r))
+    if fill == "id":
+        for g, ids in ja.members.items():
+            if g in by_group:
+                continue
+            stub = vwf.notation(layout.words(Row(ids[0], "", f"[{ids[0]}]", "", 0)))
+            for i in ids:
+                out.setdefault(i, stub)
+    log(f"lang: {len(by_group)} groups translated ({len(override)} overrides) -> {len(out)} texts")
+    return out

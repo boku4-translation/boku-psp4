@@ -53,23 +53,41 @@ def _import(args: argparse.Namespace) -> int:
 def _build(args: argparse.Namespace) -> int:
     from boku4 import build, config, importer
 
+    if args.lang:
+        # a language build: our EBOOT patches, our fonts and the translation, over a null repack
+        args.mode = args.mode or "null"
+        args.eboot = args.font = True
     if args.mode is None:
-        print("boku4 build: choose --null or --recompress (--lang arrives in S07)", file=sys.stderr)
+        print("boku4 build: choose --null, --recompress or --lang", file=sys.stderr)
         return 2
     src = config.iso()
-    name = f"boku4-{args.mode}{'-eboot' if args.eboot else ''}.iso"
+    name = f"boku4-{args.lang}.iso" if args.lang else f"boku4-{args.mode}{'-eboot' if args.eboot else ''}.iso"
     out = Path(args.out) if args.out else config.BUILD / name
     texts = None
     if args.text:
         from boku4 import extract
 
         texts = extract.read_tsv(Path(args.text))
+    if args.lang:
+        from boku4 import latinfont, translation
+
+        latinfont.run(do_inject=True, regen_charmap=False)
+        lang_texts = translation.texts_for_build(args.lang, translation.Japanese.load(),
+                                                 translation.Layout.load(args.lang), fill=args.fill)
+        texts = {**lang_texts, **(texts or {})}
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
                          with_font=args.font)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
         return 0 if same else 1
+    return 0
+
+
+def _tl_init(args: argparse.Namespace) -> int:
+    from boku4 import translation
+
+    translation.init(args.lang, translation.Japanese.load())
     return 0
 
 
@@ -165,8 +183,15 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--eboot", action="store_true",
                    help="also patch the EBOOT (decrypt, armips asm/main.asm, apply the patch record)")
     b.add_argument("--text", help="TSV (id, text columns) whose map texts replace the originals")
-    b.add_argument("--out", help="output ISO (default: build/boku4-<mode>[-eboot].iso)")
+    b.add_argument("--lang", help="language build from translation/<lang>/ (implies --null --eboot --font)")
+    b.add_argument("--fill", choices=["none", "id"], default="none",
+                   help="with --lang: untranslated lines stay Japanese (none) or show their id (id)")
+    b.add_argument("--out", help="output ISO (default: build/boku4-<mode>[-eboot].iso, build/boku4-<lang>.iso)")
     b.set_defaults(func=_build)
+
+    ti = sub.add_parser("tl-init", help="add stub rows (ids only) to translation/<lang>/ for every Japanese line not covered")
+    ti.add_argument("--lang", default="en")
+    ti.set_defaults(func=_tl_init)
 
     x = sub.add_parser("extract", help="write the map text table work/text/ja.tsv (game text: never commit)")
     x.add_argument("--out", help="TSV to write (default: work/text/ja.tsv)")

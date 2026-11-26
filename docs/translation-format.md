@@ -1,0 +1,53 @@
+# Translation format
+
+How the files in `translation/<lang>/` work. Code: `src/boku4/translation.py`. The Japanese is never stored here: tools join it in at run time from your own import (`work/text/ja.tsv`).
+
+## Files
+| File | Content |
+|---|---|
+| `dayNN.tsv`, `any.tsv` | the lines, one file per day (`any` = not placed yet). The split follows `work/text/scenes.tsv` and may change when the day variable is decoded; ids never change, so moving rows between files is safe |
+| `status.tsv` | `id<TAB>status` for every row |
+| `locked.tsv` | `id<TAB>digest<TAB>ruling`: wording the owner locked. The digest is the first 12 hex digits of SHA-1 over `speaker<TAB>text`; `lint` fails if a locked row changes. Change one only with a new owner ruling |
+
+`boku4 tl-init --lang <lang>` adds a stub row for every Japanese line no file covers yet. It never changes existing rows.
+
+## Rows
+```
+id	speaker	text
+H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
+# NOTE "Mom" for okaa-san throughout.
+```
+- **id** is `map:event:pair` (research/event-bytecode.md). Identical Japanese lines share one row: the row's id picks the group, and its English goes to every text in the group (22,373 texts, 3,869 groups). To give one occurrence different English, add another row with that occurrence's id: it overrides only that id.
+- **speaker** is the English name, or empty (narration, Boku's thoughts, signs). The build writes `speaker_format` from `translation/layout.toml` (`{speaker}: {text}` for now; V1 may change it), so the text column never repeats the name.
+- **text** is the English line. Tabs and line ends are not allowed inside it.
+
+## Inside the text
+| Write | Means |
+|---|---|
+| plain text | wrapped and paged automatically to the English box (`vwf.wrap`, research/renderer.md) |
+| ` // ` (space, two slashes, space) | force a new page |
+| `{n}` | force a new row (lists, letters) |
+| `{color}`...`{/color}` | the second text colour |
+| `{num:8007}`, `{num:800A}` | a number the game fills in; keep it where the number goes |
+| `{G:hex}` | a raw glyph cell (rare: a symbol we keep from the Japanese font) |
+| `{X:hex}` | any other control word, kept as is |
+
+The effect tags and what each one does: [research/text-effects.md](../research/text-effects.md). Every effect in the Japanese line must appear in the English line, or the row needs a `# EFFECT` note saying why (lint checks this).
+
+Page timing is automatic. In voiced (auto-advancing) lines every English page stays up at least 1 s plus about 20 characters a second, even past the end of the voice clip, and a button press still turns the page (`asm/pagetime.asm`).
+
+## Comments
+A line starting with `#` belongs to the row above it:
+- `# NOTE` a translator's note (why a word was chosen, a kept honorific)
+- `# UNSURE` doubt about the meaning, with the reason; questions for the owner also go to `QUESTIONS.md`
+- `# VOICE` something about the voice clip (it says more or less than the text)
+- `# EFFECT` why the line does not keep one of the Japanese effects
+
+## Status
+`undrafted` → `drafted` → `reviewed` → `checked` → `rendered` → `finalized`. Batch tools skip rows at `reviewed` or later unless given `--force`. Tag before any batch run.
+
+## Building
+```
+uv run boku4 build --lang en              # build/boku4-en.iso: EBOOT patches, our font, translated lines
+uv run boku4 build --lang en --fill id    # untranslated lines show their id (a stub build for testing)
+```

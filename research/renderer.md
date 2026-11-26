@@ -63,8 +63,24 @@ The dark band at the right edge in dialogue scenes is drawn by the dialogue syst
 - **Geometry**, untextured, through mode, s16 positions: a sprite from x0 = `0x1B0 - 16*n` to 480, y 0 to 272, in the colour; then two triangles from x0 - 24 to x0 whose left vertices have alpha 0x01 (a 24 px soft edge). With n = 1, x0 = 416.
 - **Palettes:** each dialogue font page (`sysdata.bin[3]`, PIM2 0 and 1) has its own 16-entry CLUT, and the game uses it as stored: recolouring entry 15 of page 0 and page 1 recoloured exactly the Latin cells on each page in PPSSPP. So glyph cells can carry dark texels (an outline) at no sprite cost.
 
+## Page timing (S07)
+Found statically (`boku4 dis`) and checked by polling the message object in PPSSPP (no input, then a press every 3 s), 2026-11-26.
+- **Message object** (`0x08ADC584` →): +0x20 current page start, +0x24 next page start (0 on the last page), +0x28 u16 tick counter, +0x2A u16 page time in ticks, +0x2C flags, +0x3A "message active", +0x3B "finished" (set by `0x088E6F84`), +0x3C typewriter state.
+- **Flags +0x2C:** 0x01 timed (auto-advance), 0x02 more pages follow, 0x08 opened in mode 2, 0x10 last-page time running. The open routine `0x088E79D4` (a2 = 1 at all but one call site) sets 0x01 for a2 = 1.
+- **Page parse `0x088E7680`** (from open and from page turn `0x088E7754`): scans the page to 0x8000, or to **0x8002 N / 0x800B N**. Page time = N / speed ticks (speed = float 2.0 at `0x08AC17A0`), 0 for N < 0 or the last page. Returns the next page start (N's word + 2) or 0.
+- **Tick `0x088E7808`** (every frame from the message loop `0x088E78F0`): only when flag 0x01 is set. With 0x02: counter += 1, and at the page time it turns the page. With 0x10: counter += 1, and at the page time it clears 0x10. The game logic runs 30 ticks a second, so **N is in 1/60 s**: the opening's 129, 260 and 383 (three different strings, one 0x8002 each) gave 64, 130 and 191 ticks.
+- **The last page has no time.** The event script's voice-end wait (`0x0881F768`) closes the message when the voice has ended (`0x089095D0` on the sound object `0x08ADD8F4`) and `0x088E6F98` says the last page is up (flag 0x02 clear). So a voiced string with no 0x8002 stays up exactly as long as its clip.
+- **A button press switches the message to manual:** flag 0x01 is cleared, and from then on each press turns a page or ends the string, as for unvoiced lines.
+- **What N values do:** 0 turns the page on the next tick in timed mode (the page flashes); a negative N acts as 0; equal or growing values are just per-page times (the Japanese values are not cumulative: 1,274 of 5,039 strings with 0x8002 have falling values). In manual mode N is ignored. Unvoiced lines use 120 in most places.
+- `0x088E73AC` computes (12 n + 60) / speed / 3 ticks (2 n + 10) from a cell count, but nothing calls it.
+
+**English (`asm/pagetime.asm`):** each page's time becomes max(N / speed, 30 + 1.5 n ticks) for its n cells (about 20 characters a second plus 1 s), and the script's voice-end wait also waits for the last page's minimum (flag 0x10). So a long English page outlasts a short clip, and a press still skips. `vwf.wrap` writes N = 0, which now means "time from length". Checked in PPSSPP on 13 multi-page strings in the voiced opening: full pages (187 cells) got 310 ticks, the last pages waited for their minimum after the voice ended, and presses still turned pages.
+
+## Typewriter (S07, for V1)
+- Timed messages appear all at once (+0x3C = 0). In manual mode the page is revealed by the state machine `0x088E7134`, with a 6-byte entry per state in the table at `0x08AC1B84` (state 1 normal, state 2 after a press): cells per step, ticks between steps, and extra pauses after cell 0x012, after 0x8001 and after cells 0x001-0x002.
+- State 1 reveals one cell a tick (30 cells a second), so a full English page takes about 6 s; state 2 reveals two a tick. English pacing (characters per second rather than per cell) is a V1 item.
+
 ## Open
 - The sprite pool size (English pages carry about 3x more glyphs than Japanese ones).
 - What sets the shade's count `n` (+0x20), and whether any dialogue is shown without the shade.
-- 0x8002's parameter (seemingly a voice time) and the typewriter speed with longer English text.
 - The line-break table in `sysdata.bin[15]`: not read by these routines (it may be used when the game itself breaks lines elsewhere).

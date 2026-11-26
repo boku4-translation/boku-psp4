@@ -51,8 +51,8 @@ u32 offset[k]               relative to the event start; 0 = absent
 |---|---|
 | 0x8000 | end |
 | 0x8001 | newline (usually followed by 0x000, a full-width space indent) |
-| 0x8002 N | page break. The parameter **grows along a string** (e.g. 129, 260, 383), so it looks like the voice-clip time at which the page turns. Extra pages in English need a value here; S06/S07 must test what the game does with it |
-| 0x8007, 0x800A | rare (112 and 56 uses), unknown; kept as `{X:8007}` |
+| 0x8002 N | page break; N = how long the page stays up in timed (voiced) mode, in 1/60 s (research/renderer.md, "Page timing") |
+| 0x8007, 0x800A | runtime number fields (112 and 56 uses, all unvoiced, in two C05000 events: "tickets left: N"); see research/text-effects.md |
 
 - The speaker name is part of the string: `name`, an opening bracket (0x017), the line, a closing bracket (0x018). Thoughts use parentheses (0x019/0x01A).
 - **Cells 0x627-0x76F are used** (9,705 words, 228 cells: common kanji such as the yen sign and shop names), but they are blank in `font/def_font.bin`. A second font, `system/sysdata.bin[3]` (two 512x512 4bpp pages, 1,904 drawn cells), covers them. glyphs.tsv does not cover them yet, and they are **not free** for our Latin font. S05/S06 must settle which font the dialogue box draws from.
