@@ -19,7 +19,7 @@ Read with: the charter in [CLAUDE.md](../../CLAUDE.md) ("Translation charter"), 
 
 ## Never add, never drop (D-001.3, D-001.4)
 - **Nothing that isn't in the Japanese.** `lint` warns on lines much longer than the Japanese and on numbers the Japanese doesn't have.
-- **Wordplay (D-009.13, D-010):** replace a pun with an English pun that does the same job and keeps the next line logical, with `# JOKE <what the Japanese plays on, how the English keeps it>`. Never rename a joke name to the real term (Horse-face Filefish stays). If no English pun works, keep the joke's sense and flag it with `# JOKE` for review. Add each joke to the bible's "Jokes and wordplay" inventory.
+- **Wordplay (D-009.13, D-010):** replace a pun with an English pun that does the same job and keeps the next line logical, with `# JOKE <what the Japanese plays on, how the English keeps it>`. Never rename a joke name to the real term (Horse-Face stays). If no English pun works, keep the joke's sense and flag it with `# JOKE` for review. Add each joke to the bible's "Jokes and wordplay" inventory.
 - **Fit:** never shorten to fit. The engine makes room (proportional font, extra pages). Light condensing only as a last resort, logged in `translation/condense-log.tsv` for the owner (D-001.4).
 
 ## Punctuation and layout
