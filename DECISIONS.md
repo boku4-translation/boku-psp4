@@ -52,20 +52,22 @@ The owner compared mock-ups in S06 (shadows, outline, band, bold, a grey-level r
 | D-008.2 | Dialogue shade | The game's vertical shade becomes a **horizontal band** behind the English rows, in the game's own colour and opacity, shown exactly when the game shows its shade (no shade where the original has none). |
 
 ## D-009: Translation style, QUESTIONS.md batch 1 (locked, 2026-11-26)
-The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 1 (S08). Q3 and Q7 are still being workshopped.
+The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 1 (S08), with Q3, Q5, Q7 and Q12 settled after a short workshop.
 
 | # | Topic | Ruling |
 |---|---|---|
 | D-009.1 | House adults' labels (Q1) | Role labels: "Uncle", "Aunt", "Grandma", "Mr. Yoshida". |
 | D-009.2 | Boku's family (Q2) | "Father", "Mother", "Sis", "Uncle No. 2" (the stiff Father/Mother keeps the aunt's joke). |
+| D-009.3 | Noa's label (Q3) | "Manga Big Sis". The Japanese calls her by her family nickname (she is Taiyo's big sister); the word order follows the Japanese. |
 | D-009.4 | Addressing Boku (Q4) | Drop -kun and -chan; "kiddo" or similar only where the teasing matters. |
 | D-009.5 | Meaningful honorifics (Q5) | Keep "Kayo-chan" (with a one-time in-line gloss); "Princess Tomoko" in speech, label "Tomoko"; "old Heisuke"; drop -chan from Mame; "Ham-chan" only where its joke needs it. |
 | D-009.6 | Nickname labels (Q6) | "Seventy-Five" (the skipper) and "Postal Beard" (the postmaster). |
+| D-009.7 | Noa's "otaku" (Q7) | "pardner": an odd, catchy way to say "you" that she tries to spread, the same word in every line. |
 | D-009.8 | Catchphrases (Q8) | The proposed wordings are approved and go in `locked.tsv` when their rows are drafted. |
 | D-009.9 | Grandma's story (Q9) | No title on screen; "The Tale of Heisuke" in our notes. |
 | D-009.10 | Island names (Q10) | Keep Kocchi, Acchi, Tonari...; the meaning is explained in the line that jokes about it. |
 | D-009.11 | Long vowels (Q11) | Plain English spelling, the usual practice: Taiyo, Ryugu, Nanajugo. |
-| D-009.12 | Collectible erasers (Q12) | "Eraser-mon" (the owner's own word, not one of the options). |
+| D-009.12 | Collectible erasers (Q12) | "Rubber-Monster" / "Rubber-Monsters" (the owner's word: monster + *gomu*, rubber, as in *keshigomu*, eraser); "Rubber-Monster sumo", "rare Rubber-Monsters". If a menu can't fit it, the menu is widened (D-001.4). |
 | D-009.13 | Puns (Q13) | Replace with an English pun that does the same job and keeps the next line logical. A substitute pun is **not** "added content" under D-001.3. Each one is logged for owner review. |
 | D-009.14 | Dialect (Q14) | Word choice only; no spelled-out accents. |
 | D-009.15 | Food and culture (Q15) | English fish and food names where a common one exists; festival words in Japanese with a short gloss the first time. |

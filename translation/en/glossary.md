@@ -6,33 +6,33 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 
 | term (romaji) | kind | proposed English | first id | note |
 |---|---|---|---|---|
-| Boku | name, nickname | Boku | A03101:005:03 | his nickname ("how do you know my nickname?", C10000:004:01). Adults: Boku-kun (Aunt, Grandma, girls) and Boku-chan (Uncle, Taiyou, Yoshida). UNSURE: drop both, or keep "Boku-chan" for the teasing (Q4) |
+| Boku | name, nickname | Boku | A03101:005:03 | his nickname ("how do you know my nickname?", C10000:004:01). Adults: Boku-kun (Aunt, Grandma, girls) and Boku-chan (Uncle, Taiyou, Yoshida). Both dropped; "kiddo" or similar only where the teasing matters (D-009.4) |
 | Shimanami | family name | Shimanami | B10001:001:00 | Boku reads the nameplate. The family name is shared by Boku, Taiyou and Kimiko (B17000:004:18) |
 | Shimanami Yukio | name | Yukio (label "Uncle") | B10000:030:00 | name only on the mailbox |
 | Mako | name | Mako (label "Aunt") | A08200:018:00 | "Who is Mako?" "Your aunt." |
 | baachan | label | Grandma | A03101:005:01 | Taiyou and Noa jokingly say "Baba-ue-sama" (A03106:006:09) |
-| Taiyou | name | Taiyo | A03101:005:02 | means "sun". UNSURE: Taiyo or Taiyou (Q11) |
+| Taiyou | name | Taiyo | A03101:005:02 | means "sun". Plain spelling (D-009.11) |
 | Noa | name | Noa | A06200:011:02 | the elder daughter |
-| Manga-neechan / Manga-ane | nickname, label | Manga Sis | A04000:011:00 | "big sister who reads manga"; named by her mother because she always read manga (A14201:001:01). UNSURE (Q3): Manga Sis / Manga Girl / Comic Sis |
+| Manga-neechan / Manga-ane | nickname, label | Manga Big Sis | A04000:011:00 | "big sister who reads manga"; named by her mother because she always read manga (A14201:001:01). D-009.3 |
 | Kimiko | name | Kimiko | A03104:005:00 | written with the character that splits into "ha" + "mu", so "ham child" |
 | Ham-chan | nickname | Ham-chan | A03000:027:04 | Grandma's pun on Kimiko's name; Aunt: that's a hamster, and a shipwright family hates rats (A03000:027:08). Needs the "ham" joke kept |
 | oji nigou | label | Uncle No. 2 | A03112:006:07 | Kimiko's father; his name is never given (A03200:012) |
 | Kayo-chan / Kayoko | name | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
-| chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal. UNSURE (Q2) |
+| chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal (D-009.2) |
 | chichiue / hahaue | address | UNSURE: "Father dear" / "Honored Father" / "Pops" | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents |
-| imouto-sama | label | Sis | A03112:006:05 | Boku's little sister; the label's "-sama" is ironic. UNSURE (Q2) |
+| imouto-sama | label | Sis | A03112:006:05 | Boku's little sister; the label's "-sama" is ironic (D-009.2) |
 | ojiichan (Grandpa) | person (dead) | Grandpa | A03010:005:01 | shipwright, hurt in the war |
-| Heisuke-don | story character | Heisuke | A03200:019:06 | ancestor in Grandma's tale; "-don" is an old folk-tale honorific. UNSURE: "Heisuke-don" / "Old Heisuke" / "Heisuke" (Q5) |
+| Heisuke-don | story character | old Heisuke | A03200:019:06 | ancestor in Grandma's tale; "-don" is an old folk-tale honorific. D-009.5 |
 | Mame / Kawanuma Mei | name, nickname | Mame | C10000:004:04 | "mame" = bean, "small, so everyone calls me Mame-chan". Gloss once: "Mame, 'Bean', because I'm small". Refers to herself as Mame |
-| Shiroya Tomoko / Tomoko-hime | name, nickname | Tomoko (nickname "Princess") | C10000:010:03 | "hime" = princess; would be "tono" (lord) if a boy. UNSURE (Q5) |
+| Shiroya Tomoko / Tomoko-hime | name, nickname | label Tomoko; "Princess Tomoko" in speech | C10000:010:03 | "hime" = princess; would be "tono" (lord) if a boy (D-009.5) |
 | Pettan | nickname | Pettan | B05200:056:04 | introduced as "Pettan the pettan-pettan", "guardian god of Yoshida's shop" (C08005:001:12). Meaning of the nickname unclear (UNSURE: pettan is a flat-slap sound) |
 | Junior | nickname | Junior | B05200:056:05 | in katakana in the original, English already |
 | Yoshida Shouten (owner) | label | Mr. Yoshida | B05000:032:00 | label is the shop's name. Sayuri calls him "Yoshida-kun" (B05000:058:06) |
 | Hashimoto Sayuri | name | Sayuri | D04000:001:00 | the kids secretly call her "Bijin-chan" |
 | Bijin-chan | nickname | "Pretty Lady" (UNSURE) | A03000:038:03 | the kids' name for Sayuri ("beauty") |
 | Shiroya Mayumi (born Aoike) | name | Mayumi | D08000:010:00 | first labelled "woman in kimono" (wasou no josei) |
-| Yuubin Hige | nickname, label | Postal Beard (UNSURE: Q6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
-| Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (UNSURE: Q6, "No. 75") | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
+| Yuubin Hige | nickname, label | Postal Beard (D-009.6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
+| Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (D-009.6) | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
 | kusogaki | insult | brat (UNSURE: "little brat" / "punk") | C05000:001:00 | the skipper's name for Boku; rude but fond |
 | ossan | insult | old man | C05000:001:01 | Boku to the skipper |
 | Ultra | dog name | Ultra | B10000:024:01 | written on the kennel (B10000:026:02) |
@@ -49,8 +49,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 
 | term (romaji) | kind | proposed English | first id | note |
 |---|---|---|---|---|
-| Kocchi-jima | island | Kocchi Island (UNSURE: Q10) | H06000:000:12 | "this-side island"; named in Grandma's tale from the tree's call. Also written with the fish name kochi (flathead) in A01200:000:02 |
-| Acchi-jima | island | Acchi Island (UNSURE: Q10) | H06000:000:10 | "that-side island"; on signs Aoike-jima (D02000:000, D02000:005) |
+| Kocchi-jima | island | Kocchi Island (D-009.10) | H06000:000:12 | "this-side island"; named in Grandma's tale from the tree's call. Also written with the fish name kochi (flathead) in A01200:000:02 |
+| Acchi-jima | island | Acchi Island (D-009.10) | H06000:000:10 | "that-side island"; on signs Aoike-jima (D02000:000, D02000:005) |
 | Aoike-jima | island (formal) | Aoike Island | D02000:000:00 | "written Aoike-jima, read Acchi-jima" joke |
 | Tonari-jima | island | Tonari Island ("next-door island") | A03200:056:02 | cabbage field, suigun castle, quarry |
 | Kodomo-jima | island | Kodomo Island | B03000:018:88 | "children's island", old quarry |
@@ -102,9 +102,9 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | kaeshi-waza | game | counter-moves | C08000:146:00 | |
 | dantai-sen / kojin-sen | event | the team contest / the singles contest | C08005:001:29 | 25th and 26th |
 | yobi taikai | event | the preliminary (contest) | C08000:077:00 | Pettan admits the name is half-baked |
-| mon-keshi (monsutaa keshigomu) | item | mon-erasers (UNSURE: Q12) | B05200:052:00 | collectible monster erasers, 30 kinds plus a legendary 31st; all are vehicle monsters |
-| mon-keshi zumou | activity | eraser sumo | C08005:001:24 | |
-| rea mon-keshi | item | rare mon-erasers | C08000:165:02 | one per prefecture |
+| mon-keshi (monsutaa keshigomu) | item | Rubber-Monster(s) (D-009.12) | B05200:052:00 | collectible monster erasers, 30 kinds plus a legendary 31st; all are vehicle monsters |
+| mon-keshi zumou | activity | Rubber-Monster sumo | C08005:001:24 | |
+| rea mon-keshi | item | rare Rubber-Monsters | C08000:165:02 | one per prefecture |
 | Suteeshon 21 | mon-keshi | Station 21 | C08000:133:00 | the legendary space station; uchuu kichi hikikaeken = Space Base voucher (H06000:001:01) |
 | mon-keshi names | items | keep the English-ish names, spelled in English: The Kaisoku, Small Carrier, Bus the Local, Space Express, Super Wanwan Nine, Cessna the Oldie, Miss Propeller, Bull the Daughter, Autobai Joe, Fire Fighter, Brightman, Mokumoku-jii, Cable Master, High Speed Linear, Patrol Kid, Tall Girl, Super Great, Man of the Yatai, Killer Shovel, Busy Worker, Tug Boy, Fat Boy XL, Sea Worker, Screw Submarine, Tairyou Fisher, Adventure Nankyoku, Ocean Holiday, The Himawari, Mister Swan, Jumbo Flighter | B10000:032:00 | puns: "Bull the Daughter" = bulldozer, "Autobai Joe" = motorbike; UNSURE: translate half-Japanese ones (Nankyoku = Antarctic, Himawari = Sunflower, Tairyou = big catch, Yatai = food stall) |
 | bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; Shitomeya = "the Finisher" (UNSURE) |
@@ -186,7 +186,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 
 | term (romaji) | kind | proposed English | first id | note |
 |---|---|---|---|---|
-| uso dappyon | catchphrase | "Just kidding! Nyah-nyah!" (UNSURE: Q8) | C05000:001:03 | Boku's dumb-joke taunt |
+| uso dappyon | catchphrase | "Just kidding! Nyah-nyah!" (D-009.8, lock) | C05000:001:03 | Boku's dumb-joke taunt |
 | hara no tatsu gaki da na | catchphrase | "What an infuriating brat!" | C05000:001:06 | the skipper, every visit; variants with "my guts are boiling" (C05000:023:02) |
 | Mame wa nan demo shitteru n da | catchphrase | "Mame knows everything!" | B03000:018:02 | |
 | yogen (vs uranai) | catchphrase | "It's a prophecy, not fortune-telling" | C08005:001:17 | |
@@ -203,8 +203,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | chibikko tantei | nickname | little detective | C05000:026:00 | the skipper |
 | hiyoko-chan, piyopiyo | taunt | "a baby chick, cheep cheep" | B24001:012:01 | Taiyou |
 | Burazaa Taiyou | nickname | "Brother Taiyo" | B24201:014:02 | Noa's ring intro, in English |
-| otaku | address | UNSURE (Q7): "dude" / "pal" / keep "otaku" | B10001:001:11 | Noa's word for "you", her attempt to start a trend. Must not read as "nerd" |
-| -hime / -kun / -chan / -sama | honorifics | drop except: Kayo-chan, Ham-chan, Mame-chan (UNSURE), Tomoko-hime (Q5) | | charter: drop most; keep with a `# NOTE` |
+| otaku | address | "pardner" (D-009.7) | B10001:001:11 | Noa's word for "you", her attempt to start a trend. Must not read as "nerd" |
+| -hime / -kun / -chan / -sama | honorifics | drop except: Kayo-chan (one-time gloss), Ham-chan where its joke needs it; Mame without -chan; Princess Tomoko (D-009.5) | | charter: drop most; keep with a `# NOTE` |
 | oneesan vs obachan | address | "big sister" vs "auntie" (UNSURE: "miss" vs "ma'am") | D08000:015:04 | the Mayumi joke needs the contrast |
 
 ## Onomatopoeia and sound words
