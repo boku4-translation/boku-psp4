@@ -39,9 +39,10 @@ max_px = 280
 # System text (S08, src/boku4/systext.py): menus, lists and captions are not dialogue, so they are not
 # wrapped. A surface may get `max_px` (widest allowed line in pixels) for a future fit check; unset for now.
 [system.DIAC]
-# max_px =    # S08: unset until the box (and whether it is vertical) is seen in PPSSPP
+# max_lines = 3   # unset: 6 captions wrap to 4 rows at 232 px (DIAC:321:000 DIAC:393:000 DIAC:625:000 DIAC:629:000 DIAC:703:000 DIAC:777:000 ); see one in PPSSPP before choosing
+max_px = 232   # S08 part 5, seen in PPSSPP: captions draw horizontal, left-aligned at x 232 under the picture; the page ends near x 470
 [system.DIAS]
-# max_px =    # S08: unset until the box (and whether it is vertical) is seen in PPSSPP
+max_px = 232   # S08 part 5: same caption spot as DIAC (assumed; the day-1 page shows a DIAC caption)
 [system.DIAL]
 max_px = 352   # S08: the longest Japanese row (22 cells x 16 px); not yet seen in PPSSPP
 centre = [2]   # S08: the help box lines (child 2) sit at x = 248 - 8 x Japanese cells (seen in PPSSPP)
