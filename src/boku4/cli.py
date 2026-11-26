@@ -233,7 +233,16 @@ def build_parser() -> argparse.ArgumentParser:
         Path(a.iso) if a.iso else None, a.base, a.check,
         [int(x) for x in a.days.split(",")] if a.days else None))
 
-    rd = sub.add_parser("reader", help="write work/reader/<lang>.html: Japanese and English side by side (local only)")
+    mn = sub.add_parser("menus", help="menu screenshot sweep in PPSSPP: state, pokes, button steps -> work/menus/")
+    mn.add_argument("sweep", nargs="?", help="named sweep (boku4.menus.SWEEPS) or a name for the captures")
+    mn.add_argument("steps", nargs="*", help="button:wait[:capture-name] ('w' = just wait)")
+    mn.add_argument("--state", help="savestate made on the tested ISO (default: work/states/en-base.ppst)")
+    mn.add_argument("--iso", help="ISO (default: build/boku4-en.iso)")
+    mn.add_argument("--poke", action="append", default=[], help="addr=hex or gs+off=hex, written after the load")
+    mn.set_defaults(func=lambda a: __import__("boku4.menus").menus.run(
+        a.sweep, a.steps, Path(a.state) if a.state else None, Path(a.iso) if a.iso else None, a.poke))
+
+    rd = sub.add_parser("reader",help="write work/reader/<lang>.html: Japanese and English side by side (local only)")
     rd.add_argument("--lang", default="en")
     rd.add_argument("--no-images", action="store_true", help="skip the rendered pages")
     rd.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_reader(a.lang, not a.no_images))

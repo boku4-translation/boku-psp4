@@ -19,6 +19,7 @@
 .include "asm/shade.asm"
 .include "asm/pagetime.asm"
 .include "asm/numbers.asm"
+.include "asm/choice.asm"
 .include "asm/nameentry.asm"
 .include "asm/ebtext.asm"
 

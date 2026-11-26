@@ -226,13 +226,14 @@ class Layout:
     box: vwf.Box
     fmt: str
     system: dict = field(default_factory=dict)   # layout.toml [system.<CODE>] sections: max_px, max_lines, fixed_advance
+    choice_px: int = 0                           # layout.toml [choice] max_px: widest choice row (asm/choice.asm box)
 
     @classmethod
     def load(cls, lang: str = "en") -> "Layout":
         from boku4 import latinfont
-        sysx = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8")).get("system", {})
+        doc = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))
         return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=layout_section(lang)),
-                   speaker_format(lang), sysx)
+                   speaker_format(lang), doc.get("system", {}), int(doc.get("choice", {}).get("max_px", 0)))
 
     def words(self, row: Row) -> list[int]:
         c = cells(compose(row.speaker, row.text, self.fmt), self.charmap)
@@ -274,6 +275,18 @@ def system_fit(row: Row, layout: Layout, sid: str | None = None) -> tuple[list[i
     if sec.get("max_lines") and rows > int(sec["max_lines"]):
         problems.append(f"{sid}: needs {rows} rows, max_lines is {sec['max_lines']}")
     return words, problems
+
+
+def choice_problems(row: Row, layout: Layout) -> list[str]:
+    """Choice rows wider than `[choice] max_px` (the English box of asm/choice.asm; rows never wrap)."""
+    if not layout.choice_px:
+        return []
+    out = []
+    for k, part in enumerate(row.text.split("{n}")):
+        wide = vwf.measure(cells(part, layout.charmap), layout.widths, layout.box)
+        if wide > layout.choice_px:
+            out.append(f"choice row {k} is {wide}px, wider than max_px {layout.choice_px}")
+    return out
 
 
 def system_words(row: Row, layout: Layout, sid: str | None = None) -> list[int]:

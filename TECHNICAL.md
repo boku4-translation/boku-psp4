@@ -18,7 +18,7 @@ boku-psp4/
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates) - research/harness.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, nameentry.asm, ebtext.asm
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
                     bible.md, glossary.md, style-guide.md, checklist.md (translator guides)
@@ -57,7 +57,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Renderer RE (research/renderer.md); `asm/vwf.asm` (horizontal dialogue, per-cell advance, blank cells); English box in layout.toml | done; English and accented text display in PPSSPP (3 full rows, 198 glyphs) | S06 |
 | Latin font (`font/`, `boku4 font [--inject]`, 326 glyphs), `build --font`, layout mirror `vwf.py` (wrap/pages) | done; voiced-line display time and the 0x8002 parameter move to S07 | S06 |
 | Dialogue look (D-008): bold outlined glyphs with split palettes, horizontal shade band (`asm/shade.asm`) | done; checked in PPSSPP | S06 |
-| `boku4 vwf-check` (30 rows, mirror `vwf.draw` vs PPSSPP at 1x, pixel for pixel), `boku4 dis` | done; passes (worst difference 1) | S06 |
+| `boku4 vwf-check` (30 rows, mirror `vwf.draw` vs PPSSPP at 1x, pixel for pixel), `boku4 dis` (Allegrex madd/msub/max/min shown, not a stop) | done; passes (worst difference 1) | S06 |
 | Page timing RE (0x8002 N = page time in 1/60 s; the last page ends at voice end); `asm/pagetime.asm` (a reading minimum per timed page) | done; checked in PPSSPP (long pages outlast short clips, a press still skips) | S07 |
 | Effect tags in the notation (`{color}`, `{num:...}`), research/text-effects.md, the visual-fidelity rule in CLAUDE.md | done; typewriter pacing open for V1 | S07 |
 | `translation/en/` format, `tl-init` (3,929 id-only stub rows), `build --lang en [--fill id]` | done; the stub build boots and shows each line's id | S07 |
@@ -66,7 +66,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | `states` (base after the opening, one warp state per day 1-31, `--check`); game state +0x1C = day | done; `states --check` 31/31 load with their day; endings and per-day event checks open | S07 |
 | Charmap step (c) from all glyph-text surfaces (121 kanji cells, zero uses anywhere); docs/adding-a-language.md | done | S07 |
 | System text (S08): 33 surfaces (diaries, submenus, menu lists, sumo lists, qix, AQ quiz) in `extract`, `script-pack` (`== System ==`), `tl-init` (`sys-<code>.tsv`), `build --lang` (S strings wrap to a section's `max_px` in `layout.toml`, L items never; no pages; `--fill id` stubs like `[8:12]`) and `lint` | done; `extract --check` null round-trip byte-identical on all 33 plus grow/shrink stress; menus not yet seen in PPSSPP | S08 |
-| Choices (op 0x24, EBOOT presets fix the option count) in `work/text/choices.tsv`; built unwrapped, `lint` checks the row count. Number fields as one `{num:var}` tag; `asm/numbers.asm` (Arabic digits) | done; the English choice box (vertical, Japanese-sized) and a number field not yet seen in PPSSPP | S08 |
+| Choices (op 0x24, EBOOT presets fix the option count) in `work/text/choices.tsv`; built unwrapped, `lint` checks the row count. Number fields as one `{num:var}` tag; `asm/numbers.asm` (Arabic digits) | done; `asm/choice.asm` makes the choice box horizontal (all five builders, English preset boxes, cursor on rows, up/down keys), `lint` checks rows against `[choice] max_px`; checked in PPSSPP on test ISOs (presets 14, 15, 16, 17, 19 flag 1) with a number field (Arabic digits) | S08 |
 | `sysdata.bin[15]` = the punctuation-form map (not line breaks); `boku4 font` refuses charmap cells in it | done | S08 |
 | Story bible, glossary, style guide, checklist (`translation/en/*.md`), QUESTIONS.md batch 1 | done; batch 1 ruled (D-009), batch 2 ruled (D-011) | S08 |
 | System text translated: 2,579 rows reviewed (Opus-TL x3, Opus-REV); `# JOKE` notes, joke inventory in the bible, Horse-face locked (D-010); `max_px` per surface from the Japanese widths | done; diary help box checked in PPSSPP; diary captions, eraser bios and the AQ quiz boxes not seen yet | S08 |

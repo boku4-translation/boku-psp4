@@ -29,11 +29,38 @@ def _cs():
     return Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
 
 
+_REG = ("zero at v0 v1 a0 a1 a2 a3 t0 t1 t2 t3 t4 t5 t6 t7 "
+        "s0 s1 s2 s3 s4 s5 s6 s7 t8 t9 k0 k1 gp sp fp ra").split()
+_ALLEGREX_SPECIAL = {0x1C: "madd", 0x1D: "maddu", 0x2C: "max", 0x2D: "min", 0x2E: "msub", 0x2F: "msubu"}
+
+
+def _allegrex(w: int) -> str:
+    """The few Allegrex (PSP) instructions capstone's MIPS32 does not know; else a raw word."""
+    rs, rt, rd = (w >> 21) & 31, (w >> 16) & 31, (w >> 11) & 31
+    if w >> 26 == 0 and (w & 0x3F) in _ALLEGREX_SPECIAL:
+        name = _ALLEGREX_SPECIAL[w & 0x3F]
+        regs = f"${_REG[rd]}, ${_REG[rs]}, ${_REG[rt]}" if name in ("max", "min") else f"${_REG[rs]}, ${_REG[rt]}"
+        return f"{name:8s} {regs}"
+    return f"{'.word':8s} 0x{w:08X}"
+
+
 def disasm(start: int, count: int) -> list[str]:
+    """`count` words from `start`; words capstone cannot decode are shown by `_allegrex` and skipped."""
     mem, lo, _ = _image()
-    out = []
-    for i in _cs().disasm(mem[start - lo:start - lo + count * 4], start):
-        out.append(f"{i.address:08X}  {i.mnemonic:8s} {i.op_str}")
+    out, addr, end = [], start, start + count * 4
+    cs = _cs()
+    while addr < end:
+        got = False
+        for i in cs.disasm(mem[addr - lo:end - lo], addr):
+            out.append(f"{i.address:08X}  {i.mnemonic:8s} {i.op_str}")
+            addr = i.address + 4
+            got = True
+        if addr < end:
+            if got and addr >= end:
+                break
+            w = struct.unpack_from("<I", mem, addr - lo)[0]
+            out.append(f"{addr:08X}  {_allegrex(w)}")
+            addr += 4
     return out
 
 

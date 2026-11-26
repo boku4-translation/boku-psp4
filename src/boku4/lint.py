@@ -100,6 +100,8 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             _check_system(r, w, jtext, ja, layout, kinds, rep)
             if r.text.count("{n}") != jtext.count("{n}"):
                 rep.err(f"{w}: a choice list needs {jtext.count('{n}') + 1} rows (prompt rows, then one per option)")
+            for m in translation.choice_problems(r, layout):
+                rep.err(f"{w}: {m}")
             continue
         # encodable and fit
         try:

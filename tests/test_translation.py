@@ -109,6 +109,10 @@ def test_system_s_row_wraps_to_max_px_and_an_l_item_never_wraps_but_lint_flags_i
     assert vwf.NEWLINE not in words and problems and "max_px" in problems[0]
     layout.system.clear()  # no max_px: unchanged, unwrapped
     assert vwf.NEWLINE not in translation.system_words(row, layout, s_id)
+    # Catches: a choice row wider than the English choice box (asm/choice.asm), checked per {n} row.
+    layout.choice_px = 50
+    assert translation.choice_problems(translation.Row("x", "", "ab{n}aaa bbb", "f", 1), layout) == [
+        "choice row 1 is 64px, wider than max_px 50"]
 
 
 def test_centred_system_text_gets_a_marker_per_line_with_the_japanese_width_and_others_get_none():
