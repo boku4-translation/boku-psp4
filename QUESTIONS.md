@@ -137,7 +137,7 @@ Aunt cooks any of about 30 local fish Boku catches, and many lines mention obon,
 
 Why it matters: the charter already says "short gloss in the line", but the fish list alone is 30 names and some names carry jokes (one fish is literally "horse face").
 
-## Batch 2 (2026-11-26, from the S08 system-text review)
+## Batch 2 (2026-11-26, from the S08 system-text review; answered: DECISIONS.md D-011)
 
 ### Q16. Rubber-Monster names that are half Japanese
 Most of the 31 Rubber-Monster names are already English-style (Brightman, Tug Boy, Killer Shovel). Four mix in a Japanese word: "Man of the Yatai" (yatai, a street food stall), "Tairyou Fisher" (tairyou, a big haul of fish), "Adventure Nankyoku" (nankyoku, the Antarctic) and "The Himawari" (himawari, a sunflower). The draft now translates those four word for word. A few others hold Japanese sounds too ("The Kaisoku", a rapid train; "Mokumoku-jii", a smoky old man; "Autobai Joe", motorbike Joe; "Super Wanwan Nine", woof-woof) and are kept as they sound.

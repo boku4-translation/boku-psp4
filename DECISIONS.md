@@ -74,3 +74,11 @@ The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 1 (S08), with Q3, Q5, 
 
 ## D-010: Jokes and wordplay (locked, 2026-11-26)
 The owner's ruling (S08): jokes, puns, funny names, wordplay and running gags must survive translation. A name or term that carries a joke is never replaced with a literal or real-world term if that kills the joke (example: the fish called Horse-Face must not become "Filefish", even though that is the species). Rule in [CLAUDE.md](CLAUDE.md) ("Jokes and wordplay"); `# JOKE` notes in the TSVs; joke names tagged `joke` in the glossary and locked in `locked.tsv`; the inventory is the bible's "Jokes and wordplay" section; every review flags lost jokes, and a dedicated humour review (J1) follows S11. First lock: the fish Horse-Face (5 rows; the owner shortened it from "Horse-face Filefish" on 2026-11-26, since the species is still named in its description).
+
+## D-011: QUESTIONS.md batch 2 (locked, 2026-11-26)
+The owner took the recommendations on [QUESTIONS.md](QUESTIONS.md) batch 2 (S08 system-text review).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-011.1 | Half-Japanese Rubber-Monster names (Q16) | Translate the four: Man of the Food Stall, Big Haul Fisher, Adventure Antarctica, The Sunflower. The other names keep how they sound (The Kaisoku, Mokumoku-jii, Autobai Joe, Super Wanwan Nine...). |
+| D-011.2 | 1980s Japanese pop references in the password quiz (Q17) | Keep them as names (the game's 1985 setting); translate only the plain-word parts. No hints added on screen. |
