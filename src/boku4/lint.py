@@ -159,6 +159,9 @@ def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japane
             return
         for m in problems:
             rep.err(f"{w}: {m}")
+        if translation.key_item(layout, i):
+            for m in translation.key_problems(r, layout, i, ja.text[i]):
+                rep.err(f"{w}: {m}")
     if translation.PAGE_SEP in r.text or "{p:" in r.text:
         rep.err(f"{w}: page breaks do not exist in system text")
     if "{n}" in r.text and any(systext.is_sys(i) and systext.shape_of(i) != "S" for i in ja.members[ja.group[r.id]]):

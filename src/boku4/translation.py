@@ -304,6 +304,38 @@ def centred(layout: Layout, sid: str) -> bool:
     return c is True or (isinstance(c, list) and child in c)
 
 
+KEY = 0x8080        # the next cell is a key: drawn centred in the fixed advance (asm/vwf.asm `vwf_key`)
+GAP = 0x000         # a full-width space: a gap between keys (no key there)
+
+
+def key_item(layout: Layout, sid: str) -> bool:
+    """`[system.<CODE>] keys`: item numbers whose cells are keyboard keys (one cell per key)."""
+    if not systext.is_sys(sid):
+        return False
+    code, _, item = systext.parse_id(sid)
+    return item in layout.system.get(code, {}).get("keys", [])
+
+
+def add_keys(words: list[int]) -> list[int]:
+    """A KEY marker before every key cell (gaps and control words get none)."""
+    out = []
+    for w in words:
+        if w != GAP and w < 0x8000:
+            out.append(KEY)
+        out.append(w)
+    return out
+
+
+def key_problems(row: Row, layout: Layout, sid: str, ja_text: str) -> list[str]:
+    """A key row must keep the Japanese keys and gaps cell for cell: the key index is 10 per keyboard line."""
+    ours = ["_" if c == GAP else "k" for c in cells(row.text, layout.charmap) if c < 0x8000]
+    theirs = ["_" if t in ("{G:000}", chr(0x3000)) else "k"
+              for t in re.findall(r"\{G:[0-9A-Fa-f]+\}|.", _JA_SKIP.sub("", ja_text))]
+    if ours != theirs:
+        return [f"{sid}: key row {''.join(ours)} does not match the Japanese keys and gaps {''.join(theirs)}"]
+    return []
+
+
 def add_centre(words: list[int], n: int) -> list[int]:
     """A CENTRE marker before every line of `words`, centring each on n full-width cells."""
     mark = CENTRE + max(0, min(n, 63))
@@ -333,6 +365,8 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
 
     def sysnote(r: Row, i: str) -> str:
         w = system_words(r, layout, i)
+        if key_item(layout, i):
+            w = add_keys(w)
         return vwf.notation(add_centre(w, ja_cells(ja.text[i])) if centred(layout, i) else w)
 
     for g, r in by_group.items():
@@ -359,3 +393,52 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                 out.setdefault(i, stub)
     log(f"lang: {len(by_group)} groups translated ({len(override)} overrides) -> {len(out)} texts")
     return out
+
+
+# ---------------------------------------------------------------- name entry (D-007.3)
+
+NAME_SLOTS = config.REPO / "build" / "nameentry" / "utf8.bin"   # asm/nameentry.asm puts it over the EBOOT table
+_KEY_ROWS = (11, 12) + tuple(range(13, 49))
+
+
+def name_slot_index() -> dict[int, list[int]]:
+    """{NENT item: the key indices of its keys, in order}. The game numbers keys 10 per keyboard line
+    (both blocks, gaps dropped, blanks at the line's end): class digits 0-9, class letters 10-19, the first
+    page 20-109, the second 110-199 (research/surfaces.md "Name entry")."""
+    out = {11: list(range(0, 10)), 12: list(range(10, 20))}
+    for page in range(2):
+        for line in range(9):
+            left = 13 + 18 * page + 2 * line
+            first = 20 + 90 * page + 10 * line
+            out[left], out[left + 1] = list(range(first, first + 10)), []   # the right block continues the line
+    return out
+
+
+def name_slots(lang: str, charmap: dict[str, int]) -> bytes | None:
+    """The EBOOT's 200 four-byte UTF-8 slots (key index -> the save title's text) from the NENT key rows.
+    None when any key row is untranslated (the table then stays the game's)."""
+    from boku4 import font
+
+    rows = {r.id: r for r in load(lang)}
+    ids = [systext.text_id("NENT", 2, k) for k in _KEY_ROWS]
+    if not all(i in rows and rows[i].text for i in ids):
+        return None
+    glyph = {c: ch for c, (ch, _conf) in font.load_table().items()}
+    back = {c: ch for ch, c in charmap.items()}
+    slots = [b""] * 200
+    index = name_slot_index()
+    line_keys: dict[int, list[int]] = {}
+    for k in _KEY_ROWS:
+        line = k if k in (11, 12) or (k - 13) % 2 == 0 else k - 1     # a right block shares its line's indices
+        keys = line_keys.setdefault(line, [])
+        keys += [c for c in cells(rows[systext.text_id("NENT", 2, k)].text, charmap) if c != GAP and c < 0x8000]
+    for line, keys in line_keys.items():
+        if len(keys) > 10:
+            raise ValueError(f"NENT line {line}: {len(keys)} keys, the game numbers at most 10 per line")
+        for n, c in enumerate(keys):
+            ch = back.get(c) or glyph.get(c, "")
+            b = ch.encode("utf-8")
+            if not b or len(b) > 3:
+                raise ValueError(f"NENT line {line}: key cell {c:03X} has no 1-3 byte UTF-8 text ({ch!r})")
+            slots[index[line][n]] = b
+    return b"".join(s.ljust(4, b"\0") for s in slots)

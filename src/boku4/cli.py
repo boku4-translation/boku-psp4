@@ -71,6 +71,16 @@ def _build(args: argparse.Namespace) -> int:
         lang_texts = translation.texts_for_build(args.lang, translation.Japanese.load(),
                                                  translation.Layout.load(args.lang), fill=args.fill)
         texts = {**lang_texts, **(texts or {})}
+        slots = translation.name_slots(args.lang, latinfont.load_charmap())
+        translation.NAME_SLOTS.unlink(missing_ok=True)
+        if slots is not None:
+            translation.NAME_SLOTS.parent.mkdir(parents=True, exist_ok=True)
+            translation.NAME_SLOTS.write_bytes(slots)
+            print("name entry: save-title slots from the NENT key rows")
+    elif args.eboot:
+        from boku4 import translation
+
+        translation.NAME_SLOTS.unlink(missing_ok=True)      # a build without a language keeps the game's table
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
                          with_font=args.font)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:

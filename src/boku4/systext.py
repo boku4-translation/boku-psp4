@@ -109,6 +109,9 @@ SURFACES: tuple[Surface, ...] = (
     _one("VIEW", MUSI + "viewstate_data.bin", (), (1, 2), _SUMO, "child 2 holds 422 move names"),
     _one("MSUM", MUSI + "msumo2tx_sys.bin.gzx", (7,), (4,), _SUMO, "msumo2tx_sys.bin.gzx[7][4]"),
     _one("KESI", "kesigomu/kesidata.bin", (), (3,), "eraser sumo list", "the result message is built from fragments"),
+    _one("NENT", SYSTEM + "nameentry.bin.gzx", (), (2,), "name entry",
+         "prompts and tab labels (0-10), then the keys: class pickers (11, 12) and the keyboard lines (13-48, "
+         "left and right block of each line, hiragana then katakana); list ends with 0x8001, no 0x8000"),
     _one("QIXP", "subgame/qix.bin", (), (2,), "qix prompts"),
     _one("QIXM", "subgame/qix_manual.bin", (), (2,), "qix prompts"),
     Surface("AQ", "sound/aq/AQ{n:02d}.sgd", (Part((), None, "Q"),), "AQ quiz",

@@ -1,0 +1,52 @@
+id	speaker	text
+NENT:002:000		Write your name in your diary!
+NENT:002:001		Which class?
+NENT:002:002		Your name?
+NENT:002:003		Class and name
+NENT:002:004		Is this okay?
+NENT:002:005		Carry over your results from your last game?
+# NOTE literally "carry over the contents from the previous play's results?"; when it is asked is not seen yet.
+NENT:002:008		Àéñ
+# NOTE tab labels: Japanese 8 = katakana, 9 = hiragana. Our page 1 (the hiragana page) holds the plain letters, page 2 (katakana) the accented ones (D-007.3).
+NENT:002:009		ABC
+NENT:002:010		Back
+NENT:002:011		123456789
+# NOTE 11-12 are the class picker; 13-48 the keyboard. Key rows: one character per key, {G:000} is a gap; each line keeps the Japanese key count and gap positions, because the key index (save title, cover texture) is 10 per line (research/surfaces.md "Name entry").
+NENT:002:012		ABCDEFGHI
+NENT:002:013		ABCDE
+NENT:002:014		FGHIJ
+NENT:002:015		KLMNO
+NENT:002:016		PQRST
+NENT:002:017		UVWXY
+NENT:002:018		Z.-'&
+NENT:002:019		abcde
+NENT:002:020		!{G:000}?{G:000},
+NENT:002:021		fghij
+NENT:002:022		({G:000}){G:000}/
+NENT:002:023		klmno
+NENT:002:024		0123{G:000}
+NENT:002:025		pqrst
+NENT:002:026		45678
+NENT:002:027		uvwxy
+NENT:002:028		9:;+=
+NENT:002:029		z#*~@
+NENT:002:030		{G:660}{G:661}{G:662}"%
+NENT:002:031		ÀÁÂÃÄ
+NENT:002:032		àáâãä
+NENT:002:033		ÅÆÇÈÉ
+NENT:002:034		åæçèé
+NENT:002:035		ÊËÌÍÎ
+NENT:002:036		êëìíî
+NENT:002:037		ÏÐÑÒÓ
+NENT:002:038		ï{G:000}ð{G:000}ñ
+NENT:002:039		ÔÕÖØÙ
+NENT:002:040		ò{G:000}ó{G:000}ô
+NENT:002:041		ÚÛÜÝÞ
+NENT:002:042		õöøù{G:000}
+NENT:002:043		ŒŠŽŁČ
+NENT:002:044		úûüýþ
+NENT:002:045		ĞİŞŘŐ
+NENT:002:046		ßÿœšž
+NENT:002:047		·¿¡«»
+# NOTE {G:660}-{G:662} are the game's star, heart and note symbols, kept from the Japanese.
+NENT:002:048		łčğşř

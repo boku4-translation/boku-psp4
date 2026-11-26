@@ -33,6 +33,7 @@ EN_Y           equ 196          ; top of the first line's cells
 EN_GAP         equ 2            ; line pitch 16 + 2; fixed advance (cells not ours) 16 + 2
 
 CENTRE         equ 0x8040       ; + n (n < 64): centre the next line on n fixed-advance cells
+KEY            equ 0x8080       ; the next cell is a key: centred in one fixed advance (name entry)
 
 ; vwf_pre: replaces the remap call. a1 = cell, a0 = text system (from the delay
 ; slot). Blank cells of ours advance the pen and go straight to the next cell.
@@ -41,6 +42,8 @@ vwf_pre:
     srl     t0, a1, 6
     xori    t0, t0, CENTRE >> 6
     beqz    t0, vwf_centre
+    xori    t0, a1, KEY
+    beqz    t0, vwf_key
     nop
     sltiu   t0, a1, 0x800
     beqz    t0, @@draw
@@ -103,27 +106,70 @@ vwf_centre:
     j       HL_LOOP
     lw      v1, 8(s0)
 
+; vwf_key: the name-entry keyboard draws each key as a cell of a row string,
+; and its cursor moves on the fixed grid. A KEY marker before a cell moves the
+; pen right by (fixed advance - the cell's width) / 2; vwf_advance then ends
+; the cell at a full fixed advance. a1 = the marker, s0 = item, s2 = index.
+vwf_key:
+    lw      t1, 8(s0)
+    sll     t2, s2, 1
+    addu    t1, t1, t2
+    jal     @vwf_cellw            ; t0 = width of the cell after the marker
+    lhu     a1, 2(t1)
+    subu    t0, s7, t0
+    sra     t0, t0, 1
+    addu    v0, s4, t0
+    seh     s4, v0
+    addiu   s2, s2, 1
+    j       HL_LOOP
+    lw      v1, 8(s0)
+
+; @vwf_cellw: t0 = the advance of cell a1 (our width, else the fixed s7).
+; Uses t0 and t3 only. Called from vwf_key, whose caller's ra is not needed
+; again (vwf_key leaves through HL_LOOP, not jr ra).
+@vwf_cellw:
+    sltiu   t3, a1, 0x800
+    beqz    t3, @@fixed
+    lui     t3, hi(vwf_widths)
+    addu    t3, t3, a1
+    lbu     t0, lo(vwf_widths)(t3)
+    andi    t0, t0, 0x7F
+    bnez    t0, @@done
+    nop
+@@fixed:
+    move    t0, s7
+@@done:
+    jr      ra
+    nop
+
 ; vwf_advance: replaces "pen x += fixed advance" after a glyph is drawn.
 ; s0 = item (+8 = string), s2 = index of the cell just drawn, s7 = fixed
 ; advance. Must keep v1 and a0 (the routine still uses them).
 vwf_advance:
-    lw      t0, 8(s0)
+    lw      t2, 8(s0)
     sll     t1, s2, 1
-    addu    t0, t0, t1
-    lhu     t0, 0(t0)
-    sltiu   t1, t0, 0x800
-    beqz    t1, @@fixed
-    lui     t1, hi(vwf_widths)
-    addu    t1, t1, t0
-    lbu     t1, lo(vwf_widths)(t1)
-    andi    t1, t1, 0x7F
-    beqz    t1, @@fixed
+    addu    t2, t2, t1            ; t2 = the cell just drawn
+    lhu     t0, 0(t2)
+    move    t1, s7                ; its advance: the fixed one...
+    sltiu   t3, t0, 0x800
+    beqz    t3, @@have
+    lui     t3, hi(vwf_widths)
+    addu    t3, t3, t0
+    lbu     t3, lo(vwf_widths)(t3)
+    andi    t3, t3, 0x7F
+    movn    t1, t3, t3            ; ...or ours
+@@have:
+    beqz    s2, @@add
     nop
+    lhu     t3, -2(t2)            ; after a KEY marker the cell ends at a full fixed advance
+    xori    t3, t3, KEY
+    bnez    t3, @@add
+    nop
+    subu    t3, s7, t1
+    sra     t3, t3, 1
+    subu    t1, s7, t3
+@@add:
     addu    v0, s4, t1
-    jr      ra
-    seh     s4, v0
-@@fixed:
-    addu    v0, s4, s7
     jr      ra
     seh     s4, v0
 
