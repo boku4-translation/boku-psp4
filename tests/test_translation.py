@@ -109,3 +109,17 @@ def test_system_s_row_wraps_to_max_px_and_an_l_item_never_wraps_but_lint_flags_i
     assert vwf.NEWLINE not in words and problems and "max_px" in problems[0]
     layout.system.clear()  # no max_px: unchanged, unwrapped
     assert vwf.NEWLINE not in translation.system_words(row, layout, s_id)
+
+
+def test_centred_system_text_gets_a_marker_per_line_with_the_japanese_width_and_others_get_none():
+    # Catches: a centred menu line built without its CENTRE marker (it sits at the Japanese x), the
+    # marker carrying the wrong Japanese width (number fields, colour tags), or markers leaking into
+    # children the section does not centre (they would shift a left-aligned list).
+    cm = {ch: 0x100 + k for k, ch in enumerate("ab ")}
+    layout = translation.Layout(cm, vwf.Widths(bytes(2048)),
+                                vwf.Box(x=0, y=0, line_pitch=18, max_width=400, lines_per_page=3, fixed_advance=18),
+                                "{speaker}: {text}", {"DIAL": {"centre": [2]}})
+    assert translation.ja_cells("{G:1}{G:2}{color}{G:3}{/color}{n}{G:4}{num:5E}{G:5}") == 5
+    assert translation.centred(layout, "DIAL:002:000") and not translation.centred(layout, "DIAL:001:000")
+    words = translation.add_centre([cm["a"], vwf.NEWLINE, cm["b"]], 5)
+    assert words == [translation.CENTRE + 5, cm["a"], vwf.NEWLINE, translation.CENTRE + 5, cm["b"]]

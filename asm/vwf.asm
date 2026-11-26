@@ -32,9 +32,16 @@ EN_X           equ 16           ; left edge of the English text
 EN_Y           equ 196          ; top of the first line's cells
 EN_GAP         equ 2            ; line pitch 16 + 2; fixed advance (cells not ours) 16 + 2
 
+CENTRE         equ 0x8040       ; + n (n < 64): centre the next line on n fixed-advance cells
+
 ; vwf_pre: replaces the remap call. a1 = cell, a0 = text system (from the delay
 ; slot). Blank cells of ours advance the pen and go straight to the next cell.
+; A CENTRE marker (vwf_centre) moves the pen and draws nothing.
 vwf_pre:
+    srl     t0, a1, 6
+    xori    t0, t0, CENTRE >> 6
+    beqz    t0, vwf_centre
+    nop
     sltiu   t0, a1, 0x800
     beqz    t0, @@draw
     lui     t0, hi(vwf_widths)
@@ -51,6 +58,50 @@ vwf_pre:
 @@draw:
     j       HL_REMAP              ; tail call; ra already returns into the loop
     nop
+
+; vwf_centre: menus place each line at a fixed x computed for the Japanese
+; (n full-width cells centred on the box: research/renderer.md "Menu text").
+; The build puts CENTRE + n before such a line; here the pen moves right by
+; (n * fixed advance - the line's width) / 2, measured like the layout does
+; (our cells from the width table, other cells the fixed advance, control
+; words nothing) up to the next 0x8000-0x8002. a1 = the marker, s0 = item,
+; s2 = its index, s4 = pen x, s7 = fixed advance.
+vwf_centre:
+    andi    t0, a1, 0x3F
+    mult    t0, s7
+    mflo    t0                    ; t0 = the Japanese width, minus ours as we go
+    lw      t1, 8(s0)
+    sll     t2, s2, 1
+    addu    t1, t1, t2
+    addiu   t1, t1, 2             ; the cell after the marker
+    li      t5, vwf_widths
+@@next:
+    lhu     t2, 0(t1)
+    srl     t3, t2, 15
+    bnez    t3, @@ctl             ; a control word
+    addiu   t1, t1, 2
+    sltiu   t3, t2, 0x800
+    beqz    t3, @@fixed
+    addu    t3, t5, t2
+    lbu     t3, 0(t3)
+    andi    t3, t3, 0x7F
+    bnez    t3, @@sub
+    nop
+@@fixed:
+    move    t3, s7
+@@sub:
+    j       @@next
+    subu    t0, t0, t3
+@@ctl:
+    sltiu   t3, t2, 0x8003        ; 0x8000-0x8002 end the line
+    beqz    t3, @@next
+    nop
+    sra     t0, t0, 1
+    addu    v0, s4, t0
+    seh     s4, v0
+    addiu   s2, s2, 1
+    j       HL_LOOP
+    lw      v1, 8(s0)
 
 ; vwf_advance: replaces "pen x += fixed advance" after a glyph is drawn.
 ; s0 = item (+8 = string), s2 = index of the cell just drawn, s7 = fixed

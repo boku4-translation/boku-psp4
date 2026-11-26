@@ -39,6 +39,7 @@ speaker_format = "{speaker}: {text}"   # how a row's speaker column is shown (do
 # max_px =    # S08: unset until the box (and whether it is vertical) is seen in PPSSPP
 [system.DIAL]
 max_px = 352   # S08: the longest Japanese row (22 cells x 16 px); not yet seen in PPSSPP
+centre = [2]   # S08: the help box lines (child 2) sit at x = 248 - 8 x Japanese cells (seen in PPSSPP)
 [system.ITEM]
 max_px = 416   # S08: the longest Japanese row (26 cells x 16 px); not yet seen in PPSSPP
 [system.FISH]

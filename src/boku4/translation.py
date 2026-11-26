@@ -281,6 +281,40 @@ def system_words(row: Row, layout: Layout, sid: str | None = None) -> list[int]:
     return system_fit(row, layout, sid)[0]
 
 
+CENTRE = 0x8040     # + n: centre the next line on n full-width cells (asm/vwf.asm `vwf_centre`); n < 64
+_JA_SKIP = re.compile(r"\{(?:color|/color|p:\d+|X:[0-9A-Fa-f]+)\}")
+
+
+def ja_cells(ja_text: str) -> int:
+    """The longest line of a Japanese notation string, in cells (a number field shows up to 3 digits)."""
+    out = 0
+    for line in ja_text.split("{n}"):
+        line = _JA_SKIP.sub("", re.sub(r"\{num:[0-9A-Fa-f]+\}", "000", line))
+        out = max(out, len(re.findall(r"\{G:[0-9A-Fa-f]+\}|.", line)))
+    return out
+
+
+def centred(layout: Layout, sid: str) -> bool:
+    """`[system.<CODE>] centre`: true (every child) or a list of child numbers whose texts the game centres
+    with fixed x positions measured for the Japanese (research/renderer.md "Menu text")."""
+    if not systext.is_sys(sid):
+        return False
+    code, child, _ = systext.parse_id(sid)
+    c = layout.system.get(code, {}).get("centre", False)
+    return c is True or (isinstance(c, list) and child in c)
+
+
+def add_centre(words: list[int], n: int) -> list[int]:
+    """A CENTRE marker before every line of `words`, centring each on n full-width cells."""
+    mark = CENTRE + max(0, min(n, 63))
+    out = [mark]
+    for w in words:
+        out.append(w)
+        if w == vwf.NEWLINE:
+            out.append(mark)
+    return out
+
+
 def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                     log=print) -> dict[str, str]:
     """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
@@ -296,23 +330,28 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
         else:
             by_group[g] = r
     out: dict[str, str] = {}
+
+    def sysnote(r: Row, i: str) -> str:
+        w = system_words(r, layout, i)
+        return vwf.notation(add_centre(w, ja_cells(ja.text[i])) if centred(layout, i) else w)
+
     for g, r in by_group.items():
         dialogue = None
         for i in ja.members[g]:     # the rule differs per id (S wraps, L does not), so system ids are built one by one
             if ja.unwrapped(i):
-                out[i] = vwf.notation(system_words(r, layout, i))
+                out[i] = sysnote(r, i)
             else:
                 dialogue = dialogue or vwf.notation(layout.words(r))
                 out[i] = dialogue
     for i, r in override.items():
-        out[i] = vwf.notation(system_words(r, layout, i) if ja.unwrapped(i) else layout.words(r))
+        out[i] = sysnote(r, i) if ja.unwrapped(i) else vwf.notation(layout.words(r))
     if fill == "id":
         for g, ids in ja.members.items():
             if g in by_group:
                 continue
             for i in ids:
                 if systext.is_sys(i):      # short, fits any menu: the last two id fields
-                    out.setdefault(i, vwf.notation(system_words(Row(i, "", systext.stub(i), "", 0), layout)))
+                    out.setdefault(i, sysnote(Row(i, "", systext.stub(i), "", 0), i))
             if systext.is_sys(ids[0]):
                 continue
             stub = vwf.notation(layout.words(Row(ids[0], "", f"[{ids[0]}]", "", 0)))
