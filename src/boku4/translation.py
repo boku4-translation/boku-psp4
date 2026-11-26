@@ -375,20 +375,37 @@ def add_centre(words: list[int], n: int) -> list[int]:
     return out
 
 
-def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
-                    log=print) -> dict[str, str]:
-    """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
-    rows = [r for r in load(lang) if r.text or r.speaker]
+def split_overrides(rows: list[Row], ja: Japanese) -> tuple[dict[str, Row], dict[str, Row]]:
+    """({group: its row}, {id: override row}). A row on the group's first member (the id `tl-init` stubs)
+    is the group's English; any other row overrides only its own id. Without a first-member row the
+    first loaded row stands for the group. File order must not decide it: S08 part 9, an override in
+    sys-conf.tsv (loaded before sys-dial.tsv) took the whole shared digit group and blanked every "5"."""
     by_group: dict[str, Row] = {}
     override: dict[str, Row] = {}
-    for r in rows:
-        if r.id not in ja.group:
-            raise ValueError(f"{r.file}:{r.line}: unknown id {r.id}")
+    known = [r for r in rows if r.id in ja.group]
+    for r in known:
         g = ja.group[r.id]
+        if ja.members[g][0] == r.id:
+            by_group[g] = r
+    for r in known:
+        g = ja.group[r.id]
+        if by_group.get(g) is r:
+            continue
         if g in by_group:
             override[r.id] = r
         else:
             by_group[g] = r
+    return by_group, override
+
+
+def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
+                    log=print) -> dict[str, str]:
+    """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
+    rows = [r for r in load(lang) if r.text or r.speaker]
+    for r in rows:
+        if r.id not in ja.group:
+            raise ValueError(f"{r.file}:{r.line}: unknown id {r.id}")
+    by_group, override = split_overrides(rows, ja)
     out: dict[str, str] = {}
 
     def sysnote(r: Row, i: str) -> str:

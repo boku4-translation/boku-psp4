@@ -59,9 +59,10 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
     status = translation.load_status(lang)
     locked = translation.load_locked(lang)
     seen: set[str] = set()
-    defaults: dict[str, str] = {}
     stats = Counter()
     own = {r.id for r in rows if r.text or r.speaker}   # ids whose English comes from their own row
+    by_group, _ = translation.split_overrides([r for r in rows if r.id in own], ja)   # as the build splits them
+    defaults: dict[str, str] = {g: r.id for g, r in by_group.items()}
     for r in rows:
         w = _where(r)
         if r.id in seen:
@@ -72,11 +73,11 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             rep.err(f"{w}: unknown id (not in work/text/ja.tsv)")
             continue
         g = ja.group[r.id]
-        if g in defaults:
+        if g not in defaults:
+            defaults[g] = r.id                          # an empty row: the group has no English yet
+        elif defaults[g] != r.id and r.id in own:
             stats["overrides"] += 1
             rep.info.append(f"{w}: overrides {defaults[g]} for this id only")
-        else:
-            defaults[g] = r.id
         st = status.get(r.id)
         if st not in translation.STATUSES:
             rep.err(f"{w}: status {st!r} (status.tsv) is not one of {', '.join(translation.STATUSES)}")

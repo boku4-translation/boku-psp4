@@ -196,3 +196,18 @@ def test_key_rows_keep_the_japanese_gaps_and_the_save_title_slots_count_ten_per_
     # the game reads index n through its own pointer (blanks share a slot), not at table + 4n
     asm = translation.name_slots_asm([b"A", b"", b""], [0x08AB2434, 0x08AB2438, 0x08AB2438])
     assert ".org 0x08AB2434\n    .byte 0x41, 0x00, 0x00, 0x00" in asm and asm.count(".org") == 2
+
+
+def test_override_in_an_earlier_file_does_not_take_the_shared_group():
+    # Catches: S08 part 9 regression. CONF:002:005 ({empty}, in sys-conf.tsv) loaded before the group's own
+    # row DIAL:003:005 ("5", sys-dial.tsv) became the group's English and blanked every shared "5".
+    from types import SimpleNamespace
+
+    from boku4 import translation
+
+    ja = SimpleNamespace(group={"DIAL:003:005": "h", "CONF:002:005": "h", "MONK:032:005": "h"},
+                         members={"h": ["DIAL:003:005", "CONF:002:005", "MONK:032:005"]})
+    conf = translation.Row("CONF:002:005", "", "{empty}", "sys-conf.tsv", 1)
+    dial = translation.Row("DIAL:003:005", "", "5", "sys-dial.tsv", 1)
+    by_group, override = translation.split_overrides([conf, dial], ja)
+    assert by_group["h"] is dial and override == {"CONF:002:005": conf}
