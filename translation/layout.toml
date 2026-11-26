@@ -112,7 +112,7 @@ max_px = 176   # S08: the longest Japanese row (11 cells x 16 px); not yet seen 
 [system.QIXM]
 max_px = 144   # S08: the longest Japanese row (9 cells x 16 px); not yet seen in PPSSPP
 [system.AQ]
-# max_px =    # S08: unset until the box (and whether it is vertical) is seen in PPSSPP
+max_px = 448   # S08 part 11: the quiz copies the character lines into map dialogue texts (one row each in the dialogue box, [dialogue.en] max_width; seen in PPSSPP on a test ISO). The question and answers go to a choice the scripts always jump over (research/surfaces.md, AQ)
 [system.NENT]
 max_px = 320   # S08 part 9: the longest prompt (005, 20 Japanese cells on one line) sets its box; seen in PPSSPP: "Your name?" and the confirm box (003/004, white area about 175 px, drawn dark) fit
 keys = [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]   # class pickers and keyboard lines: one key per cell, drawn on the fixed 16 px grid

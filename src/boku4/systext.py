@@ -115,7 +115,7 @@ SURFACES: tuple[Surface, ...] = (
     _one("QIXP", "subgame/qix.bin", (), (2,), "qix prompts"),
     _one("QIXM", "subgame/qix_manual.bin", (), (2,), "qix prompts"),
     Surface("AQ", "sound/aq/AQ{n:02d}.sgd", (Part((), None, "Q"),), "AQ quiz",
-            "child = file number; question, answers, then the three character lines and a closing mark"),
+            "child = file number; question, answers, then the three character lines; the last item (the answer index) is no text"),
 )
 BY_CODE = {s.code: s for s in SURFACES}
 assert len(BY_CODE) == len(SURFACES) and not any(re.fullmatch(r"[A-Z]\d{5}", c) or c == "SYS14" for c in BY_CODE)
@@ -214,6 +214,21 @@ def aq_block(b: bytes) -> tuple[int, int]:
     return off, size
 
 
+def aq_items(b: bytes) -> list[list[int]]:
+    """The block's 0x8000-separated items as the game reads them (research/surfaces.md, AQ): the question
+    and answers (0x8001 rows: the choice text), the character lines (a line may hold a 0x8001), and last
+    the answer index, one cell 0-2 that the quiz stores in script variable 0xBF. The index is no text."""
+    off, size = aq_block(b)
+    out, cur = [], []
+    for x in to_words(b[off:off + size]):
+        if x == END:
+            out.append(cur)
+            cur = []
+        else:
+            cur.append(x)
+    return out
+
+
 def aq_splice(b: bytes, new: dict[int, list[int]]) -> bytes:
     """AQ file with its items replaced. The block is padded with zeros to 16 bytes and the footer's size follows."""
     off, size = aq_block(b)
@@ -254,7 +269,8 @@ def file_texts(s: Surface, rel: str, data: bytes) -> Iterator[tuple[str, list[in
     """(id, words) in `data` (the bytes of `rel`, one of the surface's primary files)."""
     if s.parts[0].shape == "Q":
         n = int(re.search(r"AQ(\d+)", rel).group(1))
-        for k, w in enumerate(items(data[slice(*_aq_span(data))], "Q")):
+        its = items(data[slice(*_aq_span(data))], "Q")
+        for k, w in enumerate(its[:-1]):     # the last item is the answer index, not text (aq_items)
             if w:
                 yield text_id(s.code, n, k), w
         return

@@ -27,6 +27,7 @@ from boku4 import config, dfi, iso
 
 IDX_PATH = "PSP_GAME/USRDIR/cdimg.idx"
 IMG_PATH = "PSP_GAME/USRDIR/cdimg0.img"
+AQ_DIR = "sound/aq/AQ"
 FONT_MEMBERS = {"system/sysdata.bin": "sysdata.bin", "font/def_font.bin": "def_font.bin"}
 
 
@@ -119,6 +120,14 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
 
             sys_texts = {i: t for i, t in texts.items() if systext.is_sys(i) and not ebtext.is_ebot(i)}   # EBOT: asm/ebtext.asm
             reps_all = extract.map_replacements(texts)
+            enc = extract.codec().encode
+            files = systext.by_file({i: enc(t) for i, t in sys_texts.items()})
+            # The AQ quiz copies its items into map event texts without a bound: measure the AQ files
+            # as they will be built and grow those texts to fit (events.quiz_buffers).
+            aq = [f for f in index.files if f.path.startswith(AQ_DIR)]
+            cap = 1 + max(len(w) for f in aq for w in systext.aq_items(
+                systext.patch_file(f.path, original(f), files[f.path], level) if f.path in files else original(f)))
+            log(f"aq: {extract.pad_quiz_buffers(reps_all, cap)} quiz buffer texts padded to {cap} words")
             for name, reps in reps_all.items():
                 if name == extract.SYS_EVENTS:
                     f = next(f for f in index.files if f.path == extract.SYSDATA)
@@ -129,8 +138,6 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                 replaced[path] = extract.patch_member(replaced.get(path) or original(f), reps, level)
             log(f"text: {sum(not systext.is_sys(i) for i in texts)} texts in {len(reps_all)} maps")
             if sys_texts:     # after the SYS14 events: the same sysdata.bin gets both
-                enc = extract.codec().encode
-                files = systext.by_file({i: enc(t) for i, t in sys_texts.items()})
                 for rel, reps in files.items():
                     f = next(f for f in index.files if f.path == rel)
                     replaced[rel] = systext.patch_file(rel, replaced.get(rel) or original(f), reps, level)

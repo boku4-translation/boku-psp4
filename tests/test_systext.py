@@ -58,6 +58,19 @@ def test_aq_footer_size_and_padding_follow_the_block():
     assert T.aq_splice(out, {1: [3]}) == make(_w(1, 2, T.NEWLINE, 3, T.END, 4, T.END))
 
 
+def test_aq_answer_index_is_no_text_and_survives_a_patch():
+    # Catches (S08 part 11): the block's last item, one cell 0-2 that the quiz stores as the right
+    # answer (script variable 0xBF), offered as a text and "translated" to a comma, which changed the cell.
+    s = T.BY_CODE["AQ"]
+    audio = b"SGXD" + bytes(12)
+    blk = _w(5, T.NEWLINE, 6, T.END, 7, 8, T.NEWLINE, 9, T.END, 2, T.END)   # rows, a line with a 0x8001, index 2
+    raw = audio + blk + bytes(-len(blk) % 16) + struct.pack("<3I", len(audio), len(audio), len(blk)) + T.FOOTER
+    ids = [i for i, _ in T.file_texts(s, "sound/aq/AQ07.sgd", raw)]
+    assert ids == ["AQ:007:000", "AQ:007:001", "AQ:007:002", "AQ:007:003"]
+    out = T.patch_file("sound/aq/AQ07.sgd", raw, {"AQ:007:003": [1] * 9})
+    assert T.aq_items(out) == [[5, T.NEWLINE, 6], [7, 8, T.NEWLINE] + [1] * 9, [2]]
+
+
 def test_ebtext_lint_rejects_overlong_text_and_reordered_format_specifiers():
     # Catches: an English save-dialog string longer than the bytes up to the next EBOOT string (it would overwrite
     # its neighbour), or %d/%s in another order than the Japanese (the game passes the arguments by position).

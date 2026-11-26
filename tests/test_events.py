@@ -7,12 +7,13 @@ from boku4 import events
 from boku4.textcodec import Codec
 
 
-def _event(texts: list[tuple[bytes, list[int], int]]) -> bytes:
-    """k = 3 + 2n; tables [0], [1]; code (0x11 show text 0, 0x18 end); then (voice, text) pairs."""
+def _event(texts: list[tuple[bytes, list[int], int]], code: bytes | None = None) -> bytes:
+    """k = 3 + 2n; tables [0], [1]; code (default: 0x11 show text 0, 0x18 end; 4-aligned); then
+    (voice, text) pairs."""
     k = 3 + 2 * len(texts)
     head = 4 + 4 * k
     body = bytearray(b"\x01\x00\x00\x00" * 2)                       # tables [0], [1]
-    code = bytes([0x11, 6]) + struct.pack("<IIH", 0, 0, 1) + bytes([0x18, 1]) + b"\x00\x00"
+    code = code or bytes([0x11, 6]) + struct.pack("<IIH", 0, 0, 1) + bytes([0x18, 1]) + b"\x00\x00"
     offs = [head, head + 4, head + 8]
     body += code
     for voice, words, tail in texts:
@@ -29,6 +30,18 @@ def _slot(evs: list[bytes]) -> bytes:
         out += struct.pack("<III", 0x100 + i, len(e), off)
         off += len(e)
     return bytes(out) + b"".join(evs)
+
+
+def test_quiz_buffers_are_the_choice_and_the_610000_texts_of_events_calling_the_quiz():
+    # Catches (S08 part 11): the AQ quiz copies its items into these texts with no bound, so a buffer
+    # missed here stays at its Japanese length and an English item overruns the next text.
+    syscall = lambda fn: bytes([0x06, 3]) + struct.pack("<hh", fn, 0)
+    choice = bytes([0x24, 3, 17, 0, 1, 0])                           # preset 17, pair 1
+    texts = [(b"003500_00", [1], 2), (b"", [2], 1), (b"610000_01", [3], 2), (b"003500_01", [4], 2)]
+    quiz = _event(texts, syscall(0x7D) + choice + bytes([0x18, 1, 0, 0]))
+    other = _event(texts, syscall(0x7E) + choice + bytes([0x18, 1, 0, 0]))
+    a, b = events.parse_slot(_slot([quiz, other]))
+    assert events.quiz_buffers(a) == [1, 2] and events.quiz_buffers(b) == []
 
 
 def test_splice_moves_later_texts_and_events_but_keeps_code_voice_and_terminators():

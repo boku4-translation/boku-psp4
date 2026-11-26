@@ -1,6 +1,6 @@
 id	speaker	text
 AQ:000:000		What's today's password?
-# NOTE shared by all 82 files. Each file: this question, three answers (the game decides which slot is right; it is always the one Boku says), then Junior's call, Boku's answer, Pettan's wrong guess, and a closing mark. Junior keeps the base password (bible); the call-and-response is the base's password.
+# NOTE shared by all 82 files. Each file: this question, three answers (the game decides which slot is right; it is always the one Boku says), then Junior's call, Boku's answer and Pettan's wrong guess. The block's last item (one cell 0-2) is the right answer's index, not text: the tools skip it (research/surfaces.md, AQ). Junior keeps the base password (bible); the call-and-response is the base's password.
 AQ:000:001		Liver
 # JOKE the Japanese answers are three look-alike kanji, shu (province), kawa (river), you (use); the call "yama" (mountain) / "kawa" (river) is the classic Japanese password. English keeps Mountain/River and uses rhyming look-alikes.
 AQ:000:002		River
@@ -8,8 +8,6 @@ AQ:000:003		Rover
 AQ:000:004	Junior	Mountain
 AQ:000:005	Boku	River
 AQ:000:006	Pettan	Heh heh, it's "sea", right? Sea!
-AQ:000:007		,
-# NOTE a closing mark (a Japanese comma), written as its ASCII equivalent. Most other files share this mark, AQ:001:007 or the blank FOOD:005:000.
 AQ:001:001		Hudson
 # NOTE the Japanese answers rhyme on -son (Hudson, marathon, Edison).
 AQ:001:002		Marathon
@@ -18,7 +16,6 @@ AQ:001:004	Junior	The king of inventors
 AQ:001:005	Boku	Edison
 AQ:001:006	Pettan	Eleking!
 # NOTE Eleking, an electric monster from Ultraseven; Pettan grabs a name that sounds electric.
-AQ:001:007		.
 AQ:002:001		crying.
 # NOTE Fist of the North Star's "Omae wa mou shindeiru", known in English as "You are already dead."
 AQ:002:002		finished.

@@ -100,6 +100,20 @@ def choices(ev: Event) -> dict[int, tuple[int, int]]:
     return out
 
 
+OP_SYSCALL = 0x06         # s16 system function (blocking: table 0x08ABFAD0 +4), s16 argument
+QUIZ_FN = 0x7D            # the AQ quiz (research/surfaces.md, AQ)
+QUIZ_VOICES = ("610000_00", "610000_01", "610000_02")
+
+
+def quiz_buffers(ev: Event) -> list[int]:
+    """Pairs the AQ quiz overwrites in place, for an event that calls it: the choice text gets the
+    question and answers, the texts voiced 610000_00..02 the three character lines. The copy has no
+    bound, so these texts must be at least as long as the longest AQ item (build pads them)."""
+    if not any(op == OP_SYSCALL and struct.unpack_from("<h", a, 0)[0] == QUIZ_FN for _, op, a in ev.code()):
+        return []
+    return sorted(set(choices(ev)) | {t.pair for t in ev.texts if t.voice in QUIZ_VOICES})
+
+
 def read_body(raw: bytes, pos: int) -> tuple[list[int], int]:
     """Words from `pos` up to the first 0x8000 (0x8002 takes one parameter); also the 0x8000 run length."""
     words: list[int] = []

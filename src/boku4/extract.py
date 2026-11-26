@@ -121,6 +121,28 @@ def map_replacements(texts: dict[str, str], c: Codec | None = None) -> dict[str,
     return out
 
 
+def pad_quiz_buffers(reps: dict[str, dict[tuple[int, int], list[int]]], cap: int,
+                     disc: Path | None = None) -> int:
+    """Grow every AQ quiz buffer text (events.quiz_buffers) to at least `cap` words, in place in `reps`
+    (its built words, else the original), with full-width spaces that the quiz overwrites before
+    anything shows them. Returns the number of texts padded."""
+    n = 0
+    for p in events.map_files(disc):
+        _, slot = events.load_slot(p)
+        if slot is None:
+            continue
+        name = events.map_name(p)
+        for ev in events.parse_slot(slot):
+            for pair in events.quiz_buffers(ev):
+                words = reps.get(name, {}).get((ev.index, pair))
+                if words is None:
+                    words = next(t.words for t in ev.texts if t.pair == pair)
+                if len(words) < cap:
+                    reps.setdefault(name, {})[(ev.index, pair)] = list(words) + [0] * (cap - len(words))
+                    n += 1
+    return n
+
+
 def patch_member(member: bytes, reps: dict[tuple[int, int], list[int]], level: int = 9) -> bytes:
     """A map_gz member (gzip > OFS3) with its slot-1 texts replaced. Unchanged -> same bytes."""
     gz = parse_gzip(member)
