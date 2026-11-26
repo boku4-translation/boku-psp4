@@ -82,3 +82,11 @@ The owner took the recommendations on [QUESTIONS.md](QUESTIONS.md) batch 2 (S08 
 |---|---|---|
 | D-011.1 | Half-Japanese Rubber-Monster names (Q16) | Translate the four: Man of the Food Stall, Big Haul Fisher, Adventure Antarctica, The Sunflower. The other names keep how they sound (The Kaisoku, Mokumoku-jii, Autobai Joe, Super Wanwan Nine...). |
 | D-011.2 | 1980s Japanese pop references in the password quiz (Q17) | Keep them as names (the game's 1985 setting); translate only the plain-word parts. No hints added on screen. |
+
+## D-012: QUESTIONS.md batch 3 (locked, 2026-11-26)
+The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 3 (S08 part 4).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-012.1 | Title screen subtitle line (Q18) | "My Summer Vacation 4: The Seto Inland Sea Boy Detectives - 'Me and the Secret Map'" (the owner's wording; drawn under the Japanese logo in S12, D-001.5). |
+| D-012.2 | Name length (Q19) | Keep the game's limit of 4 letters. No change to the name buffer or the save callers. |

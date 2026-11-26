@@ -156,7 +156,7 @@ The base's password quiz (82 rounds) is a call and answer: Junior says the first
 Why it matters: B is a rewrite of most of the quiz, and C adds content to the screen; A keeps the game's 1985 setting.
 
 
-## Batch 3 (2026-11-26, S08 part 4; open)
+## Batch 3 (2026-11-26, S08 part 4; answered: DECISIONS.md D-012)
 
 ### Q18. The English subtitle line on the title screen
 D-001.5 keeps the Japanese logo and adds a small English subtitle line under it (drawn as a texture in S12). The Japanese title is "Boku no Natsuyasumi 4" ("My Summer Vacation 4") with the subtitle "Setouchi Shonen Tanteidan, Boku to Himitsu no Chizu" ("The Seto Inland Sea Boy Detectives: Me and the Secret Map").
