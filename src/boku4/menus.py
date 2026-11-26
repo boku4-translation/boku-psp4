@@ -8,8 +8,9 @@ Step notation, one per argument or one per item of a named sweep:
     button:wait[:name]   press `button` (4 frames), wait `wait` seconds, capture as `name` if given
     w:wait[:name]        just wait
 Buttons: cross circle square triangle up down left right start select ltrigger rtrigger.
-Pokes: `addr=hexbytes` (virtual address, bytes written as given) or `gs+off=hexbytes` (relative to the
-game state pointer at 0x08AC5BDC). Savestates go stale across rebuilds that move files: make the state on
+Pokes: `addr=hexbytes` (virtual address, bytes written as given), `gs+off=hexbytes` (relative to the
+game state pointer at 0x08AC5BDC) or `*addr*off...+off=hexbytes` (pointer chain: read the u32 at addr, then
+the u32 at that + each `*off`, then write at that + the last `+off`). Savestates go stale across rebuilds that move files: make the state on
 the same ISO (research/renderer.md).
 """
 
@@ -29,6 +30,9 @@ BASE_STATE = config.WORK / "states" / "en-base.ppst"
 # Variables are bytes at game state +0x9978 + n.
 FISH_OK = "gs+9A60=01"
 FOOD_OK = "gs+9A4B=010101010101010101"
+# The Monster Erasers item needs one of 31 eraser slots (40 bytes each, array at **0x08ADE9F4) with +0x16
+# set; the submenu lists slots with a non-zero u16 at +6. All 31 owned, one of each.
+ERASER_OK = "*08ADE9F4*0+0=" + ("00" * 6 + "0100" + "00" * 14 + "01" + "00" * 17) * 31
 
 # Named sweeps: (state, pokes, steps). The English base state stands in Boku's room on day 1, by the desk.
 # The desk pointer starts on the picture diary; left steps: fishing gear, food, Monster Erasers, medals, back.
@@ -41,6 +45,8 @@ SWEEPS: dict[str, tuple[Path, list[str], list[str]]] = {
     "desk-item": (BASE_STATE, [], ["square:2.5", "right:1", "right:1", "right:1", "up:1", "right:1:pointer",
                                    "circle:4:guide", "down:1:item2"]),
     "desk-insect": (BASE_STATE, [], ["square:2.5", "right:1", "up:1:pointer", "circle:4:insects"]),
+    "desk-eraser": (BASE_STATE, [ERASER_OK], ["square:2.5", "left:1", "left:1", "left:1", "circle:4:erasers",
+                                              "right:2", "right:2", "right:2", "right:2:no5", "circle:3:poster"]),
 }
 
 
@@ -51,11 +57,25 @@ def parse_step(s: str) -> tuple[str, float, str | None]:
     return p[0], float(p[1]), (p[2] if len(p) == 3 and p[2] else None)
 
 
-def parse_poke(s: str) -> tuple[bool, int, bytes]:
-    """(relative to the game state, address or offset, bytes)."""
+def parse_poke(s: str) -> tuple[list[int], int, bytes]:
+    """(pointer chain, final offset, bytes). The chain is [addr, off, ...]: read u32 at addr, then at
+    that + off ...; an empty chain means the offset is an absolute address. `gs+` is the chain [GAME_STATE]."""
     addr, _, data = s.partition("=")
-    rel = addr.startswith("gs+")
-    return rel, int(addr[3:] if rel else addr, 16), bytes.fromhex(data)
+    if addr.startswith("gs+"):
+        return [GAME_STATE], int(addr[3:], 16), bytes.fromhex(data)
+    if addr.startswith("*"):
+        chain, _, off = addr[1:].rpartition("+")
+        if not chain:
+            chain, off = off, "0"
+        return [int(x, 16) for x in chain.split("*")], int(off, 16), bytes.fromhex(data)
+    return [], int(addr, 16), bytes.fromhex(data)
+
+
+def resolve(read_u32, chain: list[int], off: int) -> int:
+    a = 0
+    for k, c in enumerate(chain):
+        a = read_u32(c if k == 0 else a + c)
+    return a + off
 
 
 def run(name: str | None, steps: list[str], state: Path | None, iso: Path | None, pokes: list[str],
@@ -79,10 +99,9 @@ def run(name: str | None, steps: list[str], state: Path | None, iso: Path | None
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=state)
     try:
         time.sleep(2.5)
-        gs = dbg.read_u32(GAME_STATE)
         for p in pokes:
-            rel, a, data = parse_poke(p)
-            dbg.write(gs + a if rel else a, data)
+            chain, off, data = parse_poke(p)
+            dbg.write(resolve(dbg.read_u32, chain, off), data)
         for k, (button, wait, cap) in enumerate(parsed):
             if button != "w":
                 dbg.press(button, 4)

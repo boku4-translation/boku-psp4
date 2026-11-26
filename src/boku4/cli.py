@@ -238,7 +238,7 @@ def build_parser() -> argparse.ArgumentParser:
     mn.add_argument("steps", nargs="*", help="button:wait[:capture-name] ('w' = just wait)")
     mn.add_argument("--state", help="savestate made on the tested ISO (default: work/states/en-base.ppst)")
     mn.add_argument("--iso", help="ISO (default: build/boku4-en.iso)")
-    mn.add_argument("--poke", action="append", default=[], help="addr=hex or gs+off=hex, written after the load")
+    mn.add_argument("--poke", action="append", default=[], help="addr=hex, gs+off=hex or *addr*off+off=hex (pointer chain), written after the load")
     mn.set_defaults(func=lambda a: __import__("boku4.menus").menus.run(
         a.sweep, a.steps, Path(a.state) if a.state else None, Path(a.iso) if a.iso else None, a.poke))
 

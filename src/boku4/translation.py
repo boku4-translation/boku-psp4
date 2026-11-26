@@ -230,13 +230,23 @@ class Layout:
     fmt: str
     system: dict = field(default_factory=dict)   # layout.toml [system.<CODE>] sections: max_px, max_lines, fixed_advance
     choice_px: int = 0                           # layout.toml [choice] max_px: widest choice row (asm/choice.asm box)
+    plain_widths: vwf.Widths | None = None       # dark text draws plain twins (latinfont.build_twins)
 
     @classmethod
     def load(cls, lang: str = "en") -> "Layout":
         from boku4 import latinfont
         doc = tomllib.loads(vwf.LAYOUT.read_text(encoding="utf-8"))
-        return cls(latinfont.load_charmap(), vwf.Widths.load(), vwf.Box.load(section=layout_section(lang)),
-                   speaker_format(lang), doc.get("system", {}), int(doc.get("choice", {}).get("max_px", 0)))
+        cm, widths = latinfont.load_charmap(), vwf.Widths.load()
+        twins = latinfont.load_charmap(latinfont.TWINS) if latinfont.TWINS.is_file() else {}
+        plain = widths.twinned({cm[ch]: cell for ch, cell in twins.items()})
+        return cls(cm, widths, vwf.Box.load(section=layout_section(lang)),
+                   speaker_format(lang), doc.get("system", {}), int(doc.get("choice", {}).get("max_px", 0)), plain)
+
+    def widths_for(self, code: str) -> vwf.Widths:
+        """`[system.<CODE>] plain = true`: the surface draws in a dark colour, so it measures plain twins."""
+        if self.system.get(code, {}).get("plain") and self.plain_widths is not None:
+            return self.plain_widths
+        return self.widths
 
     def words(self, row: Row) -> list[int]:
         c = cells(compose(row.speaker, row.text, self.fmt), self.charmap)
@@ -266,14 +276,16 @@ def system_fit(row: Row, layout: Layout, sid: str | None = None) -> tuple[list[i
     box = system_box(layout, sid)
     if box is None:
         return c, []
-    sec = layout.system[systext.parse_id(sid)[0]]
+    code = systext.parse_id(sid)[0]
+    sec = layout.system[code]
+    widths = layout.widths_for(code)
     problems = []
     if systext.shape_of(sid) != "S":
-        wide = vwf.measure(c, layout.widths, box)
+        wide = vwf.measure(c, widths, box)
         if wide > box.max_width:
             problems.append(f"{sid}: list item is {wide}px, wider than max_px {box.max_width}")
         return c, problems
-    words = vwf.wrap(c, layout.charmap[" "], layout.widths, box)
+    words = vwf.wrap(c, layout.charmap[" "], widths, box)
     rows = words.count(vwf.NEWLINE) + 1
     if sec.get("max_lines") and rows > int(sec["max_lines"]):
         problems.append(f"{sid}: needs {rows} rows, max_lines is {sec['max_lines']}")

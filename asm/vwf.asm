@@ -34,6 +34,7 @@ EN_GAP         equ 2            ; line pitch 16 + 2; fixed advance (cells not ou
 
 CENTRE         equ 0x8040       ; + n (n < 64): centre the next line on n fixed-advance cells
 KEY            equ 0x8080       ; the next cell is a key: centred in one fixed advance (name entry)
+DARK_SUM       equ 0x180        ; item colour R + G + B below this: draw our plain twins (latinfont.build_twins)
 
 ; vwf_pre: replaces the remap call. a1 = cell, a0 = text system (from the delay
 ; slot). Blank cells of ours advance the pen and go straight to the next cell.
@@ -59,6 +60,21 @@ vwf_pre:
     j       HL_LOOP
     lw      v1, 8(s0)
 @@draw:
+    sltiu   t0, a1, 0x800         ; dark text (R + G + B < DARK_SUM) draws our plain twin
+    beqz    t0, @@go
+    lbu     t0, 0x18(s0)
+    lbu     t1, 0x19(s0)
+    addu    t0, t0, t1
+    lbu     t1, 0x1A(s0)
+    addu    t0, t0, t1
+    sltiu   t0, t0, DARK_SUM
+    beqz    t0, @@go
+    sll     t1, a1, 1
+    lui     t0, hi(vwf_twins)
+    addu    t0, t0, t1
+    lhu     t0, lo(vwf_twins)(t0)
+    movn    a1, t0, t0
+@@go:
     j       HL_REMAP              ; tail call; ra already returns into the loop
     nop
 
@@ -70,6 +86,12 @@ vwf_pre:
 ; words nothing) up to the next 0x8000-0x8002. a1 = the marker, s0 = item,
 ; s2 = its index, s4 = pen x, s7 = fixed advance.
 vwf_centre:
+    lbu     t4, 0x18(s0)          ; t6 = 1: dark text, measured by its plain twins
+    lbu     t6, 0x19(s0)
+    addu    t4, t4, t6
+    lbu     t6, 0x1A(s0)
+    addu    t4, t4, t6
+    sltiu   t6, t4, DARK_SUM
     andi    t0, a1, 0x3F
     mult    t0, s7
     mflo    t0                    ; t0 = the Japanese width, minus ours as we go
@@ -85,6 +107,13 @@ vwf_centre:
     addiu   t1, t1, 2
     sltiu   t3, t2, 0x800
     beqz    t3, @@fixed
+    sll     t3, t2, 1
+    beqz    t6, @@wid
+    lui     t4, hi(vwf_twins)
+    addu    t4, t4, t3
+    lhu     t4, lo(vwf_twins)(t4)
+    movn    t2, t4, t4
+@@wid:
     addu    t3, t5, t2
     lbu     t3, 0(t3)
     andi    t3, t3, 0x7F
@@ -127,11 +156,24 @@ vwf_key:
 ; @vwf_cellw: t0 = the advance of cell a1 (our width, else the fixed s7).
 ; Uses t0 and t3 only. Called from vwf_key, whose caller's ra is not needed
 ; again (vwf_key leaves through HL_LOOP, not jr ra).
+; Dark text measures its plain twin (t4 = the cell measured).
 @vwf_cellw:
     sltiu   t3, a1, 0x800
     beqz    t3, @@fixed
+    lbu     t0, 0x18(s0)
+    lbu     t3, 0x19(s0)
+    addu    t0, t0, t3
+    lbu     t3, 0x1A(s0)
+    addu    t0, t0, t3
+    sltiu   t0, t0, DARK_SUM      ; t0 = 1: dark text
+    sll     t3, a1, 1
+    lui     t4, hi(vwf_twins)
+    addu    t4, t4, t3
+    lhu     t4, lo(vwf_twins)(t4)
+    movz    t4, a1, t0            ; light text: the cell itself
+    movz    t4, a1, t4            ; no twin: the cell itself
     lui     t3, hi(vwf_widths)
-    addu    t3, t3, a1
+    addu    t3, t3, t4
     lbu     t0, lo(vwf_widths)(t3)
     andi    t0, t0, 0x7F
     bnez    t0, @@done
@@ -153,6 +195,20 @@ vwf_advance:
     move    t1, s7                ; its advance: the fixed one...
     sltiu   t3, t0, 0x800
     beqz    t3, @@have
+    lbu     t3, 0x18(s0)          ; dark text advances by its plain twin
+    lbu     t1, 0x19(s0)
+    addu    t3, t3, t1
+    lbu     t1, 0x1A(s0)
+    addu    t3, t3, t1
+    sltiu   t3, t3, DARK_SUM
+    beqz    t3, @@ours
+    sll     t1, t0, 1
+    lui     t3, hi(vwf_twins)
+    addu    t3, t3, t1
+    lhu     t3, lo(vwf_twins)(t3)
+    movn    t0, t3, t3
+@@ours:
+    move    t1, s7
     lui     t3, hi(vwf_widths)
     addu    t3, t3, t0
     lbu     t3, lo(vwf_widths)(t3)
@@ -176,6 +232,8 @@ vwf_advance:
     .align 4
 vwf_widths:
     .incbin "build/font/widths.bin"   ; 2048 bytes, made by `boku4 font`
+vwf_twins:
+    .incbin "build/font/twins.bin"    ; 2048 u16: our cell -> its plain twin (0 = none), `boku4 font`
 vwf_end:
 
 .org MSG_SET_Y

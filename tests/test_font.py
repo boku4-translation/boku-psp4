@@ -124,3 +124,23 @@ def test_dialogue_glyph_keeps_one_pixel_gaps_and_outlines_in_black():
     assert white[2] and white[4] and not white[3]   # shifted 2 px right, gap still open
     assert row[3] == latinfont.BLACK               # and the gap is outline
     assert not cell[:, 0].any()                    # outline clear of the cell border
+
+
+def test_plain_twins_cover_ascii_off_charmap_cells_and_smoothing_keeps_corners_square():
+    # Catches: a twin on a cell the charmap already uses, printable ASCII without a plain twin (dark menu
+    # text would fall back to the bold outlined blob, S08 part 7), smoothing that rounds an L's inner
+    # corner or leaves a diagonal step hard, or a twinned Widths that measures the bold cell.
+    from boku4 import latinfont, vwf
+
+    cm, tw = latinfont.load_charmap(), latinfont.load_charmap(latinfont.TWINS)
+    glyphs = latinfont.load_glyphs()
+    assert not set(cm.values()) & set(tw.values()) and len(set(tw.values())) == len(tw)
+    assert {ch for ch in cm if ord(ch) < 0x7F and glyphs[ch][0].any()} <= set(tw)
+    a = np.zeros((16, 16), int)
+    a[2, 2] = a[3, 3] = 255                        # a diagonal step
+    a[8, 2] = a[9, 2] = a[9, 3] = 255              # an L: inner corner at (8, 3)
+    s = latinfont.smoothed(a)
+    assert 0 < s[2, 3] < 255 and 0 < s[3, 2] < 255 and s[8, 3] == 0
+    table = bytearray(2048)
+    table[0x40], table[0x700] = 9, 6
+    assert vwf.Widths(bytes(table)).twinned({0x40: 0x700}).advance(0x40, 16) == 6

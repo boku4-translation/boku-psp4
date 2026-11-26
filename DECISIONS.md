@@ -90,3 +90,10 @@ The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 3 (S08 part 4).
 |---|---|---|
 | D-012.1 | Title screen subtitle line (Q18) | "My Summer Vacation 4: The Seto Inland Sea Boy Detectives - 'Me and the Secret Map'" (the owner's wording; drawn under the Japanese logo in S12, D-001.5). |
 | D-012.2 | Name length (Q19) | Keep the game's limit of 4 letters. No change to the name buffer or the save callers. |
+
+## D-013: Dark menu text look (locked, 2026-11-26)
+The owner saw the bold, outlined dialogue glyphs in black on the light menu panels (S08 part 7) and found them unreadable. Engineering record: [research/renderer.md](research/renderer.md) "Plain twins for dark text".
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-013.1 | Dark text on light panels | **No bold, no outline or inner shading, light anti-aliasing.** Text drawn in a dark colour uses plain Latin glyphs with pixel-art smoothing; light text keeps the D-008.1 dialogue style. Seen and approved on the Monster Eraser bios. |

@@ -52,6 +52,13 @@ class Widths:
     def load(cls, path: Path = WIDTHS) -> "Widths":
         return cls(path.read_bytes())
 
+    def twinned(self, twins: dict[int, int]) -> "Widths":
+        """The widths dark text gets: each cell with a plain twin measures as its twin (asm/vwf.asm)."""
+        t = bytearray(self.table)
+        for cell, twin in twins.items():
+            t[cell] = self.table[twin]
+        return Widths(bytes(t))
+
     def advance(self, cell: int, fixed: int) -> int:
         w = self.table[cell] & 0x7F if cell < 2048 else 0
         return w if w else fixed

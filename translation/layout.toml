@@ -54,7 +54,9 @@ max_lines = 3  # S08 part 6: asm/menus.asm moves the description rows to a 14 px
 max_px = 416   # S08: the longest Japanese row (26 cells x 16 px); seen in PPSSPP: the same description box
 max_lines = 3  # S08 part 6: asm/menus.asm, as ITEM
 [system.MONK]
-# max_px =    # S08: unset until the box (and whether it is vertical) is seen in PPSSPP
+max_px = 136   # S08 part 7, seen in PPSSPP: the bio pane (x 136-278, y 88-192) holds 5 Japanese rows of 8 cells; asm/menus.asm moves English rows to x 140, y 89, 17 px apart; drawn dark, so plain twins
+plain = true
+max_lines = 6  # S08 part 7: six 17 px rows end inside the pane
 [system.FOOD]
 max_px = 416   # S08: the longest Japanese row (26 cells x 16 px); not yet seen in PPSSPP
 [system.INSE]
