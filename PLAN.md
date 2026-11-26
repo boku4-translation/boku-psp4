@@ -13,7 +13,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | T1 | M1 | Test trim (mutation testing) | todo |
 | S06 | M2 Text | Latin font and VWF | done |
 | S07 | M2 | Translation pipeline: TSVs, `build --lang`, `lint`, `reader`, `states` | done |
-| S08 | M2 | Story bible, glossary, system text, Latin name-entry keyboard (D-007.3) | doing |
+| S08 | M2 | Story bible, glossary, system text, Latin name-entry keyboard (D-007.3) | done |
 | S09 | M2 | Translation draft: the whole game in one session, in parts if needed (D-007.2) | todo |
 | S10 | M2 | Independent review pass over the whole draft (D-007.2) | todo |
 | S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | todo |
