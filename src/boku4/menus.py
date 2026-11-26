@@ -45,6 +45,9 @@ SWEEPS: dict[str, tuple[Path, list[str], list[str]]] = {
     "desk-item": (BASE_STATE, [], ["square:2.5", "right:1", "right:1", "right:1", "up:1", "right:1:pointer",
                                    "circle:4:guide", "down:1:item2"]),
     "desk-insect": (BASE_STATE, [], ["square:2.5", "right:1", "up:1:pointer", "circle:4:insects"]),
+    "desk-config": (BASE_STATE, [], ["square:2.5", "left:1.2", "left:1.2", "left:1.2", "left:1.2", "up:1.2:pointer",
+                                     "circle:4:config", "down:1.5:row2", "down:1.5:row3", "down:1.5:row4",
+                                     "circle:3:open"]),
     "desk-eraser": (BASE_STATE, [ERASER_OK], ["square:2.5", "left:1", "left:1", "left:1", "circle:4:erasers",
                                               "right:2", "right:2", "right:2", "right:2:no5", "circle:3:poster"]),
 }

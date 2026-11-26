@@ -4,13 +4,13 @@ CONF:002:001		Time Speed
 # NOTE "how fast time passes" in the game day.
 CONF:002:003		Tank
 CONF:002:004		Passwords
+CONF:002:005		{empty}
+# NOTE The "5" of both 50-yen rows is its own text (005, a full-width digit shared with other menus), drawn at a fixed x before 006/007 (seen in PPSSPP, S08 part 8). English pieces would leave a gap ("5  0-Yen"), so this occurrence draws nothing and 006/007 hold the whole name, one cell to the right of the other rows.
 CONF:002:006		50-Yen Game 1
-# UNSURE the Japanese reads "0-yen game 1": the "5" is missing from the string (maybe drawn separately, or a slip). The game elsewhere has only the 50-yen game at Yoshida's. If the 5 is drawn by the menu, this should be "0-Yen Game 1".
 CONF:002:007		50-Yen Game 2
-# UNSURE same as 006.
-CONF:002:008		N
-# NOTE 008-010 spell "NEW" one letter per item (a new-option marker, by the look of it).
-CONF:002:009		E
-CONF:002:010		W
-CONF:002:011		Bug Marks
+CONF:002:008		NEW Bug Marks
+# NOTE 008-011 are pieces at fixed x ("N", "E", "W", then the rest; seen as "N E W Bug Marks" in PPSSPP): the whole label sits in 008, 009-011 draw nothing.
+CONF:002:009		{empty}
+CONF:002:010		{empty}
+CONF:002:011		{empty}
 CONF:002:012		Messages
