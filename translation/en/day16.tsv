@@ -1,122 +1,151 @@
 id	speaker	text
-C05000:010:00		
-C05000:010:01		
-C05000:010:02		
-C05000:010:03		
-C05000:011:00		
-C05000:011:01		
-C05000:011:02		
-C05000:011:03		
-C05000:012:00		
-C05000:012:02		
-C05000:013:00		
-C05000:013:02		
-C05000:014:00		
-C05000:014:02		
-C05000:015:00		
-C05000:015:01		
-C05000:015:02		
-C05000:015:03		
-C05000:015:04		
-C05000:015:05		
-A03000:020:00		
-A03000:020:01		
-A03000:020:03		
-A03000:020:04		
-A03000:020:05		
-A03000:020:06		
-A03012:005:00		
-A03012:005:01		
-A03012:005:02		
-A03012:005:03		
-A03012:005:04		
-A03012:005:05		
-A03012:005:06		
-A03012:005:07		
-A03012:005:08		
-A03012:005:09		
-A03012:005:10		
-A03012:005:11		
-A03012:005:12		
-A03012:005:13		
-A03200:010:00		
-A03200:010:01		
-A03200:011:00		
-A03200:011:01		
-A03200:011:02		
-A03200:012:00		
-A03200:012:01		
-A03200:013:00		
-A03200:027:00		
-A03200:028:00		
-A04200:007:00		
-A04200:008:00		
-A04200:010:00		
-A04200:010:01		
-A04200:011:00		
-A04200:011:01		
-A10200:002:00		
-A10200:002:01		
-A10200:002:02		
-A10200:003:00		
-A10200:003:01		
-A10200:003:02		
-A10200:004:00		
-A10200:004:01		
-A10200:005:00		
-A10200:015:00		
-A10200:016:00		
-B03000:002:00		
-B03000:003:00		
-B03000:004:00		
-B03000:005:00		
-B03000:006:00		
-B03000:007:00		
-B03000:008:00		
-B03000:009:00		
-B03000:010:00		
-B03000:010:02		
-B03000:010:04		
-B03000:011:00		
-B03000:011:01		
-B03000:011:02		
-B03000:012:00		
-B03000:013:00		
-B03000:013:01		
-B03000:013:02		
-B03000:014:00		
-B03000:014:01		
-B03000:014:02		
-B03000:015:01		
-B03000:015:02		
-B03000:016:00		
-B03000:016:01		
-B03000:016:02		
-B03000:017:00		
-B21200:006:01		
-B21200:007:01		
-B21200:008:01		
-B21200:009:01		
-B21200:010:01		
-B21200:011:01		
-B21200:011:02		
-C03000:002:00		
-C03000:002:01		
-C03000:002:02		
-C03000:003:00		
-C03000:003:01		
-C03000:003:02		
-C03000:004:00		
-C03000:004:01		
-C03000:004:02		
-C03000:004:03		
-C03000:004:05		
-C03000:004:06		
-C03000:004:07		
-C03000:004:08		
-D19000:000:00		
-D19000:000:01		
-D19000:001:00		
-D19000:001:01		
-D19000:001:02		
-D19000:001:03		
+C05000:010:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Maybe it's you, brat. Are you the cause?
+# NOTE the skipper's recount suspects (C05000:010-014) all open "I knew it, the number of kids doesn't add up." (bible Callbacks); keep the mystery (bible 4.2)
+C05000:010:01	Boku	Huh? I didn't do anything.
+C05000:010:02	Seventy-Five	Th-that so? Then that's fine, but...
+C05000:010:03	Boku	Old man, get a grip!
+C05000:011:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Maybe the cause is Junior.
+C05000:011:01	Boku	Why?
+C05000:011:02	Seventy-Five	That kid's really quick on his feet, // so he must know the ninja trick of splitting himself in two.
+# NOTE bunshin no jutsu, the ninja clone technique, said plainly
+C05000:011:03	Boku	Huh?
+C05000:012:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, if it comes to that, the cause can only be Pettan.
+C05000:012:02	Seventy-Five	That one's a scary brat. // Once he snuck onto my boat // and tried to sink it by drilling a hole in the bottom.
+C05000:013:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, maybe Taiyo's the culprit.
+C05000:013:02	Seventy-Five	Ever since he was little, he's been good at fooling me.
+C05000:014:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, Tomoko's looking suspicious.
+C05000:014:02	Seventy-Five	A pretty girl with black hair, that alone makes her kind of suspicious, doesn't it.
+C05000:015:00	Seventy-Five	Hmm, it's still weird.
+C05000:015:01	Boku	What is?
+C05000:015:02	Seventy-Five	Well, the number of kids hanging around. // Every time I count, it's different.
+# NOTE callback: the kids count seven, the skipper six (A03000:025:02)
+C05000:015:03	Boku	Isn't that 'cause I came?
+C05000:015:04	Seventy-Five	Huh, could that be it?
+C05000:015:05	Boku	Old man, get more of a grip.
+A03000:020:00	Boku	Oh yeah, when are my Father and Mother going back home?
+# NOTE Boku's stiff chichi, haha (D-009.2), as A03106:006:05
+A03000:020:01	Father	Today.
+A03000:020:03	Sis	I'm going too.
+A03000:020:04	Mother	Do you want to come home with us too?
+A03000:020:05	Father	Either way, there won't be any bullet-train seats left now.
+A03000:020:06	Mother	Oh, right.
+A03012:005:00	Aunt	Yesterday's bon dance sure was lively.
+A03012:005:01	Taiyo	If the kiddo hadn't run away, it would've been even livelier. // What a letdown.
+A03012:005:02	Boku	Sorry.
+A03012:005:03	Taiyo	Well, no matter who challenges me, nobody's a match for yours truly.
+A03012:005:04	Kimiko	You were pretty cool.
+A03012:005:05	Taiyo	Ehehe, right?
+A03012:005:06	Kimiko	Boku, you were cool.
+A03012:005:07	Taiyo	Tch, I lost at the drum, // but I'm never losing at anything else!
+# NOTE callback: the rivalry redeclared (bible 4.3, A16200:004:00)
+A03012:005:08	Aunt	Come to think of it, during the lantern floating, a ship's whistle was sounding. // Usually it's only on New Year's Eve.
+# NOTE callback: the 108 whistles at New Year (A03107:007:05) and the whistle Kayo-chan heard (B02201:002:23). Serious from here (bible tone notes)
+A03012:005:09	Uncle	He lost his parents and his relatives too, in August, the year the war ended.
+A03012:005:10	Kimiko	Who was sounding the whistle?
+A03012:005:11	Uncle	The fellow at Shiomachi Pier.
+# NOTE shiomachi sanbashi sa: Uncle names the skipper by his pier, as at A03007:005:00 (glossary, Shiomachi Pier)
+A03012:005:12	Boku	Seventy-Five?
+A03012:005:13	Uncle	Yeah, that's right.
+A03200:010:00	Kayo-chan	Auntie's going home tomorrow. // Next time we meet, call me Kayo-chan, okay?
+# NOTE callback: "Call me Kayo-chan, the way my friends do" (A04201:001:02)
+# JOKE she calls herself obachan (auntie) and in the same breath asks to be called the cute Kayo-chan; "Auntie's" keeps the contrast
+A03200:010:01	Boku	Okay, got it, Kayo-chan!
+A03200:011:00	Kayo-chan	I hear you're trying to solve the mystery of the old pirates?
+A03200:011:01	Boku	They're not pirates, they're suigun. That's what Uncle says.
+# NOTE callback: Uncle's "they're not pirates! Call them suigun!" (A03200:046:09)
+A03200:011:02	Kayo-chan	Oh, that's just what my husband says.
+A03200:012:00	Uncle No. 2	Your uncle's going home tomorrow. // You must remember my name by now, surely?
+# NOTE running gag: nobody remembers his name (bible 2); A03200:013:00 asks the same question
+A03200:012:01	Boku	...What was it again?
+A03200:013:00	Uncle No. 2	Do you remember my name?
+A03200:027:00	Aunt	When I was a kid, relatives all getting together like this // was so much fun.
+A03200:028:00	Aunt	Boku, your dad and mom went home ahead of you, // but aren't you lonely?
+# NOTE Aunt says otousan, okaasan, "your dad and mom", as A03106:006:04
+A04200:007:00	Grandma	Tomorrow, Kayo-chan and the others go home... // It'll be lonely, won't it.
+A04200:008:00	Grandma	Maybe I ate a bit too much dinner...
+A04200:010:00	Boku	Hey, how many suigun maps were there altogether?
+A04200:010:01	Uncle	Five. // This is important, so don't you forget it.
+# NOTE callback: "five old maps" (A03200:046:13)
+A04200:011:00	Boku	Hey, Uncle, about the suigun maps... // if you collect them all, do you really get the treasure?
+A04200:011:01	Uncle	Yeah, pretty much. // But there's a rumor that an even deeper mystery comes into view...
+A10200:002:00	Manga Big Sis	Have you found the closet passage yet? You know the one.
+# NOTE callback: the shared closet (A15000:017:00)
+A10200:002:01	Boku	Of course!
+A10200:002:02	Boku	Huh? Wh-what are you talking about?
+A10200:003:00	Manga Big Sis	Well now, here we are gathered, we who shall carry the next generation, // to discuss the matter of the inheritance...
+A10200:003:01	Boku	...What are you talking about?
+A10200:003:02	Kimiko	The leftover ohagi, the sweet rice balls.
+# NOTE ohagi: first use in dialogue, in-line gloss (glossary)
+# JOKE Noa's grand "inheritance" talk is about leftover sweets; kept
+A10200:004:00	Boku	Hey, Kimiko... // didn't you really want to go home with your mom?
+A10200:004:01	Kimiko	Yes, but... I've already decided, so it's all right.
+# NOTE she decides to stay at A03114:006 (Day 17 in the file split; the placement is the heuristic's)
+A10200:005:00	Kimiko	This year's obon was quite fun, wasn't it.
+A10200:015:00	Taiyo	Kimiko... // good thing you didn't end up going home.
+A10200:016:00	Taiyo	Kiddo, if you slack off too much, // you won't do well at the bug sumo contest on the 25th.
+B03000:002:00	Tomoko	The other night was so sudden, it startled me... // Running into you in a place like that... // I thought you were a suigun ghost, Boku...
+# NOTE callback: the night in the bamboo grove (B16200:001)
+B03000:003:00	Tomoko	There's a bowling alley across the harbor. Did you know? // It was a great big bowling alley, // but now it's closed down...
+B03000:004:00	Tomoko	Fish are mysterious, aren't they. // How do they sleep at night? // If they fell asleep in the water, I'd think they'd drown...
+B03000:005:00	Tomoko	How big does sand have to be before it's called sand, I wonder? // If you look closely, it's just a heap of tiny, tiny pebbles...
+B03000:006:00	Tomoko	Sometimes bits of glass worn round by the waves wash up on the beach. // They're as pretty as jewels.
+B03000:007:00	Tomoko	No matter how big a sand mountain you build, // the next day it's gone. // Mysterious, isn't it...
+B03000:008:00	Tomoko	When you play on the beach, before you know it the tide comes in, // and the spot where you were sitting is in the sea. // How mysterious...
+B03000:009:00	Tomoko	My father is a terrible worrier. // So he can save me right away if I ever drown in the sea, // he sometimes practices diving in the bath. // Hard to believe, isn't it.
+# NOTE callback: Tomoko hides things so her worried father won't fret (B16200:000:11)
+B03000:010:00	Mame	Huh, so that's how the stars lined up...
+B03000:010:02	Mame	You met someone somewhere at night and talked about a secret, didn't you.
+B03000:010:04	Mame	So chance is what matters most, huh.
+B03000:011:00	Mame	The other day I rode the ferry with Princess Tomoko. // I don't know why, but Mame got to ride for free.
+B03000:011:01	Boku	How come?
+B03000:011:02	Mame	Mysterious, isn't it. // For some reason, the captain never notices Mame...
+# NOTE senchou-san, "the captain", as B03000:018:210; a zashiki-warashi clue, kept ambiguous (bible 4.2)
+B03000:012:00	Mame	Sometimes there are bugs in the sand and the dirt... // in heat like this, don't they get roasted? // Mysterious.
+B03000:013:00	Mame	Hey, boys sometimes catch crabs around here... // what do they catch them for?
+B03000:013:01	Boku	That's for putting in girls' shoes, // or down the backs of their swimsuits.
+B03000:013:02	Mame	...
+B03000:014:00	Mame	I played rock-paper-scissors with a crab just now.
+B03000:014:01	Boku	How'd it go?
+B03000:014:02	Mame	Scissors and scissors, a tie... // but that it was the result of a serious match... // I could never, ever say that.
+# JOKE a crab can only throw scissors (its claws); kuchi ga sakete mo ienai (I wouldn't say it even if my mouth were torn) is "I could never, ever say that", word-identical at B03000:015:02
+B03000:015:01	Boku	Did you win?
+B03000:015:02	Mame	...That I threw paper against a crab and lost... // I could never, ever say that.
+B03000:016:00	Mame	Aww, if I stay somewhere like this for long, // I'll get sunburned.
+B03000:016:01	Boku	Then go sit in the shade.
+B03000:016:02	Mame	But the waves come up close here, // so the sand's damp and feels nice.
+B03000:017:00	Mame	Summer beach sand gets hot enough to burn you, // but at the water's edge it's wet, so it's not so hot. // I recommend it!
+B21200:006:01	Seventy-Five	Lately, mikan have been disappearing from the orchard out back. // There's still more than three months till they're ripe. // Who on earth is eating them, I wonder?
+# NOTE the green-mikan thief thread (B21200:005:01, D08001:011:00)
+B21200:007:01	Seventy-Five	There's a mikan orchard behind my place, // and the school field's right next to it, // so I'm always on edge // that the kids'll get up to mischief.
+B21200:008:01	Seventy-Five	The Shiroyas' house on Acchi Island has a mighty fine storehouse. // If you haven't been inside yet, // ask the lady there and she'll show you. // It's so grand, you'll be moved!
+B21200:009:01	Seventy-Five	Who's that, in the middle of the night? // Sailors get up early, you know. Let me sleep already.
+# NOTE stock "Sailors get up early" (B21200:015:03)
+B21200:010:01	Seventy-Five	In the daytime, an old friend's been visiting the Yoshidas, it seems. // Did you know?
+B21200:011:01	Seventy-Five	Your uncle came asking me something. // Did something happen at the Shiroyas' on Acchi Island?
+B21200:011:02	Boku	...I dunno.
+C03000:002:00	Taiyo	I think Princess Tomoko holds the key to the mystery.
+C03000:002:01	Junior	Why?
+C03000:002:02	Taiyo	'Cause, like what happened here the other day... // the people on Acchi Island just have way too many mysteries.
+C03000:003:00	Taiyo	What Tomoko's mom and dad were saying the other day... // that's a real mystery, huh...
+C03000:003:01	Pettan	Yeah, for sure.
+C03000:003:02	Junior	The more you think about it, the deeper the mystery gets.
+C03000:004:00	Taiyo	Huh? It's Postal Beard.
+C03000:004:01	Postal Beard	All the same, a baby, all of a sudden... // ...it's a problem.
+# NOTE the baby misunderstanding starts here (bible 4.3); callback: which house raises the baby (A03000:016:14)
+C03000:004:02	Mayumi	Well, it's up to them, so it can't be helped.
+C03000:004:03	Postal Beard	I suppose so.
+C03000:004:05	Junior	Hey, hey, that lady just now is Princess Tomoko's mama, right?
+C03000:004:06	Pettan	Yeah. From the house where Pretty Lady's staying.
+# NOTE Bijin-chan, the kids' secret name for Sayuri: "Pretty Lady" (glossary), again at A03000:038:03 and C01000:005:00
+# UNSURE glossary Bijin-chan: "Pretty Lady" pending review
+C03000:004:07	Junior	A baby... what's that about?
+C03000:004:08	Taiyo	Who knows.
+D19000:000:00	Uncle No. 2	Kimiko, before I knew it, you've grown so big.
+D19000:000:01	Kimiko	I ate a little too much over summer vacation...
+# JOKE he means grown up, she hears grown fat; kept
+D19000:001:00	Uncle No. 2	Going on a date with my own daughter like this once in a while is nice, isn't it.
+# NOTE callback: the diary "Kimiko and her papa were on a date" (DIAC:457)
+D19000:001:01	Kimiko	Huh? What's a date?
+D19000:001:02	Uncle No. 2	This way, we can also confirm the differences // in how we each see things.
+# JOKE he answers her question with a stiff, grown-up non-answer; kept
+D19000:001:03	Uncle No. 2	This way, we can also confirm the differences in how we each see things.
