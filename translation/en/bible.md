@@ -443,6 +443,19 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | F24000:000:14 | F24000:000:15 | Pettan's "shellfish" for "selfish" (asekusai for mizukusai), Junior corrects |
 | A03000:035:05 | A03000:035:07 | "donation" taken for an animal / "a donkey?" / "I could eat a horse" |
 | D06000:001:14 | D06000:001:15 | "thanks, big sister" / "Oh my!" (the Mayumi big-sister gag) |
+| A03000:018:03 | A03000:018:04 | Aunt hears "team" as a secret outfit; Grandma: "a team that gets up to some real wickedness" |
+| C08002:014:00 | C08003:014:00 | "And now, our summer vacation tradition! // I declare open... the 7th Bug Sumo ... Main Tournament, hosted by the Shiomachi Pier Under-the-Bridge Base!": same shape for team and singles |
+| A05000:003:00 | A05000:006:00 | Grandma's veranda lines all open "When I sit here," (A05000:003-006) |
+| A07200:002:00 | A07200:004:00 | Grandma's youth stories all open "When Grandma was young," (A07200:002-004) |
+| A06200:005:00 | A06200:007:00 | "Aunt, you were eating ice cream again, weren't you?" (also A06200:006:00) |
+| A03000:016:22 | C01000:000:01 | Sayuri's bag of "tank tops" / the brothers' new tank tops (B05200:032:00, B05000:002:06-08) |
+| A03000:016:15 | DIAC:479:000 | "one more puppy" / "The baby turned out to be puppies" |
+| B05100:094:00 | B05100:096:00 | Kimiko's three futures end "...that's what Mame says" (B05100:095:00 opens "Mame says") |
+| C08000:038:00 | C08000:062:00 | Junior and Pettan both catch "pardner" and both deny it |
+| C08000:111:15 | C08000:112:05 | "And so, we're all fired up again today! // Everyone, to your posts!" |
+| C08000:110:07 | C08004:000:22 | "And so, we took (we've taken) the photo, and we're all fired up! // Everyone, to your posts!" (Boku, then Taiyo) |
+| C08004:000:06 | C08004:000:16 | the skipper's "For the memory of everyone's youth!" / the chorus "For everyone's summer vacation memories!" |
+| A03200:042:09 | A03200:044:09 | Day 28: "this time we won't meet up on the way" / Day 11: "first, wait for me in front of the post office" |
 
 ## 6. Tone notes
 
@@ -567,6 +580,19 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | B21200:003:02 | "the number of people is dropping" taken as people stopping being people | literal | kept |
 | A03000:037:07 | turtle names Kamekichi, Super Kametaro (kame = turtle), or Kimiko | names kept (glossary) | kept |
 | A03200:043:04 | Aunt's youkai antenna (GeGeGe no Kitaro's ghost-sensing hair) | "My yokai antenna went ping-ping" | kept |
+
+### Map script, Days 25 to 29 (S09 B7), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03000:018:03-04 | dantai is a sports team and an organization: Aunt hears a secret outfit, Grandma a gang | "What's this 'team'?" / "a team that gets up to some real wickedness" | kept |
+| A07200:003:01-02 | chikuonki (gramophone) heard as akachinki (red antiseptic); Grandma: it does sound similar | "A gramophone? Is that a phone for grammas?" / "it does sound a bit like one" | adapted |
+| A10000:006:01-02 | doma (earthen-floor room) backwards is mado (window): "the opposite of a window?" | "Doma? ...Is that a little dome?" (sound-alike; no English reversal found) | adapted |
+| A03000:016:17 | hanbun-zutsu, sharing the litter "half each", sounds like halving puppies | "splitting them half and half seems so cruel" | kept |
+| C08000:061:00-02 | Pettan says his own name pettan-pettan for hetoheto (worn out), calls it originality | "pettan-pettaned out" / "Don't you mean tuckered out?" | adapted |
+| A03200:042:08 | Uncle "lands" Boku like a fish: hai, iccho tsureta | "There we go, one hooked!" | kept |
+| C08000:006:00 | naisu (nice) / nasu (eggplant) | "Nice, not rice. Nice." | adapted |
+| C08000:030:00 | rokkaa is both rocker and locker | "like a rocker. And I don't mean a rocking chair." | adapted |
+| C08004:000:01-02 | sankyaku ("three legs") = tripod; "then what's the old man?" | "Three legs, so it's a tripod." / "Then what about you, old man?" (cheek unspoken) | kept |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

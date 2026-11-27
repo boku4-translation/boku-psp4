@@ -173,6 +173,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | onigiri | food | rice balls | B05000:037:08 | |
 | ohagi | food | ohagi (sweet rice balls) | A03000:046:00 | gloss once; first dialogue gloss A10200:003:02 "ohagi, the sweet rice balls" |
 | jetto saidaa | item | Jet Cider | B17000:004:08 | a soda |
+| ranningu shatsu / shatsu | clothes | tank top(s) | A03000:016:22 | the sleeveless tops Sayuri brings the Yoshida brothers; every later shatsu in that thread is "tank top" (B05200:032, B05000:002:06-08, C01000:000) (S09 B7) |
 | monsutaa choko | item | Monster Chocolate | SYS14:005:07 | comes with a mon-keshi |
 | midori-iro no mikan | item | green mikan (unripe tangerine) | B22000:000:00 | stolen from orchards: a running mystery |
 | mikan | fruit | mikan (tangerines) | B24000:000:04 | winter crop; ura-doshi/omote-doshi = off-year/on-year (D08000:015:11) |

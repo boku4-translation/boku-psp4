@@ -1,75 +1,95 @@
 id	speaker	text
-C05000:003:00		
-C05000:003:01		
-C05000:003:02		
-C05000:004:00		
-C05000:004:01		
-A03000:018:02		
-A03000:018:03		
-A03000:018:04		
-A03200:055:02		
-A03200:055:03		
-A03200:055:04		
-A03200:055:05		
-A03200:055:06		
-A03200:055:07		
-A03200:055:08		
-A03200:055:09		
-A03200:055:10		
-A03200:055:11		
-A03200:055:12		
-A03200:055:13		
-A04000:003:00		
-A04000:004:00		
-A04000:005:00		
-A04000:006:00		
-A05000:002:00		
-A05000:003:00		
-A05000:004:00		
-A05000:005:00		
-A05000:006:00		
-A06200:003:00		
-A06200:003:01		
-A06200:004:00		
-A06200:004:01		
-A06200:004:02		
-A06200:005:00		
-A06200:005:01		
-A06200:006:00		
-A06200:006:01		
-A06200:007:00		
-A06200:007:01		
-A07200:001:00		
-A07200:002:00		
-A07200:002:01		
-A07200:002:02		
-A07200:003:00		
-A07200:003:01		
-A07200:003:02		
-A07200:004:00		
-A07200:004:01		
-A07200:004:02		
-A07200:005:00		
-A07200:005:01		
-A07200:005:02		
-A10000:003:00		
-A10000:004:00		
-A10000:005:00		
-A10000:006:00		
-A10000:006:01		
-A10000:006:02		
-A10000:007:00		
-B34001:002:00		
-B34001:002:01		
-B34001:002:02		
-B34001:002:03		
-B34001:002:04		
-B34001:002:05		
-B34001:002:06		
-B34001:002:07		
-C08002:014:00		
-C08002:014:01		
-C08002:014:02		
-C08002:014:03		
-C08002:014:04		
-C08002:014:05		
+C05000:003:00	Seventy-Five	I hear there's a bug sumo contest again today. // Two days in a row... what on earth do you even do?
+# NOTE hub line for the singles day (Day 26); the Day 25 line is C05000:004:00
+C05000:003:01	Boku	Heh! I can't tell you, old man.
+C05000:003:02	Seventy-Five	Argh, how infuriating.
+# NOTE hara tatsu, "infuriating", as the stock line (glossary) and Taiyo's B17000:002:13
+C05000:004:00	Seventy-Five	I hear today's the bug sumo contest. // Well, no way you'll get a good result, though.
+C05000:004:01	Boku	Hmph! You don't even know how good I am...
+A03000:018:02	Taiyo	Listen, today's the team contest at the sumo tournament, got it?
+A03000:018:03	Aunt	Oh, I heard that, I heard that! Plotting mischief! // What's this "team"? Is it a secret? // What are you kids scheming?
+# JOKE dantai is both a sports team and an organization; Aunt hears Taiyo's whisper as a secret outfit and Grandma (:04) takes it as a gang. English "team" carries the same slide. akuji no soudan, "plotting mischief", as Grandma's A03005:010:06. Callback: "busted again" (A03000:017:03)
+A03000:018:04	Grandma	If it's a secret team, // it must be a team that gets up to some real wickedness.
+A03200:055:02	Boku	I found out an amazing secret today.
+A03200:055:03	Aunt	Huh? What kind of secret?
+A03200:055:04	Boku	On the school roof, see...
+# NOTE callback: the base kids show him the way up (B34001:002, DIAC:498)
+A03200:055:05	Taiyo	Hey, don't tell them that!
+A03200:055:06	Uncle	Taiyo, your mother and father were both born and raised on this island. // You think we wouldn't know about that by now?
+A03200:055:07	Aunt	You mean the path that goes up to the top of Mount Ookochi?
+# NOTE Ookochi-yama as "Mount Ookochi" (glossary); callback B34001:002:07 (bible Callbacks)
+A03200:055:08	Taiyo	Tch, even Honored Mother...
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03200:055:09	Kimiko	Never mind that. Shouldn't you tell them you won the championship?
+A03200:055:10	Boku	I won the bug sumo championship.
+# NOTE yuushou, "won the championship", as the diary DIAC:168 / 478
+A03200:055:11	Aunt	Wow! That's amazing. // Congratulations, Boku!
+A03200:055:12	Uncle	Congrats, kiddo. You did it, huh.
+A03200:055:13	Grandma	That's my grandkids for you!
+A04000:003:00	Manga Big Sis	I heard. Top of the class, huh... // Oh, I mean at the bug sumo contest.
+A04000:004:00	Manga Big Sis	Even after I go back to school, I think I'll remember our living room now and then... // A really nice breeze comes in here, you know.
+A04000:005:00	Manga Big Sis	A really nice breeze comes in here from the veranda... // Aah, I finally got up, and now I'm getting sleepy again.
+A04000:006:00	Manga Big Sis	Oh, could you not stand there? // A nice breeze comes in from the veranda...
+A05000:002:00	Grandma	Did you enjoy the bug sumo contest? // I hear you won an awful lot.
+A05000:003:00	Grandma	When I sit here, I can feel the winds of every season, all year round. // The summer sea has a strong sun, but the breeze is lovely.
+# NOTE the four veranda lines (A05000:003-006) open with the same "When I sit here,"
+A05000:004:00	Grandma	When I sit here, sometimes the boatman who lives out back calls out to me from his boat. // "Granny, you still alive?" he says. // What a rude fellow.
+# NOTE sendou, "the boatman": the skipper, Seventy-Five, who lives behind the house (glossary)
+A05000:005:00	Grandma	When I sit here, everyone who passes on the road out front calls out to me. // Out in the country, the front garden is a little social club, you know.
+A05000:006:00	Grandma	When I sit here, I can see every single ship going by on the sea. // Right now it's a bit of a rush hour...
+A06200:003:00	Aunt	...So in the end, you solved every mystery. // Boku, you really are something.
+A06200:003:01	Boku	But the mystery of your ice cream, Aunt... // that's the one I still haven't solved!
+# NOTE callback: the ice-cream thread (A06200:011:03, bible Callbacks)
+A06200:004:00	Aunt	Oh! Did you see me again?
+A06200:004:01	Boku	...Huh? See what?
+A06200:004:02	Aunt	...You really are a kind boy, Boku.
+A06200:005:00	Boku	Aunt! You were eating ice cream again, weren't you?
+# NOTE callback: same shape as A06200:009:00 ("Aunt, you were eating something again, weren't you?")
+A06200:005:01	Aunt	Oh, what's the harm! // It's my one and only luxury!
+A06200:006:00	Boku	Aunt! I knew it, you were eating ice cream, weren't you?
+A06200:006:01	Aunt	...Oh, I'm sorry. // Whenever you catch me, it's always the very last one... // There's none left today. Sorry...
+A06200:007:00	Boku	Aunt, you were eating ice cream again, weren't you?
+A06200:007:01	Aunt	Huh? I... wasn't.
+A07200:001:00	Grandma	My, you solved every one of the suigun mysteries! // Grandma couldn't make heads or tails of it. // Oh, and the stories from when Grandma was young... tomorrow, okay...
+# NOTE callback: "come back tomorrow" for her youth stories (A07200:005:01)
+A07200:002:00	Grandma	When Grandma was young, // there wasn't a single traffic light anywhere around here.
+# NOTE the three youth stories (A07200:002-004) open with the same "When Grandma was young,"
+A07200:002:01	Boku	Huh? I don't think there are any traffic lights now either.
+A07200:002:02	Grandma	...Come to think of it, you're right.
+A07200:003:00	Grandma	When Grandma was young, // there was no such thing as TV yet. // We had radios and gramophones, though.
+A07200:003:01	Boku	A gramophone? // Is that a phone for grammas?
+# JOKE chikuonki (gramophone) heard as akachinki (red antiseptic), a sound-alike; Grandma half agrees (:02). English: "gramophone" heard as a gramma-phone, and her "it does sound a bit like one" still works (D-009.13)
+A07200:003:02	Grandma	Hmm... // I suppose it does sound a bit like one...
+A07200:004:00	Grandma	When Grandma was young, // there were no refrigerators yet. // We had to go all the way to the ice shop to buy ice.
+A07200:004:01	Boku	Huh? If there weren't any refrigerators, // how did the ice shop make its ice?
+A07200:004:02	Grandma	Huh? Now that is a mystery...
+A07200:005:00	Boku	Hey, Grandma, tell me about when you were young.
+A07200:005:01	Grandma	Hm? Let's see... what was there, now... // ...I'll think it over, so come back tomorrow.
+A07200:005:02	Boku	Okay, got it.
+A10000:003:00	Aunt	Boku, you did really well. Congratulations! // Oh, I mean the secret base's contest. // That makes a good memory, doesn't it!
+A10000:004:00	Aunt	When you kids go home, I'm going to be lonely... // Food really does taste better when you eat with lots of people.
+A10000:005:00	Aunt	The light pickles I make here, // I put them in the fridge as soon as they're done. // They're called oshinko, quick pickles: pickles you make with the summer heat.
+# NOTE oshinko, "quick pickles", the same gloss as A10000:011:00 (bible Callbacks)
+A10000:006:00	Aunt	Oh, by the way, Boku, did you know what a doma is?
+A10000:006:01	Boku	Doma? // ...Is that a little dome?
+# JOKE doma (the earthen-floor room) read backwards is mado (window), so Boku guesses "the opposite of a window". No English reversal works, so the English guess is a sound-alike house word, dome; Aunt's "not it, but good thinking" (:02) still fits. The room is glossed in the next line (A10000:007:00)
+A10000:006:02	Aunt	No, it's not. // But good for you, thinking of that.
+A10000:007:00	Aunt	This doma, the earthen-floor room, gets a breeze, // so it's nice and cool, isn't it?
+# NOTE doma, "the earthen-floor room" (glossary, the prophecy card B03000:018:34)
+B34001:002:00	Taiyo	Listen, this is really, really a secret!
+B34001:002:01	Boku	Okay! // Huh? The school's entrance is open.
+B34001:002:02	Pettan	Heh, good eye.
+B34001:002:03	Junior	Nice one.
+B34001:002:04	Taiyo	Yeah! Then go in there, // and climb the ladder right inside.
+B34001:002:05		I climbed the ladder, just as they told me. // And then...
+B34001:002:06		There, an untouched new world spread out before me... // And...
+B34001:002:07	Boku	Could this be...
+# NOTE callback: the "secret passage" for the champion (C08000:130:03); Aunt names it the path to Mount Ookochi (A03200:055:07)
+C08002:014:00	Taiyo	And now, our summer vacation tradition! // I declare open, in grand style, // the 7th Bug Sumo Team Contest Main Tournament, hosted by the Shiomachi Pier Under-the-Bridge Base! // Everybody ready?
+# NOTE tournament title formula as the preliminary (C08001:014:00) and the singles (C08003:014:00), bible Callbacks
+C08002:014:01	Kimiko	I-I'm so n-nervous, I think I might faint.
+C08002:014:02	Tomoko	Are you all right?
+C08002:014:03	Junior	What do I do if I need to pee?
+# NOTE callback: Junior's toilet worry at the preliminary (C08001:014:03-04); Pettan's answer keeps "sneak home"
+C08002:014:04	Pettan	I told you, that's the only time // you sneak home.
+C08002:014:05	Taiyo	And now, the team contest main tournament... // staaart!
