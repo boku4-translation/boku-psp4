@@ -1,83 +1,108 @@
 id	speaker	text
-A03013:013:02		
-A03013:013:03		
-A03201:010:02		
-A03201:010:03		
-A03000:002:00		
-A03000:002:01		
-A03000:003:00		
-A03000:003:01		
-A03000:003:02		
-A03000:003:03		
-A03000:004:00		
-A03000:004:01		
-A03010:005:00		
-A03010:005:01		
-A03010:005:02		
-A03010:005:03		
-A03010:005:04		
-A03010:005:05		
-A03010:005:06		
-A03010:005:07		
-A03113:005:02		
-A03113:005:03		
-A03113:005:04		
-A03113:005:05		
-A15000:005:00		
-A15000:005:01		
-A15000:006:00		
-A15000:006:01		
-A15000:006:02		
-A15000:007:00		
-A15000:007:01		
-A15000:007:02		
-A15000:007:03		
-B02201:002:00		
-B02201:002:01		
-B02201:002:03		
-B02201:002:05		
-B02201:002:07		
-B02201:002:08		
-B02201:002:09		
-B02201:002:10		
-B02201:002:11		
-B02201:002:12		
-B02201:002:13		
-B02201:002:14		
-B02201:002:15		
-B02201:002:16		
-B02201:002:17		
-B02201:002:18		
-B02201:002:19		
-B02201:002:20		
-B02201:002:21		
-B02201:002:22		
-B02201:002:23		
-B02201:002:24		
-B02201:002:25		
-B10000:011:00		
-B17000:000:00		
-B17000:000:01		
-B17000:000:02		
-B17000:000:04		
-B17000:000:05		
-B17000:000:06		
-B24001:000:00		
-B24001:000:01		
-B24201:005:00		
-B24201:005:01		
-B24201:006:00		
-B24201:006:01		
-B24201:009:00		
-B24201:009:01		
-B24201:010:00		
-B24201:010:01		
-B24201:013:00		
-B24201:013:01		
-B24201:014:00		
-B24201:014:02		
-B24201:014:04		
-B24201:014:06		
-B24201:014:07		
-B24201:014:12		
-B24201:014:13		
+A03013:013:02	Uncle	I can help you with the drum from the morning again today.
+A03013:013:03	Taiyo	Listen, tonight's the big drum showdown! // Don't you run away.
+# NOTE kessen, "showdown", as Uncle's A03013:015:08 ("the 15th is the showdown")
+A03201:010:02	Uncle	And so, once again, everyone, // please make your way to the school field!
+A03201:010:03	Taiyo	I'm not losing at the drum!
+A03000:002:00	Aunt	For taste, I like regular sea bream better than chinu, black sea bream.
+# NOTE chinu with the Japanese bracket gloss (kurodai) said in the line, as Uncle's B13002:002:01
+A03000:002:01	Kayo-chan	Oh, Boku, hello!
+A03000:003:00	Aunt	Oh, here comes the champion!
+A03000:003:01	Kayo-chan	Play us some cool drumming again next year, okay?
+A03000:003:02	Kayo-chan	It's not like here. Before kindergarten, // the parents hardly ever get a chance to meet each other.
+A03000:003:03	Aunt	So with kindergarten, the parents make more friends too.
+A03000:004:00	Aunt	That's why, when you make sea bream rice, // it's better to let it scorch a little.
+A03000:004:01	Kayo-chan	I see. I think I've got the knack now.
+A03010:005:00	Uncle	Today's the anniversary of the end of the war, huh.
+# NOTE shuusen no hi, End of War Day, August 15 (glossary); "the end of the war" as Grandma's A03107:007:00. Serious scene (bible tone notes): the lines' own humour is kept, nothing added
+A03010:005:01	Kimiko	Did the grandpa of this house go to the war?
+A03010:005:02	Grandma	Oh, he went. He was just past twenty, in the prime of his working years. // The boiler on the warship he was on was acting up a little, // and Grandpa's shipwright blood got all stirred up, // so even though it wasn't his line of work, he tried to fix it. // Then he missed his footing, and... the Episode of the Big Injury!
+# NOTE oo-kega no maki: Grandma tells the injury like the title of a story chapter; the joke is hers, kept
+A03010:005:03	Uncle No. 2	If he hadn't been sent to the hospital and had stayed on that ship, // he'd have been sunk off the Philippines. // You never know what'll turn out lucky in life, do you.
+A03010:005:04	Boku	So if Grandpa didn't have a job building ships, // he'd have died in the war, // and then you uncles wouldn't have been born?
+A03010:005:05	Grandma	That's right. And Taiyo, and Kimiko, and you too, Boku, // you wouldn't have been born either.
+A03010:005:06	Boku	Uh-huh. // Huh? Even us? Why?
+A03010:005:07	Uncle	Hey, somebody explain it to him.
+A03113:005:02	Uncle	Well now, after this comes the bon dance showdown!
+A03113:005:03	Aunt	Later in the evening, down at the beach, you can see the lantern floating too, lanterns for the dead set out on the water. // It's pretty!
+# NOTE seirei-nagashi: short in-line gloss as the skipper's C05000:016:00 (that hub line may come earlier or not at all); Kayo-chan explains it fully at B02201:002:03-05
+A03113:005:04	Kayo-chan	They do the lantern floating on the rivers, // but around here, the lanterns drift out into the sea too, don't they.
+# NOTE Kayo-chan is from Hiroshima (A03107:007:04), where the lanterns go down the rivers
+A03113:005:05	Grandma	After the war, every house started doing it, every year...
+# NOTE callback: Kayo-chan says the same at the beach (B02201:002:05)
+A15000:005:00	Boku	Hey, Manga Big Sis, what do you do inside the monster?
+A15000:005:01	Manga Big Sis	I get soaked in sweat and fight loneliness.
+A15000:006:00	Boku	Hey, Manga Big Sis, what do you do in the monster movie?
+A15000:006:01	Manga Big Sis	I'm inside the monster. // Pretty cool, huh!
+# NOTE callback: "The monster." (A03006:006:07)
+A15000:006:02	Boku	So that means... the monster ate you?
+# JOKE Boku takes "inside the monster" literally; kept
+A15000:007:00	Boku	Hey, Manga Big Sis, are you playing a monster?
+A15000:007:01	Manga Big Sis	Huh? Who told you that?
+A15000:007:02	Boku	Taiyo did.
+A15000:007:03	Manga Big Sis	How does he even know that?
+# NOTE callback: Taiyo told the family at A03006:006:05-07 (bible Callbacks A15000:007:02-03)
+B02201:002:00	Boku	Good evening.
+# NOTE serious scene (bible tone notes): played straight and quiet, no jokes added
+B02201:002:01	Kayo-chan	Good evening. // The lantern floating here is pretty too, isn't it.
+# NOTE callback: the skipper's tip (C05000:016:00)
+B02201:002:03	Kayo-chan	You know, at first // these were floated by families who'd lost someone in the past year.
+B02201:002:05	Kayo-chan	But from around when the war ended, // in some places, every house started doing it, every year.
+# NOTE same idea as Grandma's A03113:005:05
+B02201:002:07	Kayo-chan	Those are lives, you know.
+B02201:002:08	Boku	The lights, you mean?
+B02201:002:09	Kayo-chan	Mm... // All sorts of things have a life. // Watching the lights, I can't help thinking about that.
+B02201:002:10	Boku	...That's strange, huh.
+B02201:002:11	Boku	Ah!
+B02201:002:12	Kayo-chan	What is it?
+B02201:002:13	Boku	When I was little, // there was a dog in the neighborhood I was good friends with. I just remembered his name... // One day he died and was gone, // and I don't even know whether he has a grave or not.
+# NOTE callback: worded like the Day 1 narration B10000:026:11 ("One day he died and was gone... whether he had a grave or not")
+B02201:002:14	Kayo-chan	What was his name?
+B02201:002:15	Boku	Tora!
+# NOTE Tora-chan as "Tora", as B10000:026:10 (glossary); the name he could not remember at B10000:026:09
+B02201:002:16	Kayo-chan	That was the dog?
+# UNSURE sore tte inu?, read as her checking that Tora is the dog's name (tora means tiger); no tiger gloss added
+B02201:002:17	Boku	...Yeah.
+B02201:002:18	Boku	I ate lots of shrimp. // They came with dinner, tons and tons of them.
+B02201:002:19	Kayo-chan	Were they good?
+B02201:002:20	Boku	Yeah, but I feel sorry for them. // I've eaten plenty now, so that's enough.
+B02201:002:21	Kayo-chan	...Hee hee. I see.
+B02201:002:22		And then, maybe because Aunt Kayo said something, // from the next day on, those huge helpings of shrimp stopped showing up.
+# NOTE callback: the narrator's "shows up in huge helpings, again and again" (A03107:006:02). Kayo-oba-chan in the adult narration: "Aunt Kayo"; the label stays Kayo-chan
+B02201:002:23	Kayo-chan	There's a ship's whistle sounding over by the pier.
+# NOTE callback: the ships sounding their whistles 108 times since the war (A03107:007:05); Aunt: usually only on New Year's Eve (A03012:005:08)
+B02201:002:24	Boku	Uh-huh. I wonder who's doing it?
+B02201:002:25	Kayo-chan	It's a sad sound.
+# NOTE callback: the skipper lost his family in August 1945 (A03012:005:09)
+B10000:011:00	Grandma	Did you enjoy the bon dance? // It makes your body all bouncy, and it just starts moving by itself, doesn't it...
+B17000:000:00	Father	You and Taiyo and Kimiko, // you seem to be getting along well.
+B17000:000:01	Boku	Sort of.
+B17000:000:02	Mother	At this rate, you'd be just fine becoming a child of this house.
+# NOTE callback: Kimiko's fear of becoming "a child of this house" (A03114:006:01) and the diary "About me becoming a kid of this house" (DIAC:450)
+B17000:000:04	Father	Mm-hm. We'd better decide what to do soon.
+B17000:000:05	Boku	Whaaat!
+B17000:000:06	Mother	Then there'd be one less of us at home, and we'd save on food. // It's all good news.
+B24001:000:00	Uncle No. 2	Listen, with the drum, what matters is heart.
+B24001:000:01	Uncle No. 2	Oh, sorry. Not heart. Heartbeat.
+# JOKE ai (love) / maai (timing, the spacing between beats): he says the short word and corrects it to the longer one that holds it. English: heart / heartbeat, a drum word that holds the first word the same way (D-009.13)
+B24201:005:00	Uncle No. 2	Congratulations! You did great!
+B24201:005:01	Uncle No. 2	Too bad. And it was such a close match, too.
+B24201:006:00	Uncle No. 2	Come to think of it, your uncles had drum contests too, back in elementary school.
+B24201:006:01	Uncle No. 2	Big Brother always won, though.
+# NOTE aniki, Uncle: "Big Brother" as A03201:011:02
+B24201:009:00	Uncle	Oh, I'm really busy right now.
+B24201:009:01	Uncle	I said I'm really busy, geez.
+# NOTE same shape as B24201:011:00-01
+B24201:010:00	Uncle	Nervous, kiddo? Relax, relax.
+B24201:010:01	Uncle	Relax, relax.
+B24201:013:00	Taiyo	Go on, hurry up and go see the lantern floating. // It'll be over before you know it.
+B24201:013:01	Taiyo	It's on the beach in front of our house, y'know.
+B24201:014:00	Taiyo	Alright, you finally came! Then next up is the showdown!
+# NOTE callback: Uncle's offer of the last round (A03004:005:05)
+B24201:014:02	Manga Big Sis	Ahem! Your master of ceremonies for today, Noa. // In the red corner, weighing 366 and one-sixth pounds and a bit... // Brother Taiyo!
+# JOKE a boxing-ring announcement with absurd weights; Burazaa Taiyou is English in the Japanese, "Brother Taiyo" (glossary). Callback: she brags about her "English pronunciation" of pounds (B26201:004:04); word both alike
+B24201:014:04	Manga Big Sis	In the blue corner, weighing 23 and seven-thirds pounds and a bit... // our relative, Boku!
+B24201:014:06	Manga Big Sis	First up, Taiyo! Let the drumming begin!
+B24201:014:07	Taiyo	Here I go!
+B24201:014:12		That was what happened on that summer night.
+B24201:014:13	Taiyo	Okay, now go down to the beach and see the lantern floating. // It's super pretty. // Looks like Kimiko's mama's already there.

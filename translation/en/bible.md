@@ -419,6 +419,16 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B05000:058:23 | D04000:000:00 | "My name's still Hashimoto, you know" / she comes back "barging in as his wife" (UNSURE: thematic, not a fixed wording) |
 | A03112:006:02 | A03112:006:05 | "I'm Father", "I'm Mother", "I'm Little Sister", then Kimiko's "I'm Papa", "I'm Mama": one pattern |
 | A04201:001:02 | A04201:001:05 | Kayo-chan's one-time gloss ("the way my friends do") and "only call me Kayo-chan when you need me" |
+| A03113:005:05 | B02201:002:05 | "after the war, every house started doing it, every year": Grandma, then Kayo-chan at the beach |
+| A03113:005:03 | C05000:016:00 | lantern floating short gloss "lanterns for the dead set out on the water": same gloss on both, whichever comes first |
+| A03107:006:02 | B02201:002:22 | "huge helpings" of shrimp shown up / stopped showing up |
+| B17000:000:02 | DIAC:450:000 | "a child of this house" (Mother's joke) / the diary's "a kid of this house"; also Kimiko A03114:006:01 |
+| A03114:006:03 | DIAC:770:000 | Kimiko's "sense-of-whatever" and Boku's "Nonsense?" / "Kimiko and her sense of whatever. Nonsense!" |
+| C05000:010:00 | C05000:014:00 | each recount opens "I knew it, the number of kids doesn't add up." |
+| B03000:014:02 | B03000:015:02 | Mame's "I could never, ever say that": word-identical tail |
+| B05200:038:01 | AQ:025:004 | "giving big brother an iron club" / the password round "Give an ogre... an iron club" |
+| C03000:004:06 | C01000:005:00 | Bijin-chan as "Pretty Lady" (also A03000:038:03) |
+| A03012:005:01 | B24201:014:00 | the drum showdown; Taiyo's "if the kiddo hadn't run away" branch |
 
 ## 6. Tone notes
 
@@ -503,6 +513,24 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | A03013:014:07 | the money nembutsu, obon version: "today is obon, we all came" | starts as A03200:015:00, then "To-daaay is o-booon-da... Ev-ery-bo-dy came-to-seee-you..." | adapted |
 | A03013:014:10-16 | Uncle says grandpa died on a summer day; everyone corrects him in turn; Grandma: nobody's senile | literal, one short line each | kept |
 | B05000:038:00, B05000:046:00 | o-bon the festival and o-bon a serving tray; Mame "who knows everything" doesn't know | the tray meaning named in the line | adapted |
+
+### Map script, Days 15 to 19 (S09 B5), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03010:005:02 | Grandma tells Grandpa's lucky war injury like a story-chapter title (oo-kega no maki) | "the Episode of the Big Injury!" | kept |
+| B24001:000:00-01 | ai (love) corrected to maai (timing), the longer word holding the shorter | heart / heartbeat | adapted |
+| B24201:014:02, :04 | Noa's boxing-ring intro with absurd weights; "Brother Taiyo" in English | literal, weights in pounds | kept |
+| A15000:006:02 | "inside the monster" taken as eaten by it | literal | kept |
+| A03000:038:04 | Aunt's mock-posh miffed speech | "Well, I do declare, I find myself just a little vexed..." | kept |
+| A03114:006:03-06 | nantoka-kan filled in as yokan, shousoukan, tonchinkan (nonsense) | sixth sense / sense of dread / Nonsense? (matches DIAC:770) | adapted |
+| A04000:008:00 | Noa loves "this country" for the quiet | literal | kept |
+| B03000:014:02, B03000:015:02 | rock-paper-scissors with a crab (it only has scissors) | literal, "I could never, ever say that" | kept |
+| B03100:022:02 | "that thing on boys' bodies"... muscles | literal | kept |
+| B03100:023:00-01 | kyoujaku for kyojaku taishitsu (frail constitution) | "delegate constitution" / "delicate" | adapted |
+| D19000:000:01, D19000:001:01-02 | grown big heard as grown fat; "what's a date?" answered stiffly | literal | kept |
+| B05200:009:13 | oite iku (drop off) heard as left behind by mistake | "leaves it" / "left behind" | kept |
+| B05200:038:01 | oni ni kanabou with onii-chan for oni | "like giving big brother an iron club" (AQ:025 shape) | adapted |
+| A10200:003:00-02 | Noa's grand "inheritance" talk is leftover ohagi | literal | kept |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

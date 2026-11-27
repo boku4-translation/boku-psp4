@@ -40,7 +40,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Junior | nickname | Junior | B05200:056:05 | in katakana in the original, English already |
 | Yoshida Shouten (owner) | label | Mr. Yoshida | B05000:032:00 | label is the shop's name. Sayuri calls him "Yoshida-kun" (B05000:058:06) |
 | Hashimoto Sayuri | name | Sayuri | D04000:001:00 | the kids secretly call her "Bijin-chan" |
-| Bijin-chan | nickname | "Pretty Lady" (UNSURE) | A03000:038:03 | the kids' name for Sayuri ("beauty") |
+| Bijin-chan | nickname | "Pretty Lady" (UNSURE) | A03000:038:03 | the kids' name for Sayuri ("beauty"); also C03000:004:06, C01000:005:00 |
 | Shiroya Mayumi (born Aoike) | name | Mayumi | D08000:010:00 | first labelled "woman in kimono" (wasou no josei) |
 | Yuubin Hige | nickname, label | Postal Beard (D-009.6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
 | Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (D-009.6) | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
@@ -171,7 +171,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | mon-keshi shoubu | game | Rubber-Monster matches | C08005:001:23 | |
 | korokke | food | croquettes | B05000:032:01 | Yoshida's pride |
 | onigiri | food | rice balls | B05000:037:08 | |
-| ohagi | food | ohagi (sweet rice balls) | A03000:046:00 | gloss once |
+| ohagi | food | ohagi (sweet rice balls) | A03000:046:00 | gloss once; first dialogue gloss A10200:003:02 "ohagi, the sweet rice balls" |
 | jetto saidaa | item | Jet Cider | B17000:004:08 | a soda |
 | monsutaa choko | item | Monster Chocolate | SYS14:005:07 | comes with a mon-keshi |
 | midori-iro no mikan | item | green mikan (unripe tangerine) | B22000:000:00 | stolen from orchards: a running mystery |
