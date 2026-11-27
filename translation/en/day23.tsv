@@ -1,15 +1,25 @@
 id	speaker	text
-B17000:005:00		
-B17000:006:00		
-B17000:007:00		
-B17000:008:00		
-B17000:009:00		
-A03107:018:00		
-A03107:018:01		
-A03107:018:02		
-A03107:018:03		
-D08001:008:00		
-D08001:009:00		
-D08001:010:00		
-D08001:011:00		
-D08001:012:00		
+B17000:005:00	Postal Beard	I hear you were right there when the pond drained? // You mustn't do such dangerous things. // I was a little relieved, though, // to hear that Tomoko was off doing something else.
+# NOTE callback: her castle trip is kept from her worried father (B03200:001:00, bible Callbacks)
+B17000:006:00	Postal Beard	When the dam runs dry, // we have to save water on the toilet and the laundry, of course, // but even the kitchen water runs short. // It really is a problem.
+# NOTE the Japanese spells out the reading of kassui (drought) in brackets; the English says it plainly
+B17000:007:00	Postal Beard	With fine weather like this every single day, // delivering the mail is easy, so it's a real help. // But the problem is the drought. // The dam going empty... that's the one thing I worry about.
+# NOTE kassui with its bracket reading, as B17000:006:00
+B17000:008:00	Postal Beard	Boku, have you ever tried collecting stamps? // It's quite fun. // It's one of the few hobbies you can keep up even as a grown-up, you see.
+B17000:009:00	Postal Beard	Is your summer homework coming along? // My Tomoko never touches her homework until the last minute. // Honestly, what a problem.
+# NOTE uchi no Tomoko, "my Tomoko", as B17000:015:00
+A03107:018:00	Grandma	This month's full moon was quite lovely, wasn't it.
+# NOTE callback: "the full moon's around the 20th, or just after" (A03000:021:07), the full moon over the bamboo grove (B16200:000:02)
+A03107:018:01	Aunt	There's been even less rain than usual this year, // so maybe the air's dry.
+A03107:018:02	Uncle	Come to think of it, the Space Shuttle that launches next New Year // is going to carry a Japanese American for the first time, they say.
+# NOTE nikkeijin, a person of Japanese descent: Ellison Onizuka on Challenger (launched January 1986). 1985 reference kept (bible tone notes)
+A03107:018:03		That was about half a year // before the terrible Challenger disaster...
+# NOTE serious (bible tone notes): the adult narrator, played straight
+D08001:008:00	Mayumi	The pond draining gave me a shock, // but in exchange, I picked up a 100-yen coin I dropped last year, right on the bottom! // Lucky!
+D08001:009:00	Mayumi	Our Vivian just loves boys, // so stay and play with her, okay?
+# NOTE callback: the puppies' father is Ultra (A03000:016:19); a hint, kept plain
+D08001:010:00	Mayumi	Our Tomoko actually sleeps in in the mornings. // But come summer vacation, she gets up early. // She may not look it, but she loves playing outside.
+D08001:011:00	Mayumi	Every now and then, mikan go missing from our orchard. // They're baby mikan, not tasty yet, // so who on earth is taking them...
+# NOTE akachan mikan, "baby mikan", as FOOD:002:004; the green-mikan thief thread (B21200:005:01, B21200:006:01)
+D08001:012:00	Mayumi	Come to think of it, I'm pretty sure the man at Yoshida's // looked into the treasure maps too, a while back. // If you keep pestering him, he might tell you something, // so try going at a time when he's on his own.
+# NOTE callback: Mr. Yoshida's hints (B05000:017:12, B05000:019:11); he is on his own after Sayuri leaves (C01000:005:00)
