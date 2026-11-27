@@ -1,146 +1,178 @@
 id	speaker	text
-D01000:001:00		
-D01000:001:01		
-D01000:001:02		
-A03200:058:02		
-A03200:058:03		
-A03200:058:04		
-A03200:058:05		
-A03000:028:02		
-A03000:028:03		
-A03000:028:04		
-A03000:028:05		
-A03000:028:06		
-A03000:028:07		
-A03000:028:09		
-A03004:005:00		
-A03004:005:01		
-A03004:005:02		
-A03004:005:03		
-A03004:005:04		
-A03004:005:05		
-A03004:005:06		
-A03104:005:00		
-A03104:005:01		
-A03104:005:02		
-A03104:005:03		
-A03104:005:05		
-B01000:008:02		
-B02000:003:03		
-B05100:006:00		
-B05100:006:01		
-B05100:006:02		
-B05100:006:03		
-B05100:006:04		
-B05100:006:05		
-B05100:006:06		
-B05100:007:00		
-B05100:007:01		
-B05100:008:00		
-B05100:008:01		
-B05100:073:00		
-B05100:074:00		
-B05100:090:00		
-B05100:091:00		
-B05100:101:00		
-B05100:102:00		
-B08000:005:00		
-B24000:000:00		
-B24000:000:01		
-B24000:000:02		
-B24000:000:03		
-B24000:000:04		
-B24000:000:05		
-B24000:000:06		
-B24000:000:08		
-B24000:000:10		
-B29000:000:00		
-B29000:000:01		
-B29000:000:02		
-B29000:000:03		
-B29000:000:04		
-B29000:000:05		
-B29000:000:06		
-B29000:000:07		
-B29000:000:08		
-B29000:000:09		
-B29000:000:10		
-B29000:000:11		
-B29000:000:13		
-B29000:000:15		
-B29000:000:16		
-B29000:000:17		
-B29000:000:18		
-B29000:000:19		
-B29000:000:20		
-B29000:000:21		
-B29000:000:22		
-B29000:000:23		
-B29000:000:24		
-B29000:000:25		
-B29000:000:26		
-B29000:000:27		
-C03000:001:00		
-C03000:001:01		
-C03000:001:02		
-C08000:024:00		
-C08000:025:00		
-C08000:026:00		
-C08000:027:00		
-C08000:028:00		
-C08000:029:00		
-C08000:057:00		
-C08000:058:00		
-C08000:081:00		
-C08000:082:00		
-C08000:104:00		
-C08000:105:00		
-C08000:106:00		
-C08000:106:01		
-C08000:107:00		
-C08000:108:00		
-C08000:109:00		
-C08005:001:00		
-C08005:001:01		
-C08005:001:02		
-C08005:001:04		
-C08005:001:08		
-C08005:001:09		
-C08005:001:10		
-C08005:001:11		
-C08005:001:12		
-C08005:001:13		
-C08005:001:14		
-C08005:001:15		
-C08005:001:16		
-C08005:001:17		
-C08005:001:18		
-C08005:001:19		
-C08005:001:20		
-C08005:001:21		
-C08005:001:22		
-C08005:001:23		
-C08005:001:24		
-C08005:001:25		
-C08005:001:26		
-C08005:001:27		
-C08005:001:28		
-C08005:001:29		
-C08005:001:30		
-C08005:001:31		
-C08005:001:32		
-C08005:001:33		
-C08005:001:34		
-C08005:001:36		
-C08005:001:37		
-C08005:001:38		
-C08005:001:39		
-C08005:001:40		
-C08005:001:42		
-C09000:000:00		
-C09000:000:01		
-SYS14:009:03		
-SYS14:009:04		
-SYS14:009:05		
-SYS14:009:06		
-SYS14:009:07		
+D01000:001:00	Boku	Yes!
+D01000:001:01	Boku	That's awesome!
+D01000:001:02		What will you do?{n}Jump into the sea{n}Go fishing{n}Call the boat back
+# NOTE choice: prompt row plus three options, order kept; wording as D01000:001:03 and B01000:008:02
+A03200:058:02	Boku	I found a really, really old map at the farthest cape on Acchi Island. // It was in a lovely place where you can see really far.
+A03200:058:03	Uncle	Ah, there's a poem stone up there, isn't there?
+# NOTE kahi, "poem stone" (glossary); the Japanese spells out the reading in brackets
+A03200:058:04	Aunt	"Through the islands' hush, I see where the suigun passed. // Is this all they left, this Castle of Summer Grasses?" // That's the one, right? It's a nice poem. // Though as I recall, the poet was a pretty shady character.
+# NOTE the tanka (5-7-5-7-7) told as two lines; render the poem once and reuse it at D21000:000:06 (bible Callbacks). "Castle of Summer Grasses" is the glossary name (F10000:000), echoing Basho's summer-grass haiku
+# NOTE callback: "the poet was shady" / all monuments on this island are suspicious (D02000:006:00)
+A03200:058:05	Grandma	The Castle of Summer Grasses, eh. // For the suigun castle on Tonari Island, // the view from that cape is the best of all.
+A03000:028:02	Boku	Morning. // What's up?
+A03000:028:03	Manga Big Sis	Fwaah... morning. // It's morning, but I woke up by mistake.
+A03000:028:04	Boku	I don't think that was a mistake.
+A03000:028:05	Manga Big Sis	Big Sis is going to return a book to the elementary school today. // Wanna come along, pardner? // We could take a walk while we're at it.
+A03000:028:06	Boku	Yeah! // How come you're returning a book to the elementary school?
+A03000:028:07	Manga Big Sis	I borrowed a book from my homeroom teacher a little before summer break. // Okay, I'm heading out now, so let's meet at the elementary-school playground.
+# NOTE callback: "before summer break" turns out to be seven years ago (B24000:000:01)
+A03000:028:09		And so I ended up going for a walk with Manga Big Sis. // The meeting place was the elementary-school playground.
+A03004:005:00	Aunt	At this year's bon dance, isn't it your turn to do the children's drum, Taiyo?
+A03004:005:01	Taiyo	Yep.
+A03004:005:02	Aunt	Huh, so you knew already.
+A03004:005:03	Uncle	On this island, everybody gets their turn before the end of sixth grade.
+A03004:005:04	Taiyo	I've been helping out since three years ago, so I can drum pretty good. // The children's drum goes until nine at night, // and playing that very last round is the highest honor on this island.
+# NOTE callback: "the very last round is the highest honor" (A03013:015:07); keep the words
+A03004:005:05	Uncle	Want to do it too, Boku? // If you can drum better than Taiyo, // I'll let you play the last round.
+# NOTE callback: the drum contest (B24201:014:00)
+A03004:005:06	Taiyo	Huh? What's that? // Wh-what about me?
+A03104:005:00	Aunt	Kimiko's coming tomorrow night.
+A03104:005:01	Taiyo	Whoa, it's been forever. // Actually, I don't even remember her face.
+A03104:005:02	Boku	Who's that again?
+A03104:005:03	Aunt	You're the kid from the youngest of your uncle's brothers, right?
+# NOTE callback: Mayumi's "son of the third son" (D08000:015:00)
+A03104:005:05	Aunt	Kimiko is the kid from the second of your uncle's brothers.
+B01000:008:02		What will you do?{n}Jump into the sea{n}Go fishing
+# NOTE choice: prompt row plus two options, order kept
+B02000:003:03		Only casting works{n}here.{n}Okay to change your rig?{n}Yes{n}No
+# NOTE choice: three prompt rows plus Yes/No, rows kept as in the Japanese; nage-zuri is "casting" (glossary)
+B05100:006:00	Junior	You can see Jupiter right now.
+B05100:006:01	Pettan	I heard the one that shines in the evening is Venus.
+B05100:006:02	Taiyo	What's that boat doing?
+B05100:006:03	Tomoko	I heard the boats out at sea in the evening are fishing for octopus.
+B05100:006:04	Taiyo	Then what's that up in the sky?
+B05100:006:05		Mars{n}The Octopus Star{n}Beats me
+# NOTE choice: three options, order kept
+# JOKE Boku can name Mars (the classic octopus-alien planet), or blend it with the octopus boats into "the Octopus Star"; literal
+B05100:006:06	Pettan	My sunburn's still stinging today.
+B05100:007:00	Pettan	Even if the base gets found, // nobody's ever gonna find out us brothers' secret!
+B05100:007:01	Junior	Did we have anything like that?
+B05100:008:00	Pettan	The sunset sure looks big, huh.
+B05100:008:01	Junior	Maybe we're getting smaller?
+B05100:073:00	Tomoko	A secret base like that isn't very secret at all, is it.
+B05100:074:00	Tomoko	From here you can see just a little bit // of the island where I live.
+B05100:090:00	Mame	The secret base surprised you, didn't it.
+B05100:091:00	Mame	When evening comes, Mame feels kind of sad. // I wonder why?
+B05100:101:00	Taiyo	That boat keeps going back and forth. // I wonder what it's doing.
+B05100:102:00	Taiyo	The seaside's nice and cool in the evening, huh?
+B08000:005:00	Taiyo	Geez, Big Sis sure did a pointless thing. // A secret base doesn't mean anything // unless you find it yourself...
+# NOTE callback: Taiyo blames Noa for exposing the base (C08000:109:00)
+B24000:000:00	Boku	Did you return the book already?
+B24000:000:01	Manga Big Sis	Yeah, I went to return it, // but the teacher wasn't there today... // After all, it's been seven years since I borrowed it.
+# NOTE callback: "a little before summer break" (A03000:028:07)
+B24000:000:02	Boku	You said you borrowed it before summer break. // Which summer break was that?
+B24000:000:03	Manga Big Sis	Oh, never mind that. // This playground gets lively at obon. // It's where they hold the bon dance.
+B24000:000:04	Manga Big Sis	This mikan orchard over here belongs to the captain at Shiomachi Pier.
+# NOTE senchou-san, "the captain" (the skipper, Seventy-Five), as Mame says (B03000:018:210)
+B24000:000:05	Boku	Wherever you go on this island, you can see the sea, huh.
+B24000:000:06	Manga Big Sis	Well, that's a no-brainer, ya know. // A no-brainer biscuit.
+# JOKE atarimae yan, biscuit: Noa garbles the old stock pun atarimae da no kurakkaa ("obvious" + Maeda's Crackers, a snack brand), swapping in a biscuit. English tacks "biscuit" onto a stock phrase the same way
+# UNSURE the English stock phrase; review in J1
+B24000:000:08	Manga Big Sis	Oh, have you been to the sea on the back side of the island?
+B24000:000:10	Manga Big Sis	Kocchi Forest, the Far Beach... // Wanna go take a look? // It's a short walk!
+B29000:000:00	Boku	What's this place?
+B29000:000:01	Manga Big Sis	Oh, here, if you flip up the boards and look in the creek, // sometimes you find bugs.
+B29000:000:02	Boku	What kind?
+B29000:000:03	Manga Big Sis	They live in the water. // Something-Goro, I think.
+# JOKE gengorou, the diving beetle, ends in the boy's name Gorou; Noa says "something-Goro" and Boku takes it for a person (:04, :06). Matches the diary's Goro (DIAC:106, DIAC:416, DIAC:726)
+B29000:000:04	Boku	Goro?
+B29000:000:05	Manga Big Sis	If you want to keep them, you need a tank or some kind of container, though.
+B29000:000:06	Boku	Goro, like a guy named Goro?
+B29000:000:07	Manga Big Sis	Yep! // For a container, even a strawberry case works fine.
+# NOTE callback: the strawberry case (A03105:006:05, C08000:011:07)
+B29000:000:08	Boku	So that's how it is...
+B29000:000:09	Manga Big Sis	Ah! The bridge is broken! // Now you can't get to the other side of the island, pardner.
+B29000:000:10	Boku	Hey, Big Sis, how come you call other people "pardner"?
+B29000:000:11	Manga Big Sis	Oh, this? // Lots of people around me call people "hey, pardner", // so it rubbed off on me. // I'm trying to make it catch on with the island kids too, but...
+# NOTE callback: her first "pardner" (B10001:001:11); Junior and Pettan catch it later (C08000:038:00, C08000:062:00)
+B29000:000:13	Manga Big Sis	Yeah, it's not going too well. // I know, let's go spread the word of "pardner" right now! // Wanna come too, pardner?
+B29000:000:15	Manga Big Sis	The secret base at Shiomachi Pier!
+# NOTE callback: Taiyo's "never go to the pier" (B08000:009:12)
+B29000:000:16	Boku	...What's that?
+B29000:000:17	Manga Big Sis	Huh? How come you don't know?
+B29000:000:18	Boku	Yeah, nobody's told me about anything like that.
+B29000:000:19	Manga Big Sis	That's awful! // Big Sis hates that kind of thing most of all! Unforgivable!
+B29000:000:20	Boku	What's second?
+B29000:000:21	Manga Big Sis	Kanpyo rolls, the gourd-strip sushi, are unforgivable too! // Right! We're going to go protest, big time! // To the secret base!
+# NOTE kanpyou-maki: in-line gloss (glossary); callback B29000:000:27
+B29000:000:22	Boku	Huh? Where did she go?
+B29000:000:23		Manga Big Sis went on ahead by herself.
+B29000:000:24	Boku	Leaving me behind is so mean...
+B29000:000:25		I thought it over... // Even if I found the base by myself, // unless I went with Big Sis today, // they wouldn't let me in.
+B29000:000:26	Boku	I have to find the base today, no matter what! // Come to think of it, Big Sis said Shiomachi Pier just now...
+B29000:000:27	Boku	Or... was it kanpyo rolls?
+C03000:001:00	Boku	Hey, Big Sis, // why didn't you bring me all the way here?
+C03000:001:01	Manga Big Sis	Huh? Because it's a secret base. // It doesn't mean anything unless you find it yourself.
+# NOTE callback: Taiyo says the same (C08005:001:09); word both alike
+C03000:001:02	Boku	Say what?
+C08000:024:00	Tomoko	Boku, you're not being shy, are you? // Relax, relax.
+C08000:025:00	Tomoko	I wonder if I should go for a swim in the sea by myself.
+C08000:026:00	Tomoko	I can't do bug sumo even if I'm here, // so I'm a little boar-ed...
+# JOKE temochi-buta-san, "Mr. Pig in hand", a pun on temochi-busata (having nothing to do); English: bored / boar-ed, still a pig
+C08000:027:00	Tomoko	I can't touch bugs, so I can't do bug sumo. // And I can't very well fight in a bug's place...
+C08000:028:00	Tomoko	The cardboard boxes and oil drums in this base // are for hiding in when somebody comes in. // Oh, you already know that, don't you, Boku...
+C08000:029:00	Tomoko	I was surprised too, the first time I found this place. // Were you surprised, Boku?
+C08000:057:00	Junior	The secret base is a secret base because it's secret, they say. // I didn't know that till today!
+# NOTE Junior repeats Pettan's line (C08000:081:00); same first sentence
+C08000:058:00	Junior	Nice to meet you! // My big brother says we don't welcome you, // so I can't talk much, though...
+C08000:081:00	Pettan	The secret base is a secret base 'cause it's secret! // Outsiders better not hang around too much.
+C08000:082:00	Pettan	Well, nice to meetcha! // Not that we welcome you one bit!
+C08000:104:00	Taiyo	When we play here, fishermen come by sometimes. // If they leave trash behind, I give 'em a real hard stare.
+C08000:105:00	Taiyo	This sofa's great, right? // Somebody threw it out, so we brought it here.
+C08000:106:00	Taiyo	You're still acting kinda like a city kid, aren't you?
+C08000:106:01	Boku	No I'm nooot...
+C08000:107:00	Taiyo	You being in this base still feels kinda weird. // Well, I'll get used to it eventually.
+C08000:108:00	Taiyo	Listen, on the islands around here, // there aren't many beetles left of the kinds that are good for bug sumo... // So whatever you catch, // the important thing is to raise it carefully, for a long time.
+C08000:109:00	Taiyo	Ahh, thanks to Big Sis, this place got found out.
+C08005:001:00	Manga Big Sis	Now then, everybody! // Come on out, come on out!
+C08005:001:01	Boku	Huh?
+C08005:001:02	Manga Big Sis	Hey, you lot, come out! // Where are you!
+C08005:001:04	Taiyo	Nnghah! // That hurts, Big Sis! That's way too cruel!
+C08005:001:08	Manga Big Sis	Hey, why didn't you tell Boku about this place?
+C08005:001:09	Taiyo	Huh? Because it's a secret base. // It doesn't mean anything unless you find it yourself! // Spilling it is way too cruel! // Ready, set...
+# NOTE callback: Noa's line (C03000:001:01), same words
+C08005:001:10	All the Kids	Spilling it is way too cruel!
+C08005:001:11	Manga Big Sis	...Oh. Sorry.
+C08005:001:12	Taiyo	Then let me introduce everybody! // First, the Yoshida brothers. // My best friend and the guardian god of Yoshida's, // Pettan the pettan-pettan!
+# UNSURE pettan is a flat-slapping sound and the nickname's meaning is unclear (glossary); kept as sound
+C08005:001:13	Pettan	Hmph!
+C08005:001:14	Taiyo	And the keeper of this base's password, // his little brother, Junior!
+C08005:001:15	Junior	Yo!
+C08005:001:16	Taiyo	Next to him is Mame. // She's great at fortune-telling.
+C08005:001:17	Mame	What Mame does is prophecy.
+# NOTE echoes the stock line "It's a prophecy, not fortune-telling" (C10000:002:00) but the Japanese here is shorter
+C08005:001:18	Boku	What grade are you in?
+C08005:001:19	Mame	Third.
+C08005:001:20	Boku	I'm in fourth grade.
+C08005:001:21	Taiyo	Me and Pettan are in fifth, // and Junior's the youngest, in second grade. // And this one here is in sixth, // our princess, Princess Tomoko!
+# NOTE "Princess Tomoko" in speech (D-009.5); Taiyo uses the English loan purinsesu before hime
+C08005:001:22	Tomoko	Hello.
+C08005:001:23	Taiyo	The princess doesn't do bug sumo // or Rubber-Monster matches.
+# NOTE callback: she can't touch bugs (C08000:027:00)
+C08005:001:24	Boku	Rubber-Monster matches?
+C08005:001:25	Taiyo	Yeah, monster erasers, Rubber-Monsters. // We make 'em fight in the ring.
+# NOTE the Japanese says the full name monsutaa keshigomu here; English names both halves (D-009.12)
+C08005:001:26	Boku	You do bug sumo too?
+C08005:001:27	Taiyo	Yeah, stag beetles and longhorn beetles. // We make 'em battle it out hard in the same ring as the Rubber-Monsters! // Bug sumo is mostly about the matches, // but you can also make your bugs stronger, slow and steady, at the dojo. // This base has training gear too, so it's a blast! // On the 25th, at the end of the month, there's a crazy-huge tournament.
+# NOTE callback: preliminary on the 10th, main on the 25th (C08000:114:05)
+C08005:001:28	Boku	A tournament?
+C08005:001:29	Taiyo	Yeah! The 25th is the team contest, // the 26th is the singles contest. // Heh, it's a super-big tournament.
+C08005:001:30	Boku	A big tournament? // For the whole prefecture?
+C08005:001:31	Boku	The island?
+C08005:001:32	Boku	Then... just around here?
+C08005:001:33	Taiyo	That's right! // A proper, giant tournament that all of us guys are in!
+C08005:001:34	Taiyo	...Guess it was small after all.
+C08005:001:36	Taiyo	Y-yeah, that's right!
+C08005:001:37	Boku	Then I'll aim for that tournament // and work at it, quietly and steadily.
+C08005:001:38	Taiyo	Heh, well, quietly and steadily, // even getting past the first round'll be tough for you, I bet...
+C08005:001:39	Boku	Hey, where's the tournament held?
+C08005:001:40	Taiyo	Wanna know?
+C08005:001:42	Taiyo	Right here!
+C09000:000:00	Boku	Well, Big Sis, thanks for everything.
+C09000:000:01	Manga Big Sis	Yeah. Well, it might be kinda rough, // but hang in there!
+SYS14:009:03	Boku	Huh? Big Sis, // why are you here?
+SYS14:009:04	Manga Big Sis	Huh? Why are YOU here, pardner... // I was waiting over there the whole time for you to show up.
+SYS14:009:05	Boku	I'm sorry...
+SYS14:009:06	Manga Big Sis	So I had no choice but to come ask the secret base gang // where you might be...
+SYS14:009:07	Boku	...The secret base?
