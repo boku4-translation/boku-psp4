@@ -143,8 +143,8 @@ E01201:000:22	Taiyo	Whaaat! Why?
 E01201:000:23	Boku	Don't I get any say in this?
 E01201:000:24	The Girls	Nope!
 E01201:000:26	Taiyo	Okay, we'll go first! // Once you get to the field at the very back of the forest, // head down toward the sea. // At the end, we all meet up around here again. // But first, the cheer!
-E01201:000:27	Everyone	Hip, hip, hooray!
-# NOTE ei ei oo as the glossary's "Hip, hip, hooray!" (glossary UNSURE: "Let's go!"); same cheer at C08001:016:27
+E01201:000:27	Everyone	Let's go!
+# NOTE ei ei oo before setting off = "Let's go!" (D-015.2); the closing cheers after the bug sumo contests (C08001:016:27, C08003:016:27) stay "Hip, hip, hooray!"
 E01201:000:28	Boku	Should we get going too?
 E01201:000:30	Boku	I kinda don't feel like it anymore... // I worked hard on that bridge, too...
 E01201:000:31	Kimiko	I see... // But let's do our best and go! // I know, why don't we run and pass the two ahead of us?

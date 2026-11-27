@@ -41,7 +41,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Junior | nickname | Junior | B05200:056:05 | in katakana in the original, English already |
 | Yoshida Shouten (owner) | label | Mr. Yoshida | B05000:032:00 | label is the shop's name. Sayuri calls him "Yoshida-kun" (B05000:058:06) |
 | Hashimoto Sayuri | name | Sayuri | D04000:001:00 | the kids secretly call her "Bijin-chan" |
-| Bijin-chan | nickname | "Pretty Lady" (UNSURE) | A03000:038:03 | the kids' name for Sayuri ("beauty"); also C03000:004:06, C01000:005:00 |
+| Bijin-chan | nickname | "Pretty Lady" (D-015.1) | A03000:038:03 | the kids' name for Sayuri ("beauty"); also C03000:004:06, C01000:005:00 |
 | Shiroya Mayumi (born Aoike) | name | Mayumi | D08000:010:00 | first labelled "woman in kimono" (wasou no josei) |
 | Yuubin Hige | nickname, label | Postal Beard (D-009.6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
 | Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (D-009.6) | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
@@ -393,7 +393,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | don, don, don / donto, donto | rhythm | "don, don, don" / "don-to, don-to" | B24001:002:00 | taiko rhythm counting; keep both shapes |
 | cha-cha-n-ga-chan | rhythm | "cha-cha, cha-CHAN" | B25201:005:01 | three claps in the dance |
 | pinpon panpon | chime | "ding-dong-ding-dong" | A03000:023:08 | PA announcement |
-| ei ei oo | cheer | "Hip, hip, hooray!" (UNSURE: "Let's go!") | E01201:000:27 | |
+| ei ei oo | cheer | "Let's go!" before setting off (E01201:000:27); "Hip, hip, hooray!" when it closes a contest (C08001:016:27, C08003:016:27) (D-015.2) | E01201:000:27 | |
 | yoisho | effort | "Heave-ho" | G07000:000:06 | one "heave-ho" per yoisho (S09 B6); the chant grows from two voices to everyone (G07000:000:06-10) |
 | kankan | sound | "clang clang" | A04200:018:03 | kankan-mushi |
 | gaburi / pakkuri | sound | "gulp" | B25000:007:00 | |

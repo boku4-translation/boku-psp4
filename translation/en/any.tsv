@@ -1071,8 +1071,7 @@ C08001:016:24	Mame	I'll never forget this day as long as I live!
 C08001:016:26	Taiyo	And so, I declare closed the 1st Bug Sumo Team Contest Preliminary, // hosted by the Shiomachi Pier Under-the-Bridge Base!
 # NOTE tournament title formula, mirroring the opening C08001:014:00 ("And now, I declare open // the 1st Bug Sumo Team Contest Preliminary, // hosted by...!"), bible Callbacks
 C08001:016:27	Everyone	Hip, hip, hooray!
-# NOTE ei ei oo as E01201:000:27 (bible Callbacks E01201:000:27 / C08001:016:27)
-# UNSURE glossary ei-ei-oo
+# NOTE ei ei oo closing the contest: "Hip, hip, hooray!" (D-015.2; the send-off cheer E01201:000:27 is "Let's go!")
 C08002:006:09	Tomoko	I wonder if the bugs understand it's a bug sumo contest? // They don't, do they.
 # NOTE placement: Day 25, the team contest at the base
 C08002:010:00	Junior	It's finally time! // ...is what big brother keeps saying since this morning, and he's so noisy.
@@ -1109,7 +1108,6 @@ C08003:016:26	Taiyo	And so, our summer vacation tradition! // The 7th Bug Sumo S
 # NOTE placement: Day 26, the end of the singles contest (C08003:014). Title formula mirroring C08003:014:00; "is hereby over" as E11200:000:09
 C08003:016:27	Everyone	Hip, hip, hip, hip, hooray!
 # NOTE ei, ei, ei, ei, oo: the cheer as E01201:000:27 with the extra calls kept; the answer to Taiyo's "Ready, set..." (C08003:014:08)
-# UNSURE glossary ei-ei-oo
 C10000:019:06		There's a big blue basket. This place seems kind of suspicious, but...
 # NOTE placement: any day, the little boat at Shiomachi Pier (Mame's "around the suspicious basket", B03000:018:209); the map on the boat (A03200:060:02). "This place seems kind of suspicious, but..." as B20000:022:06
 D01000:002:00		There's a lot of white rope. It's so heavy, I can't move it at all...
