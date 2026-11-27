@@ -1,69 +1,91 @@
 id	speaker	text
-C05000:001:00		
-C05000:001:01		
-C05000:001:03		
-C05000:001:07		
-C05000:001:08		
-C05000:002:00		
-C05000:002:01		
-C05000:002:02		
-A03000:015:02		
-A03000:015:03		
-A03000:015:04		
-A03000:015:05		
-A03000:015:06		
-A03000:015:07		
-A03000:015:08		
-A03000:015:09		
-A03000:015:10		
-A03000:015:11		
-A03000:015:12		
-A03000:015:13		
-C08000:006:00		
-C08000:007:09		
-C08000:030:00		
-C08000:031:00		
-C08000:031:01		
-C08000:035:00		
-C08000:036:00		
-C08000:059:00		
-C08000:060:00		
-C08000:083:00		
-C08000:084:00		
-C08000:086:00		
-C08000:087:00		
-C08000:110:00		
-C08000:110:01		
-C08000:110:02		
-C08000:110:03		
-C08000:110:04		
-C08000:110:05		
-C08000:110:06		
-C08000:110:07		
-C08000:110:09		
-C08000:110:10		
-C08000:110:11		
-C08000:110:12		
-C08000:110:13		
-C08000:110:14		
-C08000:110:15		
-C08004:000:00		
-C08004:000:01		
-C08004:000:02		
-C08004:000:03		
-C08004:000:04		
-C08004:000:05		
-C08004:000:06		
-C08004:000:07		
-C08004:000:08		
-C08004:000:10		
-C08004:000:11		
-C08004:000:12		
-C08004:000:13		
-C08004:000:14		
-C08004:000:15		
-C08004:000:16		
-C08004:000:19		
-C08004:000:20		
-C08004:000:21		
-C08004:000:22		
+C05000:001:00	Seventy-Five	Yo, brat!
+# NOTE the boarding scene's opening (Day 1 lines C05000:001:02-15 are in day01.tsv); "Yo... brat" as C05000:028:00. Callback: the last day's "what an infuriating brat" (B05200:000:02)
+C05000:001:01	Boku	Yo, weird old man!
+C05000:001:03		Buy a ticket and ride{n}Ride with my ticket{n}Just kidding! Nyah-nyah!
+# NOTE choice: three options, order kept; the third is the locked catchphrase (D-009.8), word-identical to C05000:001:09
+C05000:001:07		Now I had {num:104} boat tickets left.
+# NOTE {num:104} is the tickets-left counter (research/text-effects.md), kept in place
+C05000:001:08		That used up all my boat tickets.
+C05000:002:00	Seventy-Five	Yo, brat. // Hope that photo from earlier came out nice.
+# NOTE callback: the last frame of the film (C08004:000:19, bible Callbacks)
+C05000:002:01	Boku	Nobody was counting on your skills, old man.
+C05000:002:02	Seventy-Five	Ugh, here it comes. There it is... // ...How infuriating!
+# NOTE hara tatsu, "infuriating", the stock word (glossary)
+A03000:015:02	Manga Big Sis	Well, I'd better get going.
+A03000:015:03	Taiyo	Big Sis, all summer vacation, // you never once ate a meal with us, huh.
+# NOTE callback: "That one doesn't eat with us" (A03101:005:04, bible Callbacks)
+A03000:015:04	Manga Big Sis	Aw, come on. // You just weren't around when I was eating, pardner.
+A03000:015:05	Kimiko	Please take care of yourself over there.
+A03000:015:06	Grandma	Eat properly, now.
+A03000:015:07	Aunt	Early to bed, early to rise. Don't forget.
+A03000:015:08	Taiyo	And last, Honored Father, go ahead!
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03000:015:09	Uncle	...Don't go catching a cold.
+A03000:015:10	Manga Big Sis	...Yeah, okay.
+A03000:015:11		After that, Big Sis // made her debut as a picture-book author at 27... // and these days she even shows up on TV now and then.
+# NOTE three alternative futures, one shared frame "After that, Big Sis..." (bible 3, Day 29)
+A03000:015:12		After that, Big Sis // became famous as a special-effects makeup artist, // someone Japanese horror films can't do without.
+# NOTE callback: she played the monster in a friend's film (A03006:006:07)
+A03000:015:13		After that, Big Sis // married into a greengrocer's family at 23, // and now she's the mother of six children.
+C08000:006:00	Tomoko	That was nice just now. // Nice, not rice. Nice.
+# JOKE naisu (the English loan "nice") with nasu (eggplant): "nice, not eggplant". English keeps the sound-alike food, nice / rice (D-009.13)
+C08000:007:09	Tomoko	Even if we take photos, // we might forget someday, // so maybe I'll take a good long look at your face, Boku.
+# NOTE callback: her proposal (B05100:065:00) and Taiyo's "till next week" (C08000:087:00), bible Callbacks
+C08000:030:00	Mame	Boku, you were like a rocker. // And I don't mean a rocking chair.
+# JOKE rokkaa is both "rocker" (a rock star) and "locker" (for your things) in Japanese; Mame says she doesn't mean the locker. English: rocker / rocking chair, the same "not that one" twist (D-009.13)
+C08000:031:00	Mame	Sometimes, even when someone takes my photo, // I'm not in it.
+# NOTE a zashiki-warashi clue, kept ambiguous (bible 4.2)
+C08000:031:01	Boku	...?
+C08000:035:00	Junior	Kiddo, you really let 'em have it just now. // When it counts, you come through!
+# NOTE yaru toki wa yaru, "when it counts, you come through", as Taiyo's B23100:001:00
+C08000:036:00	Junior	I love being in photos.
+C08000:059:00	Pettan	In the end, what kind of guy the kiddo really is... // I never figured it out, right to the end. // A real mystery, that one.
+C08000:060:00	Pettan	It's been ages since I had my picture taken.
+C08000:083:00	Kimiko	Boku, that was quite a good speech.
+C08000:084:00	Kimiko	I'm a little bit confident about how I look in photos. // The trick is turning your face 45 degrees.
+C08000:086:00	Taiyo	It's kinda lonely, man!
+C08000:087:00	Taiyo	Even without taking photos, // I'll remember this summer perfectly. // ...Till next week or so.
+# NOTE callback: "This summer, I'll remember every bit of it, forever and ever!" (B08000:003:02)
+C08000:110:00	Taiyo	Okay, I've got an announcement. // Today we say goodbye to the kiddo and Kimiko. // Well, we already took the goodbye photo yesterday, // so do the rest of your goodbyes on your own.
+C08000:110:01	Pettan	Hey, don't you have anything to say, Taiyo?
+C08000:110:02	Taiyo	Huh? M-me? I've got nothing... // I know! Kiddo, one last favor.
+C08000:110:03	Boku	What?
+C08000:110:04	Taiyo	Please! Give the order in my place.
+C08000:110:05	Boku	Huh? Me?
+C08000:110:06	Taiyo	Yeah.
+C08000:110:07	Boku	Oh, all right. // Here goes. // And so, we took the photo yesterday, and we're all fired up! // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8): Boku says Taiyo's order (C08000:114:08, bible Callbacks)
+C08000:110:09		Choose what you want to say.
+C08000:110:10		Made lots of friends{n}You guys are the worst!
+# NOTE choice: two options, order kept; :11-13 follow the first, :14 the second
+C08000:110:11	Boku	I made lots of friends here, and I was really happy. // But the coolest one, // the most awesome one of all... who was it!
+C08000:110:12	Everyone	...
+C08000:110:13	Boku	It was meee, Boku!
+C08000:110:14	Boku	You guys really are the worst! // I love you guys like crazy!
+# NOTE the diary pair DIAC:502 / 503 ("I told them straight")
+C08000:110:15	Everyone	Yeeeah!
+C08004:000:00	Boku	What's this called?
+C08004:000:01	Seventy-Five	Oh, that's a tripod. // Three legs, so it's a tripod.
+# JOKE sankyaku, "three legs", is the word for a tripod; Boku asks what the old man is, then (:02), counting his legs. English "tri-pod" holds "three" the same way; the cheek stays unspoken, as in the Japanese
+C08004:000:02	Boku	Then what about you, old man?
+C08004:000:03	Seventy-Five	Huh?
+C08004:000:04	Taiyo	C'mon, kiddo, hurry up and get in line!
+C08004:000:05	Kimiko	Hurry!
+C08004:000:06	Seventy-Five	Okay, here we go! // For the memory of everyone's youth!
+# NOTE seishun, "youth" (the springtime of life); Junior asks what it is (:08)
+C08004:000:07	Pettan	What's that?
+C08004:000:08	Junior	What's "youth"?
+C08004:000:10	Taiyo	I-I just thought of a really good one! // For everyone's! Summer vacation memories! // How's that?
+# NOTE callback: the chorus repeats it (:16); the diary DIAC:501 and the Souvenir Photo (ITEM:027:000)
+C08004:000:11	Tomoko	Ooh, I like it!
+C08004:000:12	Junior	Wow, I never would've thought of that.
+C08004:000:13	Pettan	That's the best!
+C08004:000:14	Mame	Nice!
+C08004:000:15	Seventy-Five	Okay, here we go. // Ready, set...
+C08004:000:16	Everyone	For everyone's summer vacation memories!
+C08004:000:19	Seventy-Five	Oh, that was the last frame?
+C08004:000:20	Kimiko	It really was the last frame, wasn't it.
+C08004:000:21	Seventy-Five	Ooh, Kimiko, so grown-up!
+C08004:000:22	Taiyo	...And so, we've taken the photo, and we're all fired up! // Everyone, to your posts!
+# NOTE catchphrase, final use (bible Callbacks C08000:113:02)
