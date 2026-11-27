@@ -374,6 +374,17 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A04200:020:04 | A04200:020:05 | Uncle's offer, tail word-identical |
 | A14201:001:01 | A14201:001:04 | Noa's "since art college... treat me completely like an adult", tail word-identical |
 
+| A03001:005:07 | A03009:005:11 | Aunt's "Hey! No speed-eating!": same words on the last morning |
+| B08000:009:14 | B17000:002:10 | Taiyo's denial "There's no way that's true!": same words |
+| D04000:005:11 | D09000:000:14 | Sayuri: "Past that forest we came through, there's also a little shrine and a cape": identical |
+| D02000:000:01 | D02000:001:09 | Boku can't read the Safety First sign, Uncle reads it, Boku repeats it (also D04000:007:00) |
+| B17000:020:03 | B17000:020:04 | "pick up with your ears" / "handy" / "short-handed" |
+| C08000:081:00 | C08000:057:00 | "a secret base is a secret base because it's secret": Junior repeats Pettan |
+| C08000:027:00 | C08005:001:23 | Tomoko can't touch bugs / doesn't do bug sumo |
+| A03200:062:04 | A03105:006:08 | the "dummy" scolding chain: Uncle, then Aunt or Grandma scolds the scolder (also A03107:006:03-06) |
+| B29000:000:03 | DIAC:726:000 | "Something-Goro" heard as a boy named Goro; diary: Goro lives in the water |
+| A03102:011:08 | D08000:013:00 | Acchi Island's beard custom / Mayumi's bearded husband at the post office |
+
 ## 6. Tone notes
 
 - **Two Bokus.** Child Boku is blunt, literal and funny; never give him adult vocabulary. Adult narrator Boku is gentle, slightly melancholy, and writes in long, soft sentences ("the summer wind and dazzling sunlight were dancing quietly", B09000:000:09). Keep his past tense and his "I didn't know then" foreshadowing. The charter's "a little run-on" fits him best.
@@ -408,6 +419,24 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | C05000:025:00 | biyori (fair weather) is written "sun" + "calm"; the skipper reads it as proof | "They don't call it smooth sailing for nothing" | adapted |
 | B03000:018:206 | "the secret Secret Base" (himitsu no himitsu kichi) | "the secret Secret Base" | kept |
 | A06000:002:37 | horse-face filefish simmered horse-face style (locked, D-010) | as DIAC:046 | kept (locked) |
+
+### Map script, Days 2 to 5 (S09 B2), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03102:011:11, D09002:001:13-14 | Boku hears shuppansha (publisher) as pan-ya (bakery); only goats eat what Sayuri makes (paper) | "publishing" heard as "pudding", as the diary | adapted |
+| B17000:002:18 | daikoukai jidai, the Age of Great Voyages, with koukai (voyage) swapped for koukai (regret) | "you'll be sailing into the Age of Great Regrets!" | adapted |
+| B17000:002:19-20 | yowamushi kemushi (rhyming taunt) and the proverb nakittsura ni hachi (a bee on a crying face); choice nana / hachi / Ukkari Hachibei | "scaredy-cat, scaredy-caterpillar", "A crybaby stung by a..."; choice A! / Bee! / Bee Gees! | adapted |
+| B17000:016:00 | Postal Beard wants "so busy I'd borrow a cat's paws" and says "gold coins to a cat", "pearls before swine" | wrong animal sayings ("raining cats and dogs", "pearls before swine") | adapted |
+| B17000:020:02-04 | komimi ni hasamu (overhear, "pinch in your ear"): Boku calls him dexterous; he is short of hands | "pick up with my ears" / "really handy" / "short-handed" | adapted |
+| D02000:000:00 | the sign says Aoike Island, everyone says Acchi Island | both names kept | kept |
+| D02000:000:01 | Boku reads the kanji of anzen daiichi one by one and can't say it | Boku spells S, A, F, E, T, Y... | adapted |
+| A03200:060:06 | ki ga nagai (patient, "long-spirited") / his free time is long | long on patience / long on free time | adapted |
+| B05100:006:05 | Mars or "Tako-boshi" (Octopus Star), after the octopus boats | The Octopus Star | kept |
+| B24000:000:06 | Noa garbles the stock pun atarimae da no kurakkaa (obvious + Maeda's Crackers) into "biscuit" | "a no-brainer biscuit" (review in J1) | open |
+| B29000:000:03-06 | gengorou (diving beetle) ends in the boy's name Gorou | "Something-Goro" / "Goro, like a guy named Goro?" | kept |
+| C08000:026:00 | temochi-buta-san (Mr. Pig in hand) for temochi-busata (nothing to do) | "a little boar-ed" | adapted |
+| A03200:045:15 | un, konnichiwa runs together as unko (poop) | "hell... hello. Ah! I said hell!" (UNSURE Q22) | open |
+| A03105:006:07-08, A03200:062:04-05 | "don't say baka in front of the kids", said by someone who just said it | the "dummy" chain | kept |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

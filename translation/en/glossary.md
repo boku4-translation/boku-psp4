@@ -23,6 +23,9 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | onna no ko | label | Girl | B10001:001:09 | Noa's label before she names herself (B10001:001:18) |
 | mizugi no onna no ko | label | Girl in a Swimsuit | C10000:004:00 | Mame's and Tomoko's label before they give their names |
 | nazo no ossan | label | Mystery Old Guy | H06000:000:02 | the skipper's label before Boku names him Seventy-Five (H06000:000:07) |
+| yuubinkyoku no ojisan | label | Post Office Man | B17000:020:00 | Postal Beard's label until Boku nicknames him (B17000:020:06) |
+| wasou no josei | label | Woman in Kimono | D08000:015:00 | Mayumi's label until she gives her name |
+| kodomo zenin | label | All the Kids | C08005:001:10 | crowd label |
 | inu | label | Dog | B10000:026:01 | Ultra before Boku reads the kennel |
 | minna / zenin | label | Everyone | A03101:005:07 | crowd label (bible, section 2) |
 | ojichan / ojisan (to an unrelated man) | address | mister | B05000:032:03 | Boku to Mr. Yoshida and other men who are not family; family stays "Uncle" |
@@ -161,6 +164,9 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | ike no mizu o nuku kagi | item | the key that drains the reservoir pond | D06000:001:12 | must stay literal (G07000:000:29-31) |
 | akibin / biirubin / juusubin | item | empty bottles, beer bottles, juice bottles | B02000:006:00 | traded for money at the shop |
 | gojuu-en geemu | item | the 50-yen game | B05000:032:03 | at Yoshida's |
+| kanpyou-maki | food | kanpyo rolls (gourd-strip sushi) | B29000:000:21 | gloss once; Noa's second most unforgivable thing (B29000:000:27) |
+| anzen daiichi | sign | Safety First | D02000:000:01 | the shipyard sign Boku can't read (D02000:001:04, :09, D04000:007:00) |
+| mon-keshi shoubu | game | Rubber-Monster matches | C08005:001:23 | |
 | korokke | food | croquettes | B05000:032:01 | Yoshida's pride |
 | onigiri | food | rice balls | B05000:037:08 | |
 | ohagi | food | ohagi (sweet rice balls) | A03000:046:00 | gloss once |

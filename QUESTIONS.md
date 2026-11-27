@@ -189,3 +189,10 @@ A few characters say their full name (Mame: "Kawanuma Mei", Tomoko: "Shiroya Tom
 - **B.** Japanese order: "Kawanuma Mei".
 
 Why it matters: only a handful of lines, but the names should look the same everywhere (the mailbox, B10000:030, reads "Shimanami Yukio / Mako").
+
+### Q22. Boku's "poop" slip when he meets Kimiko
+On Day 5 Boku answers Kimiko's hello with "un, konnichiwa" ("yeah, hello"), notices the first sounds make "unko" (poop), and panics (A03200:045:15). The English needs a slip inside "hello".
+- **A.** "Yeah, hell... hello. Ah! I said 'hell'!" A kid's forbidden word hides in "hello" (the S09 draft).
+- **B.** Keep a poop word: "Yeah, h-hi... poo... I mean, hello! Ah! I said 'poo'!" Closer to the original word, but the slip is made up rather than heard.
+
+Why it matters: one line, but it is Boku's first meeting with Kimiko and the start of "I might not be good with girls".
