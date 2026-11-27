@@ -45,7 +45,7 @@ A03107:007:02	Aunt	It means when the war ended. // Past Ogo, there's a great big
 A03107:007:03	Kimiko	An awful lot of people died.
 A03107:007:04	Aunt	That's right, it's where your mother's from, isn't it, Kimiko.
 A03107:007:05	Uncle	The shipyard on Acchi Island was targeted by planes again and again, // and lots of people died, even the students working there. // From the end of that year, instead of the 108 temple bells on New Year's Eve, // the ships started sounding their whistles 108 times.
-# NOTE the Japanese writes 108 in kanji numerals (lint's number warning is a false positive). joya no kane, the 108 New Year's Eve bell strokes (glossary), glossed in the line. Callback: the whistle at the lantern floating (B02201:002:23) and Aunt's "usually only on New Year's Eve" (A03012:005:08)
+# NOTE lint warns on 108: the Japanese has it once (the whistles), the English twice because the joya no kane gloss names the 108 bell strokes. Expected. joya no kane, the 108 New Year's Eve bell strokes (glossary), glossed in the line. Callback: the whistle at the lantern floating (B02201:002:23) and Aunt's "usually only on New Year's Eve" (A03012:005:08)
 A03200:034:00	Aunt	Everybody's saying you cheated in the race, aren't they? // You really can't get away with doing bad things.
 A03200:034:01	Aunt	Everybody's saying you lost the race to Kimiko, aren't they? // You'll have to work hard and win at other things.
 A03200:035:00	Aunt	What should I make tomorrow? // Oh, if you catch any fish, don't forget // to bring them to me in the kitchen in the evening.
