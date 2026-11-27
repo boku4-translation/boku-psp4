@@ -1,17 +1,23 @@
 """`boku4 states`: warp savestates, one per day (research/harness.md, "Warp states").
 
 1. Base: play the new-game path through the opening (pressing circle) until the player has free
-   control in Boku's room on day 1; save work/states/base-free.ppst.
+   control in Boku's room on day 1; save work/states/<iso-stem>/base-free.ppst.
 2. Per day N: reload the base, write the day (game state +0x1C), 07:00 and the morning period flag,
-   then walk out of the room so the next map loads under day N; save work/states/dayNN.ppst and a
-   capture next to it.
+   then walk out of the room so the next map loads under day N; save dayNN.ppst and a capture
+   next to it.
 3. `--check`: reload every day state and require the day to read back and the picture to be live
    (not black). This is the S07 gate.
+A savestate holds the game's RAM, so it only works on the ISO it was made from (a state from the
+null ISO crashed or showed Japanese on the English build). Each set therefore lives in its own
+folder, work/states/<iso-stem>/, with manifest.json: ISO path, size, mtime and sha256.
+`require_matching` (used by `--check` and `boku4 sweep`) refuses a set made from another ISO.
 Savestates and captures hold game memory and pixels: work/ only.
 """
 
 from __future__ import annotations
 
+import hashlib
+import json
 import shutil
 import time
 from pathlib import Path
@@ -23,14 +29,76 @@ DAY, HOUR, MINUTE = 0x1C, 0x1D, 0x1E
 PERIOD = 0x08AC272D         # 1 morning (set by the next-day routine 0x0892D6B0), 2 night
 DAYS = range(1, 32)
 STATES = config.WORK / "states"
-BASE = STATES / "base-free.ppst"
+MANIFEST = "manifest.json"
 # from the base position (Boku's room, beside the bed) out through the sliding door
 WALK_OUT = [((0.0, 1.0), 2.5), ((-1.0, 0.35), 2.5)]   # left with a little up: slides along the wall into the door
 MAP_CHANGED = 20.0          # thumbnail distance (mean luma) that means another map is on screen
 
 
-def day_path(day: int) -> Path:
-    return STATES / f"day{day:02d}.ppst"
+class StaleStates(Exception):
+    """The state set was made from another ISO (or has no manifest)."""
+
+
+def set_dir(iso: Path) -> Path:
+    """Folder of the state set for `iso`: work/states/<iso-stem>/."""
+    return STATES / Path(iso).stem
+
+
+def base_path(iso: Path) -> Path:
+    return set_dir(iso) / "base-free.ppst"
+
+
+def day_path(day: int, iso: Path) -> Path:
+    return set_dir(iso) / f"day{day:02d}.ppst"
+
+
+def _sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        while chunk := f.read(1 << 22):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def write_manifest(iso: Path) -> dict:
+    """Record the ISO the set in set_dir(iso) is made from."""
+    iso = Path(iso)
+    st = iso.stat()
+    m = {"iso": str(iso.resolve()), "size": st.st_size, "mtime_ns": st.st_mtime_ns, "sha256": _sha256(iso)}
+    set_dir(iso).mkdir(parents=True, exist_ok=True)
+    (set_dir(iso) / MANIFEST).write_text(json.dumps(m, indent=2), encoding="utf-8")
+    return m
+
+
+def stale_reason(iso: Path) -> str | None:
+    """Why the state set for `iso` does not match it, or None when it does. The hash is only
+    recomputed when the mtime differs from the manifest's."""
+    iso = Path(iso)
+    mf = set_dir(iso) / MANIFEST
+    if not mf.is_file():
+        return f"{mf} is missing (states made before manifests existed, or never made)"
+    if not iso.is_file():
+        return f"{iso} does not exist"
+    try:
+        m = json.loads(mf.read_text(encoding="utf-8"))
+        want_size, want_mtime, want_sha = m["size"], m["mtime_ns"], m["sha256"]
+    except (ValueError, KeyError, TypeError):
+        return f"{mf} is unreadable"
+    st = iso.stat()
+    if st.st_size != want_size:
+        return f"ISO size is {st.st_size}, the states were made from {want_size} bytes"
+    if st.st_mtime_ns != want_mtime and _sha256(iso) != want_sha:
+        return "ISO content changed since the states were made"
+    return None
+
+
+def require_matching(iso: Path) -> Path:
+    """The state-set folder for `iso`, or StaleStates with the rebuild command."""
+    why = stale_reason(iso)
+    if why:
+        raise StaleStates(f"states for {Path(iso).name} are stale: {why}\n"
+                          f"  rebuild: uv run boku4 states {iso} --base")
+    return set_dir(iso)
 
 
 def _slot(exe: Path) -> Path:
@@ -83,8 +151,12 @@ def make_base(iso: Path, log=print, timeout: float = 420.0) -> int:
             log("states: the opening did not end")
             return 1
         time.sleep(3)
-        ppsspp.save_state(exe, proc, BASE)
-        log(f"states: base {BASE} (day {dbg.read(_gs(dbg) + DAY, 1)[0]}, "
+        base_path(iso).parent.mkdir(parents=True, exist_ok=True)
+        for old in base_path(iso).parent.glob("day*.*"):
+            old.unlink()            # day states warped from an older base are stale too
+        ppsspp.save_state(exe, proc, base_path(iso))
+        write_manifest(iso)
+        log(f"states: base {base_path(iso)} (day {dbg.read(_gs(dbg) + DAY, 1)[0]}, "
             f"after {time.monotonic() - t0:.0f}s)")
         return 0
     finally:
@@ -118,6 +190,7 @@ def warp(dbg: ppsspp.Debugger, proc, day: int) -> bool:
 
 def make_days(iso: Path, days, log=print) -> int:
     exe = config.ppsspp()
+    BASE = base_path(iso)
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=BASE)
     bad = 0
     try:
@@ -129,10 +202,10 @@ def make_days(iso: Path, days, log=print) -> int:
             cap = ppsspp.capture_window(proc.pid)
             ok = moved and got == d and live(cap)
             bad += not ok
-            ppsspp.save_state(exe, proc, day_path(d))
-            day_path(d).with_suffix(".png").write_bytes(cap.png())
+            ppsspp.save_state(exe, proc, day_path(d, iso))
+            day_path(d, iso).with_suffix(".png").write_bytes(cap.png())
             why = "no map change" if not moved else f"day reads {got}" if got != d else "black picture"
-            log(f"states: day {d:2d} -> {day_path(d).name} ({'ok' if ok else 'FAIL: ' + why})")
+            log(f"states: day {d:2d} -> {day_path(d, iso).name} ({'ok' if ok else 'FAIL: ' + why})")
     finally:
         ppsspp.quit_(proc, dbg)
     return 1 if bad else 0
@@ -141,16 +214,21 @@ def make_days(iso: Path, days, log=print) -> int:
 def check(iso: Path, days, log=print) -> int:
     """Gate: every day state loads, keeps its day and shows a live picture."""
     exe = config.ppsspp()
-    missing = [d for d in days if not day_path(d).is_file()]
-    if missing:
-        log(f"states: missing {', '.join(day_path(d).name for d in missing)} (run `boku4 states`)")
+    try:
+        require_matching(iso)
+    except StaleStates as e:
+        log(f"states: {e}")
         return 1
-    proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=day_path(days[0]))
+    missing = [d for d in days if not day_path(d, iso).is_file()]
+    if missing:
+        log(f"states: missing {', '.join(day_path(d, iso).name for d in missing)} (run `boku4 states {iso}`)")
+        return 1
+    proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=day_path(days[0], iso))
     bad = 0
     try:
         time.sleep(3)
         for d in days:
-            load_state(exe, proc, dbg, day_path(d))
+            load_state(exe, proc, dbg, day_path(d, iso))
             got = dbg.read(_gs(dbg) + DAY, 1)[0]
             ok = got == d and live(ppsspp.capture_window(proc.pid))
             bad += not ok
@@ -165,10 +243,12 @@ def check(iso: Path, days, log=print) -> int:
 def run(iso: Path | None, base: bool, do_check: bool, days: list[int] | None) -> int:
     iso = iso or config.BUILD / "boku4-null.iso"
     days = days or list(DAYS)
-    STATES.mkdir(parents=True, exist_ok=True)
     if do_check:
         return check(iso, days)
-    if base or not BASE.is_file():
+    stale = None if base else stale_reason(iso)
+    if stale and base_path(iso).is_file():
+        print(f"states: {stale}; remaking the base")
+    if base or stale or not base_path(iso).is_file():
         if make_base(iso):
             return 1
     return make_days(iso, days)

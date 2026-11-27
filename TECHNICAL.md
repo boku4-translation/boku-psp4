@@ -17,7 +17,7 @@ boku-psp4/
                     latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
-                    lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates) - research/harness.md
+                    lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates), sweep.py (`sweep`) - research/harness.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
@@ -76,6 +76,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | 50-yen game (qix): start path RE (system function 5, proc table entry 21 `Bn4Qix`); the coin picker (fn 0x74, QIXM) made horizontal by `asm/qixmenu.asm` (rows, hand left of the row, keys remapped); the PRX's 31 Shift-JIS strings settled as never shown (`lint` lists them so) | done; picker, pause ("Paused") and quit (Yes/No) seen in PPSSPP on a test ISO (`work/s08/probes/qix_iso.py`); side panels and manual card are textures (S12) | S08 |
 | `lint` dash warning (D-014) and `--stats`; `status --set` verb; `render` draws `?` for a character with no glyph and logs one line per row; the added-content number check reads kanji numerals and full-width digits | done | S09 |
 | Whole-game English draft (D-007.2): all 3,930 map rows in `day01..day32.tsv` and `any.tsv` at `drafted` (9 Opus-TL batches in game order, each with the full script pack loaded), placement notes on every unplaced scene; bible Callbacks and Jokes tables per day, glossary, QUESTIONS batch 4 ruled (D-015) | done; lint 0 errors (7 explained warnings), `render` 6,584 rows, `build --lang en` boots; first dialogue of 22 day states captured in English (the other 9 states wake in the world map). Day states must be remade from the build under test (stale `work/states/` from the null ISO crash or show Japanese). Not yet reviewed (S10) | S09 |
+| `states` keeps one set per ISO in `work/states/<iso-stem>/` with `manifest.json` (ISO path, size, mtime, sha256); `states --check` and `sweep` refuse a set made from another ISO and print the rebuild command. New `sweep` verb (`--iso`, `--days`, `--out work/sweep/`): loads each day state, walks and presses circle until the RAM dialogue detector fires, writes `dayNN.png` and a labelled `sheet.png` (+ `sheet_partN.png`), lists days with no dialogue | first run on `build/boku4-en.iso`: 19/31 days reach dialogue (no dialogue: 1, 2, 5, 10, 11, 13, 16, 17, 19, 21, 23, 24); needs Pillow (dev dependency) | S10 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
@@ -128,6 +129,7 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
 | vgmstream-cli | r2168 | ISC-style | decoding SGXD voice (S14) |
 | 7-Zip | 26.01 | LGPL | archive handling |
 | capstone (Python, dev only) | 5.0 | BSD-3 | disassembling the EBOOT for RE |
+| Pillow (Python, dev only) | 13.0.0 | MIT-CMU (HPND) | contact sheets in `boku4 sweep` |
 
 ### PPSSPP configuration (portable)
 - Portable mode means **no** `installed.txt` next to the exe. With that file present, PPSSPP uses Documents instead. The memstick is `<exe dir>/memstick/`.
@@ -151,7 +153,8 @@ uv run boku4 extract; uv run boku4 script-pack   # the local Japanese index (wor
 uv run boku4 tl-init --lang en           # stub rows for lines not covered yet
 uv run boku4 build --lang en [--fill id]  # build/boku4-en.iso (runs `font --inject` itself)
 uv run boku4 lint; uv run boku4 render; uv run boku4 reader   # checks; work/render/en/, work/reader/en.html (local)
-uv run boku4 states [--check]           # work/states/dayNN.ppst (one per day; --check is the gate)
+uv run boku4 states [iso] [--check]     # work/states/<iso-stem>/dayNN.ppst (one per day; made from, and only valid for, that ISO; --check is the gate)
+uv run boku4 sweep [--iso build/boku4-en.iso] [--days 1-31]   # first dialogue per day state -> work/sweep/sheet.png
 ```
 
 Text inventory (research/surfaces.md):

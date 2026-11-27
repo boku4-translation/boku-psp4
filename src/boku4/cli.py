@@ -251,14 +251,21 @@ def build_parser() -> argparse.ArgumentParser:
     rn.add_argument("--promote", action="store_true", help="move rows at `checked` to `rendered`")
     rn.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_render(a.lang, a.promote))
 
-    st = sub.add_parser("states", help="warp savestates, one per day, in work/states/ (or --check them)")
-    st.add_argument("iso", nargs="?", help="ISO (default: build/boku4-null.iso)")
-    st.add_argument("--base", action="store_true", help="remake the free-control base state first")
-    st.add_argument("--check", action="store_true", help="gate: every day state loads with its day and a live picture")
+    st = sub.add_parser("states", help="warp savestates, one per day, in work/states/<iso-stem>/ (or --check them)")
+    st.add_argument("iso", nargs="?", help="ISO the states are made from and only work on (default: build/boku4-null.iso)")
+    st.add_argument("--base", action="store_true", help="remake the free-control base state first (done anyway when the ISO changed since the set was made)")
+    st.add_argument("--check", action="store_true", help="gate: the set matches the ISO (manifest.json), every day state loads with its day and a live picture")
     st.add_argument("--days", help="comma-separated days (default: 1-31)")
     st.set_defaults(func=lambda a: __import__("boku4.states").states.run(
         Path(a.iso) if a.iso else None, a.base, a.check,
         [int(x) for x in a.days.split(",")] if a.days else None))
+
+    sw = sub.add_parser("sweep", help="load each day state, reach the first dialogue, write dayNN.png and a labelled sheet.png")
+    sw.add_argument("--iso", help="ISO (default: build/boku4-en.iso); its state set (`boku4 states <iso>`) must match it")
+    sw.add_argument("--days", help="days, e.g. 1-31 or 3,5,9-12 (default: 1-31)")
+    sw.add_argument("--out", help="output folder (default: work/sweep/)")
+    sw.set_defaults(func=lambda a: __import__("boku4.sweep").sweep.run(
+        Path(a.iso) if a.iso else None, a.days, Path(a.out) if a.out else None))
 
     mn = sub.add_parser("menus", help="menu screenshot sweep in PPSSPP: state, pokes, button steps -> work/menus/")
     mn.add_argument("sweep", nargs="?", help="named sweep (boku4.menus.SWEEPS) or a name for the captures")
