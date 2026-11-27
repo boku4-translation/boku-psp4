@@ -1,38 +1,54 @@
 id	speaker	text
-A03110:005:00		
-A03110:005:01		
-A03110:005:02		
-A03200:042:02		
-A03200:042:03		
-A03200:042:05		
-A03200:042:06		
-A03200:042:07		
-A03200:042:08		
-A03200:042:09		
-A05200:007:00		
-A05200:007:01		
-A05200:007:02		
-A05200:007:03		
-A05200:007:04		
-B05000:000:09		
-B05000:000:10		
-B05000:000:11		
-B05000:001:09		
-B05000:001:10		
-B05000:002:00		
-B05000:002:01		
-B05000:002:02		
-B05000:002:03		
-B05000:002:04		
-B05000:002:05		
-B05000:002:06		
-B05000:002:07		
-B05000:002:08		
-B05000:002:09		
-B05000:002:10		
-B05000:002:11		
-B05000:002:12		
-C01000:000:00		
-C01000:000:01		
-C01000:000:02		
-C01000:000:03		
+A03110:005:00	Taiyo	Looks like the lady at Yoshida's came back.
+# NOTE callback: Pettan's "I really do want her to come back" (C01000:002:00, bible Callbacks)
+A03110:005:01	Aunt	Oh, really? // Hey, you! You just went all starry-eyed!
+# NOTE hana no shita ga nobiru ("the space under your nose stretches"), the idiom for a man going soft over a woman; said plainly
+A03110:005:02	Uncle	Wh-wh-wh-whoa, what's gotten into her all of a sudden?
+A03200:042:02	Uncle	It's nearly the end of the month, huh. // Before the kiddo and Kimiko go home, // how about some night fishing again? // Taiyo, you're coming, right?
+# NOTE callback: the Day 11 invitation (A03200:044:02-09), same shape (bible Callbacks)
+A03200:042:03	Taiyo	Heh, of course!
+A03200:042:05	Kimiko	It's still scary, so may I pass?
+# NOTE as A03200:044:05, with yappari ("still", "after all")
+A03200:042:06	Uncle	Sure, sure, that's quite all right. // So, kiddo, are you coming with us?
+# NOTE second sentence word-identical to A03200:044:06
+A03200:042:07	Uncle	Now, now, you're coming anyway, right? // On the way there and back, you'll get to see a lovely, lovely moon.
+A03200:042:08	Uncle	There we go, one hooked!
+# JOKE hai, iccho tsureta, "there, one caught": Uncle talks as if he had reeled Boku in like a fish; "one hooked" keeps it
+A03200:042:09	Uncle	Okay, this time we won't meet up on the way. // Straight to the breakwater. // Tonight at the breakwater, another big catch, guaranteed!
+# NOTE callback: Day 11's "first, wait for me in front of the post office" (A03200:044:09)
+A05200:007:00	Manga Big Sis	How long are you staying here, pardner?
+A05200:007:01	Boku	Till summer vacation's over.
+A05200:007:02	Manga Big Sis	Then I'm leaving first, huh...
+# NOTE callback: she leaves on Day 29 (A03000:015:02)
+A05200:007:03	Boku	How long are you staying here, Big Sis?
+A05200:007:04	Manga Big Sis	Till my summer vacation's over.
+B05000:000:09	Sayuri	Maybe I'll start frying the croquettes...
+B05000:000:10	Mr. Yoshida	Well, well, allow me to observe your skills.
+# NOTE o-tenami haiken itashimashou, mock-polite teasing; callback: her failed croquettes (B05000:008:10)
+B05000:000:11	Sayuri	Oh, you're mean.
+B05000:001:09	Sayuri	Nobody's surprised to see me here anymore, huh.
+B05000:001:10	Mr. Yoshida	I'm still surprised, though.
+B05000:002:00	Sayuri	Oh, welcome!
+B05000:002:01	Boku	Big sister, why did you come back here?
+B05000:002:02	Sayuri	My business in the city was done, // so I just came back, that's all.
+# NOTE callback: "Something came up, and she went back to the city" (B05000:023:12)
+B05000:002:03	Pettan	Hey, Pop, band-aid! // I scraped myself!
+# NOTE callback: the band-aid shouting at the reunion (B05000:058:03-04), bible Callbacks
+B05000:002:04	Junior	Band-aid! Band-aid! Band-aid!
+B05000:002:05	Mr. Yoshida	Honestly... // are they lively, or just too lively?
+B05000:002:06	Boku	You guys have new tank tops, huh.
+# NOTE callback: Sayuri's bag of tank tops (A03000:016:22)
+B05000:002:07	Pettan	Tch. I liked the one I had on before better.
+B05000:002:08	Junior	Big brother, you were so happy when you got the tank top.
+B05000:002:09	Pettan	What'd you say!
+B05000:002:10	Junior	Waaah!
+# NOTE uwaa, "Waaah!" (glossary)
+B05000:002:11	Mr. Yoshida	Huh? What's gotten into those two?
+B05000:002:12	Both	Thanks, come again!
+# NOTE stock sign-off (glossary), as B05000:032:13; futari, "Both" (glossary), here Sayuri and Mr. Yoshida together
+C01000:000:00	Pettan	While we're at it, let's all take a souvenir photo.
+# NOTE kinen shashin, "souvenir photo", as the item ITEM:028:027; callback: the photo is taken (C08004:000:06)
+C01000:000:01	Junior	Big brother, you like that tank top that much, huh.
+C01000:000:02	Pettan	Huh? Don't talk nonsense. // Well, it's a new tank top and all, // and the kiddo and the others are still here, so...
+C01000:000:03	Pettan	Well, it's a new tank top and all, // and the kiddo and the others are still here, so...
+# NOTE word-identical to the tail of C01000:000:02
