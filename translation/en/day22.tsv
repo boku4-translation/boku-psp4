@@ -1,29 +1,46 @@
 id	speaker	text
-C05000:007:00		
-C05000:008:00		
-C05000:009:00		
-A03000:040:02		
-A03000:040:03		
-A03000:040:04		
-A03000:040:05		
-A03000:040:06		
-A03000:040:07		
-A03000:040:08		
-A03000:040:09		
-A03200:047:02		
-A03200:047:04		
-A03200:047:05		
-A03200:047:06		
-A03200:047:07		
-A03200:047:08		
-A03200:047:09		
-B21200:001:01		
-B21200:002:01		
-B21200:002:02		
-B21200:003:01		
-B21200:003:02		
-B21200:003:03		
-B21200:004:01		
-B21200:004:02		
-B21200:004:03		
-B21200:005:01		
+C05000:007:00	Seventy-Five	Summer vacation's almost over. // This boat's a beat-up old tub, but the kids love it, you know!
+C05000:008:00	Seventy-Five	Summer vacation's almost over. // Still, this year's tourist season sure didn't make much money.
+# NOTE first sentence word-identical to C05000:007:00
+C05000:009:00	Seventy-Five	Fwaah... when the nice weather goes on this long, // it makes me kinda sleepy...
+A03000:040:02	Uncle	Good thing there weren't many jellyfish this year. // Every year after obon, the jellyfish come out, // and some years the fuka come too, // so they tell you not to swim much.
+# NOTE fuka (a big shark) left bare here: Taiyo explains it next (:03)
+A03000:040:03	Taiyo	Hey, fuka are same, sharks, right? // Then which part of a same are harusame noodles?
+# JOKE harusame (glass noodles) holds same, "shark": Taiyo asks which part of a shark they are. English says "same, sharks" once so the noodle name shows its shark (glossary harusame; DIAC:167, 477, 787)
+A03000:040:04	Uncle	Huh? Which part was it again?
+A03000:040:05	Aunt	Hey, harusame isn't a shark!
+A03000:040:06	Taiyo	Then what is it?
+A03000:040:07	Kimiko	Isn't it the haru part?
+# JOKE take away the same and the haru is left; Kimiko's polite, logical nonsense. Kept
+A03000:040:08	Taiyo	What's a haru supposed to be?
+A03000:040:09	Grandma	The picture books of the White Hare of Inaba show crocodiles, the wani, // but long ago, people called sharks wani too, you know.
+# NOTE Inaba no shiro-usagi (glossary); the Japanese spells out the reading Inaba in brackets. In the tale the hare tricks the wani into a bridge across the sea
+A03200:047:02	Uncle	What was it again...
+A03200:047:04	Uncle	I'm pretty sure I had some little errand after the 20th. // What was it?
+# NOTE callback: his paid leave to go to the Shiroyas' (A03000:016:03), the baby misunderstanding (bible 4.3)
+A03200:047:05	Kimiko	The full moon thing?
+# NOTE callback: "the full moon's around the 20th, or just after" (A03000:021:07)
+A03200:047:06	Uncle	Ah, that's it, that's it. Then before the moon starts to wane, // I'd better go to the bamboo grove and see the lovely Kaguya.
+# NOTE Kaguya-chan, Uncle's cute name for Princess Kaguya (glossary); "the lovely" carries the -chan, which is dropped (D-009.5)
+A03200:047:07	Aunt	Sure. Go by yourself, // and get bitten all over by mosquitoes.
+# NOTE callback: "you get bitten by the mosquitoes instead of me" (A03106:011:10)
+A03200:047:08	Uncle	Wh-what's that about? // You got some grudge against me?
+A03200:047:09	Aunt	Name me one married couple with no grudges.
+B21200:001:01	Seventy-Five	Did you go see the pond on Acchi Island? // They say the water drained right out of it. // You really never know what's going to happen in this world.
+B21200:002:01	Seventy-Five	Aah, I'm sleepy... // My job starts early tomorrow too, so let me get to bed already.
+# NOTE callback: "Sailors get up early" (B21200:015:03)
+B21200:002:02	Boku	I have to get up early too, and I still came all the way here! // Boy, what an infuriating old man...
+# JOKE Boku turns the skipper's stock line "Boy, what an infuriating brat!" (glossary, D-009.8) back on him; the stock wording kept with "old man" swapped in
+B21200:003:01	Seventy-Five	Just now I got all thoughtful, which isn't like me... // On the islands around here, the number of people keeps dropping. // It's a real worry...
+# NOTE serious (bible tone notes): the skipper's loneliness, played straight
+B21200:003:02	Boku	If the people are dropping... // ...does that mean you grown-ups aren't people anymore either?
+# JOKE Boku takes "the number of people is dropping" as people dropping out of being people; kept literal
+B21200:003:03	Seventy-Five	Huh? Geez... // what a baffling brat.
+# NOTE wake wakannai gaki, a variant of the stock line (glossary): "brat" kept, the adjective as the Japanese
+B21200:004:01	Seventy-Five	When you come to somebody's house at night, // at least say hello properly.
+B21200:004:02	Boku	Hmph! That's my line!
+# NOTE "That's my line" as Grandma's A03006:006:11
+B21200:004:03	Seventy-Five	Huh? Geez... // Honestly, what an infuriating brat...
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8); mattaku as "Honestly", as C05000:023:13
+B21200:005:01	Seventy-Five	Some kid snuck into the mikan orchard behind my house again. // Who on earth could it be? You know anything? // Oh, now that I look at you, he looked just like you.
+# NOTE the green-mikan thief thread (B21200:006:01, D08001:011:00)
