@@ -1,0 +1,28 @@
+# Endings: how the epilogue is chosen
+
+Found in S10 (review batch r5) by reading the event script, the map version table and the EBOOT. Not yet confirmed in PPSSPP: S11 should check at least one category ending and the fallback from ending warp states.
+
+## Trigger
+- The last-morning event `A03000:014` ends with script op 0x25 (load area), area I40.
+- The map version table `map_gz/evver.bin` picks the I40 map from variable 0x118: values 2 to 12 give `I40001` to `I40011`; any other value gives `I40000`.
+- Variable 0x118 is set by the EBOOT function at vaddr `0x0880C050` from the medal levels.
+
+## Which ending
+| Map | Ending |
+|---|---|
+| I40000 | diary |
+| I40001 | insects |
+| I40002 | Rubber-Monsters |
+| I40003 | bug sumo |
+| I40004 | passwords |
+| I40005 | bottles |
+| I40006 | fishing |
+| I40007 | suntan |
+| I40008 | 50-yen game |
+| I40009, I40010, I40011 | fallbacks (no gold or diamond medal) |
+
+- **Category endings** need a gold or diamond medal in that category. With several diamonds, the game takes the first in the priority list `system/ending_branch.txt` that has not been seen in an earlier playthrough; with no diamond, the same with gold medals.
+- **Fallback** (no gold or diamond anywhere): a first playthrough always gives I40009. On later playthroughs, fewer than 45 entries in a save table (probably the diary topics) gives I40011; otherwise I40009, or I40010 if the last ending was I40009.
+
+## Not a choice
+`A16200:001` (Boku's "what did I put my all into" line on the last day) is **not** a player choice. The game picks Boku's line from his best medal, separately from the ending, so the line and the epilogue can disagree. The S08 bible's "the effort choice decides the epilogue" is wrong (S11 corrects the bible).
