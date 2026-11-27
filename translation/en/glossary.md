@@ -26,6 +26,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | yuubinkyoku no ojisan | label | Post Office Man | B17000:020:00 | Postal Beard's label until Boku nicknames him (B17000:020:06) |
 | wasou no josei | label | Woman in Kimono | D08000:015:00 | Mayumi's label until she gives her name |
 | kodomo zenin | label | All the Kids | C08005:001:10 | crowd label |
+| joshi nimei / sannin | label | The Girls / All Three | E01201:000:24 | crowd labels (bible, section 2) |
 | inu | label | Dog | B10000:026:01 | Ultra before Boku reads the kennel |
 | minna / zenin | label | Everyone | A03101:005:07 | crowd label (bible, section 2) |
 | ojichan / ojisan (to an unrelated man) | address | mister | B05000:032:03 | Boku to Mr. Yoshida and other men who are not family; family stays "Uncle" |
@@ -45,6 +46,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (D-009.6) | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
 | kusogaki | insult | brat (UNSURE: "little brat" / "punk") | C05000:001:00 | the skipper's name for Boku; rude but fond |
 | ossan | insult | old man | C05000:001:01 | Boku to the skipper |
+| kuso-oyaji | insult | you old fart | C05000:023:12 | Boku to the skipper, the pair to kusogaki |
 | Ultra | dog name | Ultra | B10000:024:01 | written on the kennel (B10000:026:02) |
 | Tora-chan | dog name | Tora | B10000:026:10 | Boku's dead childhood dog, black |
 | Vivian | dog name | Vivian | D08000:011:00 | Shiroya's white dog, named by the bearded grandpa |
@@ -181,6 +183,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | aikotoba | game | password | C08000:135:00 | base entry; one of the effort choices |
 | okite | game | the base rules | C08000:040:00 | puns: okite! (wake up), okitegami (farewell note) |
 | kimodameshi | activity | a test of courage (a night dare walk) | A03200:053:06 | gloss once |
+| kakekko / tokyousou | event | the race | A03000:026:10 | Day 7 race with Kimiko; reactions say "cheated in the race" or "lost the race to Kimiko" / "lost a race to a girl" (DIAC:115, 116) |
+| hashi no shita kichi | place | the Under-the-Bridge Base | C08000:114:00 | the secret base's formal name in Pettan's speech and the tournament titles ("Shiomachi Pier Under-the-Bridge Base") |
 | rajio taisou | activity | radio exercises (morning exercises in the park) | A07200:020:00 | gloss once |
 | yoru-zuri | activity | night fishing | B05200:022:11 | |
 | shinkansen (kodama, hikari) | train | the bullet train (the "Echo" and the "Light") | B10000:023:00 | Grandma's joke depends on the names |

@@ -1,170 +1,220 @@
 id	speaker	text
-C05000:019:00		
-C05000:019:01		
-C05000:019:02		
-C05000:020:00		
-C05000:020:01		
-C05000:021:00		
-C05000:021:01		
-C05000:022:00		
-C05000:022:01		
-A03000:027:02		
-A03000:027:03		
-A03000:027:04		
-A03000:027:05		
-A03000:027:06		
-A03000:027:07		
-A03000:027:08		
-A03006:006:00		
-A03006:006:01		
-A03006:006:02		
-A03006:006:03		
-A03006:006:04		
-A03006:006:05		
-A03006:006:06		
-A03006:006:07		
-A03006:006:08		
-A03006:006:09		
-A03006:006:10		
-A03006:006:11		
-A03107:007:00		
-A03107:007:01		
-A03107:007:02		
-A03107:007:03		
-A03107:007:04		
-A03107:007:05		
-A03200:034:00		
-A03200:034:01		
-A03200:035:00		
-A03200:036:00		
-A03200:037:00		
-A05000:007:00		
-A05000:007:01		
-A05000:008:00		
-A05000:009:00		
-A05000:009:01		
-A05000:010:00		
-A05000:010:01		
-A07200:016:00		
-A07200:016:01		
-A07200:017:00		
-A07200:018:00		
-A07200:019:00		
-B05000:040:00		
-B05000:040:01		
-B05000:041:00		
-B05000:042:00		
-B05000:043:00		
-B05000:051:00		
-B05000:051:01		
-B05000:052:00		
-B05000:053:00		
-B05000:053:01		
-B05000:054:00		
-B05000:054:01		
-B05000:054:02		
-B05200:020:11		
-B05200:020:13		
-B05200:021:11		
-B05200:021:12		
-B05200:021:13		
-B05200:022:11		
-B05200:023:11		
-B05200:023:12		
-B05200:048:00		
-B05200:048:01		
-B05200:048:02		
-B05200:048:03		
-B05200:049:00		
-B05200:049:01		
-B05200:050:00		
-B05200:050:01		
-B05200:051:00		
-B05200:051:01		
-B05200:051:02		
-B08000:010:04		
-B08000:010:05		
-B08000:010:06		
-B08000:010:07		
-B08000:010:08		
-B08000:010:09		
-B08000:010:10		
-B08000:010:11		
-B08000:010:12		
-B08000:010:13		
-B08000:010:14		
-B08000:010:15		
-B08000:010:16		
-B08000:010:17		
-B08000:010:18		
-B08000:010:19		
-B11000:020:00		
-B11000:020:01		
-B11000:021:00		
-B11000:022:00		
-B11000:023:00		
-B21200:012:00		
-B21200:012:01		
-B21200:012:02		
-B21200:013:01		
-B21200:013:02		
-B21200:013:03		
-B21200:014:01		
-B21200:014:02		
-B21200:014:03		
-B21200:014:04		
-B21200:015:01		
-B21200:015:02		
-B21200:015:03		
-B21200:016:00		
-B21200:016:01		
-B21200:016:02		
-B21200:016:03		
-B21200:016:04		
-B21200:016:05		
-B21200:016:06		
-B21200:016:07		
-B21200:016:08		
-B21200:016:09		
-B21200:016:10		
-B21200:016:11		
-B21200:016:13		
-C02000:000:00		
-C02000:000:01		
-C02000:000:02		
-C02000:000:03		
-C02000:000:04		
-C05000:023:00		
-C05000:023:01		
-C05000:023:02		
-C05000:023:03		
-C05000:023:04		
-C05000:023:06		
-C05000:023:07		
-C05000:023:08		
-C05000:023:09		
-C05000:023:11		
-C05000:023:12		
-C05000:023:13		
-C05000:023:14		
-C08000:053:00		
-C08000:054:00		
-C08000:055:00		
-C08000:056:00		
-C08000:077:00		
-C08000:078:00		
-C08000:079:00		
-C08000:080:00		
-C08000:114:00		
-C08000:114:01		
-C08000:114:02		
-C08000:114:03		
-C08000:114:04		
-C08000:114:05		
-C08000:114:06		
-C08000:114:07		
-C08000:114:08		
-C08000:114:09		
-C08000:140:00		
-C08000:140:01		
-C08000:140:02		
+C05000:019:00	Seventy-Five	I hear you cheated in the race? // Honestly, what an awful kid.
+# NOTE the race is Day 7; this hub line follows it. "the race" / "cheated in the race" / "lost the race to Kimiko" are the stock wordings for every race reaction (DIAC:115, 116)
+C05000:019:01	Boku	...
+C05000:019:02	Seventy-Five	I hear you lost the race to Kimiko? // Honestly, what an awful kid.
+# JOKE the skipper gives the same verdict (hidoi yatsu) whichever way the race went; the tail is word-identical to :00
+C05000:020:00	Seventy-Five	Working hard at safe sailing again today.
+C05000:020:01	Boku	Keep it up like that, old man. I'm counting on you!
+C05000:021:00	Seventy-Five	Have you met Sayuri, who's visiting Acchi Island? // That lady's a real beauty!
+C05000:021:01	Boku	Old man, you're grinning all goofy.
+C05000:022:00	Seventy-Five	Taiyo said there are lots of empty bottles // on the seabed around this boat. // You're not tossing them in left and right, are you?
+C05000:022:01	Boku	No I'm nooot...
+A03000:027:02	Taiyo	Kimiko, how do you write your name?
+A03000:027:03	Kimiko	The first character looks like the katakana "ha" and "mu", ham, // and the second is "child".
+# JOKE her name's first kanji (ko of Kimiko) splits into the katakana ha + mu, so it reads "ham child"; Grandma makes her Ham-chan (:04), Aunt hears a hamster (:05). English spells the pieces out so "ham" lands (glossary Ham-chan)
+A03000:027:04	Grandma	Then Kimiko is Ham-chan, isn't she.
+# NOTE Ham-chan keeps -chan where its joke needs it (D-009.5)
+A03000:027:05	Aunt	That makes her a hamster. // Anyway, today you two boys show Kimiko around the neighborhood.
+A03000:027:06	Kimiko	Um, is it all right if my name stays Kimiko? // Ham-chan would have been fine too.
+# NOTE callback: the "ham-child" kanji (:03), bible Callbacks
+A03000:027:07	Uncle	Oh, how considerate.
+A03000:027:08	Aunt	No way. Our family has built ships for generations. // So we can't stand rodents.
+# JOKE a shipwright family hates ship rats, so no hamster names; "rodents" covers both
+A03006:006:00	Aunt	Big Sis says she's heading back over there starting today.
+A03006:006:01	Uncle	Bet she's just goofing off in Osaka instead of studying art.
+A03006:006:02	Aunt	She doesn't have that kind of money. // Since last month she's been helping with a friend's movie, apparently.
+A03006:006:03	Uncle	A movie?
+A03006:006:04	Aunt	Yeah. Pants... something.
+A03006:006:05	Taiyo	Revenge of the Pants Monster.
+# NOTE callback: "Sis is being a monster in Osaka" (A03112:006:10)
+A03006:006:06	Uncle	Huh? And what's she doing in it?
+A03006:006:07	Taiyo	The monster.
+# NOTE callback: inside the suit (A15000:006:01)
+A03006:006:08	Grandma	I can't picture that.
+A03006:006:09	Taiyo	Since Big Sis went to Osaka and learned makeup, she's gotten pretty, huh.
+A03006:006:10	Uncle	Hmph. Fine feathers make fine birds, huh.
+# NOTE mago ni mo ishou (even a packhorse driver looks fine in good clothes): the English proverb with the same meaning
+A03006:006:11	Grandma	That's my line.
+# JOKE Grandma claims the proverb as hers to say (the old lady's job); kept literal
+A03107:007:00	Grandma	This year it's been forty years since the end of the war, hasn't it.
+A03107:007:01	Boku	The end of the war?
+A03107:007:02	Aunt	It means when the war ended. // Past Ogo, there's a great big city, // and a little before the war ended, // an atomic bomb fell there.
+# NOTE serious scene (bible tone notes): played straight. The city is Hiroshima (A07200:019:00)
+# UNSURE the reading of Ogo (glossary)
+A03107:007:03	Kimiko	An awful lot of people died.
+A03107:007:04	Aunt	That's right, it's where your mother's from, isn't it, Kimiko.
+A03107:007:05	Uncle	The shipyard on Acchi Island was targeted by planes again and again, // and lots of people died, even the students working there. // From the end of that year, instead of the 108 temple bells on New Year's Eve, // the ships started sounding their whistles 108 times.
+# NOTE the Japanese writes 108 in kanji numerals (lint's number warning is a false positive). joya no kane, the 108 New Year's Eve bell strokes (glossary), glossed in the line. Callback: the whistle at the lantern floating (B02201:002:23) and Aunt's "usually only on New Year's Eve" (A03012:005:08)
+A03200:034:00	Aunt	Everybody's saying you cheated in the race, aren't they? // You really can't get away with doing bad things.
+A03200:034:01	Aunt	Everybody's saying you lost the race to Kimiko, aren't they? // You'll have to work hard and win at other things.
+A03200:035:00	Aunt	What should I make tomorrow? // Oh, if you catch any fish, don't forget // to bring them to me in the kitchen in the evening.
+# NOTE same instruction as A06200:010:00
+A03200:036:00	Aunt	At our house, we listen to the radio at night instead of watching TV.
+A03200:037:00	Aunt	Aah, I really should keep the household accounts properly. // I just can never keep it up...
+A05000:007:00	Grandma	No matter how much you want to win a race, // cheating is no good. // Understand?
+A05000:007:01	Grandma	Losing a race to a girl? How feeble.
+A05000:008:00	Grandma	Lots of ships coming and going on the Inland Sea again today.
+A05000:009:00	Boku	Hey, what's that net-looking thing stretched over the garden?
+A05000:009:01	Grandma	Ah, that's instead of a reed screen. // It softens the sunlight a little.
+# NOTE yoshizu, "reed screen" (glossary)
+A05000:010:00	Grandma	Around here, the verandas and gardens // are made so they don't get too much sun in summer.
+A05000:010:01	Boku	Huh, really.
+A07200:016:00	Grandma	Even if you win a race by cheating, // nothing good comes of it at all.
+A07200:016:01	Grandma	Losing the race to Kimiko // means you need to toughen up your body a bit more.
+A07200:017:00	Grandma	When you get old, you get sleepy early, // but then you wake up awfully early in the morning. // Funny, isn't it.
+A07200:018:00	Grandma	When I write or read a book, it's hard without my glasses. // Or so I've been saying // for twenty years now.
+A07200:019:00	Grandma	The 6th was Hiroshima, // the 9th, Nagasaki... // Forty years have passed since then...
+# NOTE serious (bible tone notes); dates as digits (style guide)
+B05000:040:00	Tomoko	I hear you won the race. // Impressive. // Most people wouldn't go as far as cheating to win, though.
+B05000:040:01	Tomoko	I hear you raced Kimiko and lost. // Maybe even I could beat you, Boku?
+B05000:041:00	Tomoko	Have you ever played the 50-yen game here? // It looks fun, doesn't it.
+B05000:042:00	Tomoko	I came thinking I'd buy a croquette at the shop, // but I didn't have enough money.
+B05000:043:00	Tomoko	This shop's rice balls are tasty.
+B05000:051:00	Mame	Is it true you cheated in the race? // What an awful person. Mame had better watch out too.
+B05000:051:01	Mame	Is it true you lost the race to Kimiko? // That surprised me.
+B05000:052:00	Mame	Isn't the man at Yoshida's kind of wonderful?
+B05000:053:00	Boku	Hey, Mame, where do you live?
+B05000:053:01	Mame	It's a secret. // I haven't told anyone.
+# NOTE thread: nobody knows Mame's address (C08000:111, bible 4.2)
+B05000:054:00	Boku	Hey, how come you know everything, Mame?
+B05000:054:01	Mame	Because I came from the future.
+# NOTE callback: "I must go back to the future" (B05000:044:00, B05000:045:00)
+B05000:054:02	Boku	Huh, so there's a town called Future near here.
+# JOKE Boku hears mirai (the future) as the name of a nearby town; English keeps the same mishearing of "the future" as a place name (bible Callbacks)
+B05200:020:11	Mr. Yoshida	Whatever it is, cheating to win ain't good. // Got it?
+B05200:020:13	Mr. Yoshida	Moping 'cause you lost a race to a girl ain't good.
+B05200:021:11	Mr. Yoshida	My brats aren't causing you any trouble, are they?
+B05200:021:12	Boku	Yeah, they give me a hard time every day.
+B05200:021:13	Mr. Yoshida	Heh, so you're already close enough to joke about it.
+# NOTE Boku's "lie vs joke" thread (B10000:023:04): adults note he can joke
+B05200:022:11	Mr. Yoshida	Say, have you tried night fishing yet? // You can catch all kinds of fish right on the beach in front of the shop.
+B05200:023:11	Mr. Yoshida	On the Inland Sea, the waves are quiet. // Go down to the water's edge later and have a listen.
+B05200:023:12	Boku	Okay, got it, mister.
+B05200:048:00	Pettan	Ooh, here comes the guy who won the race!
+B05200:048:01	Junior	He cheated, they say.
+B05200:048:02	Pettan	Ooh, here comes the guy who lost a race to a girl.
+B05200:048:03	Junior	Is Kimiko really that fast?
+B05200:049:00	Pettan	Our shop sure gets hardly any customers at night...
+B05200:049:01	Junior	I think it gets hardly any in the daytime too.
+B05200:050:00	Pettan	Listen. // While Pop's not looking, // let's change the game's high score!
+B05200:050:01	Junior	Whether Pop's looking or not, // getting a high score is just as hard...
+B05200:051:00	Pettan	It's been pretty hot lately, even at night.
+B05200:051:01	Junior	Why not go for a swim in the sea?
+B05200:051:02	Pettan	I keep telling you, your big brother can't swim!
+# NOTE callback: Pettan can't swim (B05200:056:01)
+B08000:010:04	Taiyo	You're slow.
+# NOTE as B17000:002:00, the Day 2 tour
+B08000:010:05	Kimiko	Please show me around!
+B08000:010:06	Taiyo	Then let's start the tour. // This is our shed! // There's nothing interesting in it at all, nothing whatsoever.
+# NOTE same tour patter as Day 2 (B08000:009:02)
+B08000:010:07	Kimiko	Uh-huh, uh-huh.
+B08000:010:08	Taiyo	If you walk straight down this road, // you get to Shiomachi Pier, where you got off the bus yesterday. // For various reasons, you can't look under the bridge, // and I don't really recommend going there either.
+# NOTE first sentence as B08000:009:10; Taiyo hides the base again (B08000:009:12)
+B08000:010:09	Kimiko	Uh-huh, uh-huh. // But I'd like to go there just once more, right now.
+B08000:010:10	Taiyo	Huh? // Oh, well, sure.
+B08000:010:11		At that time, I never dreamed that Kimiko would one day become an idol singer, // loved by men all over Japan...
+# NOTE three alternative narrations, one shared frame "At that time, I never dreamed that Kimiko would one day..." Callback: Mame's predictions (B05100:095:00)
+B08000:010:12		At that time, I never dreamed that Kimiko would one day invent leveraged currency trading // and plunge the whole world into a once-in-a-century recession...
+# NOTE callback: B05100:094:00
+B08000:010:13		At that time, I never dreamed that Kimiko would one day become a genius physicist, // botch a particle-collision experiment, // and bring the Earth to the brink of destruction...
+# NOTE callback: B05100:096:00 (a black hole experiment in Europe)
+B08000:010:14	Boku	They're acting like best buddies. // Whatever happened to the Boys' Alliance!
+B08000:010:15	Manga Big Sis	What? Boys' Alliance?
+B08000:010:16	Boku	Uh-oh...
+B08000:010:17	Manga Big Sis	I'm going back to my dorm in Osaka for a while, // so look after Kimiko for me, pardner.
+B08000:010:18	Boku	O-okay.
+B08000:010:19	Boku	Everybody just does whatever they want!
+# NOTE same words as the diary DIAC:423
+B11000:020:00	Aunt	I hear you cheated? // You have to race fair and square.
+B11000:020:01	Aunt	Losing the race to Kimiko? // How pathetic.
+B11000:021:00	Aunt	Today's laundry is hereby finished! // Next episode: tomorrow.
+# NOTE jikai (next time), the TV-serial sign-off; Aunt plays her laundry like a show
+B11000:022:00	Aunt	The laundry looks just like the flags a boat flies after a big catch, doesn't it? // I just love doing laundry.
+# NOTE tairyou-bata (big-catch flags), glossed in the line
+B11000:023:00	Aunt	Oh, before obon I have to get out the yukata, the summer kimonos, // and air them in the shade...
+# NOTE first yukata in play order: in-line gloss (glossary); bare at A03000:024:02
+B21200:012:00	Boku	Come out, Seventy-Five!
+B21200:012:01	Boku	Hey, is the mikan orchard out back yours, old man?
+B21200:012:02	Seventy-Five	That's right. // Listen, don't you steal any. // Those are mikan we ship in winter. // Eat 'em in summer and they still taste awful.
+# NOTE callback: Sayuri's "these are mikan you eat in winter" (D09000:000:03); the mikan thief thread (B21200:005, B21200:006)
+B21200:013:01	Seventy-Five	I was napping in the yard just now and got bitten by mosquitoes. // See, my face is all swollen, right?
+B21200:013:02	Boku	Huh? It looks the same as always.
+B21200:013:03	Seventy-Five	Why, you... // What an infuriating brat!
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8)
+B21200:014:01	Seventy-Five	Your house has been kind of lively lately.
+B21200:014:02	Boku	'Cause Kimiko's here.
+B21200:014:03	Seventy-Five	Huh. // Lively's nice. // Well, good night!
+B21200:014:04	Boku	Good night!
+B21200:015:01	Seventy-Five	Hey, hey. // I'm going to bed now, so keep it down.
+B21200:015:02	Boku	Huh? A grown-up goes to bed this early?
+B21200:015:03	Seventy-Five	Sailors get up early, you know...
+# NOTE stock: "sailors get up early" (bible), again at B21200:009:01
+B21200:016:00	Boku	Hey, boat old man! Mr. Seventy-Five! // ...Isn't this the place?
+# NOTE "boat old man" as D01000:001:04; Nanajuugo-san, "Mr. Seventy-Five" (glossary)
+B21200:016:01	Seventy-Five	You actually tracked this place down, huh.
+B21200:016:02	Boku	Thought I couldn't figure it out?
+B21200:016:03	Seventy-Five	Yeah. Not someone like you.
+B21200:016:04	Seventy-Five	Anyway, it's nice, your house having so many relatives and family.
+B21200:016:05	Boku	What do you mean?
+B21200:016:06	Seventy-Five	My place is about as big as yours, // but I'm always alone. All by myself. // Even when I fart, alone. // I stare at my hand... the fart I caught.
+# JOKE parodies two famous verses, Ozaki Hosai's "even when I cough, alone" and Ishikawa Takuboku's "I stare at my hands", ending on nigirippe (a fart caught in the hand). English keeps the poem shape with the fart in it; the loneliness underneath is played straight (bible tone notes)
+B21200:016:07	Boku	Why are you alone?
+B21200:016:08	Seventy-Five	'Cause I haven't got a soul in the world, that's why.
+B21200:016:09	Boku	A sole? Like the fish?
+# JOKE tengai kodoku (all alone in the world) misheard as tenpura moudoku (tempura, deadly poison), a food mix-up; English: "not a soul" heard as the fish sole (tongue sole is one of the game's fish)
+B21200:016:10	Seventy-Five	Alone means alone. // Oh, have you played the 50-yen game at the shop?
+B21200:016:11	Seventy-Five	I see. // It's fun. I like it.
+B21200:016:13	Boku	Hmm, maybe he's already asleep?
+C02000:000:00	Kimiko	So you're a sportsman, then, Taiyo.
+C02000:000:01	Taiyo	Pretty much. // Though don't go hitting me with English like "sportsman". // Say it in Japanese.
+C02000:000:02	Kimiko	...A person who plays sports?
+C02000:000:03	Taiyo	That makes no sense.
+C02000:000:04	Taiyo	...Oh. A person who plays sports, huh.
+# JOKE supootsuman is an English loanword; Taiyo demands the native word undou senshu and then doesn't get that either. English keeps the loanword frame literally; the native word becomes a plain description
+C05000:023:00	Seventy-Five	You doing okay, brat?
+# NOTE as C05000:028:00
+C05000:023:01	Boku	So-so, old man.
+C05000:023:02	Seventy-Five	Boy, talking to you makes my guts boil, // you brat.
+# NOTE the "guts are boiling" variant of the stock line (glossary)
+C05000:023:03	Seventy-Five	I've put a fishing rod out over there, // so hurry up and take it.
+# NOTE callback: rod promised at :06
+C05000:023:04	Seventy-Five	Oh, you still don't have a fishing rod?
+C05000:023:06	Seventy-Five	Then I've got a spare. // From tomorrow I'll leave it out around here for you.
+# NOTE "Then I've got a spare" as C05000:028:04
+C05000:023:07	Boku	Oh, th-thanks, old man.
+C05000:023:08	Boku	Hey, old man, where do you live?
+C05000:023:09	Seventy-Five	Huh? I'm on Kocchi Island. // Same neighborhood as your uncle.
+C05000:023:11	Seventy-Five	Come visit my place at night. // 'Course, I won't be serving you a thing.
+C05000:023:12	Boku	Okay, got it, you old fart.
+# NOTE kuso-oyaji, the pair to his kusogaki ("brat"); "old fart" keeps it rude but fond, and fits his fart poem (B21200:016:06)
+C05000:023:13	Seventy-Five	Honestly, talking to you makes my guts boil, // you little brat.
+C05000:023:14		At that time, I forgot to ask Seventy-Five where his house was... // But oh well. // At night I'd just peek into the houses one by one. // That's what I thought.
+# NOTE callback: Boku finds the house (B21200:016:00)
+C08000:053:00	Junior	We're in special training right now. // Huh? Did my brother say the same thing?
+# NOTE pair: Pettan's C08000:080:00, same first sentence
+C08000:054:00	Junior	My big brother's been telling everyone // he's raising a secret weapon. // That's not secret at all, is it.
+# NOTE pair: Pettan's C08000:079:00
+C08000:055:00	Junior	The trick to bug sumo? // I guess it's making a scary face during the match? // My big brother always does.
+C08000:056:00	Junior	The team contest is hard, but... // ...yeah, it's hard.
+C08000:077:00	Pettan	"Team contest preliminary" is a half-baked name, // but in the end we couldn't think of a better one.
+# NOTE yobi taikai, "the preliminary" (glossary)
+C08000:078:00	Pettan	"Team contest preliminary" sure is a half-baked name. // We're now taking suggestions for a cool name!
+C08000:079:00	Pettan	I'm raising a secret weapon. // Huh? It was a secret, and I went and said it.
+C08000:080:00	Pettan	We're in special training right now.
+C08000:114:00	Pettan	As of today, we, the Yoshida brothers, // have entered training camp in the daytime, // here at the Under-the-Bridge Base, Shiomachi Pier! // This is because we heard a rumor // that a bug sumo team contest preliminary will be held on the 10th of this month!
+# NOTE gasshuku, "training camp" (glossary); the diary's DIAC:184, 494
+C08000:114:01	Pettan	Is that true?
+C08000:114:02	Taiyo	Heh! Well, if you found out, can't be helped. // I'm thinking we'll run the team contest as a tournament.
+C08000:114:03	Junior	Then we'd better raise // as many bugs as we can.
+C08000:114:04	Mame	Exactly!
+C08000:114:05	Pettan	So we see how things go at the contest on the 10th, // and get ready for the main tournament on the 25th?
+# NOTE callback: the 25th tournament (C08005:001:27), the 10th (C08000:023:09)
+C08000:114:06	Boku	Will I be ready in time?
+C08000:114:07	Pettan	Tch. Just be grateful you get to compete at all.
+C08000:114:08	Taiyo	And so... // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); Boku says it at the farewell (C08000:110:07)
+C08000:114:09	Everyone	Yeah!
+C08000:140:00		Leave the secret base?
+C08000:140:01	Taiyo	Okay, everybody line up!
+C08000:140:02	Taiyo	Okay, dismissed!

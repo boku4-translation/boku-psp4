@@ -384,6 +384,31 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A03200:062:04 | A03105:006:08 | the "dummy" scolding chain: Uncle, then Aunt or Grandma scolds the scolder (also A03107:006:03-06) |
 | B29000:000:03 | DIAC:726:000 | "Something-Goro" heard as a boy named Goro; diary: Goro lives in the water |
 | A03102:011:08 | D08000:013:00 | Acchi Island's beard custom / Mayumi's bearded husband at the post office |
+| C05000:019:00 | C05000:019:02 | the skipper's same verdict whether Boku cheated or lost: tail word-identical |
+| A03000:026:19 | A03200:039:00 | Taiyo's shortcut / Kimiko: winning by a shortcut is "the lowest" (any-day lines) |
+| A03000:026:15 | B05200:048:02 | race reactions: lost lines say "lost the race to Kimiko" or "lost a race to a girl", won lines say "cheated in the race" (DIAC:115, 116, 425, 736) |
+| C05000:023:14 | B21200:016:00 | Boku forgets to ask where the skipper lives / finds the house at night |
+| C05000:023:12 | B21200:016:06 | Boku's "you old fart" / the skipper's fart poem |
+| B21200:012:02 | D09000:000:03 | the skipper's mikan are for winter / Sayuri: "mikan you eat in winter"; also B21200:006:01, D08001:011:00 (missing green mikan) |
+| B21200:015:03 | B21200:009:01 | "Sailors get up early": same words |
+| A03000:024:10 | F24000:000:21 | "What's with these people?" (Taiyo, then Boku): same words |
+| A03106:014:10 | A03114:006:01 | Kimiko "could never be a child of this island" / fears becoming this house's child |
+| A03200:053:02 | E01201:000:12 | "What a lousy repair job" / "See? Lousy repair, right?" |
+| A03000:028:09 | A03200:053:15 | "And so I ended up... The meeting place was..." narration frame |
+| B17000:002:00 | B08000:010:04 | Taiyo's tour opener "You're slow"; B08000:010:06 and :08 repeat the Day 2 tour lines (B08000:009:02, :10) |
+| B08000:010:19 | DIAC:423:000 | "Everybody just does whatever they want!": same words |
+| B17000:004:22 | DIAC:121:000 | "I was given a letter to deliver" |
+| E01201:000:02 | B16200:000:09 | Tomoko's night "errand" is the lost ruler set |
+| E01201:000:27 | C08001:016:27 | the ei ei oo cheer: one English cheer everywhere (glossary) |
+| E06200:000:13 | DIAC:433:000 | cold hand / "Girls have cold hands" |
+| E01201:000:34 | B29200:000:01 | "you'll get scared alone" / Kimiko scared alone (DIAC:122, 432) |
+| A03003:009:02 | D08001:016:01 | the parents' generation hunted the maps / Mayumi: "they're at it again" (also C08000:012:09) |
+| B09000:000:14 | F11000:000:00 | "a stag beetle and rhino beetle tree?": Boku says it again on Tonari Island; word alike |
+| D13000:000:06 | D15000:000:00 | "boys aren't interested in flowers" / "I'm a boy, so I'm not very interested" (also D17000:000:00) |
+| A03000:029:04 | A01200:001:00 | the Strait Bridge finished this month / the paper: the ferry route closes when it opens |
+| C08005:001:12 | C08000:061:00 | "Pettan the pettan-pettan" / Pettan "tired pettan-pettan" for hetoheto (pooped): his own name as a malaprop |
+| B17000:002:13 | C05000:001:06 | Taiyo's hara tatsu "infuriating" / the skipper's stock "infuriating brat" (also C05000:002:02) |
+| A03000:025:08 | A07200:014:00 | zashiki-warashi glossed short at its first mention; Grandma explains it in full later |
 
 ## 6. Tone notes
 
@@ -437,6 +462,23 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | C08000:026:00 | temochi-buta-san (Mr. Pig in hand) for temochi-busata (nothing to do) | "a little boar-ed" | adapted |
 | A03200:045:15 | un, konnichiwa runs together as unko (poop) | "hell... hello. Ah! I said hell!" (UNSURE Q22) | open |
 | A03105:006:07-08, A03200:062:04-05 | "don't say baka in front of the kids", said by someone who just said it | the "dummy" chain | kept |
+
+### Map script, Days 6 to 9 (S09 B3), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03000:027:03-08 | Kimiko's first kanji splits into katakana ha + mu, "ham child"; Grandma: Ham-chan; Aunt: a hamster, and shipwrights hate rats | pieces spelled out, Ham-chan kept, "we can't stand rodents" | kept |
+| A03006:006:10-11 | Uncle uses Grandma's kind of proverb (mago ni mo ishou) and she claims it: "that's my line" | "Fine feathers make fine birds" / "That's my line" | adapted |
+| B05000:054:02 | Boku hears mirai (the future) as a town name | "so there's a town called Future near here" | kept |
+| C05000:019:00, :02 | the skipper's verdict "what an awful kid" whether Boku cheated or lost | identical tail | kept |
+| B21200:016:06 | parody of Hosai's "even when I cough, alone" and Takuboku's "I stare at my hands", ending in nigirippe (a fart caught in the hand) | "Even when I fart, alone. I stare at my hand... the fart I caught." | adapted |
+| B21200:016:08-09 | tengai kodoku (alone in the world) misheard as tenpura moudoku (tempura, deadly poison) | "not a soul in the world" / "A sole? Like the fish?" | adapted |
+| C02000:000:00-04 | supootsuman is English; Taiyo demands Japanese, then can't follow undou senshu either | loanword frame kept literally; native word as "a person who plays sports" | adapted |
+| C05000:023:12 | kuso-oyaji, Boku's pair to kusogaki | "you old fart" (ties to the fart poem) | adapted |
+| B11000:021:00 | Aunt signs off her laundry like a TV serial (jikai) | "Next episode: tomorrow." | kept |
+| A03106:014:00 | Boku's tangled "the island past the sea past the hill" | kept tangled | kept |
+| D08001:014:01-02 | kaze o ireru (let air in) / dorobou mo hairu (burglars get in too) | "letting some air in" / "Burglars will get in too" | kept |
+| E11200:000:09 | tonari no Tonari-jima, "the next-door Next-door Island" | "Tonari Island, the next-door island, is right next door" | adapted |
+| E06200:000:10 | Kimiko half-remembers the English name of the Milky Way, "like a sweet candy" | "Milky something... like the name of a sweet candy" (Milky Way is a candy in English too) | adapted |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
