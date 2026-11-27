@@ -19,7 +19,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | oji nigou | label | Uncle No. 2 | A03112:006:07 | Kimiko's father; his name is never given (A03200:012) |
 | Kayo-chan / Kayoko | name | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
 | chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal (D-009.2) |
-| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (UNSURE Q20) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09) |
+| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (UNSURE Q20) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09; drafted "Most Honored Granny" for the extra -sama) |
 | onna no ko | label | Girl | B10001:001:09 | Noa's label before she names herself (B10001:001:18) |
 | mizugi no onna no ko | label | Girl in a Swimsuit | C10000:004:00 | Mame's and Tomoko's label before they give their names |
 | nazo no ossan | label | Mystery Old Guy | H06000:000:02 | the skipper's label before Boku names him Seventy-Five (H06000:000:07) |
@@ -181,7 +181,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | hamigaki karendaa | item | toothbrushing calendar | A08000:002:00 | |
 | medaru (dou?, gin, kin, daiya) | item | medals: silver, gold, diamond | A03200:021:03 | UNSURE: lowest tier name not shown |
 | aikotoba | game | password | C08000:135:00 | base entry; one of the effort choices |
-| okite | game | the base rules | C08000:040:00 | puns: okite! (wake up), okitegami (farewell note) |
+| okite | game | the base bylaws, joke | C08000:040:00 | puns: okite! (wake up), okitegami (farewell note). "Bylaws" (S09 B4) so the English puns work: "bye-laws, like a goodbye note" (Junior), "buy laws, like at a shop" (Pettan C08000:064:00); used in C08000:040-076 and C08000:103 |
 | kimodameshi | activity | a test of courage (a night dare walk) | A03200:053:06 | gloss once |
 | kakekko / tokyousou | event | the race | A03000:026:10 | Day 7 race with Kimiko; reactions say "cheated in the race" or "lost the race to Kimiko" / "lost a race to a girl" (DIAC:115, 116) |
 | hashi no shita kichi | place | the Under-the-Bridge Base | C08000:114:00 | the secret base's formal name in Pettan's speech and the tournament titles ("Shiomachi Pier Under-the-Bridge Base") |

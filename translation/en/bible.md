@@ -26,7 +26,7 @@ Speaker label = the Japanese speaker cell, romanized. English labels follow the 
 | **Grandpa** (dead) | none | none | grandfather | shipwright; hurt himself fixing a warship boiler and so survived the war (A03010:005) | appears only in talk; Grandma says he sat beside Boku every night (A03200:014) |
 | **Kimiko** (Shimanami Kimiko) | Kimiko | Kimiko | cousin, daughter of the middle brother, arrives Day 5 | polite, sporty (relay runner), easily scared, prim but funny; grows a crush on Boku | polite *desu/masu* even to kids, *watashi*; says odd things and then asks "did I say something weird?" (B03100:022); her name's kanji splits into "ham" + "child", so Grandma calls her Ham-chan (A03000:027) |
 | **Uncle No. 2** | oji nigou (also oji 2gou, A03200:012) | Uncle No. 2 | father's middle brother, Kimiko's dad | gentle, slightly lost, afraid of heights | soft male speech; running joke: nobody remembers his name (A03200:012-013) |
-| **Kayo-chan** (Kayoko) | Kayo-chan | Kayo | Kimiko's mother | gentle, reflective; from Hiroshima (A03107:007:04) | standard female; insists on being called "Kayo-chan" (A04201:001), the reflective lantern scene (B02201:002) |
+| **Kayo-chan** (Kayoko) | Kayo-chan | Kayo-chan | Kimiko's mother | gentle, reflective; from Hiroshima (A03107:007:04) | standard female; insists on being called "Kayo-chan" (A04201:001), the reflective lantern scene (B02201:002) |
 | **Father** | chichi | Father | Boku's dad, youngest brother | teasing, nostalgic | joking; drew a treasure map as a boy (A03201:012) |
 | **Mother** | haha | Mother | Boku's mum | dry humour, worrier | teases Boku she'll leave him here (B17000:000) |
 | **Little sister** | imouto-sama | Sis | Boku's younger sister, visits 13th-16th | little devil, sweet to adults, cruel to Boku | sing-song threats, evil laugh *ihihi*, spanking threats (A05001:003); label ends in the over-polite *-sama* as a joke |
@@ -409,6 +409,16 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | C08005:001:12 | C08000:061:00 | "Pettan the pettan-pettan" / Pettan "tired pettan-pettan" for hetoheto (pooped): his own name as a malaprop |
 | B17000:002:13 | C05000:001:06 | Taiyo's hara tatsu "infuriating" / the skipper's stock "infuriating brat" (also C05000:002:02) |
 | A03000:025:08 | A07200:014:00 | zashiki-warashi glossed short at its first mention; Grandma explains it in full later |
+| B13203:000:03 | B13203:001:07 | Uncle's "whenever you want to go home, just go on home. I told Taiyo the same": tail word-identical; Taiyo relays it (B13203:002:01) |
+| A03200:044:02 | A03200:042:02 | the two night-fishing invitations (Day 11, Day 28): Taiyo "of course", Kimiko "may I pass?", "so, kiddo, are you coming": keep the same shape |
+| A03107:006:06 | A03200:062:05 | Grandma's "Don't go saying dummy in front of the kids": word-identical first sentence |
+| C08000:040:00 | C08000:075:00 | okite rendered "bylaws" throughout C08000:040-076 and 103 so the bye-laws / buy laws puns work; Pettan finds "bylaws" too hard to spell (the Japanese: too hard to write in kanji) |
+| A10000:011:00 | A10000:005:00 | Aunt explains oshinko twice: "oshinko, quick pickles" both times |
+| A03201:003:03 | DIAC:446:000 | Mother: "maybe you've gotten smaller" / "Or did Father get smaller?" |
+| B05000:038:00 | B05000:046:00 | Tomoko's "why is obon called obon" (bon = tray); she asked Mame, who for once doesn't know |
+| B05000:058:23 | D04000:000:00 | "My name's still Hashimoto, you know" / she comes back "barging in as his wife" (UNSURE: thematic, not a fixed wording) |
+| A03112:006:02 | A03112:006:05 | "I'm Father", "I'm Mother", "I'm Little Sister", then Kimiko's "I'm Papa", "I'm Mama": one pattern |
+| A04201:001:02 | A04201:001:05 | Kayo-chan's one-time gloss ("the way my friends do") and "only call me Kayo-chan when you need me" |
 
 ## 6. Tone notes
 
@@ -479,6 +489,20 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | D08001:014:01-02 | kaze o ireru (let air in) / dorobou mo hairu (burglars get in too) | "letting some air in" / "Burglars will get in too" | kept |
 | E11200:000:09 | tonari no Tonari-jima, "the next-door Next-door Island" | "Tonari Island, the next-door island, is right next door" | adapted |
 | E06200:000:10 | Kimiko half-remembers the English name of the Milky Way, "like a sweet candy" | "Milky something... like the name of a sweet candy" (Milky Way is a candy in English too) | adapted |
+
+### Map script, Days 10 to 14 (S09 B4), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03107:006:03-06 | the "don't say baka in front of the kids" chain: Uncle says it twice, Grandma scolds the scolder | the "dummy" chain, Grandma's line word-identical to A03200:062:05 | kept |
+| B10000:016:00 | warui mushi ga tsuku, a bad bug clings: garden pests and a no-good boyfriend, so potted plants are "like young girls" | "no good-for-nothing bugs are hanging around the flowers" | adapted |
+| C08000:019:10-11 | kaidan (ghost story) heard as kaidan (stairs); Tomoko: he has missed a step badly | ghost "stories" as the stories of a building / "You've missed quite a few steps there" | adapted |
+| C08000:040:00, C08000:064:00, C08000:075:00 | okite (the base rules) sounds like okitegami (a goodbye note) and okite! (wake up!); Pettan can't write the kanji | okite = "bylaws": "bye-laws, like a goodbye note" (Junior), "buy laws, like at a shop" (Pettan), too hard to spell | adapted |
+| A03106:006:09 | Baba-ue-sama: Grandma out-stiffs chichiue/hahaue with -ue plus -sama | "Most Honored Granny, of course" (UNSURE Q20) | adapted |
+| A03112:006:00-01 | parody of the TV opening "It's eight o'clock! Everyone, assemble!" at six | "It's six o'clock!" / "Everyone, assemble!" | kept |
+| A03201:005:00 | Aunt's set phrase "just like obon or New Year" during obon | literal | kept |
+| A03013:014:07 | the money nembutsu, obon version: "today is obon, we all came" | starts as A03200:015:00, then "To-daaay is o-booon-da... Ev-ery-bo-dy came-to-seee-you..." | adapted |
+| A03013:014:10-16 | Uncle says grandpa died on a summer day; everyone corrects him in turn; Grandma: nobody's senile | literal, one short line each | kept |
+| B05000:038:00, B05000:046:00 | o-bon the festival and o-bon a serving tray; Mame "who knows everything" doesn't know | the tray meaning named in the line | adapted |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
