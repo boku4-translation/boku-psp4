@@ -1,32 +1,40 @@
 id	speaker	text
-A03006:005:00		
-A03006:005:01		
-A03006:005:02		
-A03006:005:03		
-A03200:048:02		
-A03200:048:03		
-A03200:048:04		
-A03200:048:05		
-A03200:048:06		
-A04000:007:00		
-A04000:008:00		
-A10000:008:00		
-A10000:008:01		
-B03000:019:00		
-B03000:020:00		
-B03000:021:00		
-B03000:022:00		
-B03000:023:00		
-B03000:024:00		
-B03100:020:00		
-B03100:020:01		
-B03100:020:02		
-B03100:021:00		
-B03100:021:01		
-B03100:022:00		
-B03100:022:01		
-B03100:022:02		
-B03100:023:00		
-B03100:023:01		
-B03100:024:00		
-B03100:025:00		
+A03006:005:00	Aunt	It was a bit early in the morning, but they had a bullet train to catch, so it couldn't be helped.
+A03006:005:01	Boku	What are you talking about?
+A03006:005:02	Aunt	Kimiko's papa and mama. // They went back home on the first bullet train this morning.
+A03006:005:03	Grandma	Kimiko, are you all right?
+A03200:048:02	Taiyo	Hey, Postal Beard and Tomoko's mom // were talking at Shiomachi Pier... // what's "a baby" about?
+# NOTE the baby misunderstanding (bible 4.3): overheard at C03000:004:01
+A03200:048:03	Grandma	What's that, now?
+A03200:048:04	Uncle	Hmm, I'd better go over and settle things properly soon.
+# NOTE callback: Uncle's formal apology at the Shiroyas' (A03000:016:12)
+A03200:048:05	Taiyo	Huh? Settle what?
+A03200:048:06	Aunt	Never mind, never mind. Don't worry about it.
+A04000:007:00	Manga Big Sis	Whew, now the relatives have gone home, it's sooo quiet. // ...Or rather, I've got nobody to talk to, and it's lonely.
+A04000:008:00	Manga Big Sis	Whew, now the relatives have gone home, it's sooo quiet. // Now I can sleep past noon as much as I like again, // and somehow I'm starting to really love this country.
+# NOTE first sentence the same as A04000:007:00. JOKE "this country" for her family's quiet house; kept
+A10000:008:00	Aunt	The drum contest was wonderful! Congratulations!
+A10000:008:01	Aunt	The drum contest... too bad. // I was counting on you.
+B03000:019:00	Kimiko	I got top-secret info from Pettan! // Mr. Yoshida used to be the rival of Taiyo's father, // and long ago he was one of the detective gang // that hunted for the suigun treasure together.
+# NOTE callback: the parents' gang, the Kocchi Island Boy Detectives (A01200:000:02, G03000:014:00)
+B03000:020:00	Kimiko	I got top-secret info from Junior! // He wet the bed again last night.
+B03000:021:00	Kimiko	I got top-secret info from Mame! // Princess Tomoko can do 20 push-ups.
+B03000:022:00	Kimiko	I got top-secret info from Princess Tomoko! // Taiyo was a crybaby until he started elementary school.
+B03000:023:00	Kimiko	The girls on this island are all so cheerful and nice.
+B03000:024:00	Kimiko	Obon is over and everyone went home, // so it's a little lonely. // That's why we sit together like this as much as we can.
+B03100:020:00	Boku	Hey, Kimiko, is your homework okay?
+B03100:020:01	Kimiko	To tell the truth, // I finished all my homework before I came here.
+B03100:020:02	Boku	Gaaah!
+# NOTE gaan, "Gaaah!" (glossary)
+B03100:021:00	Kimiko	To tell the truth, before I came here, // I had a big appetite and was a little chubby. // Since I came here, I move around more than I used to, // so I don't put on weight even when I eat.
+B03100:021:01	Boku	Won't that be a problem when you go home?
+B03100:022:00	Kimiko	To tell the truth, before I came here... // when I heard you boys would be here, I was a little scared. // Because boys, unlike girls, // have that thing on their bodies, don't they...
+B03100:022:01	Boku	...Huh?
+B03100:022:02	Kimiko	Muscles. // Huh? Did I say something weird again?
+# JOKE the pause makes "that thing" sound rude, then it is only muscles; her running "Did I say something weird?" (bible 2)
+B03100:023:00	Kimiko	To tell the truth, when I was little, // I was always catching colds and running fevers... // They call it having a delegate constitution.
+B03100:023:01	Boku	...Don't you mean a delicate constitution?
+# JOKE she says kyoujaku taishitsu (a "strong-weak" constitution) for kyojaku taishitsu (a frail one), a one-sound slip; English slip: delegate / delicate, and Boku corrects it the same way (D-009.13)
+B03100:024:00	Kimiko	To tell the truth, before I came here, I hated summer. // In the city, everywhere you go has air conditioning, so it's cold, isn't it.
+B03100:025:00	Kimiko	To tell the truth, before I came here, I was scared of the sea. // After I saw the movie Jaws, I got too scared to even get in the bath, // so I took my baths with my mother.
+# NOTE 1985 reference kept (bible tone notes); she says the same at B10200:014:00
