@@ -19,7 +19,14 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | oji nigou | label | Uncle No. 2 | A03112:006:07 | Kimiko's father; his name is never given (A03200:012) |
 | Kayo-chan / Kayoko | name | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
 | chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal (D-009.2) |
-| chichiue / hahaue | address | UNSURE: "Father dear" / "Honored Father" / "Pops" | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents |
+| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (UNSURE Q20) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09) |
+| onna no ko | label | Girl | B10001:001:09 | Noa's label before she names herself (B10001:001:18) |
+| mizugi no onna no ko | label | Girl in a Swimsuit | C10000:004:00 | Mame's and Tomoko's label before they give their names |
+| nazo no ossan | label | Mystery Old Guy | H06000:000:02 | the skipper's label before Boku names him Seventy-Five (H06000:000:07) |
+| inu | label | Dog | B10000:026:01 | Ultra before Boku reads the kennel |
+| minna / zenin | label | Everyone | A03101:005:07 | crowd label (bible, section 2) |
+| ojichan / ojisan (to an unrelated man) | address | mister | B05000:032:03 | Boku to Mr. Yoshida and other men who are not family; family stays "Uncle" |
+| sendou-san / senchou-san | address | the boatman / the captain | A06000:002:40 | Aunt says sendou (boatman), Mame senchou (captain); both mean the skipper, Seventy-Five |
 | imouto-sama | label | Sis | A03112:006:05 | Boku's little sister; the label's "-sama" is ironic (D-009.2) |
 | ojiichan (Grandpa) | person (dead) | Grandpa | A03010:005:01 | shipwright, hurt in the war |
 | Heisuke-don | story character | old Heisuke | A03200:019:06 | ancestor in Grandma's tale; "-don" is an old folk-tale honorific. D-009.5 |
@@ -66,6 +73,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Setouchi / Seto Naikai | sea | the Seto Inland Sea | A05000:008:00 | |
 | Kaikyou Oohashi | bridge | the Strait Bridge | D13000:000:01 | links Honshu and Shikoku; road above, rail below |
 | Shiomachi sanbashi | pier | Shiomachi Pier | A06000:002:40 | "tide-waiting pier"; bus stop, ferry, the secret base under it. Also the skipper's nickname-place ("the Shiomachi skipper") |
+| Kocchi-jima kaisuiyokujou | place | Kocchi Island Beach | B03000:018:40 | the swimming beach in front of the house (B03000:018:178) |
+| fuufu no shinshitsu | place | the Couple's Bedroom | B03000:018:23 | Uncle and Aunt's room (prophecy card) |
 | himitsu kichi | place | the secret base | B05100:007:00 | "under-the-pier base" |
 | Yoshida Shouten | shop | Yoshida's (store) | B03000:018:43 | next door to the house |
 | seirei no ki | tree | the Spirit Tree | B03000:018:57 | behind Yoshida's; bugs for sumo; sailors' landmark |
@@ -295,7 +304,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | seirei-nagashi / shouryou-nagashi | ritual | the lantern floating (lanterns set on the water for the dead) | C05000:016:00 | UNSURE reading; gloss once (B02201:002:03-05) |
 | ohaka-mairi | ritual | the grave visit | A06000:002:01 | 14th |
 | otsutome | ritual | the evening prayers | A03200:015:02 | at the family altar; Boy helps and gets 50 yen |
-| nanmaida | chant | "Namu Amida" (the Buddhist chant) | A03200:015:00 | Grandma's version turns into "a thousand, a hundred, give me more, I won't give" (money-counting pun on -mai). English needs its own nonsense chant |
+| nanmaida | chant | "Namu Amida" (the Buddhist chant) | A03200:015:00 | Grandma's version turns into "a thousand, a hundred, give me more, I won't give" (money-counting pun on -mai); English chant in the catchphrase table |
 | senkou | item | incense | A03200:020:04 | |
 | osonaemono | item | offerings | A03200:020:04 | |
 | shijuukunichi / nankaiki | ritual | the 49th-day rite / the memorial anniversary | B12001:003:00 | |
@@ -327,7 +336,9 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Boku wa Boku | catchphrase | "I'm Boku!" | B05200:056:03 | |
 | ...mitai ja nai ka | pattern | "That sounds like you'd be in trouble if..." | B08000:009:13 | Boku sees through Taiyou |
 | hai, maido ari | stock | "Thanks, come again!" | B05000:032:13 | shop sign-off |
-| shuppatsu (ferry) | stock | "Kazenoura Shipping, No. 75, departing Shiomachi Pier!" | C05000:001:11 | identical each time |
+| shuppatsu (ferry) | stock | "Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!" | C05000:001:11 | identical each time; "...departing Acchi Island Port!" from Acchi (D01000:001:07); Ogo reading UNSURE |
+| kyou no yogen / ashita no yogen | stock | "Today's prophecy:{n}<place>" / "Tomorrow's prophecy:{n}<place>" | B03000:018:23 | Mame's prophecy cards (B03000:018:23-160); place names follow this glossary and DIAL:004 |
+| nanmaida (Grandma's version) | chant | "Namu Amida... namu Amida... Namu a-thousand-yen-da... namu a-hundred-yen-da... Gimme-more-da... you-get-none-da..." | A03200:015:00 | money-counting pun on -mai (bills); the obon version (A03013:014:07) starts the same |
 | danshi doumei | nickname | the Boys' Alliance | A17200:001:03 | "iron bond" (A03000:026:17) |
 | joshi gundan | nickname | the girls' army | A17200:001:02 | |
 | Kocchi-jima shounen (shoujo) tanteidan | nickname | the Kocchi Island Boy (and Girl) Detectives | A01200:000:02 | the parents' 1959 gang |

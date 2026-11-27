@@ -357,6 +357,22 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A03000:037:07 | DIAC:068:000 | the turtle names Kamekichi, Super Kametaro, Kimiko (DIAC:068-070, 378-380, 688-690) |
 | B05000:058:06 | DIAC:749:000 | Sayuri's schoolmate "Yoshida" without the Mr.; Boku copies it |
 | A06000:006 | DIAL:001:029 | the filefish is called "horse face": Horse-face Filefish everywhere (DIAS:029, DIAC:046, 356, 666) |
+| B10001:001:11 | B29000:000:11 | Noa's first "pardner" / she explains she is spreading it |
+| A16000:004:01 | C08005:001:09 | Taiyo denies any kids' meeting place / the secret base revealed |
+| A15000:017:00 | A14200:003:01 | the shared closet passage / Kimiko reveals the same secret |
+| C05000:001:15 | D01000:001:04 | shout at the end of the port to call the boat back / Boku's "Old maaan! Boat old maaan!" |
+| C05000:001:13 | D01000:001:05 | could a doggy swim this far / the skipper wonders how Boku got across |
+| H06000:000:12 | E11200:000:11 | the little bridge you can only cross by day / "do you know how to lower the bridge at the pier?" |
+| B10001:001:22 | DIAL:002:000 | "as many pages a day as I want" / the diary help line says the same |
+| B10000:025:15 | DIAC:694:000 | "wanna be my minion?" / "I made the dog my minion" |
+| B10000:024:00 | A03000:016:16 | "how many babies?" (Ultra is the father, not the mother) / the puppies |
+| B03000:018:205 | E06200:000:07 | Mame: someone may have a date at the Star Field at night / Kimiko and Boku under the stars |
+| B03000:018:220 | F08000:000:00 | Mame: "Everyone, assemble by Tonari Island's cabbage field!" / all seven gather there |
+| C05000:016:00 | B02201:002:01 | the skipper recommends the lantern floating / Kayo-chan at the lanterns |
+| A03200:015:00 | A03013:014:07 | Grandma's money chant: both start "Namu Amida... namu Amida... Namu a-thousand-yen-da..." |
+| A03200:020:05 | A03200:020:06 | the offer, with and without "good boy": the tail is word-identical |
+| A04200:020:04 | A04200:020:05 | Uncle's offer, tail word-identical |
+| A14201:001:01 | A14201:001:04 | Noa's "since art college... treat me completely like an adult", tail word-identical |
 
 ## 6. Tone notes
 
@@ -379,6 +395,19 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAC:089, DIAC:399; map D09002:001:13-14 | Boku hears "publisher" as a bakery for goats | "pudding for goats" (Boku hears "publishing" as "pudding") | adapted |
 | DIAC:181, DIAC:182, DIAC:455 | Boku writes sayonara as sayo-onara (a fart) by mistake | "Fartwell"; the farewells around it say "Farewell" so the slip reads | adapted |
 | DIAC:419 | Boku mixes up keiki (economy) and keeki (cake) | recession / recess | adapted |
+
+### Map script, Day 1 (S09 B1), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03200:015:00 | Grandma's nembutsu (nanmaida) slides into counting money: sen-mai-da, hyaku-mai-da (a thousand, a hundred bills), "give me more, I won't give" | Namu a-thousand-yen-da... Gimme-more-da... you-get-none-da | adapted |
+| A03200:015:05 | the Spirit Tree's call "this island is this way (kocchi)" names Kocchi Island | "This island is over here, kocchi!" | kept |
+| H06000:000:10, H06000:000:12 | "it's that island over there, so it's That (Acchi) Island" / "this side, so Kocchi Island" (D-009.10) | "It's the island over there, acchi, so it's Acchi Island" | kept |
+| H06000:000:05 | Boku throws the skipper's "who are you, kid?" back word for word, calling the old man "kid" | "Old man, who're YOU, kid?" | kept |
+| A04200:020:02 | Uncle "builds space battleships" (Space Battleship Yamato) | literal | kept |
+| B10000:023:00 | the bullet trains Kodama ("echo") and Hikari ("light"): Grandma claims the Light runs at light speed | "The Echo goes like sound, and the Light goes like light" | kept |
+| C05000:025:00 | biyori (fair weather) is written "sun" + "calm"; the skipper reads it as proof | "They don't call it smooth sailing for nothing" | adapted |
+| B03000:018:206 | "the secret Secret Base" (himitsu no himitsu kichi) | "the secret Secret Base" | kept |
+| A06000:002:37 | horse-face filefish simmered horse-face style (locked, D-010) | as DIAC:046 | kept (locked) |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

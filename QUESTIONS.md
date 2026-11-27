@@ -172,3 +172,20 @@ The game allows names of at most 4 keys (the save title and the diary cover both
 - **B.** Raise the limit to 8 letters. The name sits in the game state at +0x2A, which is saved, so this needs a research step first: find what the bytes after it hold, and grow the name only if they are free. Old saves would still load.
 
 Why it matters: B risks breaking save data if the bytes after the name are used, and the diary cover draws at most 5 name sprites, so B also needs cover changes (S12).
+
+## Batch 4 (S09 draft, not yet asked)
+
+### Q20. Taiyo's and Noa's mock-samurai "chichiue / hahaue"
+Taiyo and Noa call their parents by an old samurai-household form, literally "honored father" and "honored mother" (chichiue, hahaue); Grandma jokes she is "Baba-ue-sama" (A03106:006:09), and Kimiko once says "hahaue-sama" to the aunt (A03000:038:08). It is a jokey stiff address, and on Day 12 Taiyo says Boku's stiff "Father and Mother" are better than his own "chichiue, hahaue" (A03106:006:07), so the two must sound different.
+- **A.** "Honored Father" / "Honored Mother", and "Honored Granny" for Grandma's joke (the S09 draft follows this).
+- **B.** "Father dear" / "Mother dear", "Granny dear".
+- **C.** "Pops" / "Ma" (natural, but loses the stiff-samurai joke and the Day 12 contrast).
+
+Why it matters: about 30 lines, mostly Taiyo; the Day 12 joke compares it with Boku's "Father/Mother" (D-009.2).
+
+### Q21. Order of full names
+A few characters say their full name (Mame: "Kawanuma Mei", Tomoko: "Shiroya Tomoko", Sayuri: "Hashimoto Sayuri"); Japanese puts the family name first.
+- **A.** Given name first, as English speakers introduce themselves: "Mei Kawanuma", "Tomoko Shiroya", "Sayuri Hashimoto" (the S09 draft follows this).
+- **B.** Japanese order: "Kawanuma Mei".
+
+Why it matters: only a handful of lines, but the names should look the same everywhere (the mailbox, B10000:030, reads "Shimanami Yukio / Mako").

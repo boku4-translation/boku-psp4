@@ -1,623 +1,686 @@
 id	speaker	text
-A03101:005:00		
-A03101:005:01		
-A03101:005:02		
-A03101:005:03		
-A03101:005:04		
-A03101:005:05		
-A03101:005:06		
-A03101:005:07		
-A03200:015:00		
-A03200:015:02		
-A03200:015:03		
-A03200:015:04		
-A03200:015:05		
-A03200:015:06		
-A03200:015:07		
-A03200:015:08		
-A03200:015:09		
-A03200:016:02		
-A03200:016:03		
-A03200:016:04		
-A03200:016:05		
-A03200:017:02		
-A03200:017:03		
-A03200:017:04		
-A03200:017:05		
-A03200:017:06		
-A03200:018:02		
-A03200:018:03		
-A03200:018:05		
-A03200:018:06		
-A03200:018:07		
-A03200:018:08		
-A03200:018:09		
-A03200:019:02		
-A03200:019:03		
-A03200:019:04		
-A03200:019:05		
-A03200:019:06		
-A03200:019:07		
-A03200:019:08		
-A03200:019:09		
-A03200:020:02		
-A03200:020:03		
-A03200:020:04		
-A03200:020:05		
-A03200:020:06		
-A03200:046:00		
-A03200:046:01		
-A03200:046:02		
-A03200:046:03		
-A03200:046:04		
-A03200:046:05		
-A03200:046:06		
-A03200:046:07		
-A03200:046:08		
-A03200:046:09		
-A03200:046:10		
-A03200:046:11		
-A03200:046:12		
-A03200:046:13		
-A03200:046:14		
-A03200:046:15		
-A03200:046:16		
-A03200:046:17		
-A03200:046:18		
-A03200:046:19		
-A03200:046:20		
-A03200:046:21		
-A04000:010:00		
-A04000:011:00		
-A04000:012:00		
-A04000:012:01		
-A04000:012:02		
-A04200:020:00		
-A04200:020:01		
-A04200:020:02		
-A04200:020:03		
-A04200:020:04		
-A04200:020:05		
-A06000:002:00		
-A06000:002:01		
-A06000:002:02		
-A06000:002:03		
-A06000:002:04		
-A06000:002:05		
-A06000:002:06		
-A06000:002:07		
-A06000:002:08		
-A06000:002:09		
-A06000:002:10		
-A06000:002:11		
-A06000:002:12		
-A06000:002:13		
-A06000:002:14		
-A06000:002:15		
-A06000:002:16		
-A06000:002:17		
-A06000:002:18		
-A06000:002:19		
-A06000:002:20		
-A06000:002:21		
-A06000:002:22		
-A06000:002:23		
-A06000:002:24		
-A06000:002:25		
-A06000:002:26		
-A06000:002:27		
-A06000:002:28		
-A06000:002:29		
-A06000:002:30		
-A06000:002:31		
-A06000:002:32		
-A06000:002:33		
-A06000:002:34		
-A06000:002:35		
-A06000:002:36		
-A06000:002:37		
-A06000:002:38		
-A06000:002:39		
-A06000:002:40		
-A06000:003:00		
-A06000:003:01		
-A06000:003:02		
-A06000:003:03		
-A06000:003:04		
-A06000:003:05		
-A06000:003:06		
-A06000:003:07		
-A06000:003:08		
-A06000:003:45		
-A06000:003:46		
-A06200:008:00		
-A06200:009:00		
-A06200:009:01		
-A06200:010:00		
-A06200:011:00		
-A06200:011:01		
-A06200:011:02		
-A06200:011:03		
-A06200:011:04		
-A07200:020:00		
-A07200:021:00		
-A07200:021:01		
-A07200:022:00		
-A07200:022:01		
-A07200:023:00		
-A07200:024:00		
-A07200:024:01		
-A07200:024:02		
-A07200:024:03		
-A07200:024:04		
-A07200:024:05		
-A08200:012:00		
-A08200:012:01		
-A08200:012:02		
-A08200:012:03		
-A08200:012:04		
-A08200:012:05		
-A08200:012:06		
-A08200:012:07		
-A08200:018:00		
-A08200:018:01		
-A08200:018:02		
-A08200:018:03		
-A14201:001:00		
-A14201:001:01		
-A14201:001:02		
-A14201:001:03		
-A14201:001:04		
-A15000:017:00		
-A15000:017:01		
-A16000:004:00		
-A16000:004:01		
-A16000:004:02		
-A16000:005:00		
-A16000:005:01		
-A16000:005:02		
-A16000:005:03		
-B03000:018:00		
-B03000:018:02		
-B03000:018:03		
-B03000:018:04		
-B03000:018:05		
-B03000:018:06		
-B03000:018:07		
-B03000:018:08		
-B03000:018:09		
-B03000:018:10		
-B03000:018:11		
-B03000:018:12		
-B03000:018:13		
-B03000:018:14		
-B03000:018:15		
-B03000:018:16		
-B03000:018:17		
-B03000:018:18		
-B03000:018:19		
-B03000:018:20		
-B03000:018:21		
-B03000:018:22		
-B03000:018:23		
-B03000:018:24		
-B03000:018:25		
-B03000:018:26		
-B03000:018:27		
-B03000:018:28		
-B03000:018:29		
-B03000:018:30		
-B03000:018:31		
-B03000:018:32		
-B03000:018:33		
-B03000:018:34		
-B03000:018:35		
-B03000:018:36		
-B03000:018:37		
-B03000:018:38		
-B03000:018:39		
-B03000:018:40		
-B03000:018:41		
-B03000:018:42		
-B03000:018:43		
-B03000:018:44		
-B03000:018:45		
-B03000:018:46		
-B03000:018:47		
-B03000:018:48		
-B03000:018:49		
-B03000:018:50		
-B03000:018:51		
-B03000:018:52		
-B03000:018:53		
-B03000:018:54		
-B03000:018:55		
-B03000:018:56		
-B03000:018:57		
-B03000:018:58		
-B03000:018:59		
-B03000:018:60		
-B03000:018:61		
-B03000:018:62		
-B03000:018:63		
-B03000:018:64		
-B03000:018:65		
-B03000:018:66		
-B03000:018:67		
-B03000:018:68		
-B03000:018:69		
-B03000:018:70		
-B03000:018:71		
-B03000:018:72		
-B03000:018:73		
-B03000:018:74		
-B03000:018:75		
-B03000:018:76		
-B03000:018:77		
-B03000:018:78		
-B03000:018:79		
-B03000:018:80		
-B03000:018:81		
-B03000:018:82		
-B03000:018:83		
-B03000:018:84		
-B03000:018:85		
-B03000:018:86		
-B03000:018:87		
-B03000:018:88		
-B03000:018:89		
-B03000:018:90		
-B03000:018:91		
-B03000:018:92		
-B03000:018:93		
-B03000:018:94		
-B03000:018:95		
-B03000:018:96		
-B03000:018:97		
-B03000:018:98		
-B03000:018:99		
-B03000:018:100		
-B03000:018:101		
-B03000:018:102		
-B03000:018:103		
-B03000:018:104		
-B03000:018:105		
-B03000:018:106		
-B03000:018:107		
-B03000:018:108		
-B03000:018:109		
-B03000:018:110		
-B03000:018:111		
-B03000:018:112		
-B03000:018:113		
-B03000:018:114		
-B03000:018:115		
-B03000:018:116		
-B03000:018:117		
-B03000:018:118		
-B03000:018:119		
-B03000:018:120		
-B03000:018:121		
-B03000:018:122		
-B03000:018:123		
-B03000:018:124		
-B03000:018:125		
-B03000:018:126		
-B03000:018:127		
-B03000:018:128		
-B03000:018:129		
-B03000:018:130		
-B03000:018:131		
-B03000:018:132		
-B03000:018:133		
-B03000:018:134		
-B03000:018:135		
-B03000:018:136		
-B03000:018:137		
-B03000:018:138		
-B03000:018:139		
-B03000:018:140		
-B03000:018:141		
-B03000:018:142		
-B03000:018:143		
-B03000:018:144		
-B03000:018:145		
-B03000:018:146		
-B03000:018:147		
-B03000:018:148		
-B03000:018:149		
-B03000:018:150		
-B03000:018:151		
-B03000:018:152		
-B03000:018:153		
-B03000:018:154		
-B03000:018:155		
-B03000:018:156		
-B03000:018:157		
-B03000:018:158		
-B03000:018:159		
-B03000:018:160		
-B03000:018:161		
-B03000:018:162		
-B03000:018:163		
-B03000:018:164		
-B03000:018:165		
-B03000:018:166		
-B03000:018:167		
-B03000:018:168		
-B03000:018:169		
-B03000:018:170		
-B03000:018:171		
-B03000:018:172		
-B03000:018:173		
-B03000:018:174		
-B03000:018:175		
-B03000:018:176		
-B03000:018:177		
-B03000:018:178		
-B03000:018:179		
-B03000:018:180		
-B03000:018:181		
-B03000:018:182		
-B03000:018:183		
-B03000:018:184		
-B03000:018:185		
-B03000:018:186		
-B03000:018:187		
-B03000:018:188		
-B03000:018:189		
-B03000:018:190		
-B03000:018:191		
-B03000:018:192		
-B03000:018:193		
-B03000:018:194		
-B03000:018:195		
-B03000:018:196		
-B03000:018:197		
-B03000:018:198		
-B03000:018:199		
-B03000:018:200		
-B03000:018:201		
-B03000:018:202		
-B03000:018:203		
-B03000:018:204		
-B03000:018:205		
-B03000:018:206		
-B03000:018:207		
-B03000:018:208		
-B03000:018:209		
-B03000:018:210		
-B03000:018:211		
-B03000:018:212		
-B03000:018:213		
-B03000:018:214		
-B03000:018:215		
-B03000:018:216		
-B03000:018:217		
-B03000:018:218		
-B03000:018:219		
-B03000:018:220		
-B03000:018:221		
-B03000:018:222		
-B03000:018:223		
-B03000:018:224		
-B03000:018:225		
-B03000:018:226		
-B03000:018:227		
-B03000:018:228		
-B03000:018:229		
-B03000:018:230		
-B03000:018:231		
-B05000:032:00		
-B05000:032:01		
-B05000:032:02		
-B05000:032:03		
-B05000:032:04		
-B05000:032:05		
-B05000:032:06		
-B05000:032:07		
-B05000:032:08		
-B05000:032:09		
-B05000:032:10		
-B05000:032:11		
-B05000:032:12		
-B05000:032:13		
-B05000:033:11		
-B05000:034:11		
-B05000:035:11		
-B05000:036:11		
-B05000:037:00		
-B05000:037:01		
-B05000:037:02		
-B05000:037:03		
-B05000:037:04		
-B05000:037:05		
-B05000:037:06		
-B05000:037:07		
-B05000:037:08		
-B05000:037:09		
-B05200:005:11		
-B05200:006:11		
-B05200:013:11		
-B05200:013:12		
-B05200:019:11		
-B05200:024:11		
-B05200:025:11		
-B05200:026:11		
-B05200:027:11		
-B05200:028:21		
-B05200:052:00		
-B05200:052:01		
-B05200:053:00		
-B05200:053:01		
-B05200:054:00		
-B05200:054:01		
-B05200:055:00		
-B05200:055:01		
-B05200:056:00		
-B05200:056:01		
-B05200:056:02		
-B05200:056:03		
-B05200:056:04		
-B05200:056:05		
-B05200:056:06		
-B05200:056:07		
-B06000:001:00		
-B06000:001:01		
-B06000:001:02		
-B06000:001:03		
-B06000:001:04		
-B06000:001:05		
-B06000:001:06		
-B06000:001:08		
-B06000:001:09		
-B10000:019:00		
-B10000:020:00		
-B10000:021:00		
-B10000:022:00		
-B10000:023:00		
-B10000:023:01		
-B10000:023:02		
-B10000:023:03		
-B10000:023:04		
-B10000:023:05		
-B10000:024:00		
-B10000:024:01		
-B10000:024:02		
-B10000:025:00		
-B10000:025:01		
-B10000:025:03		
-B10000:025:05		
-B10000:025:09		
-B10000:025:10		
-B10000:025:15		
-B10000:026:00		
-B10000:026:01		
-B10000:026:02		
-B10000:026:03		
-B10000:026:05		
-B10000:026:06		
-B10000:026:08		
-B10000:026:09		
-B10000:026:10		
-B10000:026:11		
-B10001:001:00		
-B10001:001:01		
-B10001:001:02		
-B10001:001:03		
-B10001:001:04		
-B10001:001:05		
-B10001:001:06		
-B10001:001:07		
-B10001:001:08		
-B10001:001:09		
-B10001:001:10		
-B10001:001:11		
-B10001:001:12		
-B10001:001:13		
-B10001:001:14		
-B10001:001:15		
-B10001:001:16		
-B10001:001:17		
-B10001:001:18		
-B10001:001:19		
-B10001:001:20		
-B10001:001:21		
-B10001:001:22		
-B10001:001:23		
-B10001:001:24		
-B10001:001:25		
-B10001:001:26		
-B10001:001:27		
-B10001:001:28		
-B10001:001:29		
-B20000:011:00		
-B20000:011:01		
-B20000:012:00		
-B20000:012:01		
-B20000:013:00		
-B20000:013:01		
-B20000:014:00		
-B20000:014:01		
-B20000:015:00		
-B20000:015:01		
-B20000:015:02		
-C05000:001:02		
-C05000:001:04		
-C05000:001:05		
-C05000:001:06		
-C05000:001:09		
-C05000:001:10		
-C05000:001:11		
-C05000:001:12		
-C05000:001:13		
-C05000:001:14		
-C05000:001:15		
-C05000:005:00		
-C05000:005:01		
-C05000:005:02		
-C05000:006:00		
-C05000:016:00		
-C05000:017:00		
-C05000:017:01		
-C05000:017:02		
-C05000:018:00		
-C05000:024:00		
-C05000:025:00		
-C05000:026:00		
-C05000:027:00		
-C05000:028:00		
-C05000:028:01		
-C05000:028:02		
-C05000:028:03		
-C05000:028:04		
-C05000:028:05		
-C08005:002:00		
-C08005:003:00		
-C08005:004:00		
-C08005:005:00		
-C10000:000:00		
-C10000:001:00		
-C10000:002:00		
-C10000:003:00		
-C10000:004:00		
-C10000:004:01		
-C10000:004:02		
-C10000:004:03		
-C10000:004:04		
-C10000:006:00		
-C10000:007:00		
-C10000:008:00		
-C10000:009:00		
-C10000:010:00		
-C10000:010:01		
-C10000:010:02		
-C10000:010:03		
-C10000:010:04		
-C10000:010:05		
-C10000:010:06		
-D01000:001:03		
-D01000:001:04		
-D01000:001:05		
-D01000:001:06		
-D01000:001:07		
-D01000:001:08		
-E01000:000:00		
-E01000:000:01		
-E01000:001:00		
-E01000:001:01		
-E01000:001:02		
-E01000:001:03		
-E01000:001:04		
-H06000:000:00		
-H06000:000:01		
-H06000:000:02		
-H06000:000:03		
-H06000:000:04		
-H06000:000:05		
-H06000:000:06		
-H06000:000:07		
-H06000:000:08		
-H06000:000:10		
-H06000:000:11		
-H06000:000:12		
+A03101:005:00	Uncle	Mealtimes sure are lively with lots of people around, huh.
+A03101:005:01	Grandma	This year I think I'll tell everyone to come home together // for obon, the summer holiday when the family's dead come home too.
+# NOTE first use of obon: in-line gloss (D-009.15, glossary)
+A03101:005:02	Taiyo	Won't that be a crazy big crowd?
+A03101:005:03	Boku	Huh? Where's Big Sis?
+A03101:005:04	Uncle	That one doesn't eat with us. // She's off doing whatever she likes.
+A03101:005:05	Taiyo	She's a bad example for us kids, huh.
+A03101:005:06	Uncle	Alright, dig in, everybody. Let's eat!
+A03101:005:07	Everyone	Let's eeeat!
+A03200:015:00	Grandma	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da... // Gimme-more-da... you-get-none-da...
+# JOKE the nembutsu chant (nanmaida) slides into money counting: sen-mai-da, hyaku-mai-da (a thousand, a hundred bills), "give me more, I won't give you any". English keeps the chant rhythm and turns it into yen. The obon version (A03013:014:07) must start the same way
+A03200:015:02	Grandma	Well now. Thank you for helping with the prayers every night! // Here, some pocket money!
+A03200:015:03		Grandma gave me 50 yen!
+A03200:015:04	Boku	Th-thanks, Grandma!
+A03200:015:05	Grandma	So, on with the story! // The boat old Heisuke was sailing ran smack into a thick, thick fog. However far he went, there was nothing in the world but fog. // But then one day, out of the far side of the fog, the very top of a tall, tall tree poked its head up. // "Hey! Hey! Old Heisuke! This island is over here, kocchi!" // It was the voice of the island's Spirit Tree, which old Heisuke had looked up at every single day since he was a boy. // "This island is over here, kocchi!" // And ever since, folks have called this island Kocchi Island.
+# JOKE kocchi no shima wa kocchi da zo, "this island is this way": the tree's call names Kocchi (this-side) Island. English keeps kocchi beside "over here" so the name reads (D-009.10); matches the aunt's H06000:000:12
+A03200:015:06	Boku	Finally, it turned into a story that's different from a folk tale.
+A03200:015:07	Grandma	Mm-hm. // So old Heisuke landed safely on the island, and while he was strolling along by the rice paddies, nice and easy, // from far away he heard someone shouting, "Hey! Hey! Help me!"
+# NOTE loop: worded like the start of instalment 1 (A03200:019:06), bible 4.1 and Callbacks
+A03200:015:08	Boku	What!
+A03200:015:09	Grandma	...And that's all for tonight. // Find out what happens next time!
+A03200:016:02	Grandma	Well now, on with the story. // At long last, old Heisuke reached the tanuki castle. And what a welcome the tanuki gave him! // In that great big castle, where sea bream and flounder danced about, he lived a life of elegant ease for a while.
+A03200:016:03	Boku	I still think that's a folk tale, you know.
+A03200:016:04	Grandma	Now, now, listen to the end! // But for a hardworking shipwright like old Heisuke, those elegant days slowly got boring. He wanted to go home and get back to work. // Thinking so, he slipped quietly out of the tanuki castle. // It seemed this was not the world he knew. How on earth could he get back to his own island? // Old Heisuke thought and thought. Then he went down to the shore... // He cut down trees, built a boat, and quietly rowed out to sea.
+A03200:016:05	Boku	Mm-hm, mm-hm.
+A03200:017:02	Grandma	Well now, on with the folk tale.
+A03200:017:03	Boku	Huh? You just called it a folk tale yourself!
+A03200:017:04	Grandma	Now, now, listen properly to the end.
+A03200:017:05	Boku	...
+A03200:017:06	Grandma	The tanuki chanted a spell and began to drum on its belly, pom-poko, pom-poko. // And before his very eyes, the water in the pond was sucked down into a great big hole, and in no time at all it was gone! // On the bottom of the pond, old Heisuke found the hammer he'd dropped, safe and sound, and he was overjoyed! // Then the tanuki said, "This great hole is the gateway to the other world, where our castle stands." // Led along by the tanuki, old Heisuke passed through the kingdom of the oni, the ogres, deep under the dark earth, and the Dragon Palace at the bottom of the sea... // until at last, so they say, he reached their castle...
+A03200:018:02	Boku	So, Grandma, tell me the rest of the folk tale!
+A03200:018:03	Grandma	Tsk, tsk. It's not a folk tale. // It's the story of our family's ancestor.
+A03200:018:05	Grandma	Old Heisuke set off with the tanuki he'd rescued, toward their castle. // And one day, on the bank of a big pond, his precious hammer, the tool of his trade, // went plop! into the water.
+A03200:018:06	Boku	A hammer?
+A03200:018:07	Grandma	That's right! Our family have been shipwrights since long, long ago, you see... // Poor old Heisuke didn't know what to do, so he called out to the spirit of the pond: // "Please give me back my precious golden hammer!"
+A03200:018:08	Boku	Whaaat? That's just like a folk tale!
+# NOTE stock line: "That's just like a folk tale!" (glossary, D-009.8), same in every instalment
+A03200:018:09	Grandma	Now, now, listen to the end! // Then the tanuki, who'd been watching beside him, said, "Well now, old Heisuke, old Heisuke, I'll find that hammer of yours for you, good as done!" // He said it sticking out his big belly, pom-poko, pom-poko, ever so sure of himself.
+# NOTE stock line: "Now, now, listen to the end!" (glossary, D-009.8)
+A03200:019:02	Grandma	Well now, what was I going to tell you about?
+A03200:019:03	Boku	The story of our ancestor.
+A03200:019:04	Grandma	Ah, that's right, that's right... // Well then, listen good.
+A03200:019:05	Boku	Mm-hm!
+A03200:019:06	Grandma	Once upon a time, my grandpa's grandpa, old Heisuke, was walking along by the island's rice paddies, // when from far away he heard someone shouting, "Hey! Hey! Help me!" // So old Heisuke hurried toward the voice... and in a big well at the edge of the forest, // there was a tanuki, a raccoon dog, so big it would make you jump, stuck fast and unable to move!
+# NOTE first tanuki in play order (the instalments run backwards in event number): in-line gloss raccoon dog. The cry for help matches A03200:015:07 (the loop)
+A03200:019:07	Boku	Huh? A tanuki? That's just like a folk tale.
+A03200:019:08	Grandma	Now, now, listen to the end! // When our ancestor, old Heisuke, helped that tanuki out of the well, // why, the tanuki said he wanted to take old Heisuke to his own castle, to thank him!
+A03200:019:09	Boku	Whaaat? Then it really, truly is just like a folk tale!
+A03200:020:02	Grandma	Oh my, what a good boy. // You'll help me with the evening prayers?
+A03200:020:03	Boku	Yeah, I...
+A03200:020:04		Love the smell of incense{n}Love you, Grandma{n}Want to eat the offerings
+# NOTE choice (preset 14): three options, order kept; each finishes "Yeah, I..." (the third is the cheeky one: kuwasero, "let me eat")
+A03200:020:05	Grandma	Is that so, is that so. You really are a good boy. // I know! Starting today, Grandma will tell you the story of this family's ancestor, right here, // so come and help with the prayers every night.
+A03200:020:06	Grandma	I know. Starting today, Grandma will tell you the story of this family's ancestor, right here, // so come and help with the prayers every night.
+A03200:046:00	Uncle	Thanks for the meal!
+A03200:046:01	Everyone	Thanks for the meal!
+A03200:046:02	Uncle	Long ago, around these parts, there were people called the suigun, the old sea clans.
+# NOTE first use of suigun: in-line gloss (glossary)
+A03200:046:03	Boku	Suigun?
+A03200:046:04	Taiyo	Basically, a navy, or pirates.
+A03200:046:05	Uncle	The suigun started out as gangs of sea ruffians, // but in the Edo period, when the feudal domains were set up, they were brought into that system. // So they took all the gold and art they'd piled up and hid it somewhere.
+A03200:046:06	Boku	Where?
+A03200:046:07	Uncle	Dunno.
+A03200:046:08	Taiyo	Boy, Honored Father sure loves his pirate stories.
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03200:046:09	Uncle	Dummy, they're not pirates! Call them suigun!
+# NOTE callback: Boku repeats "not pirates, suigun" to Kayo-chan (A03200:011:01)
+A03200:046:10	Boku	What's the difference?
+A03200:046:11	Uncle	Oh? Interested?
+A03200:046:12	Boku	Yeah, yeah!
+A03200:046:13	Uncle	Atta boy. // The suigun hid five old maps on the islands around here, showing where the treasure is.
+A03200:046:14	Taiyo	Huh? First I've heard of it.
+A03200:046:15	Uncle	That's only because you never showed any interest till now.
+A03200:046:16	Taiyo	Aw, man.
+A03200:046:17	Boku	Hey, where are those old maps?
+A03200:046:18	Uncle	How about this: finding them all is your summer homework?
+# NOTE callback: "summer homework" again at C05000:026:00 and B05200:027:11
+A03200:046:19	Boku	And then I keep all the treasure to myself!
+# NOTE callback: "keep the treasure all to myself" (F24000:000:18, DIAC:627)
+A03200:046:20	Aunt	Hm? What is it?
+A03200:046:21	Boku	Oh... nothing.
+A04000:010:00	Manga Big Sis	Aaah, I'm sleepy. Maybe I'll grab another nap?
+A04000:011:00	Manga Big Sis	Manga Big Sis is reading manga, as you can see. // Got a problem with that?
+A04000:012:00	Manga Big Sis	Fwaah, I slept and slept. I slept a crazy amount. // I slept so much that when I woke up, my eyes were stuck shut and wouldn't open.
+A04000:012:01	Boku	What does that even mean?
+A04000:012:02	Manga Big Sis	So I had no choice but to go back to sleep.
+A04200:020:00	Uncle	Aah, that was a good bath. Summer's gotta be like this.
+A04200:020:01	Boku	Uncle, what kind of work do you do?
+A04200:020:02	Uncle	Huh? Me? I build space battleships.
+# JOKE uchuu senkan, a nod to Space Battleship Yamato; the real answer (ships) follows. Literal English keeps it
+A04200:020:03	Boku	What's that?
+A04200:020:04	Uncle	Gahaha. Ships, at the shipyard. // Oh, I know. If you're interested, come here every night. // I'll tell you about my work, a little at a time.
+A04200:020:05	Uncle	If you're interested, come here every night. // I'll tell you about my work, a little at a time.
+A06000:002:00	Aunt	Oh, Boku. Did you catch any fish?
+A06000:002:01	Aunt	Oh, right. On the 14th, I'll be out from morning to evening for the grave visit, // so that day only, even if you catch fish, I won't be able to cook them. // Remember, okay? The 14th.
+A06000:002:02	Boku	Okay, got it, Aunt.
+A06000:002:03		Ask Aunt to cook a fish you caught recently?
+A06000:002:04		But I didn't have a single fish I'd caught recently...
+A06000:002:05		But I didn't have any fish she could cook... // Check your catch from the last 24 hours under Fishing Gear on the sub-screen.
+A06000:002:06	Aunt	Okay then, I'll serve it for dinner tonight!
+A06000:002:07		At that moment, for some reason, I felt very... // grown up...
+A06000:002:08		I asked Aunt for fried horse mackerel.
+A06000:002:09		I asked Aunt for spicy pickled sardinella (mamakari).
+A06000:002:10		I asked Aunt for grilled kisslip cuttlefish (mongo squid).
+A06000:002:11		I asked Aunt for spineless cuttlefish with liver sauce.
+A06000:002:12		I asked Aunt for bigfin reef squid sashimi.
+A06000:002:13		I asked Aunt for bobtail squid tsukudani, simmered in sweet soy.
+A06000:002:14		I asked Aunt for octopus sashimi.
+A06000:002:15		I asked Aunt for simmered webfoot octopus.
+A06000:002:16		I asked Aunt for fried long-arm octopus.
+A06000:002:17		I asked Aunt for fried tongue sole.
+# NOTE the Japanese adds the common name shitabirame (sole) in brackets; "tongue sole" already says it
+A06000:002:18		I asked Aunt for fried marbled flounder.
+A06000:002:19		I asked Aunt for simmered stone flounder.
+A06000:002:20		I asked Aunt for halibut sashimi.
+A06000:002:21		I asked Aunt for black sea bream (chinu) with sudachi lime.
+A06000:002:22		I asked Aunt for a whole red sea bream, head and all.
+A06000:002:23		I asked Aunt for striped beakfish with Japanese-style gravy.
+A06000:002:24		I asked Aunt for dummy.
+# NOTE a leftover developer placeholder in the original (glossary, fish dishes); kept as "dummy"
+A06000:002:25		I asked Aunt for mackerel simmered in miso.
+A06000:002:26		I asked Aunt for clear sea bass soup.
+A06000:002:27		I asked Aunt for cutlassfish grilled in butter.
+A06000:002:28		I asked Aunt for curry-grilled mullet.
+A06000:002:29		I asked Aunt for gunnel tempura.
+A06000:002:30		I asked Aunt for rainbow wrasse in tomato sauce.
+A06000:002:31		I asked Aunt for fried scorpionfish.
+A06000:002:32		I asked Aunt for snake eel kabayaki, grilled with a sweet glaze.
+A06000:002:33		I asked Aunt for a whole roasted mahi-mahi.
+A06000:002:34		I asked Aunt for gurnard sashimi with its liver.
+A06000:002:35		I asked Aunt for seared pomfret, Aunt-style.
+A06000:002:36		I asked Aunt for jumbo conger eel tempura.
+A06000:002:37		I asked Aunt for horse-face filefish, simmered horse-face style.
+# JOKE umazura ("horse face") is the filefish's real name and a running gag; locked Horse-face Filefish (D-010), dish as DIAC:046
+A06000:002:38	Aunt	Well then, whenever you want me to cook a fish again, // come and talk to me here in the evening.
+A06000:002:39	Boku	I still don't have a fishing rod.
+A06000:002:40	Aunt	Oh my, is that so? // Come to think of it, the boatman at Shiomachi Pier said he had some business with you.
+# NOTE callback: the skipper lends his rod (C05000:028:04)
+A06000:003:00	Aunt	Oh, Boku. I'm working hard on a yummy dinner, // so look forward to it.
+A06000:003:01	Boku	Okay!
+A06000:003:02	Aunt	Oh, and if you ever catch any fish, // tell me and I'll cook them for you.
+A06000:003:03	Boku	Even little ones?
+A06000:003:04	Aunt	That's right. No matter how small they are, // if there are lots of them, they make a fine dish.
+A06000:003:05	Boku	How long after I catch them will you still cook them?
+A06000:003:06	Aunt	Hmm, they're fresh food, so within 24 hours, I'd say.
+A06000:003:07	Boku	Okay, got it, Aunt. // 24 hours is about five days, right?
+A06000:003:08	Aunt	It's one day.
+A06000:003:45	Boku	But I still don't have a fishing rod.
+A06000:003:46	Aunt	Oh my, really? // I wonder if we've got a spare one at home?
+A06200:008:00	Aunt	Now all that's left is getting tomorrow's breakfast ready. // What should I make...
+A06200:009:00	Boku	Aunt, you were eating something again, weren't you?
+# NOTE callback: the ice-cream accusation, same shape at A06200:005:00 and A06200:007:00
+A06200:009:01	Aunt	Hmm, did I get caught?
+A06200:010:00	Aunt	Boku, if you catch any fish, bring them to me in the kitchen in the evening.
+A06200:011:00	Aunt	So? What do you think of this house?
+A06200:011:01	Boku	...Everybody's weird.
+A06200:011:02	Aunt	Aren't they? // I thought once Noa got into art college in Osaka, she'd settle down a little, // but she hasn't changed one bit. // And in the end, we still treat her like a kid, too.
+A06200:011:03	Boku	Aunt, were you just eating ice cream?
+A06200:011:04	Aunt	Huh? Your imagination, your imagination.
+A07200:020:00	Grandma	Come on now, off to bed, off to bed. // Get plenty of sleep, and play lots tomorrow. // If you stay up too late, you won't make it to the morning radio exercises.
+# NOTE rajio taisou: "morning radio exercises" is the in-line gloss (glossary)
+A07200:021:00	Grandma	I bet you're getting homesick by now, // missing your mom.
+A07200:021:01	Boku	Homesick... so you don't miss your dad?
+A07200:022:00	Grandma	It gets really quiet here at night, doesn't it.
+A07200:022:01	Boku	I think it's pretty quiet in the daytime too...
+A07200:023:00	Grandma	Grandma's getting sleepy too. // Oh, but after this I mustn't forget to do today's prayers.
+A07200:024:00	Grandma	Is everyone at your house doing well?
+A07200:024:01	Boku	Yeah, they're fine.
+A07200:024:02	Grandma	Is that so. // Is Kayo-chan still busy?
+# NOTE Kayo-chan keeps -chan (D-009.5); its gloss comes where she asks to be called that (A04201:001:02). Grandma mixes up Boku's mother with Kimiko's (callback A03112:006:08)
+A07200:024:03	Boku	Kayo-chan? // Kayo-chan isn't my Mother.
+# NOTE Boku's stiff haha, "Mother" (D-009.2)
+A07200:024:04	Grandma	Oh my, did I get it wrong?
+A07200:024:05	Grandma	At my age, everything gets all tangled up.
+A08200:012:00	Taiyo	This bath's a little tight with two of us in it.
+A08200:012:01	Boku	Yeah, it is.
+A08200:012:02	Taiyo	Is the bath at your place bigger?
+A08200:012:03		Smaller{n}Bigger{n}Big as a pool
+# NOTE choice (preset 13): three options, order kept
+A08200:012:04	Taiyo	Huh, figures, it's the city. // I know! Whenever we take a bath together like this, // let's have a country-versus-city showdown!
+# NOTE callback: the bath duels (A08200:003-011) keep this "country versus city" framing
+A08200:012:05	Boku	Is it okay to call the place you live "the country"?
+A08200:012:06	Taiyo	Sure, 'cause it is the country.
+A08200:012:07		It seems Taiyo is still in the bath.
+A08200:018:00	Uncle	Whoo, it's been ages since I took a bath with a boy! // When Taiyo was little, Mako gave him nearly all his baths.
+A08200:018:01	Boku	Who's Mako?
+A08200:018:02	Uncle	Your aunt. Taiyo and Noa's mom.
+A08200:018:03		It seems Uncle is still in the bath.
+A14201:001:00	Boku	Hey, why are you Manga Big Sis?
+A14201:001:01	Manga Big Sis	I think it was my Honored Mother who started it. // 'Cause I was always reading manga... // Well, since I got into art college in Osaka, I've settled down a tiny bit, // so these days they treat me completely like an adult.
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A14201:001:02	Boku	Huh? Aunt said // you're still a kid.
+A14201:001:03	Manga Big Sis	Huh? What's that about?
+A14201:001:04	Manga Big Sis	Well, since I got into art college in Osaka, I've settled down a tiny bit, // so these days they treat me completely like an adult.
+A15000:017:00		That closet was shared with the eldest daughter's room next door, // and you could pass right through to the other side...
+A15000:017:01	Boku	So there was a secret passage like this...
+A16000:004:00	Boku	Hey, where do all the kids on this island get together to play?
+A16000:004:01	Taiyo	Huh? There's no place like that.
+A16000:004:02	Taiyo	Th-there's no place where kids get together.
+A16000:005:00	Taiyo	Yo, hi.
+A16000:005:01	Boku	Hello. // Big Sis is a funny person. // Well, not funny. Weird.
+A16000:005:02	Taiyo	Right? She's always giving me trouble too.
+A16000:005:03	Taiyo	Well, can't be helped. Use the room however you want. // Just don't steal other people's stuff.
+B03000:018:00	Mame	Hey, want me to guess your future?
+B03000:018:02	Mame	Ehehe. Mame really knows everything!
+# NOTE stock line "Mame knows everything!" (glossary, D-009.8)
+B03000:018:03	Boku	Then guess what I'll be when I grow up.
+B03000:018:04	Mame	Aww, but then even if I got it right, // we wouldn't know if it was right for ages.
+B03000:018:05	Boku	...I guess so.
+B03000:018:06	Mame	Let's do this. In the daytime, I'll prophesy where you should go today to have fun, // and in the evening, where you should go tomorrow to have fun.
+B03000:018:07	Boku	Uh-huh, I see. That way we can check right away // whether you were right. // So when I can't think of anywhere I want to go, // I'll try going to the place you tell me, Mame.
+B03000:018:08	Mame	Yep, that's a good idea. // First, Mame will pick a number from one to six, perfectly.
+B03000:018:09	Mame	Today it's three!
+B03000:018:10	Mame	One, two, three!
+B03000:018:11	Mame	Today it's four!
+B03000:018:12	Mame	One, two, three, four!
+B03000:018:13	Boku	Oh, I know this one. // Next I pick a number from the ones that are showing, right?
+B03000:018:14	Mame	That's right. And this red circle is today's special pick!
+B03000:018:15	Mame	Want to hear a prophecy about where it'll be fun to go today?
+B03000:018:16	Mame	Want to hear a prophecy about where it'll be fun to go tomorrow?
+B03000:018:17	Mame	Then today it's two. One, two!
+B03000:018:18	Mame	Then today it's three. One, two, three!
+B03000:018:19	Mame	Then today it's four. One, two, three, four!
+B03000:018:20	Mame	Then today it's five. One, two, three, four, five!
+B03000:018:21	Mame	Then today it's six. One, two, three, four, five, six!
+B03000:018:22	Mame	Okay! Now pick any number you like from these!
+B03000:018:23		Today's prophecy:{n}The Couple's Bedroom
+# NOTE prophecy card: "Today's prophecy:" / "Tomorrow's prophecy:" then the place, two rows as in the Japanese; place names as the glossary and the diary list (DIAL:004)
+B03000:018:24		Today's prophecy:{n}The Couple's Bedroom (Night)
+B03000:018:25		Today's prophecy:{n}The Shimanamis' Living Room (Afternoon)
+B03000:018:26		Today's prophecy:{n}The Shimanamis' Living Room (Night)
+B03000:018:27		Today's prophecy:{n}The Veranda (Day)
+B03000:018:28		Today's prophecy:{n}The Veranda (Night)
+B03000:018:29		Today's prophecy:{n}The Shimanamis' Kitchen (Evening)
+B03000:018:30		Today's prophecy:{n}The Shimanamis' Kitchen (Night)
+B03000:018:31		Today's prophecy:{n}Grandma's Room (Night)
+B03000:018:32		Today's prophecy:{n}The Shimanamis' Washroom
+B03000:018:33		Today's prophecy:{n}The Bath (Night)
+B03000:018:34		Today's prophecy:{n}The Shimanamis' Earthen-Floor Room (Night)
+B03000:018:35		Today's prophecy:{n}The Red Toolbox under the Shimanamis' Stairs
+B03000:018:36		Today's prophecy:{n}Manga Big Sis's Room (Day)
+B03000:018:37		Today's prophecy:{n}Manga Big Sis's Room (Night)
+B03000:018:38		Today's prophecy:{n}Taiyo's Room (Day)
+B03000:018:39		Today's prophecy:{n}Taiyo's Room (Night)
+B03000:018:40		Today's prophecy:{n}Kocchi Island Beach (Day)
+B03000:018:41		Today's prophecy:{n}Kocchi Island Beach (Evening)
+B03000:018:42		Today's prophecy:{n}Kocchi Island Beach (Night)
+B03000:018:43		Today's prophecy:{n}Yoshida's (Day)
+B03000:018:44		Today's prophecy:{n}Yoshida's (Evening)
+B03000:018:45		Today's prophecy:{n}Yoshida's (Night)
+B03000:018:46		Today's prophecy:{n}Yoshida's Back Door
+B03000:018:47		Today's prophecy:{n}Behind a Sign Somewhere
+B03000:018:48		Today's prophecy:{n}Under the Shimanamis' Veranda
+B03000:018:49		Today's prophecy:{n}The Shimanamis' Garden (Night)
+B03000:018:50		Today's prophecy:{n}All of Kocchi Island
+B03000:018:51		Today's prophecy:{n}The Village Cemetery (Day)
+B03000:018:52		Today's prophecy:{n}Kocchi Island Breakwater (Day)
+B03000:018:53		Today's prophecy:{n}Kocchi Island Breakwater (Night)
+B03000:018:54		Today's prophecy:{n}Back Past the Post Office
+B03000:018:55		Today's prophecy:{n}The Post Office (Day)
+B03000:018:56		Today's prophecy:{n}The Bamboo Grove by the Post Office (Night)
+B03000:018:57		Today's prophecy:{n}The Spirit Tree
+B03000:018:58		Today's prophecy:{n}In Front of the Spirit Tree (Day)
+B03000:018:59		Today's prophecy:{n}Around the Spirit Tree
+B03000:018:60		Today's prophecy:{n}Out Behind the Shimanamis' (Night)
+B03000:018:61		Today's prophecy:{n}Kocchi Island Mikan Orchard
+B03000:018:62		Today's prophecy:{n}The School Playground
+B03000:018:63		Today's prophecy:{n}The Bridge on the Hill behind the School
+B03000:018:64		Today's prophecy:{n}The Little Waterfall by the Playground
+B03000:018:65		Today's prophecy:{n}Kocchi Forest's Secret Flower Garden
+B03000:018:66		Today's prophecy:{n}Kocchi Forest's Star Field
+B03000:018:67		Today's prophecy:{n}Kocchi Forest (Night)
+B03000:018:68		Today's prophecy:{n}The Secret Base
+B03000:018:69		Today's prophecy:{n}On the Bridge at Shiomachi Pier
+B03000:018:70		Today's prophecy:{n}The Bus Stop at Shiomachi Pier
+B03000:018:71		Today's prophecy:{n}On the Little Boat at Shiomachi Pier
+B03000:018:72		Today's prophecy:{n}Shiomachi Pier
+B03000:018:73		Today's prophecy:{n}Acchi Island Port
+B03000:018:74		Today's prophecy:{n}Acchi Island
+B03000:018:75		Today's prophecy:{n}The Field above Acchi Island's Shipyard
+B03000:018:76		Today's prophecy:{n}The Shiroyas' House on Acchi Island
+B03000:018:77		Today's prophecy:{n}Inside the Shiroyas' Storehouse
+B03000:018:78		Today's prophecy:{n}The Cape past Acchi Island's Forest
+B03000:018:79		Today's prophecy:{n}The Shrine past Acchi Island's Forest
+B03000:018:80		Today's prophecy:{n}The Bottom of Acchi Pond, Acchi Island
+B03000:018:81		Today's prophecy:{n}Tonari Island's Door That Won't Open
+B03000:018:82		Today's prophecy:{n}Around Tonari Island's Cabbage Field
+B03000:018:83		Today's prophecy:{n}Tonari Island's Great Big Sawtooth Oak
+B03000:018:84		Today's prophecy:{n}Tonari Island's Hilltop with a View
+B03000:018:85		Today's prophecy:{n}Tonari Island's Old Suigun Castle Ruins
+B03000:018:86		Today's prophecy:{n}Drum Practice on the Playground
+B03000:018:87		Today's prophecy:{n}By the Crumbled Wall under the Old Castle
+B03000:018:88		Today's prophecy:{n}Kodomo Island's Old Quarry
+B03000:018:89		Today's prophecy:{n}The Pylon Hill on Wasure Island
+B03000:018:90		Today's prophecy:{n}Fishing in the Sea
+B03000:018:91		Today's prophecy:{n}Diving for Empty Bottles
+B03000:018:92		Tomorrow's prophecy:{n}The Couple's Bedroom
+B03000:018:93		Tomorrow's prophecy:{n}The Couple's Bedroom (Night)
+B03000:018:94		Tomorrow's prophecy:{n}The Shimanamis' Living Room (Afternoon)
+B03000:018:95		Tomorrow's prophecy:{n}The Shimanamis' Living Room (Night)
+B03000:018:96		Tomorrow's prophecy:{n}The Veranda (Day)
+B03000:018:97		Tomorrow's prophecy:{n}The Veranda (Night)
+B03000:018:98		Tomorrow's prophecy:{n}The Shimanamis' Kitchen (Evening)
+B03000:018:99		Tomorrow's prophecy:{n}The Shimanamis' Kitchen (Night)
+B03000:018:100		Tomorrow's prophecy:{n}Grandma's Room (Night)
+B03000:018:101		Tomorrow's prophecy:{n}The Shimanamis' Washroom
+B03000:018:102		Tomorrow's prophecy:{n}The Bath (Night)
+B03000:018:103		Tomorrow's prophecy:{n}The Shimanamis' Earthen-Floor Room (Night)
+B03000:018:104		Tomorrow's prophecy:{n}The Red Toolbox under the Shimanamis' Stairs
+B03000:018:105		Tomorrow's prophecy:{n}Manga Big Sis's Room (Day)
+B03000:018:106		Tomorrow's prophecy:{n}Manga Big Sis's Room (Night)
+B03000:018:107		Tomorrow's prophecy:{n}Taiyo's Room (Day)
+B03000:018:108		Tomorrow's prophecy:{n}Taiyo's Room (Night)
+B03000:018:109		Tomorrow's prophecy:{n}Kocchi Island Beach (Day)
+B03000:018:110		Tomorrow's prophecy:{n}Kocchi Island Beach (Evening)
+B03000:018:111		Tomorrow's prophecy:{n}Kocchi Island Beach (Night)
+B03000:018:112		Tomorrow's prophecy:{n}Yoshida's (Day)
+B03000:018:113		Tomorrow's prophecy:{n}Yoshida's (Evening)
+B03000:018:114		Tomorrow's prophecy:{n}Yoshida's (Night)
+B03000:018:115		Tomorrow's prophecy:{n}Yoshida's Back Door
+B03000:018:116		Tomorrow's prophecy:{n}Behind a Sign Somewhere
+B03000:018:117		Tomorrow's prophecy:{n}Under the Shimanamis' Veranda
+B03000:018:118		Tomorrow's prophecy:{n}The Shimanamis' Garden (Night)
+B03000:018:119		Tomorrow's prophecy:{n}All of Kocchi Island
+B03000:018:120		Tomorrow's prophecy:{n}The Village Cemetery (Day)
+B03000:018:121		Tomorrow's prophecy:{n}Kocchi Island Breakwater (Day)
+B03000:018:122		Tomorrow's prophecy:{n}Kocchi Island Breakwater (Night)
+B03000:018:123		Tomorrow's prophecy:{n}Back Past the Post Office
+B03000:018:124		Tomorrow's prophecy:{n}The Post Office (Day)
+B03000:018:125		Tomorrow's prophecy:{n}The Bamboo Grove by the Post Office (Night)
+B03000:018:126		Tomorrow's prophecy:{n}The Spirit Tree
+B03000:018:127		Tomorrow's prophecy:{n}In Front of the Spirit Tree (Day)
+B03000:018:128		Tomorrow's prophecy:{n}Around the Spirit Tree
+B03000:018:129		Tomorrow's prophecy:{n}Out Behind the Shimanamis' (Night)
+B03000:018:130		Tomorrow's prophecy:{n}Kocchi Island Mikan Orchard
+B03000:018:131		Tomorrow's prophecy:{n}The School Playground
+B03000:018:132		Tomorrow's prophecy:{n}The Bridge on the Hill behind the School
+B03000:018:133		Tomorrow's prophecy:{n}The Little Waterfall by the Playground
+B03000:018:134		Tomorrow's prophecy:{n}Kocchi Forest's Secret Flower Garden
+B03000:018:135		Tomorrow's prophecy:{n}Kocchi Forest's Star Field
+B03000:018:136		Tomorrow's prophecy:{n}Kocchi Forest (Night)
+B03000:018:137		Tomorrow's prophecy:{n}The Secret Base
+B03000:018:138		Tomorrow's prophecy:{n}On the Bridge at Shiomachi Pier
+B03000:018:139		Tomorrow's prophecy:{n}The Bus Stop at Shiomachi Pier
+B03000:018:140		Tomorrow's prophecy:{n}On the Little Boat at Shiomachi Pier
+B03000:018:141		Tomorrow's prophecy:{n}Shiomachi Pier
+B03000:018:142		Tomorrow's prophecy:{n}Acchi Island Port
+B03000:018:143		Tomorrow's prophecy:{n}Acchi Island
+B03000:018:144		Tomorrow's prophecy:{n}The Field above Acchi Island's Shipyard
+B03000:018:145		Tomorrow's prophecy:{n}The Shiroyas' House on Acchi Island
+B03000:018:146		Tomorrow's prophecy:{n}Inside the Shiroyas' Storehouse
+B03000:018:147		Tomorrow's prophecy:{n}The Cape past Acchi Island's Forest
+B03000:018:148		Tomorrow's prophecy:{n}The Shrine past Acchi Island's Forest
+B03000:018:149		Tomorrow's prophecy:{n}The Bottom of Acchi Pond, Acchi Island
+B03000:018:150		Tomorrow's prophecy:{n}Tonari Island's Door That Won't Open
+B03000:018:151		Tomorrow's prophecy:{n}Around Tonari Island's Cabbage Field
+B03000:018:152		Tomorrow's prophecy:{n}Tonari Island's Great Big Sawtooth Oak
+B03000:018:153		Tomorrow's prophecy:{n}Tonari Island's Hilltop with a View
+B03000:018:154		Tomorrow's prophecy:{n}Tonari Island's Old Suigun Castle Ruins
+B03000:018:155		Tomorrow's prophecy:{n}Drum Practice on the Playground
+B03000:018:156		Tomorrow's prophecy:{n}By the Crumbled Wall under the Old Castle
+B03000:018:157		Tomorrow's prophecy:{n}Kodomo Island's Old Quarry
+B03000:018:158		Tomorrow's prophecy:{n}The Pylon Hill on Wasure Island
+B03000:018:159		Tomorrow's prophecy:{n}Fishing in the Sea
+B03000:018:160		Tomorrow's prophecy:{n}Diving for Empty Bottles
+B03000:018:161	Mame	If you check that windowsill over there, something good might happen.
+B03000:018:162	Mame	What would happen if you went to the couple's bedroom at night? I'm dying to know!
+B03000:018:163	Mame	They say there's a sleepyhead in there. // Who could that be, I wonder?
+B03000:018:164	Mame	Looks like the living room gets a little lively at night.
+B03000:018:165	Mame	A veranda... whose house's veranda, I wonder?
+B03000:018:166	Mame	The veranda at night gets a breeze, and it feels sooo nice.
+B03000:018:167	Mame	Your aunt has some important business, she says.
+B03000:018:168	Mame	Looks like somebody's sneaking something to eat.
+B03000:018:169	Mame	Maybe Grandma wants someone to talk to?
+B03000:018:170	Mame	They say the washroom is next to the bath. Brush your teeth properly every day, okay?
+B03000:018:171	Mame	Maybe once in a while you should try taking a bath with somebody.
+B03000:018:172	Mame	Looks like somebody's in the earthen-floor room at night... // What are they doing, I wonder?
+B03000:018:173	Mame	Looks like the thing you're looking for is somewhere around there.
+B03000:018:174	Mame	Looks like Big Sis is working hard, moving her body around. // What on earth is she doing?
+B03000:018:175	Mame	Going to a girls' room at night... it makes your heart pound, doesn't it?
+B03000:018:176	Mame	Taiyo in his own room in the daytime? That might be a rare thing.
+B03000:018:177	Mame	What do boys do in their own rooms, anyway?
+B03000:018:178	Mame	Kocchi Island Beach means the beach in front of the Shimanamis' house. // Sometimes there are people over by the road too, so look around there.
+B03000:018:179	Mame	Looks like some people are having a heart-to-heart by the sea in the evening.
+B03000:018:180	Mame	The seaside at night is sort of romantic, isn't it...
+B03000:018:181	Mame	The man at Yoshida's is a pretty nice guy, you know.
+B03000:018:182	Mame	Sometimes everybody gathers in front of Yoshida's in the evening.
+B03000:018:183	Mame	Looks like Yoshida's is lively even at night.
+B03000:018:184	Mame	If you're looking for something, I'd try Yoshida's back door for now.
+B03000:018:185	Mame	Anyway, behind a sign looks suspicious. // Which sign could it be?
+B03000:018:186	Mame	Even a place like that showed up in a prophecy... It surprised Mame too!
+B03000:018:187	Mame	Is somebody out in the garden, looking at the sea at night?
+B03000:018:188	Mame	Looks like someone will show you around. Do your best to keep up!
+B03000:018:189	Mame	Looks like something's going on at the graves. Good thing it's not at night!
+B03000:018:190	Mame	If you go right at the post office, you come out at the breakwater. // Maybe somebody's fishing there?
+B03000:018:191	Mame	The breakwater at night seems kind of scary. // Maybe somebody's fishing there?
+B03000:018:192	Mame	Back past the post office there's a big old mansion and a bamboo grove. // Looks like a few important things are lying around there. // Anyway, try searching every suspicious spot, one after another!
+B03000:018:193	Mame	That's the post office where Princess Tomoko's father works.
+B03000:018:194	Mame	Going to a place like that at night... what am I supposed to do there, I wonder?
+B03000:018:195	Mame	The Spirit Tree is a great big tree out back of Yoshida's. // Looks like you can catch something there.
+B03000:018:196	Mame	The Spirit Tree is a great big tree out back of Yoshida's. // Looks like someone's in front of that tree.
+B03000:018:197	Mame	The Spirit Tree is a great big tree out back of Yoshida's. // Looks like some pretty important things are hidden around there too. // Do your best and look for them!
+B03000:018:198	Mame	Do you know who lives in the house behind the Shimanamis'?
+B03000:018:199	Mame	Even if the summer heat wears you out, // you mustn't go picking mikan and eating them without asking!
+B03000:018:200	Mame	Looks like something's going on at that playground.
+B03000:018:201	Mame	From the side of the playground, you can get out to the bridge on the hill behind the school.
+B03000:018:202	Mame	There's a little waterfall beside the playground. // Looks like something's hidden there too. // Do you know how to get there?
+B03000:018:203	Mame	The forest behind the school is called Kocchi Forest. // Looks like there's a secret flower garden somewhere.
+B03000:018:204	Mame	The Star Field... where could that be?
+B03000:018:205	Mame	Some people might go on a date there at night, they say... // Maybe Mame will sneak over too.
+B03000:018:206	Mame	I recommend the secret Secret Base!
+# JOKE hiMITSU no himitsu kichi, "the secret secret base": the doubled word is the joke; English doubles it the same way
+B03000:018:207	Mame	What will happen on that bridge, I wonder?
+B03000:018:208	Mame	It's the bus stop where you first got off the bus. // Looks like something's hidden there.
+B03000:018:209	Mame	Looks like you'd better check that little boat carefully. // Like around the suspicious basket... maybe?
+B03000:018:210	Mame	Maybe it means the captain's place at Shiomachi Pier? Why not try going?
+# NOTE senchou-san, "the captain" (the skipper, Seventy-Five); Aunt says sendou-san, "the boatman" (A06000:002:40)
+B03000:018:211	Mame	Looks like there's a handy rope at Acchi Island's port. // Oops, the rest is a secret.
+# NOTE callback: Taiyo's rope at the quay (A03102:011:04)
+B03000:018:212	Mame	How about going to Acchi Island? // Taking the boat is best the first time!
+B03000:018:213	Mame	I recommend the big field right after you cross to Acchi Island.
+B03000:018:214	Mame	I recommend Princess Tomoko's house on Acchi Island. // Maybe the princess's mother will be there?
+B03000:018:215	Mame	The Shiroyas' house is on Acchi Island. You can take the boat, or you can even swim there.
+B03000:018:216	Mame	It's a bit far, but hang in there and go!
+B03000:018:217	Mame	On the far side of Acchi Island's forest, there's a big shrine. // I recommend it.
+B03000:018:218	Mame	Looks like something's lying at the bottom of Acchi Island's pond.
+B03000:018:219	Mame	Think hard about how you could open that door...
+B03000:018:220	Mame	Everyone, assemble by Tonari Island's cabbage field!
+# NOTE zenin shuugou, the TV-show call "Everyone, assemble!" (glossary; A03112:006:01)
+B03000:018:221	Mame	Wow, there's a tree like that? Did you know?
+B03000:018:222	Mame	You can see really far from up there. It's a super great spot. // I recommend it!
+B03000:018:223	Mame	It's a little scary around the old castle, // but be brave and go for it!
+B03000:018:224	Mame	Looks like you can practice the drum up on the drum tower on the playground. // Mame wants to try too, but Mame's afraid of heights...
+# NOTE callback: Mame afraid of heights, then Uncle No. 2 (B24201:008:00)
+B03000:018:225	Mame	Looks like an important message is hidden around there...
+B03000:018:226	Mame	Looks like you forgot to pick something up around there. // What could it be?
+B03000:018:227	Mame	They say something's hidden there. // But how do you even get to Wasure Island? // Good luck finding it!
+B03000:018:228	Mame	Looks like fishing in the sea is the way to go. // While you're at it, reel in a great big fish!
+B03000:018:229	Mame	Diving in the sea and gathering empty bottles might be good too. // You can trade the bottles you find for money.
+B03000:018:230	Mame	So, do you think I got it right? // Well then... want to hear more of Mame's prophecies?
+B03000:018:231	Mame	Then come anytime you want a prophecy. // Ehehe, Mame really knows everything!
+B05000:032:00	Mr. Yoshida	Hey, welcome!
+B05000:032:01	Mr. Yoshida	Hey, welcome! // Right now it's All-You-Can-Pour Croquette Sauce Month!
+B05000:032:02	Mr. Yoshida	Hey, welcome! How about a croquette to beat the summer heat? // Nothing goes with a summer beach like a piping-hot croquette! // If you come to this island and don't eat our croquettes, // what else are you even gonna eat?
+B05000:032:03	Boku	Hey, mister. // I put money in the game, but I didn't use it. // Do I get my 50-yen coins back?
+# NOTE callback: Boku asks Sayuri in the same words (B05000:005:01)
+B05000:032:04	Mr. Yoshida	Sure thing. Hang on a sec.
+B05000:032:05	Mr. Yoshida	Here, 50 yen.
+B05000:032:06	Mr. Yoshida	Here, 100 yen.
+B05000:032:07	Mr. Yoshida	Here, 150 yen.
+B05000:032:08	Mr. Yoshida	Here, 200 yen.
+B05000:032:09	Mr. Yoshida	Here, 250 yen.
+B05000:032:10	Boku	Thanks, mister!
+B05000:032:11	Boku	I went for a walk on Acchi Island with a pretty lady.
+B05000:032:12	Mr. Yoshida	Heh, now that's something to be jealous of.
+B05000:032:13	Mr. Yoshida	Thanks, come again!
+# NOTE stock sign-off (glossary): the same words every time
+B05000:033:11	Mr. Yoshida	You must be getting used to life on this island by now.
+B05000:034:11	Mr. Yoshida	Well now, maybe I'll fry up some more croquettes.
+B05000:035:11	Mr. Yoshida	Play that game over there too, okay?
+B05000:036:11	Mr. Yoshida	We've still got plenty more good stuff on offer, you know.
+B05000:037:00	Mr. Yoshida	Yo, welcome! // Oh, a face I haven't seen before. Whose kid are you?
+B05000:037:01		I'm visiting next door{n}I'm on a world cruise{n}I'm on a heartbreak journey
+# NOTE choice (preset 14): three options, order kept
+B05000:037:02	Boku	I came to visit the house next door for summer break.
+B05000:037:03	Mr. Yoshida	Heh, is that so. // So you're one of the Shimanamis' relatives.
+B05000:037:04	Boku	I'm sailing around the world on a luxury cruise ship.
+B05000:037:05	Mr. Yoshida	Heh, ain't that fancy. // The sea around here's shallow, though, so any way you look at it, you'd run aground.
+B05000:037:06	Boku	I wandered all over Japan on a journey to mend my broken heart.
+B05000:037:07	Mr. Yoshida	Huh? You don't even know what that means, do you?
+B05000:037:08	Mr. Yoshida	Our croquettes and rice balls are packed with nutrition, perfect for beating the summer heat! // Hope you'll be a regular from now on.
+B05000:037:09	Mr. Yoshida	Thanks, come again! // Kiddo, you can come by and play every day.
+# NOTE Boku-chan as "kiddo" (D-009.4). Callback: B05200:001:11 ("it's been a long acquaintance")
+B05200:005:11	Mr. Yoshida	Looks like today was the bug sumo singles contest. // My brats got all worked up, and they won't pipe down.
+B05200:006:11	Mr. Yoshida	Looks like there was a contest today. // Everybody went off under the bridge, // so the island's population dropped during the daytime.
+B05200:013:11	Boku	Hey, is that lady doing okay?
+B05200:013:12	Mr. Yoshida	Hm, you mean Sayuri? // Well... she's fine, I guess...
+B05200:019:11	Mr. Yoshida	Oh yeah, there was a bug sumo contest today, wasn't there. // My brats were all worked up, so I could tell right away.
+B05200:024:11	Mr. Yoshida	Oh, and look after my brats while you're at it.
+B05200:025:11	Mr. Yoshida	Well now, maybe I'll get tomorrow's croquettes prepped...
+B05200:026:11	Mr. Yoshida	Rice ball sales have been bad lately. // Well, I'm not too worried about it.
+B05200:027:11	Mr. Yoshida	I hear your uncle at the Shimanamis' gave you homework: collecting the mystery maps? // Well, give the mystery your best shot. // If you notice anything, write it in your picture diary before you forget.
+B05200:028:21	Mr. Yoshida	This island gets pitch dark at night, // so don't go on any wild adventures.
+B05200:052:00	Pettan	Have you heard the story about the Rubber-Monsters lying in the sea yet?
+B05200:052:01	Junior	Big brother, that's a secret.
+B05200:053:00	Pettan	Aah, I wish school would start so I could see my teacher...
+B05200:053:01	Junior	If your teacher was a man, // you'd never say that...
+B05200:054:00	Pettan	Our pop's still workin', y'know.
+B05200:054:01	Junior	He's just sitting out front of the shop, though.
+B05200:055:00	Pettan	How do you get a high score on the 50-yen game?
+B05200:055:01	Junior	We just have to hog the game all to ourselves.
+B05200:056:00	Junior	Then you can just swim out, big brother, // and pick up all the Rubber-Monsters Akkun's mom got mad and threw in the sea.
+# NOTE callback: Akkun's erasers thrown in the sea (C08000:167:02)
+B05200:056:01	Pettan	You know I can't swim very well, // and you're saying that on purpose, aren't you?
+B05200:056:02	Pettan	So, kinda sudden, but who are you?
+B05200:056:03	Boku	I'm Boku!
+# NOTE catchphrase "I'm Boku!" (glossary)
+B05200:056:04	Pettan	I'm Pettan.
+B05200:056:05	Junior	I'm Junior!
+B05200:056:06	Pettan	We're brothers. Don't you forget it!
+B05200:056:07	Pettan	You know I can't swim very well, // and you're saying that on purpose, aren't you?
+B06000:001:00		There are nails on the shelf. // But I already have some, so I don't need any...
+B06000:001:01		There's a box of nails. // Um, ten for 20 yen means... two yen each?
+B06000:001:02	Boku	Mister! Mister! // Misterrr, come on!
+B06000:001:03	Mr. Yoshida	Hm, what's the matter, shouting so loud?
+B06000:001:04	Boku	Hey, can I buy some of these nails?
+B06000:001:05	Mr. Yoshida	Yeah, sure.
+B06000:001:06		I got some nails!
+B06000:001:08	Boku	I'll do it another time.
+B06000:001:09	Mr. Yoshida	Oh, all right.
+B10000:019:00	Grandma	I hear you found the secret base. // A place the kids keep secret... // Grandma hasn't the faintest idea where that might be.
+B10000:020:00	Grandma	Nice weather today. // Then again, it's like that all summer.
+B10000:021:00	Grandma	These potted plants... // I've been growing them ever since I married into this house.
+B10000:022:00	Grandma	Green things are happy when you water them every day. // See? Aren't they pretty?
+B10000:023:00	Grandma	Tired from riding the bullet train all that way? // The Echo goes like sound, and the Light goes like light. // You came at the speed of light, so it must have been awfully fast, eh?
+# JOKE the bullet trains Kodama ("echo") and Hikari ("light"): Grandma claims the Light runs at light speed. English uses the names' meanings (glossary); Boku's reply works as before
+B10000:023:01	Boku	But it's not really that fast, right?
+B10000:023:02	Grandma	So you already get jokes.
+B10000:023:03	Boku	Wasn't it a lie?
+B10000:023:04	Grandma	A lie and a joke are different things. // A lie is when you try to hide something about yourself. // A joke is when you say it thinking, "I don't care if they think I'm a fool." // It's the difference between covering yourself and putting yourself on the line.
+# NOTE callback: "just a joke" / "I know" on the last night (A03200:014:07-09), B17000:003:05
+B10000:023:05	Grandma	It's the difference between covering yourself and putting yourself on the line.
+B10000:024:00	Boku	Looks like your babies are going to be born. // How many do you think?
+B10000:024:01	Ultra	Woof woof woof!
+B10000:024:02	Boku	Three?
+B10000:025:00	Ultra	Woof woof!
+B10000:025:01	Boku	You're full of energy today too.
+B10000:025:03	Boku	Sit!
+B10000:025:05	Boku	Huh? You don't know "sit"?
+B10000:025:09	Ultra	...
+B10000:025:10	Boku	See? You can do it if you try!
+B10000:025:15	Boku	Hey, wanna be my minion?
+# NOTE kerai, "minion" (glossary): the poem captions' running gag (DIAC:694 "I made the dog my minion")
+B10000:026:00	Boku	Hello. What's your name?
+B10000:026:01	Dog	Woof woof!
+B10000:026:02		The dog's name was written above the kennel door.
+B10000:026:03	Boku	Is your name Ultra?
+B10000:026:05		At that moment, for some reason, I...
+B10000:026:06	Boku	Hey, have we met somewhere before?
+B10000:026:08		...realized that my uncle's dog looked like a black dog from the neighborhood // that I'd been good friends with when I was little.
+B10000:026:09	Boku	What was that dog's name again?
+B10000:026:10	Boku	You look like Tora. // He was my friend.
+B10000:026:11		He might have been bigger, I think, // but he was pitch black, just like this dog. One day he died and was gone, // and I couldn't even remember whether he had a grave or not...
+# NOTE callback: Boku says nearly the same at the lantern floating (B02201:002:13); word both alike
+B10001:001:00	Boku	Shimanami.
+# NOTE Boku reads the nameplate (the Japanese gives the reading and the characters)
+B10001:001:01	Uncle	Hiya.
+B10001:001:02	Boku	Uncle?
+B10001:001:03	Uncle	Yep.
+B10001:001:04	Boku	Grandma?
+B10001:001:05	Grandma	That's right! How many years has it been?
+B10001:001:06	Boku	I don't remember you at all. // How come?
+B10001:001:07	Grandma	Because this is the first time we've met since you got big.
+B10001:001:08	Uncle	That's why I keep saying the whole family's gotta get together // at least every summer or New Year.
+B10001:001:09	Girl	Fwaah... morning.
+B10001:001:10	Boku	Morning!
+B10001:001:11	Girl	And who might you be, pardner?
+# NOTE first "pardner" for Noa's otaku, "you" (D-009.7); she explains it at B29000:000:11
+B10001:001:12	Uncle	You can't just get up in the evening and go "Morning, who're you?"
+B10001:001:13	Girl	So, who?
+B10001:001:14	Boku	I'm Boku.
+B10001:001:15	Girl	Oh, from our uncle's family... // That was today, huh. // Hey, Honored Father, Honored Mother, are we having a welcome party or something?
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+B10001:001:16	Aunt	We're not doing anything. He's here till the end of August.
+B10001:001:17	Boku	What's your name, Big Sis?
+B10001:001:18	Girl	Me? // I'm Manga Big Sis!
+B10001:001:19	Manga Big Sis	Okay, is this all your luggage? // Ooh, a Bug-Catching Kit!
+B10001:001:20	Boku	Yeah, I'm going to catch lots of bugs and put them in my picture diary.
+B10001:001:21	Manga Big Sis	I see, you're doing a picture diary for your free-research project. // Are you gonna write about me too?
+B10001:001:22	Boku	Yeah! // My teacher said I can write about anything, // and as many pages a day as I want.
+B10001:001:23	Taiyo	What're you doing in my room?
+B10001:001:24	Manga Big Sis	Oh, Taiyo! Boku's already here.
+B10001:001:25	Taiyo	Seriously? You're really sleeping in my room?
+B10001:001:26	Manga Big Sis	Your language has gotten pretty rude lately, pardner.
+B10001:001:27	Taiyo	Big Sis, your language is just plain broken.
+B10001:001:28	Manga Big Sis	And let him use that desk over there. // It's not like it'll wear out.
+B10001:001:29	Taiyo	He's already using it, geez.
+B20000:011:00	Pettan	Collecting Rubber-Monsters sure costs money, huh.
+B20000:011:01	Junior	It's a really hard problem.
+B20000:012:00	Pettan	This is where the roads meet, // so all kinds of people come by.
+B20000:012:01	Junior	Sometimes as many as five people pass in one day. // Amazing, right?
+B20000:013:00	Pettan	There are bug sumo contests, // so how come there aren't any Rubber-Monster contests?
+B20000:013:01	Junior	Isn't it 'cause it'd be too sad // if somebody took your strong rare Rubber-Monster?
+B20000:014:00	Pettan	Are Rubber-Monsters popular at your school too?
+B20000:014:01	Junior	Bet they can't match the craze on this island, though.
+B20000:015:00	Junior	But big brother, stealing stuff from our own shop // and selling it to your friends is wrong.
+B20000:015:01	Pettan	Tch. Listen, collecting all 30 Rubber-Monsters // is super hard, okay? // Point is, ya need money.
+B20000:015:02	Junior	Sure, getting all 30 is tough, but...
+C05000:001:02	Seventy-Five	So, what do you want with yours truly?
+C05000:001:04	Seventy-Five	You only just got here today. // Crossing over there on your own is a bit much. // Wait till tomorrow.
+C05000:001:05	Seventy-Five	Once you buy a boat ticket, we leave right away. // That okay?
+C05000:001:06	Seventy-Five	Huh? You don't even have a boat ticket. // Boy, what an infuriating brat!
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8); kusogaki and gaki are both "brat"
+C05000:001:09	Boku	Just kidding! Nyah-nyah!
+# NOTE locked catchphrase wording (D-009.8)
+C05000:001:10	Seventy-Five	You're kidding me! // Boy, what an infuriating brat!
+C05000:001:11	Seventy-Five	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!
+# NOTE stock departure line (glossary): the same words every time, Acchi Island Port at D01000:001:07
+# UNSURE the reading of the ship's name Ogo (glossary)
+C05000:001:12	Boku	Oh, a doggy!
+C05000:001:13	Boku	Hey, over a distance like to this island, // could even a doggy swim back?
+C05000:001:14	Seventy-Five	Hmm, dunno. // Well, a person could swim it, probably.
+C05000:001:15	Seventy-Five	So anyway, // when you want the boat back, stand at the end of this port and shout real loud. // Tickets are round-trip, so you don't need one for the way back. // See ya! Thanks for riding with us!
+C05000:005:00	Seventy-Five	The secret base is lively again today... // Something going on?
+C05000:005:01	Boku	That's a secret, old man!
+C05000:005:02	Seventy-Five	Tch! What a really infuriating brat!
+C05000:006:00	Seventy-Five	I hear the water in Acchi Pond is all gone... // Who on earth did that, I wonder?
+C05000:016:00	Seventy-Five	You know the lantern floating, lanterns for the dead set on the water? // Tonight, after the bon dance, go to the beach in front of Yoshida's and you can see it. // It's super pretty!
+# NOTE seirei-nagashi: in-line gloss (glossary); this hub line can come before the Day 15 scene
+C05000:017:00	Seventy-Five	Tonight there's a bon dance on the school field. // Bet you didn't know.
+C05000:017:01	Boku	Huh? Of course I knew, old man!
+C05000:017:02	Seventy-Five	Dang it! What an infuriating brat!
+C05000:018:00	Seventy-Five	The base seems kind of lively today... // Oh, when I say base, I don't mean the US military base. // I mean the kids' secret base.
+C05000:024:00	Seventy-Five	The Seto Inland Sea has calm waves all year round. // Perfect for a boat trip.
+C05000:025:00	Seventy-Five	Another great day for a boat trip. // They don't call it smooth sailing for nothing.
+# JOKE biyori (fair weather) is written with the characters for "sun" and "calm"; the skipper reads the word as proof of the calm. English swaps in a word observation that does the same job (D-009.13)
+C05000:026:00	Seventy-Five	I hear your uncle at the Shimanamis' gave you homework: // collect the suigun maps and solve the mystery. // Well, do your best, little detective.
+C05000:027:00	Seventy-Five	Coming to the sea without a fishing rod... // yeah, normally that'd be a problem.
+C05000:028:00	Seventy-Five	Yo, you doing okay, brat?
+C05000:028:01	Boku	How about you, old man?
+C05000:028:02	Seventy-Five	Boy, what an infuriating brat! // Oh, you got a fishing rod?
+C05000:028:03	Boku	Nope.
+C05000:028:04	Seventy-Five	Then I've got a spare. I'll lend it to you. // I'll bring it tomorrow.
+C05000:028:05	Boku	Oh, th-thanks.
+C08005:002:00		There's a pile of tires. // What is this place for, anyway?
+C08005:003:00		A small oil drum sits there all by itself.
+C08005:004:00		A big oil drum sits there, big as can be.
+C08005:005:00		There's a little sofa. // What is this place for, anyway?
+C10000:000:00	Mame	Heh, you met Sayuri, didn't you... // Mame knows everything.
+C10000:001:00	Mame	Aww, for a girl, staying in a place like this... // I might get way too tanned. // I'd better be careful!
+C10000:002:00	Mame	Mame's fortune-telling is pretty sharp today too. // Oh wait, it's a prophecy, not fortune-telling. // My mistake, my mistake.
+# NOTE stock line "It's a prophecy, not fortune-telling" (glossary, D-009.8)
+C10000:003:00	Mame	Don't you think Tomoko's a little bit of an odd girl? // But be nice to her, okay?
+C10000:004:00	Girl in a Swimsuit	Hello. // You're Boku, right?
+C10000:004:01	Boku	Huh, how do you know my nickname?
+C10000:004:02	Girl in a Swimsuit	Ehehe. // Mame knows everything.
+C10000:004:03	Boku	What's your name?
+C10000:004:04	Mame	Mei Kawanuma. // I'm teeny, so everyone calls me Mame. It means "bean".
+# NOTE one-time gloss of Mame, "bean" (glossary); -chan dropped (D-009.5)
+# UNSURE Q21 full names in given-name-first order
+C10000:006:00	Tomoko	I hear you went to Acchi Island? // That's where I live.
+C10000:007:00	Tomoko	There are so many fish here // that if I stare at them, I get kind of dizzy.
+C10000:008:00	Tomoko	I was looking at the sea, and I thought someone was in the water, // but it was my own reflection.
+C10000:009:00	Tomoko	Mame's a mysterious girl, isn't she? // Be nice to her too, okay?
+C10000:010:00	Boku	Hello. // Hey, why are you standing in a place like this?
+C10000:010:01	Girl in a Swimsuit	Ah, don't shake it, please, or I'll fall. // You're the boy visiting Taiyo's house, aren't you?
+C10000:010:02	Boku	Yeah, that's right, but...
+C10000:010:03	Girl in a Swimsuit	I'm Tomoko Shiroya. I live across the water on Acchi Island. // Everyone calls me Princess.
+# UNSURE Q21 full names in given-name-first order
+C10000:010:04	Boku	Why Princess?
+C10000:010:05	Tomoko	I don't really know, // but they say if I were a boy, it would be Lord.
+# NOTE hime / tono: "Princess" / "Lord" (D-009.5); callback D08000:003:01
+C10000:010:06	Tomoko	Really, please don't shake it. // I'll fall into the sea.
+D01000:001:03		What will you do?{n}Jump into the sea{n}Call the boat back
+# NOTE choice (preset 15): prompt row plus two options, order kept
+D01000:001:04	Boku	Old maaan! // Boat old maaan!
+D01000:001:05	Seventy-Five	Huh? How'd you get over here? // Were you on my boat just now?
+D01000:001:06	Boku	Yeah, obviously.
+D01000:001:07	Seventy-Five	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Acchi Island Port!
+# NOTE stock departure line, as C05000:001:11
+D01000:001:08	Seventy-Five	Well, thanks for riding with us.
+E01000:000:00		It was a little bridge for the construction crews, // crossing the expressway that ran off the great bridge still being built...
+E01000:000:01	Boku	It's broken, so I can't go any farther... // How could I fix it?
+E01000:001:00		Try repairing the bridge with the boards you have?
+E01000:001:01		The bridge was finally finished, but it was pretty narrow, // and felt a bit shaky.
+# NOTE callback: Taiyo's "the boards are too narrow" (E01201:000:07)
+E01000:001:02		The bridge came out surprisingly nice, // and somehow it made me happy.
+E01000:001:03		The bridge was finally finished, but the boards weren't long enough, // and it looked pretty clumsy.
+# NOTE callback: Taiyo's "the boards aren't long enough" (E01201:000:08)
+E01000:001:04		I tried to fix the bridge, but it looks like the boards I have aren't long enough.
+H06000:000:00	Aunt	Here we are. You must be worn out. // Is your luggage heavy?
+H06000:000:01	Boku	Nope, I'm okay.
+H06000:000:02	Mystery Old Guy	Yo!
+H06000:000:03	Boku	Yo!
+H06000:000:04	Mystery Old Guy	Who're you, kid?
+H06000:000:05	Boku	Old man, who're YOU, kid?
+# JOKE omae dare da bouzu / ossan koso dare da bouzu: Boku throws the line back word for word, calling the old man "kid". English keeps the parroted "kid" and adds the address so it reads as cheek
+H06000:000:06	Aunt	He's a relative of ours. // Can you say hello properly?
+H06000:000:07	Boku	Old man, are you Seventy-Five?
+H06000:000:08	Seventy-Five	That's right, a sailor! // See that pretty island across the harbor...
+H06000:000:10	Seventy-Five	My boat goes from this Shiomachi Pier over to that island. // It's the island over there, acchi, so it's Acchi Island.
+# JOKE acchi no shima dakara Acchi-jima, "it's that island over there, so it's That Island": English keeps acchi beside "over there" (D-009.10)
+H06000:000:11	Boku	Then, Aunt, where's the house?
+H06000:000:12	Aunt	Ours is over here. A little bridge you can only cross in the daytime joins it to this side. // It's the island over here, kocchi, so it's Kocchi Island.
+# JOKE kocchi no shima dakara Kocchi-jima, the pair to the skipper's Acchi Island; same shape in English (D-009.10)
