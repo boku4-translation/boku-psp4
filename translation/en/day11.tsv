@@ -1,147 +1,175 @@
 id	speaker	text
-A03000:022:02		
-A03000:022:03		
-A03000:022:04		
-A03000:022:05		
-A03000:022:06		
-A03000:022:07		
-A03005:011:00		
-A03005:011:01		
-A03005:011:02		
-A03005:011:03		
-A03005:011:04		
-A03005:011:05		
-A03200:044:02		
-A03200:044:03		
-A03200:044:04		
-A03200:044:05		
-A03200:044:06		
-A03200:044:07		
-A03200:044:08		
-A03200:044:09		
-B05000:048:00		
-B05000:048:01		
-B05000:048:02		
-B05000:049:00		
-B05000:049:01		
-B05000:050:00		
-B05000:050:01		
-B05200:014:11		
-B05200:015:11		
-B05200:015:12		
-B05200:015:13		
-B05200:016:11		
-B05200:017:11		
-B05200:018:11		
-B05200:042:00		
-B05200:042:01		
-B05200:043:00		
-B05200:043:01		
-B05200:044:00		
-B05200:044:01		
-B05200:045:00		
-B05200:045:01		
-B05200:046:00		
-B05200:046:01		
-B13203:000:00		
-B13203:000:01		
-B13203:000:02		
-B13203:000:03		
-B13203:001:00		
-B13203:001:01		
-B13203:001:02		
-B13203:001:03		
-B13203:001:04		
-B13203:001:06		
-B13203:001:07		
-B13203:002:00		
-B13203:002:01		
-B13203:003:00		
-B13203:003:01		
-B13203:003:02		
-B17200:000:00		
-B17200:000:01		
-B17200:000:02		
-B20000:005:00		
-B20000:005:01		
-B20000:005:02		
-B20000:006:00		
-B20000:006:01		
-B20000:007:00		
-B20000:007:01		
-B20000:007:02		
-B20000:007:03		
-C02000:004:00		
-C02000:004:01		
-C02000:005:00		
-C02000:006:00		
-C08000:011:00		
-C08000:011:01		
-C08000:011:02		
-C08000:011:03		
-C08000:011:04		
-C08000:011:05		
-C08000:011:06		
-C08000:011:07		
-C08000:011:08		
-C08000:011:09		
-C08000:012:09		
-C08000:013:09		
-C08000:014:09		
-C08000:014:10		
-C08000:015:09		
-C08000:016:09		
-C08000:016:10		
-C08000:017:09		
-C08000:017:10		
-C08000:018:09		
-C08000:018:10		
-C08000:019:09		
-C08000:019:10		
-C08000:019:11		
-C08000:020:09		
-C08000:020:10		
-C08000:021:09		
-C08000:021:10		
-C08000:022:09		
-C08000:022:10		
-C08000:023:09		
-C08000:040:00		
-C08000:041:00		
-C08000:042:00		
-C08000:043:00		
-C08000:044:00		
-C08000:045:00		
-C08000:046:00		
-C08000:047:00		
-C08000:048:00		
-C08000:049:00		
-C08000:050:00		
-C08000:050:01		
-C08000:050:02		
-C08000:051:00		
-C08000:052:00		
-C08000:064:00		
-C08000:065:00		
-C08000:066:00		
-C08000:067:00		
-C08000:068:00		
-C08000:069:00		
-C08000:070:00		
-C08000:071:00		
-C08000:072:00		
-C08000:073:00		
-C08000:074:00		
-C08000:074:01		
-C08000:074:02		
-C08000:075:00		
-C08000:076:00		
-C08000:095:00		
-C08000:096:00		
-C08000:097:00		
-C08000:098:00		
-C08000:099:00		
-C08000:100:00		
-C08000:101:00		
-C08000:102:00		
-C08000:103:00		
+A03000:022:02	Aunt	So how did yesterday's secret whatsit contest go?
+# NOTE callback: the contest was "a secret from the grown-ups" (A03000:023:07)
+A03000:022:03	Taiyo	Huh? Wh-what's that?
+A03000:022:04	Kimiko	You're totally busted.
+# NOTE barebare, "busted", as Taiyo's B17000:002:10 and A03000:017:03; Kimiko's two lines keep one shape (:07, bible Callbacks)
+A03000:022:05	Grandma	And the next one's on the 25th, they say.
+A03000:022:06	Taiyo	What the heck?
+A03000:022:07	Kimiko	You're really, totally busted.
+A03005:011:00	Aunt	I hear the Shiroyas are donating the things in their storehouse to a museum.
+# NOTE callback: Postal Beard and Mayumi decide it (D08000:005:00)
+A03005:011:01	Uncle	Well, some of that stuff's so old // even that storehouse couldn't keep it safe anymore, sounds like, // so I guess it can't be helped.
+A03005:011:02	Aunt	Come to think of it, didn't we play hide-and-seek in there when we were kids?
+A03005:011:03	Uncle	Yeah, we did. // To us kids, it was all junk we couldn't make heads or tails of.
+A03005:011:04	Aunt	There was a scroll, I think.
+A03005:011:05	Uncle	And there was a big old key. // But they said nobody knew what it was for.
+# NOTE callback: the old key on the storehouse wall (D25000:006:00), "the key that drains the reservoir pond" (D06000:001:12)
+A03200:044:02	Uncle	How about some night fishing for a change? // Taiyo, you're coming, right?
+# NOTE callback: the second night fishing (A03200:042:02-09) repeats this exchange
+A03200:044:03	Taiyo	Of course!
+A03200:044:04	Uncle	What about you, Kimiko?
+A03200:044:05	Kimiko	It's scary, so may I pass?
+A03200:044:06	Uncle	That's quite all right. // So, kiddo, are you coming with us?
+A03200:044:07	Uncle	Aw, don't say that. // Once you're there, it'll be fun for sure.
+A03200:044:08	Uncle	Alright! That's the spirit.
+A03200:044:09	Uncle	Okay, first, wait for me in front of the post office. // Tonight we're going out to the breakwater, so we'll probably catch conger eels. // Taiyo, you help me get ready.
+B05000:048:00	Mame	Hey, didn't you bump into Princess Tomoko somewhere strange at night?
+# NOTE callback: Boku saw her in the bamboo grove (B16200:001:05)
+B05000:048:01	Boku	Huh? How do you know that?
+B05000:048:02	Mame	Heh heh, Mame knows everything.
+# NOTE stock line "Mame knows everything" (glossary, D-009.8)
+B05000:049:00	Mame	They say the key to solving the mystery is on Acchi Island or Tonari Island. // And they say it's an actual key, a real key.
+# NOTE callback: the key turns out literal (D06000:001:12, bible Callbacks)
+B05000:049:01	Boku	Huh, is that so. // Thanks for the valuable info.
+B05000:050:00	Mame	These hot days just keep coming, don't they. // In this era, there still aren't many air conditioners, so it's hard... // Oh! That was me talking to myself... Don't mind it...
+# NOTE "in this era" keeps her slip (bible 4.2: she says she came from the future)
+B05000:050:01	Boku	Uh, okay...
+B05200:014:11	Mr. Yoshida	Tch, I was spacing out and got eaten alive by mosquitoes.
+B05200:015:11	Mr. Yoshida	I came up with a secret plan to boost croquette sales! // Buy 20 at once, get one free. How's that?
+B05200:015:12	Boku	I don't think a normal person can eat that many.
+B05200:015:13	Mr. Yoshida	I see. That's a shame...
+B05200:016:11	Mr. Yoshida	Croquette sales have been dropping lately. // Got any good ideas?
+B05200:017:11	Mr. Yoshida	I've gotta get my brats to do the bon dance drum too. // Next year, or the year after...
+B05200:018:11	Mr. Yoshida	By the way, have you been to Kocchi Forest at night? // That's the forest on the hill behind the elementary school. // It's a pretty fun place, but don't go doing anything too dangerous.
+B05200:042:00	Pettan	Hey, you know the story of the legendary Rubber-Monster?
+# NOTE callback: the 31st, Station 21 (C08000:159:00)
+B05200:042:01	Junior	It's a legend! // Amazing, right?
+B05200:043:00	Pettan	Pop's been acting kinda weird lately, huh?
+B05200:043:01	Junior	So that means... // it's because of that lady after all?
+B05200:044:00	Pettan	What kind of place do you live in back home? // Our place comes with a private something-or-other!
+B05200:044:01	Junior	Big brother, do you mean a private beach?
+B05200:045:00	Pettan	Princess Tomoko knows a crazy lot about the old days around here.
+B05200:045:01	Junior	At her house, her mom and her dad both // know all kinds of stuff about the old days.
+B05200:046:00	Pettan	Around obon, ghosts come out of the graves, y'know.
+B05200:046:01	Junior	Big brother, don't tell scary stories...
+B13203:000:00	Uncle	Not long ago, if you came here at night, // the construction lights on the Strait Bridge were really pretty. // Now the work's mostly done, so the lights at night have gotten a little dimmer.
+B13203:000:01	Boku	Oh...
+B13203:000:02	Uncle	But the stars at night are as pretty as ever. // And the lights of the steelworks across the water look pretty from here too, don't they?
+B13203:000:03	Uncle	Like I said before, // whenever you want to go home, just go on home. // I told Taiyo the same.
+# NOTE tail word-identical to B13203:001:07; Taiyo repeats it (B13203:002:01)
+B13203:001:00	Uncle	Huh, you don't have a fishing rod?
+B13203:001:01	Boku	Yeah, actually I don't.
+B13203:001:02	Uncle	Aw, you should've told me sooner.
+B13203:001:03		Uncle lent me a fishing rod!
+B13203:001:04	Uncle	Listen, kiddo. // The breakwater at night is pretty dangerous. // If you fall in the sea, I might not be able to save you. // So be careful how you move around.
+B13203:001:06	Uncle	So, night fishing around here means conger eels. // Nothing but conger eels. // Every once in a while you catch a big one, so, well, I can't quit.
+# NOTE anago, "conger eel" (glossary maanago)
+B13203:001:07	Uncle	Whenever you want to go home, just go on home. // I told Taiyo the same.
+B13203:002:00	Taiyo	Actually, if you could stay here till morning, // you'd catch tons before sunrise, // but I always get sleepy, // so I never manage it.
+B13203:002:01	Taiyo	Honored Father says whenever you want to go home, just go on home.
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+B13203:003:00	Taiyo	Fwaah, so sleepy. // Catch a lot, kiddo?
+B13203:003:01		Plenty{n}Loads{n}Just a few
+# NOTE choice: three options, order kept (shikkari, bacchiri, choppiri)
+B13203:003:02	Taiyo	Huh, really? // Didn't expect that.
+B17200:000:00	Uncle	Okay, here you are. // Then, off to the breakwater!
+B17200:000:01	Everyone	Yeah!
+B17200:000:02	Taiyo	The road's scary at night, but don't you chicken out.
+B20000:005:00	Junior	So even out at sea, as long as you can spot the Spirit Tree, // you can land on this beach, easy?
+# NOTE callback: the tree's call in Grandma's tale (A03200:015:05) and Taiyo's landmark line (B09000:000:11)
+B20000:005:01	Pettan	Yeah, pretty much.
+B20000:005:02	Junior	The Spirit Tree's pretty amazing, huh.
+B20000:006:00	Junior	They say there's one of the suigun maps near here too.
+B20000:006:01	Pettan	Hey, you're too loud! // You'll leak our valuable info!
+B20000:007:00	Pettan	Thanks to you entering, the preliminary got kinda exciting, huh.
+B20000:007:01	Junior	Yeah.
+B20000:007:02	Pettan	'Cause you didn't enter, // the preliminary was a total dud, wasn't it.
+B20000:007:03	Junior	Yeah, it was.
+C02000:004:00	Boku	Hey, Princess Tomoko... // Do you come over to this island at night a lot lately? // Near the post office, I...
+C02000:004:01	Tomoko	Huh? Whatever do you mean...
+C02000:005:00	Tomoko	From up on this bridge you can see all sorts of boats, // so I quite like it here...
+C02000:006:00	Tomoko	Are you used to island life yet? // Kocchi Island isn't like Acchi Island, where I live. // It's lively here. That's nice...
+C08000:011:00	Boku	Oh yeah, near the post office, // I picked up your ruler set, Princess Tomoko.
+# NOTE placement: after Day 20 (bible); callback: lost at B16200:000:09, found at B27000:002:01
+C08000:011:01	Tomoko	Oh, thank you. // Did you look for it for me?
+C08000:011:02	Boku	Yeah, I just happened to find it while I was walking.
+C08000:011:03		I gave Tomoko's Ruler Set back to Princess Tomoko.
+# NOTE item name as ITEM:028:022
+C08000:011:04	Tomoko	This is to thank you for finding my ruler set. // I'd be happy if you took it...
+C08000:011:05		Princess Tomoko gave me a Strawberry Case.
+# NOTE item name as ITEM:028:011; callback: Grandma's strawberry case (A03105:006:05)
+C08000:011:06	Boku	Is this the kind strawberries come in at the supermarket?
+C08000:011:07	Tomoko	Yes. With this, you can keep insects that live in the water, // so it's really handy.
+# NOTE callback: Noa's "even a strawberry case works fine" (B29000:000:07)
+C08000:011:08	Boku	Th-thanks...
+C08000:011:09	Tomoko	My mother, and Pettan's father... // and your uncles, the brothers, and your aunt, Boku... // they were all playmates, and they say altogether they were seven, same as us! // ...But even when you add them up, it doesn't come to seven. // There must have been one more person... // ...I wonder who on earth that was?
+# NOTE callback: the 1959 message "seven members" (G03000:014:00) and the sepia photo of seven (A01000:001:00); keep the mystery (bible 4.2)
+C08000:012:09	Tomoko	When my mother and the others were kids, // it seems they all hunted for the suigun treasure maps too...
+C08000:013:09	Tomoko	Starting next year, I'll be the only one in junior high... // I'll wear a sailor-suit uniform.
+# NOTE serious thread: the end of her childhood (bible tone notes), played straight
+C08000:014:09	Tomoko	I start junior high next year, // so this is my last summer vacation in elementary school...
+C08000:014:10	Boku	...Oh.
+C08000:015:09	Tomoko	I start junior high next year, // so in spring I'll be saying goodbye to everyone.
+C08000:016:09	Tomoko	Why is the middle of August somehow sad, I wonder?
+C08000:016:10	Boku	Isn't it 'cause there's not much summer vacation left?
+C08000:017:09	Tomoko	Why do relatives all gather in the middle of August, I wonder?
+C08000:017:10	Boku	Maybe somebody who really loves trains and expressways started it?
+C08000:018:09	Tomoko	Why are there grave visits in the middle of August, I wonder?
+C08000:018:10	Boku	Isn't it 'cause it'd be cold if you did it in January?
+C08000:019:09	Tomoko	Why are there so many scary-story shows on TV in the middle of August, I wonder?
+C08000:019:10	Boku	'Cause they're stories, like the floors of a building, right?
+# JOKE kaidan (ghost story) heard as kaidan (stairs); Tomoko answers that he has badly missed a step (fumihazushite iru). English: ghost "stories" heard as the stories of a building, and her "missed a step" keeps the stairs
+C08000:019:11	Tomoko	You've missed quite a few steps there, though.
+C08000:020:09	Tomoko	Where you live, Boku, is there a big park nearby or anything?
+C08000:020:10	Boku	There is! // There are people who play baseball and people who play soccer!
+C08000:021:09	Tomoko	Where you live, Boku, is there a big train station nearby or anything?
+C08000:021:10	Boku	There is! // I like the soba noodle stand on the platform!
+C08000:022:09	Tomoko	Where you live, Boku, is there a department store nearby or anything?
+C08000:022:10	Boku	There is! // I like going up on the department store roof!
+C08000:023:09	Tomoko	The bug sumo contest on the 10th was fun, // but Mame says the one on the 25th will be even more fun.
+# NOTE callback: preliminary on the 10th, main on the 25th (C08000:114:05)
+C08000:040:00	Junior	The secret base bylaws sound kind of like "bye-laws", like a goodbye note, // but they've got nothing to do with each other, right? // I even surprised myself!
+# JOKE okite (the base rules) sounds like okitegami (a note left behind when you go); English renders okite as "bylaws" so it can sound like "bye-laws", a goodbye note. Pettan's twin line is C08000:064:00 (bible Callbacks). New glossary term: okite = the base bylaws
+C08000:041:00	Junior	Maybe big brother should decide the secret base bylaws, not Taiyo? // If Taiyo decides them, big brother's definitely gonna complain afterward...
+C08000:042:00	Junior	Anyone who breaks the secret base bylaws gets a big punishment, they say. // When I need to pee, whether it's okay to just go outside... // that's what I'm a little worried about.
+C08000:043:00	Junior	Coming to the secret base every single day, // the toilet at home is so far away, it's tough. // I wish it was a little closer...
+C08000:044:00	Junior	Big brother keeps puzzling over why the Rubber-Monsters sunk in the sea // don't get eaten by the fish... // but even fish have foods they like and don't like, right?
+C08000:045:00	Junior	Do you think there are really 30 kinds of Rubber-Monsters? // Actually, so do I. But there's a rumor that it's not true...
+# NOTE callback: the legendary 31st (C08000:159:00)
+C08000:046:00	Junior	Big brother loves Rubber-Monsters. // It must be nice to get that crazy about one thing...
+C08000:047:00	Junior	Big brother's been puzzling over who thought up Rubber-Monsters... // I can't figure out why big brother's puzzling over it, // so now I'm puzzling too...
+C08000:048:00	Junior	Big brother says you can't erase writing with a Rubber-Monster... // but when I try to erase with one, the paper rips. // How come?
+C08000:049:00	Junior	Thinking up the base bylaws is hard, // but I kinda like watching big brother puzzle over it...
+C08000:050:00	Junior	They say the bylaws here get decided by everybody.
+C08000:050:01	Boku	Do I get to help decide too?
+C08000:050:02	Junior	...Hmm, // you'll have to ask big brother about that.
+C08000:051:00	Junior	The other day big brother was trying to write down the base bylaws... // I bet they'll turn out totally outrageous!
+C08000:052:00	Junior	Looks like you're kind of getting the hang of the secret base bylaws. // If there's ever something I don't understand, // I'll get you to tell me on the sly, Boku!
+C08000:064:00	Pettan	The secret base bylaws // sound like "buy laws", like at a shop, // but they've got nothing to do with it, okay!
+# JOKE okite (rules) sounds like okite! (wake up!) in the morning; English keeps the same job, a sound-alike then a denial, on "bylaws" / "buy laws", fitting the shopkeeper's son. Pair to Junior's C08000:040:00
+C08000:065:00	Pettan	Maybe Taiyo should decide the secret base bylaws, // not us. // I mean, Taiyo's got the louder voice, y'know!
+C08000:066:00	Pettan	I'm planning a big punishment for anyone who breaks the secret base bylaws. // So I think we'll hold off on deciding the bylaws for now...
+C08000:067:00	Pettan	Coming to the secret base every day makes you want to live here, huh...
+C08000:068:00	Pettan	Rubber-Monsters can sit at the bottom of the sea // and somehow the fish never eat 'em. Weird...
+C08000:069:00	Pettan	You think there are really 30 kinds of Rubber-Monsters, don't you? // Heh, think again!
+C08000:070:00	Pettan	Maybe the Rubber-Monster world really exists somewhere... // Otherwise, nobody could think up stuff like this...
+C08000:071:00	Pettan	Who on earth thought up Rubber-Monsters? // Their world's got a whole proper story worked out, too...
+C08000:072:00	Pettan	Rubber-Monsters are weird for erasers, huh. // When you try to erase writing, it just gets all smudgy...
+C08000:073:00	Pettan	Hmm, thinking up the base bylaws is hard...
+C08000:074:00	Pettan	Listen, the bylaws here get decided by everybody.
+C08000:074:01	Boku	Do I decide too?
+C08000:074:02	Pettan	Huh? As if it's got anything to do with you!
+C08000:075:00	Pettan	The other day I was gonna write down the secret base bylaws... // but "bylaws" is too hard to spell, so I gave up...
+# NOTE the Japanese: the kanji for okite is too hard to write; English: too hard to spell
+C08000:076:00	Pettan	Looks like you're starting to get this secret base's bylaws! // Not that we've actually got any proper bylaws decided, though.
+C08000:095:00	Taiyo	This sofa is my VIP seat. // Nice, huh?
+C08000:096:00	Taiyo	To practice bug sumo, you always need a partner. // So the more friends you've got, the easier it is to raise your bugs.
+C08000:097:00	Taiyo	What you need to raise sumo bugs is love, plain and simple. // Like they say, you get good at what you love!
+# NOTE suki koso mono no jouzu nare, the proverb; English says it plainly
+C08000:098:00	Taiyo	Sumo bugs really have to be raised with care... // I've only just figured that out lately.
+C08000:099:00	Taiyo	By the middle of summer vacation, the bugs get pretty worn out, // so you gotta watch it.
+C08000:100:00	Taiyo	Obon's so busy you can't pay the bugs much attention, // so they get a little out of sorts.
+C08000:101:00	Taiyo	If you sit on this sofa the day after it rains, // your butt slowly gets soggy. // But in summer it hardly rains, so it's comfy.
+C08000:102:00	Taiyo	I got really worn out on contest day... // Doing bug sumo all day is tougher than you'd think.
+C08000:103:00	Taiyo	Everybody says we've gotta decide the bylaws for this base, // but that's not my problem. // Eh, I'll let 'em do whatever they want!
