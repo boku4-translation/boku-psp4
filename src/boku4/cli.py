@@ -109,7 +109,26 @@ def _tl_init(args: argparse.Namespace) -> int:
 def _lint(args: argparse.Namespace) -> int:
     from boku4 import lint
 
-    return lint.run(args.lang, args.verbose)
+    return lint.run(args.lang, args.verbose, args.stats)
+
+
+def _status(args: argparse.Namespace) -> int:
+    from boku4 import translation
+
+    if not args.set:
+        total, per = translation.status_counts(args.lang)
+        show = lambda c: ", ".join(f"{s} {c[s]}" for s in translation.STATUSES if c[s])
+        print(f"all: {show(total)}")
+        for f, c in per.items():
+            print(f"  {f}: {show(c)}")
+        return 0
+    try:
+        r = translation.set_status(args.lang, args.targets, args.set, args.force)
+    except ValueError as e:
+        print(f"boku4 status: {e}", file=sys.stderr)
+        return 2
+    print(f"status {args.set}: set {r['set']}, skipped {r['skipped']} at reviewed+, refused {r['refused']} empty")
+    return 0
 
 
 def _extract(args: argparse.Namespace) -> int:
@@ -217,7 +236,15 @@ def build_parser() -> argparse.ArgumentParser:
     li = sub.add_parser("lint", help="check translation/<lang>/ against the local Japanese (ids, fit, effects, locks, surfaces)")
     li.add_argument("--lang", default="en")
     li.add_argument("-v", "--verbose", action="store_true", help="also list overrides")
+    li.add_argument("--stats", action="store_true", help="also print status, dash and comment counts")
     li.set_defaults(func=_lint)
+
+    ss = sub.add_parser("status", help="status counts per file, or --set a status on TSV files / row ids")
+    ss.add_argument("--lang", default="en")
+    ss.add_argument("--set", choices=["undrafted", "drafted", "reviewed", "checked", "rendered", "finalized"])
+    ss.add_argument("--force", action="store_true", help="also change rows at reviewed or later")
+    ss.add_argument("targets", nargs="*", help="TSV paths or row ids (with --set)")
+    ss.set_defaults(func=_status)
 
     rn = sub.add_parser("render", help="draw every translated row's pages with the vwf mirror -> work/render/<lang>/")
     rn.add_argument("--lang", default="en")

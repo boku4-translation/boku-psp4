@@ -211,3 +211,44 @@ def test_override_in_an_earlier_file_does_not_take_the_shared_group():
     dial = translation.Row("DIAL:003:005", "", "5", "sys-dial.tsv", 1)
     by_group, override = translation.split_overrides([conf, dial], ja)
     assert by_group["h"] is dial and override == {"CONF:002:005": conf}
+
+
+def test_dash_warns_unless_row_has_dash_note_and_status_set_is_gated(tmp_path, monkeypatch):
+    # Catches: an em/en dash slipping into the English without a warning (D-014), a `# DASH` note not
+    # silencing it, `status --set` overwriting rows at reviewed+ without --force, or giving an empty row
+    # a status above undrafted.
+    from boku4 import lint
+
+    monkeypatch.setattr(translation, "ROOT", tmp_path)
+    (tmp_path / "en").mkdir()
+    dash, en = chr(0x2014), chr(0x2013)
+    (tmp_path / "en" / "day01.tsv").write_text(
+        f"id\tspeaker\ttext\nA:000:00\t\ta{dash}b\nB:000:00\t\ta{en}b\n# DASH cut off\n"
+        "C:000:00\t\tfine\nD:000:00\t\t\nE:000:00\t\tfine\n",
+        encoding="utf-8", newline="\n")
+    (tmp_path / "en" / "status.tsv").write_text(
+        "id\tstatus\nA:000:00\tdrafted\nB:000:00\tdrafted\nC:000:00\treviewed\nD:000:00\tundrafted\n"
+        "E:000:00\tdrafted\n", encoding="utf-8", newline="\n")
+    ids = ["A:000:00", "B:000:00", "C:000:00", "D:000:00", "E:000:00"]
+    ja = translation.Japanese(text={i: "x" for i in ids}, voice={}, group={i: i for i in ids},
+                              members={i: [i] for i in ids}, order=[], day={})
+    cm = {ch: 0x100 + k for k, ch in enumerate(f"abfine {dash}{en}")}
+    table = bytearray(2048)
+    for c in cm.values():
+        table[c] = 8
+    layout = translation.Layout(cm, vwf.Widths(bytes(table)),
+                                vwf.Box(x=0, y=0, line_pitch=18, max_width=400, lines_per_page=3,
+                                        fixed_advance=18), "{speaker}: {text}")
+    rep = lint.Report()
+    lint.check_rows("en", ja, layout, rep)
+    dashed = [m for m in rep.warnings if "D-014" in m]
+    assert len(dashed) == 1 and "A:000:00" in dashed[0]          # B has a # DASH note
+    assert lint.stats_lines("en")[1] == "dash rows: 2 with an em or en dash, 1 without `# DASH`"
+
+    res = translation.set_status("en", ["day01.tsv"], "checked")
+    assert res == {"set": 3, "skipped": 1, "refused": 1}          # C at reviewed skipped, D empty refused
+    st = translation.load_status("en")
+    assert list(st) == ids and st["C:000:00"] == "reviewed" and st["D:000:00"] == "undrafted"
+    assert st["A:000:00"] == "checked"
+    assert translation.set_status("en", ["C:000:00"], "drafted", force=True)["set"] == 1
+    assert translation.load_status("en")["C:000:00"] == "drafted"

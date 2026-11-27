@@ -22,6 +22,7 @@ TEXT_KINDS = ("glyph", "utf8", "sjis")
 EVENT_SURFACES = {"map dialogue": "map ids", "system events": "SYS14 ids"}
 ADDED_RATIO = 5.0        # English chars per Japanese cell above which a line is flagged
 ADDED_MIN_CHARS = 60
+DASHES = re.compile("[\u2014\u2013]")   # em and en dash (D-014)
 EXTRA_PAGES = 2          # English pages allowed beyond the Japanese page count before a warning
 
 
@@ -94,6 +95,9 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             rep.err(f"{w}: locked wording changed ({locked[r.id][1] or 'no ruling named'})")
         kinds = {k for k, _ in r.comments}
         stats["unsure"] += "UNSURE" in kinds
+        if DASHES.search(r.speaker + r.text) and "DASH" not in kinds:
+            rep.warn(f"{w}: em or en dash in the English (D-014): use a comma, full stop, colon or `...`, "
+                     "or add a `# DASH` note")
         jtext = ja.text[r.id]
         # the ids this row's English reaches: an override only its own; the group's row every member
         # without a row of its own (translation.texts_for_build)
@@ -254,7 +258,20 @@ def check_surfaces(ja: translation.Japanese, rep: Report) -> list[str]:
     return out
 
 
-def run(lang: str, verbose: bool = False) -> int:
+def stats_lines(lang: str) -> list[str]:
+    """`lint --stats`: status counts, dash rows, and comment-kind counts (needs no Japanese)."""
+    rows = translation.load(lang)
+    status = translation.load_status(lang)
+    by_status = Counter(status.get(r.id, "undrafted") for r in rows)
+    dashed = [r for r in rows if DASHES.search(r.speaker + r.text)]
+    undashed = [r for r in dashed if "DASH" not in {k for k, _ in r.comments}]
+    kinds = Counter(k for r in rows for k in {k for k, _ in r.comments})
+    return ["status: " + ", ".join(f"{s} {by_status[s]}" for s in translation.STATUSES),
+            f"dash rows: {len(dashed)} with an em or en dash, {len(undashed)} without `# DASH`",
+            "comments (rows): " + ", ".join(f"{k} {kinds[k]}" for k in ("UNSURE", "JOKE", "DASH", "NOTE"))]
+
+
+def run(lang: str, verbose: bool = False, show_stats: bool = False) -> int:
     ja = translation.Japanese.load()
     rep = Report()
     stats = check_rows(lang, ja, translation.Layout.load(lang), rep)
@@ -272,4 +289,7 @@ def run(lang: str, verbose: bool = False) -> int:
     print(f"lint {lang}: {stats['translated']} translated, {stats['undrafted']} undrafted, "
           f"{stats['groups']} Japanese groups, {stats['overrides']} overrides, {stats['unsure']} unsure; "
           f"{len(rep.errors)} errors, {len(rep.warnings)} warnings")
+    if show_stats:
+        for line in stats_lines(lang):
+            print(line)
     return 1 if rep.errors else 0

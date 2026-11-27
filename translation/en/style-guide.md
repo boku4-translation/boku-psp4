@@ -27,7 +27,7 @@ Read with: the charter in [CLAUDE.md](../../CLAUDE.md) ("Translation charter"), 
 - **Narration** (the Japanese book-quote brackets): no speaker, no brackets.
 - **Thoughts** (the Japanese round brackets): no speaker, the whole line in parentheses.
 - **Ellipsis:** three dots `...` (no space before). Keep the Japanese trailing-off lines as trailing-off lines.
-- **Dashes:** an em dash `—` for an interruption or a sudden turn. No double hyphens.
+- **Dashes:** avoid em and en dashes (D-014): use a comma, full stop, colon or new sentence, and `...` for trailing off. Only a genuinely cut-off line may keep `—`, with a `# DASH` note. No double hyphens.
 - **Exclamations:** at most one `!` (or `?!`). Japanese `!!` becomes one.
 - **Numbers:** words for one to ten in dialogue, digits for times, dates ("August 13"), money, scores and anything the game counts. Yen as `50 yen`.
 - **Page breaks** (` // `) only where the Japanese has a dramatic beat; otherwise let the build page the text.

@@ -97,3 +97,12 @@ The owner saw the bold, outlined dialogue glyphs in black on the light menu pane
 | # | Topic | Ruling |
 |---|---|---|
 | D-013.1 | Dark text on light panels | **No bold, no outline or inner shading, light anti-aliasing.** Text drawn in a dark colour uses plain Latin glyphs with pixel-art smoothing; light text keeps the D-008.1 dialogue style. Seen and approved on the Monster Eraser bios. |
+
+## D-014: Em-dashes (locked, 2026-11-26)
+The owner's ruling: em-dashes have become a cliche of LLM-written prose, so the in-game English and the player-facing README avoid them where another mark works.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-014.1 | Replacements | Default: a comma, a full stop, a colon or a new sentence. Japanese long dashes, ellipses and long-vowel marks used for trailing off or hesitation become `...`. |
+| D-014.2 | Exception | Speech genuinely cut off or interrupted ("Wait, I didn't m—"), only where an ellipsis would read wrongly. Each such row carries a `# DASH` note. |
+| D-014.3 | Enforcement | `lint` warns on every — or – in English text without a `# DASH` note; `lint --stats` reports the total. The em-dash glyph stays in the font. |

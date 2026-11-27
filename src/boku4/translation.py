@@ -15,7 +15,7 @@ from __future__ import annotations
 import hashlib
 import re
 import tomllib
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 
@@ -24,7 +24,7 @@ from boku4 import config, ebtext, systext, textcodec, vwf
 ROOT = config.REPO / "translation"
 HEADER = "id\tspeaker\ttext"
 STATUSES = ("undrafted", "drafted", "reviewed", "checked", "rendered", "finalized")
-COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT", "JOKE")
+COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT", "JOKE", "DASH")
 PAGE_SEP = " // "
 _TAG = re.compile(r"\{(G|X|num):([0-9A-Fa-f]+)\}|\{n\}|\{color\}|\{/color\}|\{empty\}|.", re.S)
 EMPTY = "{empty}"   # a translated text with no cells: a menu piece whose words moved into the piece before it
@@ -95,6 +95,50 @@ def load_status(lang: str) -> dict[str, str]:
 def write_status(lang: str, status: dict[str, str], order: list[str]) -> None:
     rows = ["id\tstatus"] + [f"{i}\t{status[i]}" for i in order if i in status]
     (lang_dir(lang) / "status.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+
+
+def set_status(lang: str, targets: list[str], new: str, force: bool = False) -> dict[str, int]:
+    """`boku4 status --set`: targets are TSV paths or row ids. Rows already at `reviewed` or later are skipped
+    unless `force`; a row with no text may only be `undrafted`. Keeps status.tsv's order."""
+    if new not in STATUSES:
+        raise ValueError(f"status must be one of {', '.join(STATUSES)}")
+    rows = load(lang)
+    ids: list[str] = []
+    for t in targets:
+        if t.lower().endswith(".tsv"):
+            hit = [r.id for r in rows if Path(t).name == r.file]
+        else:
+            hit = [r.id for r in rows if r.id == t]
+        if not hit:
+            raise ValueError(f"no rows for {t!r}")
+        ids += hit
+    status = load_status(lang)
+    order = list(status) + [r.id for r in rows if r.id not in status]
+    empty = {r.id for r in rows if not (r.text or r.speaker)}
+    res = {"set": 0, "skipped": 0, "refused": 0}
+    for i in dict.fromkeys(ids):
+        cur = status.get(i, "undrafted")
+        if not force and STATUSES.index(cur) >= STATUSES.index("reviewed"):
+            res["skipped"] += 1
+        elif i in empty and new != "undrafted":
+            res["refused"] += 1
+        else:
+            status[i] = new
+            res["set"] += 1
+    write_status(lang, status, order)
+    return res
+
+
+def status_counts(lang: str) -> tuple[Counter, dict[str, Counter]]:
+    """Rows per status, overall and per translation file."""
+    status = load_status(lang)
+    total: Counter = Counter()
+    per: dict[str, Counter] = {}
+    for r in load(lang):
+        s = status.get(r.id, "undrafted")
+        total[s] += 1
+        per.setdefault(r.file, Counter())[s] += 1
+    return total, per
 
 
 def load_locked(lang: str) -> dict[str, tuple[str, str]]:
