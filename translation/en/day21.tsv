@@ -1,87 +1,113 @@
 id	speaker	text
-A03000:035:02		
-A03000:035:03		
-A03000:035:04		
-A03000:035:05		
-A03000:035:06		
-A03000:035:07		
-A03000:035:08		
-A03000:035:09		
-A03106:011:00		
-A03106:011:01		
-A03106:011:02		
-A03106:011:04		
-A03106:011:05		
-A03106:011:06		
-A03106:011:07		
-A03106:011:08		
-A03106:011:09		
-A03106:011:10		
-A03106:011:11		
-A03106:011:12		
-A03106:011:13		
-A03106:011:14		
-A03106:011:15		
-A03106:011:16		
-B27000:002:00		
-B27000:002:01		
-D06000:001:00		
-D06000:001:01		
-D06000:001:02		
-D06000:001:03		
-D06000:001:04		
-D06000:001:05		
-D06000:001:06		
-D06000:001:07		
-D06000:001:08		
-D06000:001:09		
-D06000:001:11		
-D06000:001:12		
-D06000:001:13		
-D06000:001:14		
-D06000:001:15		
-D06000:001:16		
-D06000:001:17		
-D06000:001:18		
-D06000:001:19		
-D06000:001:20		
-D06000:001:21		
-D06000:001:22		
-D06000:001:23		
-D06000:001:24		
-G03001:015:00		
-G03001:015:01		
-G03001:015:03		
-G03001:015:04		
-G07000:000:00		
-G07000:000:01		
-G07000:000:02		
-G07000:000:03		
-G07000:000:05		
-G07000:000:06		
-G07000:000:07		
-G07000:000:08		
-G07000:000:09		
-G07000:000:10		
-G07000:000:12		
-G07000:000:13		
-G07000:000:14		
-G07000:000:15		
-G07000:000:16		
-G07000:000:17		
-G07000:000:18		
-G07000:000:19		
-G07000:000:20		
-G07000:000:21		
-G07000:000:22		
-G07000:000:23		
-G07000:000:24		
-G07000:000:25		
-G07000:000:26		
-G07000:000:27		
-G07000:000:28		
-G07000:000:29		
-G07000:000:30		
-G07000:000:31		
-G07000:000:33		
-G07000:000:34		
+A03000:035:02	Aunt	The Shiroyas donating the things in their storehouse... // they say it's happening soon.
+# NOTE callback: the donation (D08000:005:00, A03005:011:00)
+A03000:035:03	Uncle	You mean they'll be taken away soon?
+A03000:035:04	Aunt	Yeah.
+A03000:035:05	Kimiko	A donation... that's an animal that lives out on the grasslands, isn't it?
+# JOKE Kimiko takes kizou (donation) for an animal (zou is "elephant"); Aunt offers kapibara, Taiyo turns it into hara hetta (I'm hungry). English: "donation" heard as a beast, Aunt offers the sound-alike "donkey", Taiyo "could eat a horse" (:07). Bible tone notes list kizou/capybara
+A03000:035:06	Aunt	Aren't you thinking of a donkey?
+A03000:035:07	Taiyo	Honored Mother, never mind donkeys. I could eat a horse.
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03000:035:08	Aunt	You just finished eating!
+A03000:035:09	Everyone	Hahaha...
+A03106:011:00	Taiyo	The old castle's secret sure surprised me. // You could get in without even building a bridge!
+A03106:011:01	Kimiko	There wasn't any treasure, though.
+A03106:011:02	Taiyo	But we... // got something way more important!
+A03106:011:04	Taiyo	Huh, you don't get it? Friendship, friendship!
+# NOTE callback: the map's "proof of friendship" (F08000:000:19, bible Callbacks)
+A03106:011:05	Boku	So what about before?
+A03106:011:06	Taiyo	Heh, there wasn't any.
+# JOKE Taiyo's friendship only started today; kept
+A03106:011:07	Uncle	Still, I could run hard just fine. // Guess this old body's not ready for the scrap heap yet!
+# JOKE sutete mono ja nee ("not something to throw away": not bad yet); Aunt takes the "throw away" literally (:08). English: "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" keeps the same word for both
+# NOTE callback: Uncle's run to the storehouse (D06000:001:02, :19); the diary DIAC:166, 476
+A03106:011:08	Aunt	Nobody's throwing you on any scrap heap. // You're precious to us.
+A03106:011:09	Uncle	Oh, really?
+A03106:011:10	Aunt	Yeah. In summer, you get bitten by the mosquitoes instead of me, // and on cold winter days, having you around saves on heating.
+# JOKE her "precious" turns out to be a mosquito decoy and a heater; kept. Callback: "get bitten all over by mosquitoes" (A03200:047:07)
+A03106:011:11	Uncle	Oh, is that so. Is that so.
+A03106:011:12	Aunt	Hey, was there really no treasure? // Maybe you just haven't looked properly yet?
+A03106:011:13	Boku	Hmm...
+A03106:011:14		She might be right. // I decided to look just a little more.
+A03106:011:15	Kimiko	Oh, your food's getting cold.
+A03106:011:16	Taiyo	Now that's a disaster!
+B27000:002:00	Boku	Huh? Something's lying here.
+B27000:002:01		I found Tomoko's Ruler Set.
+# NOTE item name as ITEM:028:022; callback: lost at B16200:000:09, returned at C08000:011:00
+D06000:001:00	Boku	Huh? Uncle, what about work?
+D06000:001:01	Boku	Huh? Uncle, what's up?
+D06000:001:02	Uncle	Quiet, I've got no time for that now. // Phew, that was a run, that was a run...
+D06000:001:03	Uncle	Say, say, you said you were donating stuff...
+# NOTE kizou, "donating", as A03000:035:02
+D06000:001:04	Mayumi	What's the matter? In such a hurry...
+D06000:001:05	Uncle	H-have they taken it away already?
+D06000:001:06	Mayumi	The things in the storehouse?
+D06000:001:07	Uncle	Yeah. In there, there's something // that we absolutely, absolutely need...
+D06000:001:08	Boku	Uncle, did you figure out about the key too?
+# NOTE callback: Uncle almost remembers the key (A03106:012:04)
+D06000:001:09	Uncle	So that means you kids finally made it all the way to that door?
+D06000:001:11	Uncle	I see. You made it...
+D06000:001:12		I got the Key That Drains the Reservoir Pond.
+# NOTE item name as ITEM:028:006 (glossary): must stay literal (G07000:000:29-31); callback: the old key (A03005:011:05, D25000:006:00), Mame's "an actual key" (B05000:049:00)
+D06000:001:13	Mayumi	But why does this key have such a funny name, I wonder? // Well, adventures are fine, but don't do anything too dangerous, okay?
+# NOTE callback: "I told you, it's the key that drains the pond" (G07000:000:29)
+D06000:001:14	Boku	Okay, thanks, big sister.
+# NOTE oneesan, "big sister" (glossary); the Mayumi joke (D08000:015:04)
+D06000:001:15	Mayumi	Oh my!
+# JOKE Mayumi's delight at "big sister" instead of "auntie", the running gag (bible 4.3, D08001:013:02); kept short as the Japanese
+D06000:001:16	Taiyo	Oh, there you are! I knew you'd be here. // Huh, why's Honored Father here?
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+D06000:001:17	Boku	I already found the key.
+D06000:001:18	Taiyo	Tch! You beat me to it.
+D06000:001:19	Uncle	Phew, still, it's been ages since I ran like that. // Well then, kiddo, Taiyo, give it your best!
+D06000:001:20	Both	Okay!
+D06000:001:21		Go to the old castle by yourself? // Or go zooming over with Taiyo and the others?
+# NOTE same frame as A03000:036:05; kojou, "the old castle" (glossary)
+D06000:001:22		Go by myself{n}Zoom over with Taiyo
+# NOTE choice: two options, order kept; second option as A03000:036:06
+D06000:001:23	Taiyo	Then we'll head over on our own too. Meet you there!
+# NOTE same words as A03000:036:07
+D06000:001:24	Taiyo	Then let's go together.
+# NOTE same words as A03000:036:08
+G03001:015:00	Taiyo	Heh, the moment has finally come.
+G03001:015:01	Boku	Okay, I'm opening it.
+G03001:015:03	Taiyo	Huh? There's nothing here!
+G03001:015:04	Kimiko	No, the cave keeps going... // Let's go on ahead.
+G07000:000:00	Tomoko	It's awfully damp in here.
+G07000:000:01	Boku	Is this the last door?
+G07000:000:02	Mame	It's showing that something crazy is going to happen.
+# NOTE deteru yo, "it's showing": Mame reads it like a prophecy (bible 2)
+G07000:000:03	Taiyo	Well? Think it'll open?
+G07000:000:05	Taiyo	Then let's put our strength together!
+G07000:000:06	Both	Heave-ho, heave-ho.
+# NOTE yoisho, one "heave-ho" each (glossary); the push grows from two voices to four to everyone (:07, :08, :10)
+G07000:000:07	All Four	Heave-ho, heave-ho!
+G07000:000:08	Everyone	Heave-ho! Heave-ho! Heave-ho!
+G07000:000:09	Boku	Zashiki-warashi, anybody, I don't care! // If you're out there somewhere, help us!
+# NOTE callback: Boku calls the house spirit again on the last morning (A03000:014:02); keep the mystery (bible 4.2)
+G07000:000:10	Everyone	Heave-ho! Heave-ho! Heave-ho! Heave-ho! // Heave-ho! Heave-ho! Heave-ho! Heave-ho!
+G07000:000:12	Taiyo	Whoa, what's this?
+# NOTE callback: the tanuki drains the pond into the other world (A03200:017:06, bible Callbacks)
+G07000:000:13	Kimiko	Water!
+G07000:000:14	Junior	Aah, I'm gonna drown!
+G07000:000:15	Tomoko	Eeek!
+G07000:000:16	Taiyo	Y-you guys all alive?
+G07000:000:17	Pettan	Y-yeah.
+G07000:000:18	Junior	I think I got water up my nose.
+G07000:000:19	Taiyo	What happened?
+G07000:000:20	Kimiko	I can see light... from outside.
+G07000:000:21	Taiyo	Whoa, it's bright! Huh, where are we?
+G07000:000:22	Tomoko	...Mother!
+G07000:000:23	Kimiko	I don't quite understand what happened, but thank goodness!
+G07000:000:24	Mame	Yeah!
+G07000:000:25	Pettan	You okay, Junior?
+G07000:000:26	Junior	Yeah... big brotheeer!
+G07000:000:27	Taiyo	Heh, anyway, good thing everybody's safe.
+G07000:000:28	Boku	Yeah! It sure is.
+G07000:000:29	Mayumi	See? I told you. // That was the key that drains the pond.
+# NOTE callback: "why does this key have such a funny name?" (D06000:001:13); the key's name stays literal (glossary)
+G07000:000:30	Boku	...I see.
+G07000:000:31	Taiyo	It does exactly what its name says!
+# JOKE namae no manma ja nee ka, "it's just what its name says": the drain key literally drained the pond; kept
+G07000:000:33	Taiyo	Well, you hurry on home too.
+G07000:000:34	Kimiko	Bye.
