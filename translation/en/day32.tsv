@@ -1,40 +1,56 @@
 id	speaker	text
-I40000:000:00		
-I40000:000:02		
-I40001:000:00		
-I40001:000:01		
-I40001:000:02		
-I40002:000:00		
-I40002:000:01		
-I40002:000:02		
-I40003:000:00		
-I40003:000:01		
-I40003:000:02		
-I40004:000:00		
-I40004:000:01		
-I40004:000:02		
-I40005:000:00		
-I40005:000:01		
-I40005:000:02		
-I40005:000:03		
-I40006:000:00		
-I40006:000:01		
-I40006:000:02		
-I40006:000:03		
-I40006:000:04		
-I40006:000:05		
-I40006:000:06		
-I40006:000:08		
-I40007:000:00		
-I40007:000:01		
-I40008:000:00		
-I40008:000:01		
-I40008:000:02		
-I40009:000:00		
-I40009:000:01		
-I40009:000:02		
-I40010:000:00		
-I40010:000:01		
-I40011:000:00		
-I40011:000:01		
-I40011:000:02		
+I40000:000:00		Twenty-five years have passed since that day... // I always loved drawing, and later on... // I became an illustrator.
+# NOTE the Day 32 epilogue picked by the effort choice A16200:001 (bible 3): this one for the picture diary. Callbacks: Father was good at drawing (A03200:032:00), Aunt's diary advice (A03200:025:00)
+I40000:000:02		These days I mostly draw design art for anime and games, // but the fact that I still keep a picture diary // is a secret I'd never tell anyone, not even my cat, Tama...
+I40001:000:00		About a quarter of a century has passed since that day... // My hobby got out of hand, and I ended up an insect professor. // Doctor Fabre, the hero children look up to...
+# NOTE the insect-collecting epilogue; "insect professor" as Uncle's A04200:009:08. Fabre, the French entomologist (bible tone notes, glossary pop references)
+I40001:000:01		Right now I've come to Indonesia, a country right on the equator, chasing a phantom butterfly. // The insects in this country are big, every last one... // The butterflies, the longhorn beetles, and the rhinoceros beetles too... // But this country's giant cockroaches // are the one thing I still just can't stand...
+I40001:000:02		Huh, wh-what? // Gyaaah!
+I40002:000:00		Twenty-five years have gone by since that day... // Now I run a little toy shop in town...
+# NOTE the Rubber-Monster epilogue
+I40002:000:01		One day I started a part-time job at the shop I'd hung around in since I was a kid, // and after I graduated, I just went on working there...
+I40002:000:02		Hey, mister, how much is this Rubber-Monster set?
+I40003:000:00		Twenty-five years have passed since that day... // Out of school, one way and another, I ended up planning games at a game company. // These days they call the job "planner".
+# NOTE the bug sumo epilogue (UNSURE: read so from the stag beetle in :01)
+I40003:000:01		See, they say a red-legged stag beetle can break its fall in time.
+# NOTE ukemi, a breakfall; the bug is the sumo species Red-Legged Stag (glossary)
+I40003:000:02		We were trying our hand at what they call motion capture...
+I40004:000:00		Twenty-five years since that day. I've long forgotten that time... // Grown up, I set out to become a bestselling novelist...
+# UNSURE which effort choice leads here (bible 3; read as the passwords choice, the boy who learned lots of sayings)
+I40004:000:01		But what I became was a novelist who doesn't sell... // I won a prize for new writers, but the next book was the problem...
+I40004:000:02		Aaah, isn't there an interesting idea lying around somewhere...
+I40005:000:00		Twenty-five years have flowed by since that day... // As a kid I loved collecting empty bottles, // and later I got interested in the environment and became a natural-food researcher.
+# NOTE the empty-bottle epilogue (callback A16200:001:08)
+I40005:000:01		But even now, when I spot an empty bottle on a street corner, // I can't help wanting to take it home...
+I40005:000:02		Thief!
+I40005:000:03		Ah, n-no, I didn't mean...
+I40006:000:00		Catching anything?
+# NOTE the fishing epilogue (callback A16200:001:04); the man's lines have no speaker in the Japanese (it is grown-up Boku)
+I40006:000:01		Hmm, no luck today.
+I40006:000:02	Woman	You come fishing here every day, don't you.
+I40006:000:03		Yeah, 'cause I work at the shipyard across the way.
+# NOTE callback: Taiyo dreamed of building ships (B05100:099:00), bible Callbacks (UNSURE there)
+I40006:000:04		Oh, really?
+I40006:000:05		Ahaha...
+I40006:000:06		That summer, I fell in love with fishing, // and later I chose a job by the sea. // At building ships, I'm still not the kind of professional my uncle was, but...
+I40006:000:08		Ooh, was that a bite?
+I40007:000:00		Since those summer days when I played, tanned pitch black, // twenty-five years have already gone by...
+# NOTE the suntan epilogue (callback A16200:001:09)
+I40007:000:01		After that, a part-time job at a beach hut in my student days got me started, // and I became a businessman running 30 shops and restaurants in the Shonan area.
+I40008:000:00		Time flies like an arrow. // Twenty-five years have already passed since that day. // That summer, I played out front of Yoshida's practically every day, // and now, by some twist of fate, I run a little shop of my own...
+# NOTE the 50-yen game epilogue (callback A16200:001:10)
+I40008:000:01		My sworn enemies are giant supermarkets and convenience-store chains. // And out front of my shop, there sits...
+I40008:000:02		the same 50-yen game as back then.
+# NOTE ends the sentence begun in :01, as the Japanese
+I40009:000:00		Twenty-five years since that day... // I got a job at an ordinary, everyday company... // ...and became an ordinary, everyday salaryman.
+# UNSURE which choice leads here (bible 3; read as "I didn't put my all into anything", A16200:001:11)
+I40009:000:01		I got married five years ago, and we've had lots of kids...
+I40009:000:02		So many that even I'm a little surprised...
+I40010:000:00		Twenty-five years have gone by since that day...
+# UNSURE which choice leads here (bible 3). Serious (bible tone notes): played straight
+I40010:000:01		Now the coast where my uncle's house stood // has been reclaimed 25 kilometers out to sea, // and nothing at all remains to call back the old days...
+# NOTE callback: Grandma on the land reclamation (B10000:007:00)
+I40011:000:00		Twenty-five years have already passed since that day...
+# UNSURE which choice leads here (bible 3). Serious (bible tone notes): played straight
+I40011:000:01		Haaah...
+I40011:000:02		A small patch of blue sky over the city... // If that is all the freedom I'm given now, // then what on earth were those things that happened when I was little... // Lately, that's all I ever think about...
