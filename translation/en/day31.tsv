@@ -1,16 +1,21 @@
 id	speaker	text
-A03000:014:02		
-A03000:014:03		
-A03000:014:04		
-A03000:014:05		
-A03000:014:06		
-A03009:005:02		
-A03009:005:03		
-A03009:005:04		
-A03009:005:05		
-A03009:005:06		
-A03009:005:07		
-A03009:005:08		
-A03009:005:09		
-A03009:005:10		
-A03009:005:11		
+A03000:014:02	Boku	Hey, zashiki-warashi, // you're here, aren't you?
+# NOTE callback: Boku called the house spirit at the last door (G07000:000:09), bible Callbacks; keep the mystery (bible 4.2)
+A03000:014:03		What is it?
+# NOTE the unseen voice (bible 2): blank speaker as the Japanese, never named
+A03000:014:04	Boku	Was I really... // a child of this house?
+# NOTE callback: Kimiko's "I'll end up a child of this house!" (A03114:006:01), Mother's joke (B17000:000:02)
+A03000:014:05		What makes you think so?
+A03000:014:06	Boku	I feel like once, long ago, // on the morning of the last day of summer vacation, // I stood right here, just like this.
+A03009:005:02	Taiyo	Got it!
+A03009:005:03	Boku	Hey, my food!
+A03009:005:04	Taiyo	First come, first served!
+A03009:005:05	Boku	I'm not gonna lose!
+# NOTE callback: the Day 2 breakfast race (A03001:005:03-07)
+A03009:005:06	Uncle	Hey, hey, there's no time for eating slow.
+A03009:005:07	Boku	That's it, you and me are through!
+A03009:005:08	Taiyo	Hmph, fine by me! We're through!
+A03009:005:09	Kimiko	Oh! There's a UFO flying over there!
+A03009:005:10	Boku and Taiyo	What! Where, where?
+A03009:005:11	Aunt	Hey! No speed-eating! // Oh, well, never mind.
+# NOTE callback: first sentence word-identical to A03001:005:07 (bible Callbacks)
