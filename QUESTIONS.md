@@ -173,7 +173,7 @@ The game allows names of at most 4 keys (the save title and the diary cover both
 
 Why it matters: B risks breaking save data if the bytes after the name are used, and the diary cover draws at most 5 name sprites, so B also needs cover changes (S12).
 
-## Batch 4 (S09 draft; Q23-Q25 answered 2026-11-27: DECISIONS.md D-015; Q20-Q22 not yet asked)
+## Batch 4 (S09 draft, 2026-11-27; answered: DECISIONS.md D-015)
 
 ### Q20. Taiyo's and Noa's mock-samurai "chichiue / hahaue"
 Taiyo and Noa call their parents by an old samurai-household form, literally "honored father" and "honored mother" (chichiue, hahaue); Grandma jokes she is "Baba-ue-sama" (A03106:006:09), and Kimiko once says "hahaue-sama" to the aunt (A03000:038:08). It is a jokey stiff address, and on Day 12 Taiyo says Boku's stiff "Father and Mother" are better than his own "chichiue, hahaue" (A03106:006:07), so the two must sound different.

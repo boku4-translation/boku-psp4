@@ -107,11 +107,14 @@ The owner's ruling: em-dashes have become a cliche of LLM-written prose, so the 
 | D-014.2 | Exception | Speech genuinely cut off or interrupted ("Wait, I didn't m—"), only where an ellipsis would read wrongly. Each such row carries a `# DASH` note. |
 | D-014.3 | Enforcement | `lint` warns on every — or – in English text without a `# DASH` note; `lint --stats` reports the total. The em-dash glyph stays in the font. |
 
-## D-015: QUESTIONS.md batch 4, part 1 (locked, 2026-11-27)
-The owner's answers to Q23-Q25 of [QUESTIONS.md](QUESTIONS.md) batch 4 (S09 draft). Q20-Q22 are still open.
+## D-015: QUESTIONS.md batch 4 (locked, 2026-11-27)
+The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 4 (S09 draft): Q23-Q25 answered directly, Q20-Q22 by taking the recommendations.
 
 | # | Topic | Ruling |
 |---|---|---|
 | D-015.1 | Sayuri's nickname "Bijin-chan" (Q23) | "Pretty Lady", as drafted. |
 | D-015.2 | The cheer "ei ei oo" (Q24) | "Let's go!" where it makes sense: the send-off before setting out (E01201:000:27). The two cheers that close a bug sumo contest (C08001:016:27, C08003:016:27) celebrate something finished, so they stay "Hip, hip, hooray!". |
 | D-015.3 | The ferry's departure call (Q25) | The recommendation (A): "Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing ...!" as drafted, locked in S11 with the other catchphrases (D-009.8). |
+| D-015.4 | Taiyo's and Noa's "chichiue / hahaue" (Q20) | "Honored Father" / "Honored Mother"; Grandma's joke "Honored Granny" ("Most Honored Granny" / "Most Honored Mother" for the -sama forms). |
+| D-015.5 | Full-name order (Q21) | Given name first: "Mei Kawanuma", "Tomoko Shiroya", "Sayuri Hashimoto", the mailbox "Yukio / Mako Shimanami". |
+| D-015.6 | Boku's "poop" slip (Q22) | "Yeah, hell... hello. Ah! I said 'hell'!" (option A). |

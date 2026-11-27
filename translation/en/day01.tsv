@@ -63,7 +63,7 @@ A03200:046:05	Uncle	The suigun started out as gangs of sea ruffians, // but in t
 A03200:046:06	Boku	Where?
 A03200:046:07	Uncle	Dunno.
 A03200:046:08	Taiyo	Boy, Honored Father sure loves his pirate stories.
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A03200:046:09	Uncle	Dummy, they're not pirates! Call them suigun!
 # NOTE callback: Boku repeats "not pirates, suigun" to Kayo-chan (A03200:011:01)
 A03200:046:10	Boku	What's the difference?
@@ -189,7 +189,7 @@ A08200:018:02	Uncle	Your aunt. Taiyo and Noa's mom.
 A08200:018:03		It seems Uncle is still in the bath.
 A14201:001:00	Boku	Hey, why are you Manga Big Sis?
 A14201:001:01	Manga Big Sis	I think it was my Honored Mother who started it. // 'Cause I was always reading manga... // Well, since I got into art college in Osaka, I've settled down a tiny bit, // so these days they treat me completely like an adult.
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A14201:001:02	Boku	Huh? Aunt said // you're still a kid.
 A14201:001:03	Manga Big Sis	Huh? What's that about?
 A14201:001:04	Manga Big Sis	Well, since I got into art college in Osaka, I've settled down a tiny bit, // so these days they treat me completely like an adult.
@@ -561,7 +561,7 @@ B10001:001:12	Uncle	You can't just get up in the evening and go "Morning, who're
 B10001:001:13	Girl	So, who?
 B10001:001:14	Boku	I'm Boku.
 B10001:001:15	Girl	Oh, from our uncle's family... // That was today, huh. // Hey, Honored Father, Honored Mother, are we having a welcome party or something?
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B10001:001:16	Aunt	We're not doing anything. He's here till the end of August.
 B10001:001:17	Boku	What's your name, Big Sis?
 B10001:001:18	Girl	Me? // I'm Manga Big Sis!
@@ -638,7 +638,7 @@ C10000:004:02	Girl in a Swimsuit	Ehehe. // Mame knows everything.
 C10000:004:03	Boku	What's your name?
 C10000:004:04	Mame	Mei Kawanuma. // I'm teeny, so everyone calls me Mame. It means "bean".
 # NOTE one-time gloss of Mame, "bean" (glossary); -chan dropped (D-009.5)
-# UNSURE Q21 full names in given-name-first order
+# NOTE ruled D-015.5 (Q21) full names in given-name-first order
 C10000:006:00	Tomoko	I hear you went to Acchi Island? // That's where I live.
 C10000:007:00	Tomoko	There are so many fish here // that if I stare at them, I get kind of dizzy.
 C10000:008:00	Tomoko	I was looking at the sea, and I thought someone was in the water, // but it was my own reflection.
@@ -647,7 +647,7 @@ C10000:010:00	Boku	Hello. // Hey, why are you standing in a place like this?
 C10000:010:01	Girl in a Swimsuit	Ah, don't shake it, please, or I'll fall. // You're the boy visiting Taiyo's house, aren't you?
 C10000:010:02	Boku	Yeah, that's right, but...
 C10000:010:03	Girl in a Swimsuit	I'm Tomoko Shiroya. I live across the water on Acchi Island. // Everyone calls me Princess.
-# UNSURE Q21 full names in given-name-first order
+# NOTE ruled D-015.5 (Q21) full names in given-name-first order
 C10000:010:04	Boku	Why Princess?
 C10000:010:05	Tomoko	I don't really know, // but they say if I were a boy, it would be Lord.
 # NOTE hime / tono: "Princess" / "Lord" (D-009.5); callback D08000:003:01

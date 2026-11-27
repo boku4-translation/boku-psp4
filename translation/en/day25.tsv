@@ -19,7 +19,7 @@ A03200:055:06	Uncle	Taiyo, your mother and father were both born and raised on t
 A03200:055:07	Aunt	You mean the path that goes up to the top of Mount Ookochi?
 # NOTE Ookochi-yama as "Mount Ookochi" (glossary); callback B34001:002:07 (bible Callbacks)
 A03200:055:08	Taiyo	Tch, even Honored Mother...
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A03200:055:09	Kimiko	Never mind that. Shouldn't you tell them you won the championship?
 A03200:055:10	Boku	I won the bug sumo championship.
 # NOTE yuushou, "won the championship", as the diary DIAC:168 / 478

@@ -38,7 +38,7 @@ A03200:045:12	Kimiko	Who are you?
 A03200:045:14	Kimiko	Hello.
 A03200:045:15	Boku	Yeah, hell... hello. // Ah! I said "hell"!
 # JOKE un, konnichiwa: the first sounds run together as unko (poop), and Boku is mortified. English: "hell-o" starts with a word a kid isn't supposed to say; same slip-and-panic
-# UNSURE Q22 hell for the unko (poop) slip; following the recommendation
+# NOTE ruled D-015.6 (Q22) hell for the unko (poop) slip; following the recommendation
 A03200:045:16	Taiyo	Hm? What's wrong?
 A03200:045:17	Boku	I think... I might not be good with girls.
 A03200:045:18	Taiyo	Why?

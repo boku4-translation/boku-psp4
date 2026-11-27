@@ -535,7 +535,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | B24000:000:06 | Noa garbles the stock pun atarimae da no kurakkaa (obvious + Maeda's Crackers) into "biscuit" | "a no-brainer biscuit" (review in J1) | open |
 | B29000:000:03-06 | gengorou (diving beetle) ends in the boy's name Gorou | "Something-Goro" / "Goro, like a guy named Goro?" | kept |
 | C08000:026:00 | temochi-buta-san (Mr. Pig in hand) for temochi-busata (nothing to do) | "a little boar-ed" | adapted |
-| A03200:045:15 | un, konnichiwa runs together as unko (poop) | "hell... hello. Ah! I said hell!" (UNSURE Q22) | open |
+| A03200:045:15 | un, konnichiwa runs together as unko (poop) | "hell... hello. Ah! I said hell!" (D-015.6) | kept |
 | A03105:006:07-08, A03200:062:04-05 | "don't say baka in front of the kids", said by someone who just said it | the "dummy" chain | kept |
 
 ### Map script, Days 6 to 9 (S09 B3), from the `# JOKE` notes
@@ -562,7 +562,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | B10000:016:00 | warui mushi ga tsuku, a bad bug clings: garden pests and a no-good boyfriend, so potted plants are "like young girls" | "no good-for-nothing bugs are hanging around the flowers" | adapted |
 | C08000:019:10-11 | kaidan (ghost story) heard as kaidan (stairs); Tomoko: he has missed a step badly | ghost "stories" as the stories of a building / "You've missed quite a few steps there" | adapted |
 | C08000:040:00, C08000:064:00, C08000:075:00 | okite (the base rules) sounds like okitegami (a goodbye note) and okite! (wake up!); Pettan can't write the kanji | okite = "bylaws": "bye-laws, like a goodbye note" (Junior), "buy laws, like at a shop" (Pettan), too hard to spell | adapted |
-| A03106:006:09 | Baba-ue-sama: Grandma out-stiffs chichiue/hahaue with -ue plus -sama | "Most Honored Granny, of course" (UNSURE Q20) | adapted |
+| A03106:006:09 | Baba-ue-sama: Grandma out-stiffs chichiue/hahaue with -ue plus -sama | "Most Honored Granny, of course" (D-015.4) | adapted |
 | A03112:006:00-01 | parody of the TV opening "It's eight o'clock! Everyone, assemble!" at six | "It's six o'clock!" / "Everyone, assemble!" | kept |
 | A03201:005:00 | Aunt's set phrase "just like obon or New Year" during obon | literal | kept |
 | A03013:014:07 | the money nembutsu, obon version: "today is obon, we all came" | starts as A03200:015:00, then "To-daaay is o-booon-da... Ev-ery-bo-dy came-to-seee-you..." | adapted |

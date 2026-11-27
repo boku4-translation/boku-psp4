@@ -372,7 +372,7 @@ A14200:012:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Urus
 A14200:012:01	Boku	Oh, I love it too. // That story doesn't feel like it's about somebody else at all.
 A14200:013:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Macross, I guess. // One of the characters has a voice just like Honored Mother's. // It's set in the far, far future, // the year 2009.
 # NOTE placement: any night while Noa is home, her room
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A14201:000:00	Boku	Big Sis, do you keep a picture diary too?
 # NOTE placement: any day while Noa is home, her room
 A14201:000:01	Manga Big Sis	As if.
@@ -567,7 +567,7 @@ B10000:029:00		Lots of potted plants are set out. Is this what you call bonsai?
 # NOTE placement: any day, the garden
 B10000:030:00		On the bright red mailbox, it says: Yukio / Mako Shimanami...
 # NOTE placement: any day, the front gate. Mako is written in kana, as the aunt's name (callback A08200:018:01 "Who's Mako?")
-# UNSURE Q21 full names in given-name-first order
+# NOTE ruled D-015.5 (Q21) full names in given-name-first order
 B10000:032:00		I got the Rubber-Monster The Kaisoku!
 # NOTE placement: any day, the garden; "I got the Rubber-Monster <name>!" for every pick-up (names as MONK:031)
 B10000:032:01		This is a slightly rare Rubber-Monster...

@@ -84,7 +84,7 @@ B05100:096:00	Kimiko	When I grow up, I'll be a genius physicist, // and I might 
 B05100:097:00	Taiyo	Still, kiddo, you sure solved a whole bunch of mysteries // and cracked the secret under the old castle... // That's my rival for you!
 B05100:098:00	Taiyo	When I grow up, being an athlete might be nice... // but which sport? That's the tough part...
 B05100:099:00	Taiyo	When I grow up, taking over from Honored Father and building ships might be nice too... // If a ship I built went all the way to a country on the other side of the Earth, // I could really brag about it.
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B05100:100:00	Taiyo	When I grow up, I want to be an astronaut... // I bet the sunset you see from space // is really, really huge!
 B05200:002:09	Sayuri	You've been coming by every night lately. // I'm so glad.
 B05200:003:09	Boku	Are you used to minding the shop now?

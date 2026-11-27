@@ -38,7 +38,7 @@ A03200:056:12	Taiyo	Is that really all of them?
 A03200:056:13	Uncle	Let's see, let me have a look.
 A03200:056:14	Uncle	Oh, this is the empty lot next to the cabbage field on Tonari Island. // There was a hole in the middle of the field, right?
 A03200:056:15	Taiyo	Honored Father, how can you tell such tiny details from a map like this?
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A03200:056:16	Uncle	Heh, that's what you call years of instinct.
 A03200:056:17	Boku	So if I go there, there's treasure?
 A03200:056:18	Uncle	That's the idea.
@@ -63,7 +63,7 @@ A08200:025:04	Manga Big Sis	I'm still a kid too, you know.
 A08200:025:05	Aunt	What are you talking about! With a grown-up chest like that!
 A08200:025:06	Boku	Big Sis, why did you get hit too?
 A08200:025:07	Manga Big Sis	'Cause you said something dirty, pardner, // so me and Honored Mother ended up in a full-on brawl, didn't we!
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A08200:025:08	Boku	It's my fault?
 A08200:025:09	Manga Big Sis	Yes, that's exactly right!
 A08200:025:10	Boku	Oh.
@@ -79,11 +79,11 @@ A08200:025:20	Boku	Hey, do you think I'm strong enough to win?
 A08200:025:21	Manga Big Sis	Against who?
 A08200:025:22	Boku	Against Honored Mother.
 # NOTE Boku copies Noa's hahaue for the aunt
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A08200:025:23	Manga Big Sis	Huh? You're such a dope, pardner. // You're a freeloader here.
 A08200:025:24	Boku	Yeah.
 A08200:025:25	Manga Big Sis	Pick a fight with Honored Mother, and you're out, just like that.
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A08200:025:26	Boku	...Huh. So that's how grown-ups think.
 A08200:025:27	Manga Big Sis	Whoa, he's treating me like a grown-up.
 # NOTE callback: adult or child (A14201:001:01, A06200:011:02)
@@ -229,7 +229,7 @@ D04000:005:00	Sayuri	Hello. // We really did meet again.
 D04000:005:02	Sayuri	I said I'd show you around, didn't I? // Then, introductions first.
 D04000:005:03	Boku	Okay. // I'm Boku. Everyone calls me Boku. // I'm an elementary-school kid at a city school, // and just for summer vacation I'm staying at my uncle's.
 D04000:005:04	Sayuri	I'm Sayuri Hashimoto. Everyone calls me Sayuri. // I'm an editor at a publisher in the city, // and just for summer vacation I'm freeloading at the Shiroyas' up the hill.
-# UNSURE Q21 full names in given-name-first order
+# NOTE ruled D-015.5 (Q21) full names in given-name-first order
 # NOTE she copies Boku's introduction line for line; :05 calls it out
 D04000:005:05	Boku	Quit copying me!
 D04000:005:06	Sayuri	Hee hee, sorry.

@@ -48,7 +48,7 @@ A07200:010:00	Grandma	"On a long autumn night... // what does my neighbor do, I 
 A07200:010:01	Boku	I was thinking, "But it's not autumn yet!"
 # JOKE Boku answers the poem's "what does the neighbor do?" literally, with a tsukkomi on the season; kept
 A15000:000:00	Manga Big Sis	Honored Mother looked all startled // and told me to go to Acchi Island and take a look at the pond. // What on earth is going on?
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 # NOTE placement: after the pond drains (G07000:000, Day 21)
 A15000:000:01	Boku	Um...
 A15000:000:02	Manga Big Sis	She's not doing some gag like "Go pond-er it", is she?

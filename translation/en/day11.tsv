@@ -68,7 +68,7 @@ B13203:001:06	Uncle	So, night fishing around here means conger eels. // Nothing 
 B13203:001:07	Uncle	Whenever you want to go home, just go on home. // I told Taiyo the same.
 B13203:002:00	Taiyo	Actually, if you could stay here till morning, // you'd catch tons before sunrise, // but I always get sleepy, // so I never manage it.
 B13203:002:01	Taiyo	Honored Father says whenever you want to go home, just go on home.
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B13203:003:00	Taiyo	Fwaah, so sleepy. // Catch a lot, kiddo?
 B13203:003:01		Plenty{n}Loads{n}Just a few
 # NOTE choice: three options, order kept (shikkari, bacchiri, choppiri)

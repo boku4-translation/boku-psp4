@@ -17,11 +17,11 @@ A03106:006:05	Boku	So my Father and Mother are coming too...
 # NOTE chichi-haha, Boku's stiff "Father and Mother" (D-009.2); callback: the parents introduce themselves the same way (A03112:006:02-04)
 A03106:006:06	Aunt	What's with that stuffy way of saying it?
 A03106:006:07	Taiyo	I think it's better than "Honored Father, Honored Mother".
-# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A03106:006:08	Kimiko	What does Manga Big Sis call Grandma?
 A03106:006:09	Grandma	Most Honored Granny, of course.
 # JOKE Baba-ue-sama: Grandma puts the samurai -ue on baba (granny) and tops it with -sama, out-stiffing chichiue/hahaue
-# UNSURE Q20 "Honored Granny" (glossary), here "Most Honored" for the extra -sama
+# NOTE ruled D-015.4 (Q20) "Honored Granny" (glossary), here "Most Honored" for the extra -sama
 A03106:006:10	Everyone	Ahahaha...
 A03106:006:11	Boku	Oh... come to think of it...
 A03106:006:12		Is my sister coming tomorrow too? // I started to ask, then stopped... // Our parents were coming, so of course she was...
@@ -77,7 +77,7 @@ B05000:058:12	Sayuri	How are you?
 B05000:058:13	Mr. Yoshida	Fine, thanks.
 B05000:058:14	Pettan	Lady, what's your name?
 B05000:058:15	Sayuri	Me? I'm Sayuri Hashimoto.
-# UNSURE Q21 full names in given-name-first order
+# NOTE ruled D-015.5 (Q21) full names in given-name-first order
 B05000:058:16	Junior	Are you Pop's old girlfriend?
 B05000:058:17	Mr. Yoshida	Hey! // What kind of rude thing is that to say!
 B05000:058:18	Both	Waaah!

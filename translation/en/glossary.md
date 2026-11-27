@@ -19,7 +19,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | oji nigou | label | Uncle No. 2 | A03112:006:07 | Kimiko's father; his name is never given (A03200:012) |
 | Kayo-chan / Kayoko | name | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
 | chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal (D-009.2) |
-| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (UNSURE Q20) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09; drafted "Most Honored Granny" for the extra -sama) |
+| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (D-015.4) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09; drafted "Most Honored Granny" for the extra -sama) |
 | onna no ko | label | Girl | B10001:001:09 | Noa's label before she names herself (B10001:001:18) |
 | mizugi no onna no ko | label | Girl in a Swimsuit | C10000:004:00 | Mame's and Tomoko's label before they give their names |
 | nazo no ossan | label | Mystery Old Guy | H06000:000:02 | the skipper's label before Boku names him Seventy-Five (H06000:000:07) |
