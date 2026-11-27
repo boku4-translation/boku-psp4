@@ -1,120 +1,161 @@
 id	speaker	text
-A03000:016:02		
-A03000:016:03		
-A03000:016:04		
-A03000:016:05		
-A03000:016:06		
-A03000:016:07		
-A03000:016:08		
-A03000:016:09		
-A03000:016:12		
-A03000:016:13		
-A03000:016:14		
-A03000:016:15		
-A03000:016:16		
-A03000:016:17		
-A03000:016:18		
-A03000:016:19		
-A03000:016:20		
-A03000:016:21		
-A03000:016:22		
-A03000:016:23		
-A03000:016:24		
-A03000:016:25		
-A03000:016:26		
-A03200:054:02		
-A03200:054:03		
-A03200:054:04		
-A03200:054:05		
-A03200:054:06		
-A03200:054:07		
-B05000:044:00		
-B05000:044:01		
-B05000:044:02		
-B05000:045:00		
-B05000:045:02		
-B05000:045:03		
-B05100:000:00		
-B05100:000:01		
-B05100:000:02		
-B05100:000:03		
-B05100:000:04		
-B05100:000:05		
-B05100:001:00		
-B05100:001:01		
-B05100:002:00		
-B05100:002:01		
-B05100:003:00		
-B05100:003:01		
-B05100:004:00		
-B05100:004:01		
-B05100:063:00		
-B05100:064:00		
-B05100:065:00		
-B05100:066:00		
-B05100:075:00		
-B05100:076:00		
-B05100:077:00		
-B05100:078:00		
-B05100:093:00		
-B05100:094:00		
-B05100:095:00		
-B05100:096:00		
-B05100:097:00		
-B05100:098:00		
-B05100:099:00		
-B05100:100:00		
-B05200:002:09		
-B05200:003:09		
-B05200:003:10		
-B05200:004:09		
-B05200:004:10		
-B05200:030:00		
-B05200:030:01		
-B05200:031:00		
-B05200:031:01		
-B05200:032:00		
-B05200:032:01		
-B08000:002:00		
-B08000:003:00		
-B08000:003:01		
-B08000:003:02		
-B25000:001:00		
-B25000:002:00		
-C01000:001:00		
-C01000:001:01		
-C01000:001:02		
-C01000:001:03		
-C02000:002:00		
-C02000:003:00		
-C08000:008:09		
-C08000:009:09		
-C08000:009:10		
-C08000:009:11		
-C08000:037:00		
-C08000:038:00		
-C08000:038:01		
-C08000:038:02		
-C08000:061:00		
-C08000:061:01		
-C08000:061:02		
-C08000:062:00		
-C08000:062:01		
-C08000:062:02		
-C08000:088:00		
-C08000:089:00		
-C08000:111:00		
-C08000:111:01		
-C08000:111:02		
-C08000:111:03		
-C08000:111:04		
-C08000:111:05		
-C08000:111:06		
-C08000:111:07		
-C08000:111:08		
-C08000:111:09		
-C08000:111:10		
-C08000:111:11		
-C08000:111:12		
-C08000:111:13		
-C08000:111:15		
+A03000:016:02	Aunt	Dad, are you heading over first thing today?
+# NOTE Aunt calls her husband otousan, "Dad", the family word in front of the kids
+A03000:016:03	Uncle	Yep. I took a paid day off.
+# NOTE callback: his "little errand after the 20th" (A03200:047:04)
+A03000:016:04	Taiyo	Where are you going?
+A03000:016:05	Uncle	The Shiroyas' place on Acchi Island.
+A03000:016:06	Kimiko	That's Tomoko's house, isn't it.
+A03000:016:07	Boku	Uncle, can I come along?
+A03000:016:08	Uncle	Sure. // Let's take the boat over together.
+A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And no cutting the rope, got it?
+# UNSURE tsuna, "the rope": which rope he means is not said (the ferry's mooring rope?); kept plain
+A03000:016:12	Uncle	...So, anyway, I'm truly very sorry.
+# NOTE callback: "I'd better go over and settle things properly" (A03200:048:04)
+A03000:016:13	Mayumi	Oh no, not at all. We're the ones who should...
+A03000:016:14	Uncle	Which house raises the baby... // let's talk it over properly and decide.
+# NOTE callback: "a baby, all of a sudden" (C03000:004:01); the baby misunderstanding (bible 4.3)
+A03000:016:15	Mayumi	Well, what's done is done, so it can't be helped... // and one more puppy at our house wouldn't hurt...
+A03000:016:16	Boku	But who says only one is going to be born?
+# NOTE callback: Boku asked Ultra "How many do you think?" (B10000:024:00)
+A03000:016:17	Mayumi	...Oh, that's true. // But splitting them half and half seems so cruel.
+# JOKE hanbun-zutsu, "half each": meant as sharing the litter between the houses, but it sounds like halving the puppies; "splitting them half and half" keeps both readings
+A03000:016:18		So the "baby on the way"... // turned out to be the Shiroyas' white dog's.
+# NOTE the adult narrator; the diary DIAC:479 "The baby turned out to be puppies"
+A03000:016:19		And the culprit was my uncle's black dog, known as Ultra...
+# NOTE callback: the black dog seen at the Shiroyas' (D08000:012:00); the diary DIAC:169 "The culprit was Ultra"
+A03000:016:20	Sayuri	Hmm, so that's what it was.
+# NOTE callback: she is back (C01000:002:00, A03110:005:00)
+A03000:016:21	Boku	What's in that paper bag?
+A03000:016:22	Sayuri	New tank tops!
+# NOTE ranningu shatsu, the sleeveless undershirt kids wore as a top in 1985: "tank top" (new glossary row); callback: the Yoshida brothers' new tops (B05200:032:00, B05000:002:06)
+A03000:016:23	Boku	Who's going to wear them?
+A03000:016:24	Sayuri	Who do you think?
+A03000:016:25	Sayuri	I love this field... // Liking a field doesn't need a reason.
+# NOTE callback: word-identical to D04000:005:08 and :10 ("I love this field", "liking a field doesn't need a reason"), bible Callbacks
+A03000:016:26	Sayuri	There's the smell of the sea on the wind.
+A03200:054:02	Boku	I finally got the space station Rubber-Monster!
+# NOTE Station 21, the legendary 31st (glossary, C08000:159:00); the Japanese calls it "the space station" here
+A03200:054:03	Aunt	What! That rare one?
+A03200:054:04	Boku	Y-you know about it too, Aunt?
+A03200:054:05	Aunt	Mm-hm, mm-hm.
+A03200:054:06	Kimiko	Boku, you're the only winner now, aren't you.
+A03200:054:07	Taiyo	Tch, it bugs me, // but I'm not gonna lose!
+B05000:044:00	Mame	Mame has to get in a time machine after all // and go back to the world of the future.
+# NOTE callback: "Because I came from the future" (B05000:054:01, bible 4.2); keep the mystery
+B05000:044:01	Boku	Hmm. Got any proof of that?
+B05000:044:02	Mame	Proof I came from the future? As if there'd be any such thing... // If I left proof, I'd cause a time paradox. // You haven't done your reading, have you. Read more science fiction.
+B05000:045:00	Mame	Mame has to get in a time machine soon // and go back to the world of the future.
+# NOTE same frame as B05000:044:00
+B05000:045:02	Mame	Oh, you really don't believe me, do you... // Then your memory, at least, I won't erase.
+B05000:045:03	Boku	Th-thanks...
+B05100:000:00	Pettan	Summer at the beach is almost over, huh.
+B05100:000:01	Taiyo	But this summer was hot in all kinds of ways!
+B05100:000:02	Junior	Yeah!
+B05100:000:03	Tomoko	The smoke from the steelworks... // it's rising awfully straight today.
+B05100:000:04	Kimiko	There's no wind, is there...
+B05100:000:05	Mame	Yeah...
+B05100:001:00	Pettan	Kiddo, how does it feel, solving the suigun mystery?
+B05100:001:01	Junior	It's what you worked so hard for, // so it must feel super good. // Like the morning after a night you didn't wet the bed, right?
+# NOTE callback: Junior wets the bed (B03000:020:00)
+B05100:002:00	Pettan	Once there's a Yoshida's all over Japan, // the next goal is overseas.
+B05100:002:01	Junior	We're gonna build a Yoshida's on every island overseas. // Amazing, right?
+B05100:003:00	Pettan	When we grow up, we're planning to open more Yoshida's. // We're gonna put one on every island in Japan.
+B05100:003:01	Junior	That's the first goal, to start with.
+B05100:004:00	Pettan	When we grow up, we're gonna open lots of Yoshida's.
+B05100:004:01	Junior	Pop runs the main store, // and big brother and me each run a branch. // Super cool, right?
+B05100:063:00	Tomoko	Still, Boku... // how did you ever figure out that the key in our storehouse was the key to the cave under the old castle? // My father was v-e-r-y surprised.
+# NOTE ka, na, ri spelled out for stress; v-e-r-y keeps it
+B05100:064:00	Tomoko	What should I be when I grow up, I wonder... // I still can't think of anything... // Everyone's so good at thinking up their futures. // I'm impressed...
+B05100:065:00	Tomoko	I can't think at all of what I should be when I grow up, so... // um... // Boku, will you take responsibility and marry me?
+# NOTE callback: "maybe I'll take a good long look at your face" (C08000:007:09, bible Callbacks)
+B05100:066:00	Tomoko	What should I be when I grow up, I wonder... // I can't think of anything at all...
+B05100:075:00	Mame	You solved the suigun map mystery // a little bit thanks to Mame, you know. // So be sure to thank me...
+B05100:076:00	Mame	Well now, this might be the last time, // so I'm giving it my all!
+B05100:077:00	Mame	Everyone's been a little cold lately. // Did something happen, I wonder? // Kids' hearts are more complicated than you'd think...
+B05100:078:00	Mame	Aww, summer vacation's almost over, // and everyone seems kind of busy, // so Mame's a little lonely...
+B05100:093:00	Kimiko	You actually solved the mysteries of the suigun and the old castle... // All I can solve is my summer homework, // so I was amazed...
+B05100:094:00	Kimiko	When I grow up, I'll do work handling money, like a bank, // and I might be the one at the center of dragging the whole world into a great recession... // that's what Mame says. Do you think it's true?
+# NOTE callback: the narrator's "leveraged currency trading... a once-in-a-century recession" (B08000:010:12)
+B05100:095:00	Kimiko	Mame says I should become an idol singer when I grow up. // Do you think I could?
+# NOTE callback: the narrator's idol-singer future (B08000:010:11)
+B05100:096:00	Kimiko	When I grow up, I'll be a genius physicist, // and I might do an experiment in Europe that makes a black hole... // that's what Mame says. What could she mean?
+# NOTE callback: the narrator's particle-collision future (B08000:010:13)
+B05100:097:00	Taiyo	Still, kiddo, you sure solved a whole bunch of mysteries // and cracked the secret under the old castle... // That's my rival for you!
+B05100:098:00	Taiyo	When I grow up, being an athlete might be nice... // but which sport? That's the tough part...
+B05100:099:00	Taiyo	When I grow up, taking over from Honored Father and building ships might be nice too... // If a ship I built went all the way to a country on the other side of the Earth, // I could really brag about it.
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+B05100:100:00	Taiyo	When I grow up, I want to be an astronaut... // I bet the sunset you see from space // is really, really huge!
+B05200:002:09	Sayuri	You've been coming by every night lately. // I'm so glad.
+B05200:003:09	Boku	Are you used to minding the shop now?
+# NOTE callback: "I'm getting the hang of minding the shop" (B05000:009:09)
+B05200:003:10	Sayuri	Yes, I'm fine now. // At night I mind the shop on my own, so keep coming by, okay?
+B05200:004:09	Sayuri	Good evening! // Well, a lot has happened, // but let's keep getting along from now on, okay?
+B05200:004:10	Boku	Yeah, same here.
+B05200:030:00	Pettan	You really like Sayuri that much?
+B05200:030:01	Junior	Yeah! Not for Pop... // I'd like her to be my own bride, that's how much!
+# NOTE callback: Junior wished she'd be "like a mom" (C01000:005:02)
+B05200:031:00	Pettan	You sure look happy!
+B05200:031:01	Junior	Yeah, 'cause having a lady at home whenever you come back... // for the house of Yoshida, that's groundbreaking!
+B05200:032:00	Junior	Hey, look, look! // Big sister Sayuri gave me this tank top!
+# NOTE shatsu: the tank tops Sayuri brought (A03000:016:22)
+B05200:032:01	Pettan	Tch! You're way too excited! // Pathetic, getting all happy over a tank top...
+# NOTE callback: Pettan is just as happy (B05000:002:08, C01000:000:01)
+B08000:002:00	Taiyo	This summer vacation was really fun, huh...
+B08000:003:00	Taiyo	This summer vacation was fun, huh. // Maybe it would've been fun to keep a picture diary too.
+B08000:003:01	Boku	Without a picture diary, will you forget what happened?
+B08000:003:02	Taiyo	No way! // This summer, I'll remember every bit of it, forever and ever!
+# NOTE callback: "...Till next week or so" (C08000:087:00, bible Callbacks)
+B25000:001:00	Kimiko	The story keeps going, written a little at a time in different places... // The more you read, the scarier it gets... // Aren't you scared, Boku?
+# NOTE the Green Baseball Cap serial on the backstop (B25000:003-008)
+B25000:002:00	Kimiko	I-I-I've found something incredible. // There's a scary story written on that backstop... // Could it be true? // The story keeps going, written a little at a time in different places...
+# NOTE last sentence word-identical to B25000:001:00
+C01000:001:00	Pettan	You seem kinda down.
+# NOTE serious (bible tone notes): Junior misses a mother, played straight
+C01000:001:01	Junior	That's not true.
+C01000:001:02	Pettan	Is it 'cause you want Mom around after all?
+# NOTE kaachan, "Mom", the brothers' absent mother, as C01000:005:03
+C01000:001:03	Junior	...That's not true.
+C02000:002:00	Tomoko	Everyone says the sunsets here are pretty, // but I like the daytime view too. // Thunderclouds look kind of tasty, don't they... // My father calls cotton candy "candy floss"...
+# NOTE wataame / watagashi, two names for cotton candy (her father's is the older one); English cotton candy / candy floss does the same
+C02000:003:00	Tomoko	I kind of like it up on the bridge... // A nice breeze blows, // and sometimes the tide even carries the smell // of the far, far open ocean...
+C08000:008:09	Tomoko	I start junior high next year... // and they say in junior high you don't have to go to the morning radio exercises over summer vacation! // Super lucky!
+# NOTE rajio taisou, "morning radio exercises" (glossary)
+C08000:009:09	Tomoko	In a few more days, // my elementary-school summer vacations will be over. // It's kind of sad...
+# NOTE serious (bible tone notes): the end of her childhood
+C08000:009:10	Boku	But there's still summer vacation in junior high.
+C08000:009:11	Tomoko	Yes, that's true. // I have to cheer up!
+C08000:037:00	Junior	Big brother learned the word "originality", // so now he wants to use it everywhere. // What a pain...
+# NOTE callback: Pettan's "originality" (C08000:061:02)
+C08000:038:00	Junior	Hey, pardner...
+# NOTE callback: Noa spreads "pardner" (B29000:000:11-13, D-009.7)
+C08000:038:01	Boku	Huh? Why are you calling me "pardner"?
+C08000:038:02	Junior	...I wonder why?
+C08000:061:00	Pettan	Aah, with bug sumo contests back to back, // me and my bugs are all pettan-pettaned out.
+# JOKE Pettan says pettan-pettan (his own name) for hetoheto ("worn out"), Boku corrects him (:01), and he calls it originality (:02). English: "pettan-pettaned out" for "tuckered out", corrected the same way (bible Callbacks C08005:001:12)
+C08000:061:01	Boku	Don't you mean "tuckered out"?
+C08000:061:02	Pettan	Hmph. From now on, it's all about originality.
+C08000:062:00	Pettan	Hey, pardner, on the last day, when you go home, // do you take the bus to the station?
+# NOTE callback: Noa's "pardner" caught by Pettan too (B29000:000:15, bible Callbacks)
+C08000:062:01	Boku	...Yeah, I think so, but... // why do you call me "pardner"?
+C08000:062:02	Pettan	Huh? Did I say that?
+C08000:088:00	Taiyo	Summer vacation's almost over... // Hmm, it's really gonna end, huh...
+C08000:089:00	Taiyo	Summer vacation's almost over, // but the bug sumo matches stay hot for a good while yet.
+C08000:111:00	Junior	Huh? Mame's not here today.
+C08000:111:01	Taiyo	Now that you mention it, yeah.
+C08000:111:02	Pettan	Where does Mame live again?
+C08000:111:03	Junior	That's the thing. Nobody knows.
+# NOTE callback: "It's a secret. I haven't told anyone." (B05000:053:01); keep the mystery (bible 4.2)
+C08000:111:04	Taiyo	Come to think of it, that's true.
+C08000:111:05	Pettan	How come nobody knows?
+C08000:111:06	Tomoko	It doesn't matter.
+C08000:111:07	Pettan	Huh? What do you mean?
+C08000:111:08	Tomoko	It doesn't matter! // So what if one of us lives somewhere nobody knows.
+# NOTE callback: her warning "you'd better not think about it too hard" (B16200:000:13)
+C08000:111:09	Taiyo	...Come to think of it, that's true, huh.
+C08000:111:10		But the islands around here // should have been a pretty small world, // where there wasn't a single child nobody knew...
+C08000:111:11	Taiyo	Oh, here she comes.
+C08000:111:12	Mame	Huh? What's up, everyone? // What's wrong, Princess Tomoko?
+C08000:111:13	Tomoko	Mm-mm, it's nothing. // Never mind, never mind.
+C08000:111:15	Taiyo	...And so, we're all fired up again today! // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); first sentence as C08000:112:05
