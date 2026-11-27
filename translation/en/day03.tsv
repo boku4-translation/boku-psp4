@@ -1,15 +1,17 @@
 id	speaker	text
-A03200:060:02		
-A03200:060:03		
-A03200:060:04		
-A03200:060:05		
-A03200:060:06		
-A03000:029:02		
-A03000:029:03		
-A03000:029:04		
-A03000:029:05		
-A03102:006:00		
-A03102:006:01		
-A03102:006:02		
-A03102:006:03		
-A03102:006:04		
+A03200:060:02	Boku	I found a really, really old map on the little boat at the pier. // Why was it in a place like that...
+A03200:060:03	Uncle	Who knows? // I forgot too.
+A03200:060:04	Boku	Huh?
+A03200:060:05	Aunt	Still, that bus driver over there sure is patient. // He waits there from about an hour before it leaves, doesn't he?
+A03200:060:06	Taiyo	He's not long on patience. // He's just long on free time, isn't he?
+# JOKE ki ga nagai (patient, literally "long-spirited") answered with hima na jikan ga nagai (his free time is long); English: long on patience / long on free time
+A03000:029:02	Aunt	There aren't as many construction workers around lately.
+A03000:029:03	Boku	Construction of what?
+A03000:029:04	Taiyo	The bridge. // The Strait Bridge gets finished at the end of this month.
+A03000:029:05	Uncle	It's a two-deck bridge, road on top, railway below. // But even when the bridge is done, neither of those is built yet, // so it'll be a while before anyone can cross it.
+A03102:006:00	Boku	Whoa, amazing shrimp! // I've never eaten this many before!
+A03102:006:01	Grandma	Well, isn't that nice. // Do you like boiled shrimp?
+# NOTE callback: the shrimp come back in a mountain (A03107:006:01)
+A03102:006:02	Grandma	Then eat lots and lots of them // while you're here for summer vacation.
+A03102:006:03	Boku	Okay, thank you, Grandma.
+A03102:006:04	Grandma	Oh my, // what a shame.
