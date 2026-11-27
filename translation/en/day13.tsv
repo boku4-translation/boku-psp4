@@ -1,101 +1,122 @@
 id	speaker	text
-A03013:013:00		
-A03013:013:01		
-A03013:015:02		
-A03013:015:03		
-A03013:015:04		
-A03013:015:05		
-A03013:015:06		
-A03013:015:07		
-A03013:015:08		
-A03013:015:09		
-A03013:015:10		
-A03013:015:11		
-A03112:006:00		
-A03112:006:01		
-A03112:006:02		
-A03112:006:03		
-A03112:006:04		
-A03112:006:05		
-A03112:006:06		
-A03112:006:07		
-A03112:006:08		
-A03112:006:09		
-A03112:006:10		
-A03112:006:11		
-A03112:006:12		
-A03201:002:00		
-A03201:002:01		
-A03201:002:02		
-A03201:002:03		
-A03201:002:04		
-A03201:003:00		
-A03201:003:01		
-A03201:003:02		
-A03201:003:03		
-A03201:003:04		
-A03201:004:00		
-A03201:004:01		
-A03201:004:02		
-A03201:005:00		
-A03201:005:01		
-A03201:005:02		
-A03201:012:02		
-A03201:012:04		
-A03201:012:05		
-A03201:012:06		
-A03201:012:07		
-A03201:012:08		
-A03201:012:09		
-A03201:012:10		
-A03201:012:11		
-A03201:012:12		
-A03201:012:13		
-A04201:001:00		
-A04201:001:01		
-A04201:001:02		
-A04201:001:03		
-A04201:001:04		
-A04201:001:05		
-A04201:002:00		
-A04201:002:01		
-A04201:003:00		
-A04201:003:01		
-A04201:003:02		
-A05001:003:00		
-A05001:003:01		
-A05001:003:02		
-A05001:003:03		
-A05001:003:04		
-A05001:003:05		
-A05001:003:06		
-A05001:004:00		
-A05001:004:01		
-A05001:004:02		
-A05001:004:03		
-A05001:004:04		
-A05001:004:05		
-A05001:004:06		
-B24001:001:00		
-B24001:001:01		
-B24001:002:00		
-B24001:002:01		
-B24001:003:00		
-B24001:003:01		
-B24001:003:02		
-B24001:003:03		
-B24001:004:00		
-B24001:004:01		
-B24001:004:02		
-B24001:004:03		
-B24001:007:00		
-B24001:007:01		
-B24001:007:04		
-B24001:008:00		
-B24001:008:04		
-B24001:009:00		
-B24001:009:01		
-B24001:012:00		
-B24001:012:01		
-B24001:012:02		
-B24001:012:03		
+A03013:013:00	Uncle	Thanks for the meal.
+A03013:013:01	Everyone	Thanks for the meal.
+A03013:015:02	Uncle	I just finished putting up the drum tower for the bon dance.
+# NOTE yagura, "the drum tower" (glossary)
+A03013:015:03	Aunt	Thanks for all your hard work. // You're off work from today, right?
+A03013:015:04	Uncle	Yep. I can help with the children's drum practice from the morning.
+A03013:015:05	Taiyo	Whoa, it's finally here, huh.
+A03013:015:06	Kimiko	What's drum practice?
+A03013:015:07	Taiyo	I told the kiddo before, // but at this island's bon dance, the kids play the drum until about nine at night. // And playing that very last round is the highest honor. // No matter who challenges me, I'm never gonna lose!
+# NOTE callback: "playing that very last round is the highest honor" as A03004:005:04 (bible Callbacks)
+A03013:015:08	Uncle	Tomorrow night, the 14th, is practice that counts as the real thing too. // The night after, the 15th, is the showdown.
+A03013:015:09	Grandma	Come to think of it, what time is everyone coming?
+A03013:015:10	Aunt	You mean the great family gathering? // Everybody should be here by this evening.
+# NOTE callback: the gathering opens with "It's six o'clock!" (A03112:006:00); Grandma's plan to bring everyone home (A03101:005:01)
+A03013:015:11	Grandma	Is that so. // It'll get lively, then.
+A03112:006:00	Uncle	It's six o'clock!
+# JOKE parody of the opening of the TV variety show Hachiji da yo! Zenin shuugou ("It's eight o'clock! Everyone, assemble!"), moved to dinner time; the reply is the glossary's "Everyone, assemble!" (E06200:000:04)
+A03112:006:01	Everyone	Everyone, assemble!
+A03112:006:02	Boku	This is my Father and Mother.
+# NOTE callback: Boku's stiff chichi-haha (A03106:006:05); the parents introduce themselves with the same words (:03-:04, D-009.2)
+A03112:006:03	Father	I'm Father.
+A03112:006:04	Mother	I'm Mother.
+A03112:006:05	Sis	I'm Little Sister.
+# NOTE she joins the pattern with imouto, "little sister"; label "Sis" (D-009.2)
+A03112:006:06	Kimiko	And these are my family's Papa and Mama.
+A03112:006:07	Uncle No. 2	I'm Papa.
+A03112:006:08	Kayo-chan	I'm Mama.
+# NOTE label "Kayo-chan" (glossary, D-009.5); callback: Grandma mixed her up with Boku's mother (A07200:024:02)
+A03112:006:09	Mother	Where's Noa?
+A03112:006:10	Taiyo	Big Sis is being a monster in Osaka.
+# NOTE callback: the Pants Monster film (A03006:006:05); Mother asks why at A03013:014:18
+A03112:006:11	Uncle	Well then, let's eeeat.
+A03112:006:12	Everyone	Let's eeeat!
+# NOTE same as A03101:005:07
+A03201:002:00	Mother	Have you been a good boy?
+A03201:002:01	Boku	Dunno.
+A03201:002:02	Mother	Then, are you popular?
+A03201:002:03	Boku	That I am, thank you very much.
+A03201:002:04	Mother	Take your eyes off him and who knows what he'll get up to. // I really worry.
+A03201:003:00	Father	You've gotten taller since I last saw you.
+A03201:003:01	Mother	Huh, has he?
+A03201:003:02	Father	Not that much different?
+A03201:003:03	Mother	Mm, maybe you've gotten smaller.
+# NOTE callback: the diary's "Or did Father get smaller?" (DIAC:446)
+A03201:003:04	Father	Don't be ridiculous.
+A03201:004:00	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
+A03201:004:01	Kayo-chan	Be nice to her, okay?
+A03201:004:02	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
+A03201:005:00	Aunt	With this many people, the kitchen sure is a lot of work. // It's just like obon or New Year.
+# JOKE it is obon; Aunt's set phrase for a busy house misses that. Literal keeps it
+A03201:005:01	Mother	Mm-hm, exactly.
+A03201:005:02	Aunt	It's just like obon or New Year.
+A03201:012:02	Father	So you're collecting the suigun maps.
+A03201:012:04	Father	Come to think of it, // I wonder what happened to the map I drew back then?
+A03201:012:05	Aunt	What map?
+A03201:012:06	Father	You know, when we were kids we played pirates, // and I made a pretty fine treasure map. // Oh, and we went to a cave too.
+# NOTE callback: the real map annotated by "someone later" (F08000:000:18, UNSURE link); the cave's last key (A03106:012:00)
+A03201:012:07	Aunt	Hey, if you talk like that, the kids will get interested!
+A03201:012:08	Uncle	Huh? What's wrong with that?
+A03201:012:09	Aunt	Because it's dangerous, that's what.
+A03201:012:10	Uncle	No it's not.
+A03201:012:11	Taiyo	What cave?
+A03201:012:12	Boku	Where is it?
+A03201:012:13	Uncle	Never mind, never mind. // If you don't know yet, that's fine.
+A04201:001:00	Kayo-chan	Hello. // Do you remember me?
+A04201:001:01	Boku	Hmm?
+A04201:001:02	Kayo-chan	I'm Kimiko's mama, and my name is Kayoko. // Call me Kayo-chan, the way my friends do.
+# NOTE the one-time in-line gloss of Kayo-chan (D-009.5: the joke is the cute -chan); callback: "call me Kayo-chan next time" (A03200:010:00)
+A04201:001:03	Boku	Kayo-chan! // Kayo-chan! Kayo-chan! Kayo-chan!
+A04201:001:04	Kayo-chan	Aha, only when you need me, okay?
+A04201:001:05	Kayo-chan	Only call me Kayo-chan when you need me, okay?
+# NOTE same "only when you need me" as :04 (bible Callbacks)
+A04201:002:00	Grandma	With this many people around, // for a second I can't tell who's who.
+A04201:002:01	Grandma	Oh, once I see their faces, I can tell, of course.
+A04201:003:00	Uncle	Having lots of people around sure is lively and nice. // It's just like when we were kids.
+# NOTE echoes his first-dinner line (A03101:005:00)
+A04201:003:01	Father	Yeah, you said it.
+A04201:003:02	Uncle	Having lots of people around sure is lively and nice.
+A05001:003:00	Boku	You two got so chummy. // What are you talking about?
+A05001:003:01	Kimiko	She was telling me about all the mean things // you've done to your little sister, Boku.
+A05001:003:02	Boku	Huh? That's all lies, obviously.
+A05001:003:03	Sis	Waaah! // Big brother said something mean!
+# NOTE uwaan, "Waaah!" (glossary)
+A05001:003:04	Kimiko	She's such a cute little sister, // so why would you say that?
+A05001:003:05	Sis	Boo-hoo, boo-hoo! // When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
+# NOTE ihihi, "ee-hee-hee", the same spelling every time (glossary); callback: Aunt's spanking threat (A03000:038:11)
+A05001:003:06	Sis	When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
+A05001:004:00	Sis	Big brother and I fight like cats and dogs.
+# NOTE ken'en no naka (dog and monkey): the English idiom with the same meaning
+A05001:004:01	Kimiko	You mean you don't get along? // Why?
+A05001:004:02	Boku	'Cause you're mean, that's why!
+A05001:004:03	Sis	Ah, big brother's scaaary.
+A05001:004:04	Kimiko	I don't think she's mean. // Your sister and I became friends right away.
+A05001:004:05	Sis	Hmph, fine, fine. // You just wait! // When we get home, I'll throw out all your toys for you. // Ee-hee-hee!
+A05001:004:06	Sis	When we get home, I'll throw out all your toys for you. // Ee-hee-hee!
+B24001:001:00	Uncle	Also, with the drum, how you feel when you hit it matters. // If your heart isn't straight, the sound won't come out straight. // Stand up straight and keep the rhythm steady with both hands.
+B24001:001:01	Uncle	Stand up straight and keep the rhythm steady with both hands.
+B24001:002:00	Uncle	Listen, kiddo. With the drum, you don't keep the rhythm going don, don, don. // In your head, you go don-to, don-to, don-to, // and you hit it while keeping that rhythm.
+# NOTE rhythm words as the glossary: "don, don, don" / "don-to, don-to" (bible Callbacks, :01 the same)
+B24001:002:01	Uncle	Don-to, don-to, don-to, got it?
+B24001:003:00	Kimiko	Come on, let's hurry and do it, Boku.
+B24001:003:01	Kimiko	I thought you'd be a little better than that.
+B24001:003:02	Kimiko	You've gotten fairly good.
+B24001:003:03	Kimiko	You've gotten really good. // I'm amazed!
+B24001:004:00	Taiyo	Oh, you wanna hear my drumming again?
+B24001:004:01	Taiyo	Can't be helped, I guess. // But this is the last time, okay?
+B24001:004:02	Taiyo	And there you go, done and dusted!
+B24001:004:03	Taiyo	Aw, don't call me over if you don't want anything.
+B24001:007:00	Taiyo	Heh, today's finally the real thing! // I figured you'd chicken out and run, but you came to practice after all. // So, first watch my technique and learn something.
+B24001:007:01		Listen to Taiyo play?
+B24001:007:04	Taiyo	Heh, I've got it perfect!
+B24001:008:00	Taiyo	Oh, you snuck out of the grave visit to practice too, huh? // Then first, watch my technique and use it as a model.
+B24001:008:04	Taiyo	Heh, that's spot-on!
+B24001:009:00	Taiyo	Oh, here comes my rival! // First, watch my drumming and use it as a model.
+B24001:009:01	Taiyo	Heh, that's how it's done!
+B24001:012:00		Practice the drum?{n}(Note: it goes up to verse three,{n}so it's pretty long.)
+# NOTE prompt rows kept as in the Japanese (three rows); the Japanese long-dash brackets around the note become parentheses (D-014)
+B24001:012:01	Taiyo	Tch, you're still just a baby chick. // Cheep cheep.
+# NOTE hiyoko-chan, piyopiyo, "a baby chick, cheep cheep" (glossary)
+B24001:012:02	Taiyo	Oh, not bad! You're good!
+B24001:012:03	Taiyo	Whoa, you're good! // Well, you're still no match for me.
