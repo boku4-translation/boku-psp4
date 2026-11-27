@@ -1,55 +1,68 @@
 id	speaker	text
-A03013:014:00		
-A03013:014:01		
-A03013:014:02		
-A03013:014:03		
-A03013:014:04		
-A03013:014:06		
-A03013:014:07		
-A03013:014:09		
-A03013:014:10		
-A03013:014:11		
-A03013:014:12		
-A03013:014:13		
-A03013:014:14		
-A03013:014:15		
-A03013:014:16		
-A03013:014:17		
-A03013:014:18		
-A03013:014:19		
-A03201:011:00		
-A03201:011:01		
-A03201:011:02		
-A03201:011:03		
-A03201:011:04		
-A03201:011:05		
-A03201:011:06		
-B05000:038:00		
-B05000:039:00		
-B05000:046:00		
-B05000:047:00		
-B20000:001:00		
-B20000:001:01		
-B20000:002:00		
-B20000:002:01		
-B23201:004:00		
-B23201:004:01		
-B23201:004:02		
-B23201:004:03		
-B23201:004:04		
-B23201:004:05		
-B24201:004:00		
-B24201:004:01		
-B24201:004:02		
-B24201:007:00		
-B24201:007:01		
-B24201:008:00		
-B24201:008:01		
-B24201:011:00		
-B24201:011:01		
-B24201:012:00		
-B24201:015:00		
-B24201:015:01		
-B24201:016:00		
-B24201:016:01		
-B24201:016:02		
+A03013:014:00	Uncle	Okay, we're heading out right away.
+A03013:014:01	Boku	Where are we going?
+A03013:014:02	Aunt	To the village cemetery out back.
+# NOTE callback: no fish cooking on the 14th, the grave-visit day (A06000:002:01)
+A03013:014:03	Sis	A test of courage?
+A03013:014:04	Grandma	A grave visit.
+A03013:014:06	Aunt	We have arrived safely, just a little while ago.
+# NOTE Aunt reports to the ancestors at the grave, in stiff polite speech
+A03013:014:07	Grandma	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da... // To-daaay is o-booon-da... // Ev-ery-bo-dy came-to-seee-you...
+# JOKE Grandma's money-counting nembutsu, the obon version: starts word-identical to A03200:015:00 (bible Callbacks), then sings "today is obon, we all came to see you" in the same drawn-out chant
+A03013:014:09	Aunt	What nice weather!
+A03013:014:10	Uncle	Yeah. // It was a summer day just like this when our old man died.
+A03013:014:11	Uncle No. 2	It was midwinter!
+# JOKE Uncle misremembers; everyone corrects him in turn (bible Callbacks A03013:014:10-11), then Grandma's punchline (:16)
+A03013:014:12	Father	The end of December.
+A03013:014:13	Mother	And the weather was bad.
+A03013:014:14	Kayo-chan	And it was cold.
+A03013:014:15	Aunt	And it rained from the evening on.
+A03013:014:16	Grandma	So, it seems none of you have gone senile yet. // Good, good!
+A03013:014:17	Taiyo	I'm going to drum practice.
+A03013:014:18	Mother	Noa, why a monster?
+# NOTE callback: "Big Sis is being a monster in Osaka" (A03112:006:10)
+A03013:014:19	Manga Big Sis	Rawr!
+# NOTE gaoo, "Rawr!" (glossary)
+A03201:011:00	Uncle	Well, we're done eating, // so everybody, off to the school field! Go on, go on!
+A03201:011:01	Father	The school, huh. // Those days sure bring back memories.
+A03201:011:02	Uncle No. 2	Come to think of it, back when I was in elementary school, // before Hashimoto moved away, // we all took a group photo to remember it, didn't we. // Big Brother had nothing to do with it, // but he was smack in the middle, practically the star...
+# NOTE callback: the sepia photo of seven children with the uncle "in the middle" (A01000:001:00); Hashimoto is Sayuri (bible Callbacks)
+A03201:011:03	Father	Oh, speaking of which, // whatever happened between Yoshida from the shop and her?
+A03201:011:04	Uncle	Huh? Who was that again?
+A03201:011:05	Uncle No. 2	Come on, you remember. // They were going out right after we started junior high.
+# NOTE callback: Sayuri's "we were friends" (B05000:058:08)
+A03201:011:06	Uncle	Huh? Were they?
+B05000:038:00	Tomoko	Why do they call obon "obon", I wonder? // A bon is the thing you carry food on, a tray... // Is it because lots of relatives come, so you need trays to carry the food?
+# JOKE o-bon (the festival) and o-bon (a serving tray) are the same word; English names the tray meaning so her guess reads
+B05000:039:00	Tomoko	I'm looking forward to the bon dance tonight. // Every year, I look forward to Taiyo's drumming too.
+B05000:046:00	Mame	Princess Tomoko asked Mame a weird question. // Why obon is called obon... // As if Mame would know a thing like that!
+# JOKE the girl who "knows everything" (D-009.8) doesn't know this one; pair to B05000:038:00
+B05000:047:00	Mame	Mame's looking forward to tonight's bon dance! // According to the prophecy, you'll play the drum too, Boku... // or maybe you won't...
+B20000:001:00	Pettan	It's obon again today, it's obon!
+B20000:001:01	Junior	Bon dance again today!
+B20000:002:00	Pettan	It's obon, it's obon!
+B20000:002:01	Junior	Bon dance, bon dance!
+B23201:004:00	Sis	Why don't you go dance? // I'll watch and see if you're any good.
+B23201:004:01	Boku	How was my dancing?
+B23201:004:02	Sis	That was too short to tell. // At least dance till the end of the first verse.
+B23201:004:03	Sis	You weren't in step with anyone at all. // It was kind of embarrassing. Zero points.
+B23201:004:04	Sis	You got a little better, but you've still got a long way to go. // About 50 points, I'd say.
+B23201:004:05	Sis	That was super good. // I'll give you 100 points.
+B24201:004:00		Start{n}Dance?{n}Yes{n}No{n}Stop dancing?{n}Yes{n}No{n}Press the button to start dancing{n}End
+# NOTE a multi-row prompt list for the dance (nine rows); row count and order kept as in the Japanese
+B24201:004:01	Father	Want to get in line behind me? // Dancing together, father and son, is nice once in a while, right?
+B24201:004:02	Father	Aw, and here I went to the trouble of asking. // Too bad...
+B24201:007:00	Uncle No. 2	My big brother's drumming is the best, after all!
+B24201:007:01	Uncle No. 2	I'd better do my best too.
+B24201:008:00	Uncle No. 2	Truth is, your uncle here is afraid of heights.
+# NOTE callback: Mame is afraid of heights too (B03000:018:224)
+B24201:008:01	Uncle No. 2	But festivals are special.
+B24201:011:00	Uncle	Oh, I'm busy right now.
+B24201:011:01	Uncle	I said I'm busy, geez.
+B24201:012:00	Uncle	Lots of people this year. // This is a big success!
+B24201:015:00	Taiyo	Honored Father's drumming is the best, after all!
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+B24201:015:01	Taiyo	I'm gonna do my best too!
+B24201:016:00	Taiyo	Okay, your turn. Hit it.
+B24201:016:01	Taiyo	Hmm, you gotta try harder... // Alright, now watch my drumming.
+B24201:016:02	Taiyo	Not bad, kiddo! You're good!
