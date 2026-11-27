@@ -1,32 +1,44 @@
 id	speaker	text
-A03000:038:02		
-A03000:038:03		
-A03000:038:04		
-A03000:038:06		
-A03000:038:07		
-A03000:038:08		
-A03000:038:09		
-A03000:038:10		
-A03000:038:11		
-A03005:010:00		
-A03005:010:01		
-A03005:010:03		
-A03005:010:04		
-A03005:010:05		
-A03005:010:06		
-A03005:010:07		
-A03005:010:08		
-A03005:010:09		
-A03114:006:00		
-A03114:006:01		
-A03114:006:02		
-A03114:006:03		
-A03114:006:04		
-A03114:006:05		
-A03114:006:06		
-A03114:006:07		
-A03114:006:08		
-A03114:006:09		
-A03114:006:10		
-A03114:006:11		
-A03114:006:12		
+A03000:038:02	Taiyo	Hey, that lady who's been at Yoshida's in the daytime lately... // who is she?
+A03000:038:03	Kimiko	Everybody secretly calls her Pretty Lady.
+# NOTE Bijin-chan, as C03000:004:06 (glossary)
+# UNSURE glossary Bijin-chan: "Pretty Lady" pending review
+A03000:038:04	Aunt	Well, I do declare, I find myself just a little vexed...
+# JOKE Aunt slips into stiff, ladylike speech (watakushi, mairimashita wa) to sound miffed; kept as mock-posh English
+A03000:038:06	Aunt	Because Sayuri is the same age as me!
+A03000:038:07	Uncle	Oh, you mean Hashimoto, the one who changed schools.
+A03000:038:08	Kimiko	M-Most Honored Mother, you're quite a beauty too!
+# NOTE Kimiko borrows Taiyo's hahaue for Aunt and adds -sama; the extra -sama as "Most", like Grandma's "Most Honored Granny" (A03106:006:09)
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03000:038:09	Aunt	Oh, is that so? Well, yes, of course. Ha ha, "a beauty"! // Even if it's just flattery, it makes me happy.
+A03000:038:10	Taiyo	It is flattery.
+A03000:038:11	Aunt	You're getting the spanking punishment!
+# NOTE callback: Sis's threat in the same words (A05001:003:05)
+A03005:010:00	Boku	Hey, on Tonari Island there's a door that just won't open...
+# NOTE callback: Mame's prophecy card "Tonari Island's Door That Won't Open" (B03000:018:81)
+A03005:010:01	Aunt	The one right after you get onto the island?
+A03005:010:03	Aunt	This time of year, the people who farm there should be leaving it open.
+A03005:010:04	Taiyo	Maybe they just forgot to open it.
+A03005:010:05	Uncle	Banging on it with a hammer won't open it, huh. // Then the only way is to take the screws out with a screwdriver.
+# NOTE callback: Boku turns the screws (F05000:001:04-07); tonkachi "hammer", doraibaa "screwdriver" (glossary)
+A03005:010:06	Grandma	What are you all plotting mischief about?
+# NOTE akuji no soudan, "plotting mischief", as Aunt's A03000:018:03
+A03005:010:07	Kimiko	This house is a little scary sometimes.
+A03005:010:08	Aunt	Come to think of it, where's our screwdriver?
+A03005:010:09	Uncle	Huh? In the toolbox. Same place as the hammer.
+# NOTE callback: the red toolbox (A11000:003:03, B03000:018:35)
+A03114:006:00	Aunt	...Kimiko, will you go home with your mama and papa?
+A03114:006:01	Kimiko	I... if I stay here like this... // if I stay here... // I feel like I'll end up a child of this house!
+# NOTE callback: "I could never be a child of this island" (A03106:014:10), Mother's joke (B17000:000:02); Boku wonders the same on the last morning (A03000:014:04)
+A03114:006:02	Taiyo	...That came out of nowhere.
+A03114:006:03	Kimiko	It's that sense-of-whatever feeling.
+A03114:006:04	Uncle	A sixth sense?
+A03114:006:05	Grandma	A sense of dread?
+A03114:006:06	Boku	Nonsense?
+# JOKE nantoka-kan ("some kind of feeling") filled in three ways: yokan (a hunch), shousoukan (a fretful sense) and Boku's tonchinkan (nonsense). English: three guesses that all hold "sense", Boku's last; the diary DIAC:770 says "Kimiko and her sense of whatever. Nonsense!"
+A03114:006:07	Taiyo	You seriously think that?
+A03114:006:08	Kimiko	...Yes.
+A03114:006:09		In the end, Kimiko ended up staying here with me // until the very end of summer vacation.
+A03114:006:10	Aunt	When it's time for you to go home, I'll take you all the way to the bullet-train station.
+A03114:006:11	Kayo-chan	Thank you so much.
+A03114:006:12	Aunt	Sure, it's no trouble. Leave it to me.
