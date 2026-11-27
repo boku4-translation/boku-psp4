@@ -1,46 +1,54 @@
 id	speaker	text
-A03003:009:00		
-A03003:009:01		
-A03003:009:02		
-A03003:009:03		
-A03003:009:04		
-A03003:009:05		
-A03003:009:06		
-A03105:006:00		
-A03105:006:01		
-A03105:006:02		
-A03105:006:03		
-A03105:006:04		
-A03105:006:05		
-A03105:006:06		
-A03105:006:07		
-A03105:006:08		
-A03200:041:00		
-A03200:041:02		
-A03200:041:04		
-A03200:041:05		
-A03200:041:06		
-A03200:045:02		
-A03200:045:03		
-A03200:045:04		
-A03200:045:05		
-A03200:045:06		
-A03200:045:07		
-A03200:045:08		
-A03200:045:09		
-A03200:045:10		
-A03200:045:11		
-A03200:045:12		
-A03200:045:14		
-A03200:045:15		
-A03200:045:16		
-A03200:045:17		
-A03200:045:18		
-A03200:045:19		
-A03200:045:20		
-A03200:045:22		
-A17200:001:00		
-A17200:001:01		
-A17200:001:02		
-A17200:001:03		
-A17200:001:04		
+A03003:009:00	Boku	I already got three maps!
+A03003:009:01	Taiyo	Tch, dumb luck, dumb luck.
+A03003:009:02	Aunt	When your uncle and the rest of us were kids, we were interested too, // and we all went treasure hunting together. // But no matter who tries, partway through they just can't figure it out.
+A03003:009:03	Taiyo	Then wouldn't it be faster if the grown-ups looked?
+A03003:009:04	Uncle	I don't have that kind of energy anymore.
+A03003:009:05	Aunt	Is business at the shipyard bad again?
+# NOTE koujou (factory) means the shipyard here (D02000:001:04)
+A03003:009:06	Uncle	It's always bad.
+A03105:006:00	Boku	I flipped up a board over the creek // and caught a bug in the water!
+A03105:006:01	Taiyo	Ooh, nice one.
+A03105:006:02	Boku	But I didn't have anything to put it in, // so I let it go right away...
+A03105:006:03	Uncle	I think Yoshida's had a plastic tank.
+A03105:006:04	Aunt	That's for sale, isn't it? // It's real expensive.
+A03105:006:05	Grandma	Don't we have a spare case that strawberries came in?
+# NOTE callback: Tomoko gives one (C08000:011:05)
+A03105:006:06	Aunt	Nope. We hardly ever buy strawberries here. // We're not rich like the Shiroyas on Acchi Island.
+# NOTE callback: Tomoko's "we seem short of money lately" (B16200:000:06)
+A03105:006:07	Uncle	Dummy, don't talk about that in front of the kids.
+# NOTE running gag with A03200:062:04-05 and A03107:006:03-06: the scolder gets scolded
+A03105:006:08	Grandma	Dummmy, don't say dummy in front of the kids.
+A03200:041:00	Kimiko	Hello!
+A03200:041:02	Kimiko	Um, is there something on my face?
+A03200:041:04	Kimiko	Wh-what is it?
+A03200:041:05	Boku	Your nose.
+A03200:041:06	Kimiko	...
+A03200:045:02	Taiyo	The girl's already here.
+A03200:045:03	Boku	Where is she?
+A03200:045:04	Taiyo	In Big Sis's room next door.
+A03200:045:05	Boku	Uh, um...
+A03200:045:06	Boku	Hey, someone's looking out the window.
+A03200:045:07	Taiyo	Huh? Who?
+A03200:045:08	Manga Big Sis	Oh, it's just you, pardner.
+A03200:045:09	Taiyo	Aw, it's just Big Sis.
+A03200:045:10	Boku	I'm telling you, a girl was poking her head out just now!
+A03200:045:11	Taiyo	Seriously?
+A03200:045:12	Kimiko	Who are you?
+A03200:045:14	Kimiko	Hello.
+A03200:045:15	Boku	Yeah, hell... hello. // Ah! I said "hell"!
+# JOKE un, konnichiwa: the first sounds run together as unko (poop), and Boku is mortified. English: "hell-o" starts with a word a kid isn't supposed to say; same slip-and-panic
+# UNSURE Q22 hell for the unko (poop) slip; following the recommendation
+A03200:045:16	Taiyo	Hm? What's wrong?
+A03200:045:17	Boku	I think... I might not be good with girls.
+A03200:045:18	Taiyo	Why?
+A03200:045:19	Boku	I dunno.
+A03200:045:20	Taiyo	Me, I got toughened up by Big Sis.
+A03200:045:22	Taiyo	Looks like she went downstairs.
+A17200:001:00	Taiyo	Listen, at this rate we're gonna lose! // We've been rivals till now, but from today we've gotta team up // and beat them!
+A17200:001:01	Boku	Lose to what?
+A17200:001:02	Taiyo	Huh? To the girls' army, obviously! // From today, you and me are allies!
+# NOTE callback: the alliance's "iron bond" (A03000:026:17)
+A17200:001:03		It was the moment of the glorious birth of the Boys' Alliance!
+# NOTE callback: mirrored by "the moment of the deplorable collapse of the Boys' Alliance" (A16200:005:06)
+A17200:001:04	Taiyo	Listen, from today you and me are allies.
