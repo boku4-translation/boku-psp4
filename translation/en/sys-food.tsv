@@ -24,7 +24,7 @@ FOOD:003:005		Sweeet Ohagi
 FOOD:003:006		Baaad Ohagi
 FOOD:003:007		Monster Chocolate
 FOOD:003:008		Jet Cider
-FOOD:005:000		
+FOOD:005:000		{empty}
 # NOTE blank in the Japanese (one full-width space). The same blank is the closing item of several AQ files (AQ:018:007 and others).
 FOOD:005:001		— Some food is about to go bad —
 # NOTE "shomi kigen": best-before date; the Japanese frames these notices with long dashes.

@@ -456,6 +456,34 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | C08000:110:07 | C08004:000:22 | "And so, we took (we've taken) the photo, and we're all fired up! // Everyone, to your posts!" (Boku, then Taiyo) |
 | C08004:000:06 | C08004:000:16 | the skipper's "For the memory of everyone's youth!" / the chorus "For everyone's summer vacation memories!" |
 | A03200:042:09 | A03200:044:09 | Day 28: "this time we won't meet up on the way" / Day 11: "first, wait for me in front of the post office" |
+| A04200:009:08 | I40001:000:00 | "a regular insect professor" (Uncle's medal line) / "I ended up an insect professor": same words |
+| B10200:011:02 | MEDA:002:020 | Kimiko's "still snow-white" / the Suntan medal's "Still Snow-White" |
+| A16200:001:12 | DIAC:484:000 | Taiyo "I put my all into beating you!" / the diary "He'd put his all into beating me" |
+| A03106:005:03 | A03106:005:04 | Aunt calls the cookie-tin toys "filthy old things"; Uncle takes offense (they were his gang's, UNSURE) |
+| A05200:014:00 | A08200:025:33 | Noa's goal of four more years of New Year money / "But I still get New Year money!" |
+| A10200:019:02 | D04000:005:05 | "Quit copying me!" (Taiyo, earlier Sayuri) |
+| A17000:000:00 | B23100:001:00 | Taiyo's "when it counts, I come through!" |
+| A16200:002:00 | B19000:000:02 | Taiyo's "I see you in a new light" |
+| B01000:001:00 | B10000:007:00 | the steelworks built on reclaimed land (Taiyo / Grandma); also I40010:000:01 |
+| B01000:005:01 | B10000:006:00 | horseshoe crabs once lived on the beach / they died in the reclamation |
+| B02100:005:00 | B02100:009:02 | the sandcastle talk, Taiyo's side and Kimiko's |
+| A14200:003:01 | A15000:017:00 | Kimiko's "outrageous secret" is the shared closet (also A14200:001:01, A14200:002:00) |
+| A04200:012:00 | B17000:004:15 | Boku delivers the letters he took at the post office (also A05200:008:00, A14200:000:00) |
+| B24201:003:01 | B26201:009:00 | Mr. Yoshida's "Your imagination, your imagination" (as Aunt's A06200:011:04) / Pettan quotes it at the bon dance |
+| D03000:001:00 | D21000:000:06 | the signs end "...is what it says, but I can't read hard kanji yet...": same tag |
+| D06000:004:00 | F19000:000:00 | staring at tree-stump rings makes Boku dizzy, then "after all" |
+| B10200:008:02 | B10200:010:02 | Uncle's "...Is what X told me" tag (Mayumi, Aunt Kayo, Grandma): one shape |
+| B08000:007:01 | F11000:000:00 | Taiyo: maybe one more sumo-bug tree on Tonari Island / Boku finds it |
+| C08000:115:00 | C08000:126:00 | Pettan fears Taiyo will bring out "that" hard shell / Taiyo's hermit crab |
+| C08000:130:03 | C08002:016:30 | the secret passage for the champion / "we're gonna tell you our secret" |
+| C08000:159:07 | C08000:133:00 | "take it from me with your own strength" / Pettan hands over Station 21 |
+| F03100:000:00 | F04000:004:00 | the back-side sea line on two islands: word-identical |
+| B03200:002:00 | B03200:004:00 | Kimiko's "The summer sea at night gives me a kind of restless feeling in my chest." opener, three times |
+| C08001:010:00 | C08003:010:01 | Junior's "...is what big brother keeps saying" frame at all three contests; Pettan's own lines (C08001:011, C08002:011, C08003:011) word-identical to what Junior quotes |
+| C08001:016:26 | C08003:016:26 | the closing formulas mirror the openings (C08001:014:00, C08002:014:00, C08003:014:00) |
+| B11000:012:01 | A03200:039:01 | Kimiko is moved that Boku didn't cheat and "told everyone" |
+| B10001:001:00 | B12000:009:00 | Boku reads the Shimanami nameplate / doesn't recognise the name on the family grave |
+| B05200:019:11 | B05200:047:00 | Mr. Yoshida could tell from the brats being worked up / the brothers say so |
 
 ## 6. Tone notes
 
@@ -661,3 +689,41 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAS:029:000 | umazura ('horse face') sounds like umai ('tasty'): 'sounds delicious, I'm happy'; English: mare / marvelous, still about tasting good | A horse-face fish? Sounds like a mare-velous dinner. I'm happy! | adapted |
 | FISH:025:000 | the Japanese says shiira has nothing to do with the coelacanth (shiirakansu), a sound-alike; English uses the dolphinfish/dolphin mix-up. | A mahi-mahi, also called dolphinfish, but no relation to dolphins. Tough-skinned and a very strong swimmer. Sometimes it leaps out of the water. | adapted |
 | ITEM:007:000 | "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver". | "Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car? | adapted |
+
+### Map script, Days 30 to 32 (S09 B8), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A03106:005:06-07 | chinpunkanpun ("no idea, gibberish") split between Boku (chinpun) and Kimiko (kanpun); Grandma: "a nice combo" | "Beats..." / "...me." | adapted |
+
+### Map script, any day part 1 (S09 B8: A01000 to B02100), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A01200:003:00 | the swirl of naruto fishcake in an ad looks like a typhoon on the weather map | the fishcake named in the line | kept |
+| A01200:005:00 | kaigai ryokou, "a trip overseas" (literally "across the sea"): Uncle commutes by boat | "overseas trip" | kept |
+| A04200:018:02 | kankan-mushi heard as Kan Kan, the famous Ueno Zoo panda | "Kankan? Like the panda?" (kankan kept in Uncle's line) | kept |
+| A06000:006:11 | ushinoshita ("cow's tongue") sounds like beef tongue | "Its name sounds like beef tongue" | kept |
+| A06000:006:21 | bora (mullet) sounds like Boku | "Bora, mullet, sounds a bit like Boku" | kept |
+| A06000:006:27 | houbou (gurnard) and houbou ("all over"): this one is local | "Gurnards may live all over the place, but this one I caught right around here" | adapted |
+| A06000:006:29 | anago (conger eel) and kibinago (a sprat) sound alike: related? | conger / conga | adapted |
+| A06000:006:30 | the horse face (umazura) in the fridge | "A horse's face in the fridge would give you a fright, but a horse-face filefish is fine" | kept (locked name) |
+| B01000:003:00 | shima is "island" and "stripes": shimadai is the striped one | the Japanese word said in the line | adapted |
+| B01000:004:01 | kabutogani, "helmet crab": shaped like a helmet or a crab? | "Is a horseshoe crab shaped like a horseshoe? Or like a crab?" | adapted |
+
+### Map script, any day part 2 (S09 B9: B03200 to SYS14), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| B03200:002:00-02 | munasawagi (a stirring in the chest) sounds like a confession, "because of you", and turns out to be fright | "a kind of restless feeling in my chest" / "of course I'll get a fright!" | kept |
+| B03200:003:01 | munasawagi corrected to muneyake (heartburn) | "That's not a restless chest, that's heartburn!" | adapted |
+| B03200:004:01 | oboreru, to drown and to be lost in something | "drown in it" / "drown in the sea" | kept |
+| B05200:034:00-01 | biniiru hoosu (a vinyl hose) for daaku hoosu (a dark horse) | "a garden hose" / "don't you mean a dark horse?" | adapted |
+| B07000:002:06 | Boku has been taking the shop's own empties to sell back to it | left unsaid | kept |
+| B12000:000-009 | every family name on the graves holds shima ("island"); Boku doesn't know his own, Shimanami | names kept | kept |
+| B19000:001:00 | houki (abandoned) / houki (broom) | "Someone swept off and left a broom behind here..." | adapted |
+| C08000:118:02 | porishii (policy) answered with oishii (tasty) | "How's it different from a popsicle?" | adapted |
+| C08000:126:07-11 | the champion "bug" is a hermit crab, which isn't a bug | literal | kept |
+| C08003:006:09 | kojin (one person) turned into kochuu (one bug) | "singles contest" / "single-bugs contest" | adapted |
+| D03000:001:00, D21000:000:06 | a stiff sign read out in full, then "I can't read hard kanji yet" | literal | kept |
+| D08000:002:01 | suihou ni kisu (to turn to foam: come to nothing), of water that really flowed away | "It truly went down the drain, as they say." | adapted |
+| D08000:016:04-05 | the clever dog's answer is one bark; she barks five times | literal | kept |
+| F01000:003:00 | the quarry sign notices you're already inside and gives up: gyafun | "...Argh, got me!" | kept |
+| H06000:001:00 | the summit sign: only idlers or go-getters climb this far | literal | kept |

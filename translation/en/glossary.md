@@ -28,6 +28,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | kodomo zenin | label | All the Kids | C08005:001:10 | crowd label |
 | joshi nimei / sannin | label | The Girls / All Three | E01201:000:24 | crowd labels (bible, section 2) |
 | inu | label | Dog | B10000:026:01 | Ultra before Boku reads the kennel |
+| shiroi inu | label | White Dog | D08000:016:01 | Vivian's label (the Shiroyas' white dog), as "Dog" for Ultra (S09 B9) |
 | minna / zenin | label | Everyone | A03101:005:07 | crowd label (bible, section 2) |
 | ojichan / ojisan (to an unrelated man) | address | mister | B05000:032:03 | Boku to Mr. Yoshida and other men who are not family; family stays "Uncle" |
 | sendou-san / senchou-san | address | the boatman / the captain | A06000:002:40 | Aunt says sendou (boatman), Mame senchou (captain); both mean the skipper, Seventy-Five |
@@ -62,6 +63,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | kyoufu no daiou | nickname | the King of Terror | DIAC:137:000 | Boku's name for Sis |
 | musimusi hakase | nickname | Professor Bug-Bug | DIAC:792:000 | what Boku calls himself after the insect medal |
 | mon-keshi hakase | nickname | Professor Rubber-Monster | DIAC:800:000 |  |
+| konchuu hakase | title | insect professor | A04200:009:08 | Uncle's praise for the top insect medal; the same words in the insect ending (I40001:000:00) (S09 B8) |
 | Kamekichi / Super Kametaro / Kimiko (turtles) | animal names | Kamekichi, Super Kametaro, Kimiko | DIAC:068:000 | the giant turtle's name, chosen at A03000:037:07 (kame = turtle); kept as names, the choice row must match |
 | Jumbo-kun / Janbo-kun | item (named) | Jumbo | INSE:004:005 | the big bug-storage case; -kun dropped (INSE, KAGO, JUMB) |
 
@@ -301,6 +303,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | maimai(-kaburi) | insect (sumo species) | Snail Hunter | BASE:014:014 |  |
 | harabiro(-kamakiri) | insect (sumo species) | Asian Mantis / Giant Asian Mantis | BASE:014:016 |  |
 | oo-kama(kiri) | insect (sumo species) | Chinese Mantis | BASE:014:017 |  |
+| toreeningu jimu | game | the training gym | C08000:120:02 | where the training gear stands, above the bug cage (C08000:122:02) (S09 B9) |
 | kuwagata / kamikiri / batta | insects | stag beetle / longhorn beetle / hopper | FAVO:001:000 | "hoppers" in the sort menu (JUMB:001:002) |
 
 ## Festivals and cultural terms
@@ -326,6 +329,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | ryuujin-sama | religion | the Dragon God (of the sea) | SYS14:004:02 | |
 | Ryuuguu-jou | folklore | the Dragon Palace | A03200:017:06 | |
 | oni | folklore | ogres (oni) | A03200:017:06 | |
+| komainu | shrine | komainu, the shrine's guardian dogs | D18000:001:00 | a pair, A and Un (open and closed mouth); glossed once (S09 B9) |
 | Inaba no shiro-usagi | folklore | the White Hare of Inaba | A03000:040:09 | sharks once called "wani" |
 | senryuu | poetry | a senryu (comic verse) | B10000:005:00 | glossed "a senryu, a little comic poem" |
 | fuka / wani | animal | fuka, wani (old words for sharks) | A03000:040:02 | fuka left bare, Taiyo says "same, sharks" (harusame pun); Grandma glosses wani as crocodiles / sharks (A03000:040:09) |
