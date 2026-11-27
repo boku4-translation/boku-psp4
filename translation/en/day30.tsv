@@ -1,105 +1,130 @@
 id	speaker	text
-A03007:005:00		
-A03007:005:01		
-A03007:005:02		
-A03007:005:03		
-A03106:005:00		
-A03106:005:01		
-A03106:005:03		
-A03106:005:04		
-A03106:005:05		
-A03106:005:06		
-A03106:005:07		
-A03106:005:08		
-A03106:005:09		
-A03200:014:02		
-A03200:014:03		
-A03200:014:04		
-A03200:014:05		
-A03200:014:06		
-A03200:014:07		
-A03200:014:08		
-A03200:014:09		
-A03200:014:10		
-A03200:021:00		
-A03200:021:01		
-A03200:021:02		
-A03200:021:03		
-A03200:021:04		
-A03200:021:05		
-A03200:021:06		
-A03200:021:07		
-A03200:021:08		
-A03200:021:09		
-A04200:009:00		
-A04200:009:02		
-A04200:009:04		
-A04200:009:06		
-A04200:009:08		
-A04200:009:09		
-A07200:000:00		
-A07200:000:02		
-A07200:000:04		
-A07200:000:06		
-A07200:000:08		
-A07200:000:09		
-A16200:001:00		
-A16200:001:01		
-A16200:001:02		
-A16200:001:03		
-A16200:001:04		
-A16200:001:05		
-A16200:001:06		
-A16200:001:07		
-A16200:001:08		
-A16200:001:09		
-A16200:001:10		
-A16200:001:11		
-A16200:001:12		
-A16200:001:14		
-A16200:001:15		
-B05200:000:00		
-B05200:000:01		
-B05200:000:02		
-B05200:000:03		
-B05200:001:09		
-B05200:001:11		
-B05200:001:12		
-B05200:029:00		
-B05200:029:01		
-B05200:029:03		
-B05200:029:05		
-B05200:029:07		
-B05200:029:08		
-B05200:029:10		
-B05200:029:11		
-B05200:029:12		
-B05200:029:13		
-B05200:029:14		
-B10000:004:00		
-B10000:004:01		
-B10000:004:02		
-B10200:011:00		
-B10200:011:02		
-B10200:011:04		
-B10200:011:06		
-B10200:011:08		
-B10200:011:09		
-B10200:011:10		
-B10200:011:11		
-B10200:011:12		
-B10200:011:13		
-B11000:013:00		
-B11000:013:01		
-B11000:013:02		
-B17000:003:00		
-B17000:003:01		
-B17000:003:02		
-B17000:003:03		
-B17000:003:04		
-B17000:003:05		
-D08001:006:00		
-D08001:006:01		
-D08001:006:02		
-D08001:006:03		
-D08001:006:04		
+A03007:005:00	Uncle	That fellow at Shiomachi Pier's gone and gotten all fired up.
+# NOTE shiomachi sanbashi, the skipper named by his pier, as A03012:005:11
+A03007:005:01	Aunt	About what?
+A03007:005:02	Uncle	He's hanging around the pier with a camera and a tripod.
+# NOTE callback: the tripod (C08004:000:01) and the group photo (C08004:000:06)
+A03007:005:03	Grandma	Whatever for, I wonder?
+A03106:005:00	Taiyo	In the end... there wasn't any suigun treasure, huh.
+A03106:005:01	Uncle	Huh? You guys didn't find anything?
+A03106:005:03	Aunt	Just old menko cards and stuff. Filthy old things.
+# NOTE callback: the cookie tin of old toys (F08000:000:07); the uncle takes it personally (:04-:05), a hint the toys were his gang's (bible Callbacks)
+A03106:005:04	Uncle	Hey, that's a pretty harsh way to put it.
+A03106:005:05	Taiyo	Huh? Why are you getting mad, Honored Father?
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+A03106:005:06	Boku	Beats...
+A03106:005:07	Kimiko	...me.
+# JOKE chinpunkanpun ("no idea, it's all gibberish") split between Boku (chinpun) and Kimiko (kanpun); Grandma calls them a nice combo (:08). English splits "Beats me" the same way
+A03106:005:08	Grandma	What a nice combo.
+A03106:005:09	Everyone	Ahahaha.
+A03200:014:02	Grandma	Boku, tonight's the last of our evening prayers, isn't it.
+# NOTE callback: "Thank you for helping with the prayers every night!" (A03200:015:02); the last night of Grandma's tale (bible 4.1)
+A03200:014:03	Boku	Yeah, it is.
+A03200:014:04	Grandma	By the way, all through these prayers, // Grandpa was right there beside you the whole time. // Did you notice?
+A03200:014:05		I noticed{n}I didn't know{n}Beside you too, Grandma
+# NOTE choice: three options, order kept; the third turns the question back on her ("there was someone beside you too")
+A03200:014:06	Grandma	That's right. // There were about five of them, weren't there.
+A03200:014:07	Grandma	Oh, that was just a joke, you know.
+# NOTE callback: "A lie and a joke are different things" (B10000:023:04), bible Callbacks
+A03200:014:08	Boku	I know.
+A03200:014:09	Grandma	Oh my? // So now you can play the straight man to my jokes.
+# NOTE boke to tsukkomi, the comedy pair (bible tone notes); callback: "So you already get jokes." (B10000:023:02)
+A03200:014:10	Grandma	But really, Grandpa is watching you from somewhere.
+A03200:021:00	Aunt	Boku, did you write lots in your picture diary?
+A03200:021:01	Boku	Hmm, I didn't get a medal.
+# NOTE the medal reviews (A03200:021, A04200:009, A07200:000, B05200:029, B10200:011): one reply per medal tier, as the Medals screen (MEDA)
+A03200:021:02	Aunt	Aw, what a letdown.
+A03200:021:03	Boku	Silver medal, of course.
+A03200:021:04	Aunt	Well, you did pretty well.
+A03200:021:05	Boku	I made it all the way to the gold medal!
+A03200:021:06	Aunt	Wow, you worked that hard on it? // That's amazing!
+A03200:021:07	Boku	I won the diamond medal!
+A03200:021:08	Aunt	Really? That's so amazing, Boku. // I got to be there for a historic moment. // I'm so happy!
+A03200:021:09	Aunt	Keep at anything and it makes you strong, you know.
+# NOTE keizoku wa chikara nari, "persistence is strength", said plainly; callback: Aunt's "write in your picture diary right away" (A03200:025:00)
+A04200:009:00	Uncle	Kiddo, how far did you get with your bug collecting this summer?
+A04200:009:02	Uncle	I see. That's too bad.
+A04200:009:04	Uncle	Ooh, you worked hard!
+A04200:009:06	Uncle	Wow, that's something. // I see you in a new light!
+A04200:009:08	Uncle	What! That makes you a regular insect professor! // You did it, kiddo!
+# NOTE konchuu hakase, "insect professor": the same words in the insect ending (I40001:000:00); the diary's "Professor Bug-Bug" (DIAC:792)
+A04200:009:09	Uncle	Well, in anything, trying hard is what counts most.
+A07200:000:00	Grandma	Boku, how many empty bottles did you pick up this summer?
+A07200:000:02	Grandma	I see. // You'll have to try a little harder.
+A07200:000:04	Grandma	Hmm, well, // you tried harder than I'd have guessed.
+A07200:000:06	Grandma	What? // Why, that's wonderful. Is it true? // You can do it when you try.
+A07200:000:08	Grandma	What? Is it true? // Why, that's wonderful. // I see you in a new light. Bravo, bravo!
+A07200:000:09	Grandma	Well, in anything, trying hard is the best thing.
+# NOTE same thought as Uncle's A04200:009:09
+A16200:001:00	Taiyo	Kiddo, this summer... // what did you put your all into?
+# NOTE callback: the choice that picks the Day 32 epilogue (I40000-I40011), bible Callbacks
+A16200:001:01		Just then, I thought back a little over what I'd done that summer, // going by the colors of the medals I'd won... // What I had put my all into, that summer, was...
+A16200:001:02	Boku	Writing lots in my picture diary!
+A16200:001:03	Boku	Collecting bugs!
+A16200:001:04	Boku	Catching lots of different kinds of fish!
+A16200:001:05	Boku	Collecting lots of Rubber-Monsters!
+A16200:001:06	Boku	Winning the bug sumo contest!
+A16200:001:07	Boku	Learning lots of passwords!
+A16200:001:08	Boku	Picking up lots of empty bottles!
+A16200:001:09	Boku	Getting a really good tan!
+A16200:001:10	Boku	Getting a high score on the 50-yen game!
+A16200:001:11	Boku	I didn't put my all into anything.
+A16200:001:12	Taiyo	I see... // But not me! // I put my all into beating you!
+# NOTE the diary DIAC:484 "Taiyo was crying. He'd put his all into beating me"; played straight (bible tone notes)
+A16200:001:14	Taiyo	From tomorrow on, sniff... sniff... // it's gonna be lonely!
+A16200:001:15	Taiyo	From tomorrow on... sniff... it's gonna be lonely.
+B05200:000:00	Seventy-Five	So today's the day I say goodbye to that brat, huh. // That's sad...
+# NOTE farewell, played straight under the insults (bible tone notes)
+B05200:000:01	Boku	Huh? I'm right in front of you.
+B05200:000:02	Seventy-Five	Boy, what a really infuriating brat! // You gave me a scare.
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8), with "really" as C05000:005:02; callback: his first "Yo, brat!" (C05000:001:00)
+B05200:000:03	Seventy-Five	Still... how infuriating.
+B05200:001:09	Sayuri	Are you going home tomorrow, maybe?
+B05200:001:11	Mr. Yoshida	Aww, you're going home? // We've known each other a long time, so that's sad. // Take care of yourself, and study hard.
+# NOTE callback: "Kiddo, you can come by and play every day." (B05000:037:09); "a long time" is a month, his joke
+B05200:001:12	Boku	Okay. You two be happy together!
+B05200:029:00	Pettan	Kiddo, how many Rubber-Monsters did you collect?
+B05200:029:01	Junior	Collect?
+B05200:029:03	Pettan	Huh, that turned out kinda lame.
+B05200:029:05	Junior	Hmm, pretty impressive, // but just a little short.
+B05200:029:07	Pettan	Whoa, seriously, that's way too many.
+B05200:029:08	Junior	You collected a whole lot.
+B05200:029:10	Pettan	For real! // Then you've got almost every Rubber-Monster in the world!
+B05200:029:11	Junior	You collected so, so many! // I'm in awe!
+B05200:029:12	Pettan	You're the only one I'll ever admit I lost to, kiddo!
+B05200:029:13	Pettan	Don't you forget us brothers either.
+B05200:029:14	Junior	Don't forget us.
+B10000:004:00	Grandma	Boku, come again next year, won't you.
+B10000:004:01	Boku	Okay. // Grandma, you come here again next year too.
+B10000:004:02	Grandma	Oh, but I live here, you know.
+# NOTE callback: bible Callbacks B10000:004:00/:02; Boku's slip played as the joke it is
+B10200:011:00	Kimiko	Boku, how tanned did you get this summer?
+B10200:011:02	Kimiko	Hmm, it's true, // you're still snow-white.
+# NOTE masshiroke, the Suntan medal's lowest level "Still Snow-White" (MEDA:002:020)
+B10200:011:04	Kimiko	Yes, you look fairly manly... // just a little bit nice.
+B10200:011:06	Kimiko	Yes! You're all dark! // Manly, and a little bit nice... // Oh! I don't mean it that way... // Huh? What is this feeling?
+# NOTE callback: the diary "Kimiko says she has a funny feeling" (DIAC:176, 486)
+B10200:011:08	Kimiko	Yes, you're really dark! // Manly, and I like it.
+# NOTE callback: Taiyo heard she likes boys who are way more tanned (B23100:002:02), bible Callbacks
+B10200:011:09	Boku	...Kimiko, do you like me?
+B10200:011:10	Kimiko	Huh? I'd never say such a thing... // Huh-uh? Did I just let it slip?
+B10200:011:11	Boku	Yeah. Really?
+B10200:011:12	Kimiko	Waaah...
+B10200:011:13	Kimiko	Even I got a little bit tanned, you know.
+B11000:013:00	Aunt	Boku, will you come again next year?
+# NOTE callback: Noa's "If you come next year too" (A08200:019:04)
+B11000:013:01		Yeah!{n}Hmm...{n}No way
+# NOTE choice: three options, order kept; the reply (:02) answers all three
+B11000:013:02	Aunt	Good, good. // Nice and honest!
+B17000:003:00	Postal Beard	Oh? You're still here.
+B17000:003:01	Boku	Yeah. I've decided to live here.
+B17000:003:02	Postal Beard	Huh?
+B17000:003:03	Boku	Nice to meet you!
+B17000:003:04	Postal Beard	...Uh, y-yes. // Nice to meet you too.
+B17000:003:05	Boku	You can take a joke, mister. // That's why I really like you.
+# NOTE callback: Grandma's lie-versus-joke lesson (B10000:023:04), bible Callbacks
+D08001:006:00	Mayumi	Oh? You're still over here? // When are you going home?
+D08001:006:01	Boku	I'm going home tomorrow.
+D08001:006:02	Mayumi	Will you come again next year?
+D08001:006:03	Boku	Yeah! // ...Oh, I don't know.
+D08001:006:04	Mayumi	Then if you can come next year, // let's meet again.
