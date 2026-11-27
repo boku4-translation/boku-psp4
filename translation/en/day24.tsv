@@ -1,34 +1,47 @@
 id	speaker	text
-A03000:037:02		
-A03000:037:03		
-A03000:037:04		
-A03000:037:05		
-A03000:037:06		
-A03000:037:07		
-A03000:037:08		
-A03200:043:02		
-A03200:043:03		
-A03200:043:04		
-B05000:016:11		
-B05000:016:12		
-B05000:017:11		
-B05000:017:12		
-B05000:017:13		
-B05000:018:11		
-B05000:018:12		
-B05000:018:13		
-B05000:018:14		
-B05000:018:15		
-B05000:019:11		
-B05000:019:12		
-B05000:019:13		
-B05000:019:14		
-B05000:019:15		
-B05000:019:16		
-B05000:019:17		
-C08000:112:00		
-C08000:112:01		
-C08000:112:02		
-C08000:112:03		
-C08000:112:04		
-C08000:112:05		
+A03000:037:02	Boku	In the sea on the back side of this island, // I met a great, great big turtle.
+A03000:037:03	Aunt	Is that so? // Did Mr. Turtle say anything?
+# NOTE kame-chan, Aunt's cute name for the turtle; "Mr. Turtle" keeps the play-pretend
+A03000:037:04	Uncle	H-hey, that question's a bit of a stretch.
+A03000:037:05	Aunt	Huh? You think so?
+# NOTE callback: the diary's poem captions "Aunt can talk with <turtle>" (DIAC:688-690)
+A03000:037:06		Give the turtle a name.
+A03000:037:07		Kamekichi{n}Super Kametaro{n}Kimiko
+# NOTE choice: three options, order kept; names as the glossary and the diary (DIAC:068-070, 378-380, 688-690). JOKE kame is "turtle": Kamekichi and Kametaro are classic pet-turtle names; the third names it after Kimiko
+A03000:037:08		Right after dinner, try writing in your picture diary. // The turtle's name will show up.
+A03200:043:02	Aunt	Hey, what were you all doing under the bridge today?
+A03200:043:03	Taiyo	Huh, how'd you know?
+A03200:043:04	Aunt	My yokai antenna went ping-ping, that's how!
+# JOKE youkai antena, Kitaro's hair that stands up when ghosts are near (GeGeGe no Kitaro); Aunt claims a spook-sensor for her kids' secrets. "yokai antenna" with the sound pipi as "ping-ping"
+B05000:016:11	Mr. Yoshida	The pond water... flowed off to who knows where...
+# NOTE callback: Grandma's senryu "The pond's water... drained out, flowed away, and now it's gone." (B10000:005:00), the same shape
+B05000:016:12	Boku	I know where it went! // It flowed into the cave. // ...Huh? Then the lower part of that cave... // is it all flooded now, so nobody can get through?
+B05000:017:11	Mr. Yoshida	Want me to tell you the hints from before again?
+B05000:017:12	Mr. Yoshida	Okay, here goes. // A small grave with a view of the Spirit Tree... Something floating on the sea... An old poem written on a stone... // The bank of the Milky Way... The rocky peak at the very edge of the world... // That's all of them! // But there's not much time left, so you might not make it, huh.
+# NOTE the five hints, word-identical at B05000:018:11 (bible Callbacks); they match the five map dinners (A03200:062:02, A03200:060:02, A03200:058:02, A03200:057:02, A03200:056:02)
+B05000:017:13	Mr. Yoshida	I see. Then I won't say them.
+B05000:018:11	Mr. Yoshida	Okay, like I promised, here are the hints for collecting the maps. // A small grave with a view of the Spirit Tree... Something floating on the sea... An old poem written on a stone... // The bank of the Milky Way... The rocky peak at the very edge of the world... // Now then, it's a bit long. Think you can remember it all?
+# NOTE the hint list word-identical to B05000:017:12
+B05000:018:12	Boku	But I already got them all.
+B05000:018:13	Mr. Yoshida	What! // Well, you sure worked hard. // Guess I worried for nothing...
+# NOTE "Guess I worried for nothing" as B05000:019:13
+B05000:018:14	Boku	Aww, I don't understand what any of it means!
+B05000:018:15	Mr. Yoshida	Then, so you don't forget, // write it down in your info notes. // Look at it now and then and think it over. // It's important.
+# NOTE jouhou memo, "info notes" (glossary): the sub-screen notes
+B05000:019:11	Mr. Yoshida	You might have heard it from somebody already, // but when I was a kid, I looked into the suigun maps too.
+# NOTE callback: Mayumi's tip (D08001:012:00); Kimiko's gossip, he was in the parents' detective gang (B03000:019:00)
+B05000:019:12	Boku	But I've got them all already. // I worked hard and found every map.
+B05000:019:13	Mr. Yoshida	Heh, that's something... // Guess I worried for nothing.
+B05000:019:14	Boku	Really? Then I'd like you to tell me all kinds of things... // Summer vacation's almost over, // and I'm stuck 'cause I can't find all the maps...
+B05000:019:15	Mr. Yoshida	So that's how it is. // Then come back here tomorrow around this time. Don't forget. // I'll give you a little hint.
+B05000:019:16	Boku	Okay, got it, mister.
+B05000:019:17	Mr. Yoshida	But if I'm too busy to keep you company, sorry.
+C08000:112:00	Taiyo	The bug sumo team contest is finally tomorrow! // And the day after that, the singles contest is waiting too.
+# NOTE callback: the 25th and 26th (C08005:001:29, B05200:037:00)
+C08000:112:01	Junior	Listen, everybody, there's hardly any time left to get ready!
+C08000:112:02	Pettan	And so, today in the daytime, // everybody's getting together here for training camp.
+# NOTE gasshuku, "training camp" (glossary)
+C08000:112:03	Kimiko	This is kind of exciting.
+C08000:112:04	Mame	Sure is!
+C08000:112:05	Taiyo	And with that, we're fired up again today! // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8)
