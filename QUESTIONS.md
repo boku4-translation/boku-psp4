@@ -196,3 +196,26 @@ On Day 5 Boku answers Kimiko's hello with "un, konnichiwa" ("yeah, hello"), noti
 - **B.** Keep a poop word: "Yeah, h-hi... poo... I mean, hello! Ah! I said 'poo'!" Closer to the original word, but the slip is made up rather than heard.
 
 Why it matters: one line, but it is Boku's first meeting with Kimiko and the start of "I might not be good with girls".
+
+### Q23. The kids' nickname for Sayuri, "Bijin-chan"
+The kids secretly call the shop's Sayuri "Bijin-chan", literally "Miss Beauty" (bijin, a beautiful woman, plus the cute -chan). Three lines use it (A03000:038:03, C03000:004:06, C01000:005:00).
+- **A.** "Pretty Lady" (the S09 draft): a kid's nickname, plain English.
+- **B.** "Miss Beautiful".
+- **C.** Keep "Bijin-chan" with a one-time gloss, like Kayo-chan (D-009.5).
+
+Why it matters: three lines, but it is how the kids talk about her behind her back, and the nickname should sound like children made it up.
+
+### Q24. The cheer "ei ei oo"
+Before setting off, the kids shout "ei, ei, oo!", a traditional rallying cry (E01201:000:27; a stretched version at C08001:016:27 and C08003:016:27). The glossary had "Hip, hip, hooray!", which the draft follows, but that celebrates something already done.
+- **A.** "Let's go!" (the stretched version: "Let's... let's... let's go!"). Every S09 translator who met it preferred this.
+- **B.** "Hip, hip, hooray!" (the draft as it stands).
+- **C.** "One, two, three, go!"
+
+Why it matters: three lines, and the cheer is the Boys' Alliance's battle cry.
+
+### Q25. The ferry's departure call (lock)
+The skipper's call each time the ferry leaves is now drafted as "Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!" (and "...departing Acchi Island Port!"), C05000:001:11 and D01000:001:07. It names the ship, which the old glossary line left out. "Ogo" is our reading of the ship's name and is not certain.
+- **A.** Approve this wording; it goes into `locked.tsv` in S11 with the other catchphrases (D-009.8).
+- **B.** Drop the ship's name: "Right then! Kazenoura Shipping, departing Shiomachi Pier!"
+
+Why it matters: it is heard on every ferry ride, so it is worth fixing once.
