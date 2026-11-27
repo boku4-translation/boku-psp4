@@ -326,7 +326,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Ryuuguu-jou | folklore | the Dragon Palace | A03200:017:06 | |
 | oni | folklore | ogres (oni) | A03200:017:06 | |
 | Inaba no shiro-usagi | folklore | the White Hare of Inaba | A03000:040:09 | sharks once called "wani" |
-| senryuu | poetry | a senryu (comic verse) | B10000:005:00 | |
+| senryuu | poetry | a senryu (comic verse) | B10000:005:00 | glossed "a senryu, a little comic poem" |
+| fuka / wani | animal | fuka, wani (old words for sharks) | A03000:040:02 | fuka left bare, Taiyo says "same, sharks" (harusame pun); Grandma glosses wani as crocodiles / sharks (A03000:040:09) |
 | kahi | monument | the poem stone | A03200:058:03 | poem by "Tsukabe Yaa" (UNSURE: joke pen-name) |
 | oshikake nyoubou | idiom | "barging in as his wife" | D04000:000:00 | Sayuri's plan |
 | Zenin shuugou | TV | "Everyone, assemble!" | A03112:006:00 | parody of the 1970s-80s TV variety show opening ("It's eight o'clock! Everyone assemble!"); E06200:000:04 too |
@@ -388,7 +389,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | cha-cha-n-ga-chan | rhythm | "cha-cha, cha-CHAN" | B25201:005:01 | three claps in the dance |
 | pinpon panpon | chime | "ding-dong-ding-dong" | A03000:023:08 | PA announcement |
 | ei ei oo | cheer | "Hip, hip, hooray!" (UNSURE: "Let's go!") | E01201:000:27 | |
-| yoisho | effort | "Heave! Ho!" | G07000:000:06 | |
+| yoisho | effort | "Heave-ho" | G07000:000:06 | one "heave-ho" per yoisho (S09 B6); the chant grows from two voices to everyone (G07000:000:06-10) |
 | kankan | sound | "clang clang" | A04200:018:03 | kankan-mushi |
 | gaburi / pakkuri | sound | "gulp" | B25000:007:00 | |
 | mozomozo | motion | wriggling, twitching | A15000:009:00 | Noa asleep |

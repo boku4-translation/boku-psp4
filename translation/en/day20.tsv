@@ -1,163 +1,220 @@
 id	speaker	text
-A03000:036:02		
-A03000:036:03		
-A03000:036:04		
-A03000:036:05		
-A03000:036:06		
-A03000:036:07		
-A03000:036:08		
-A03000:036:09		
-A03006:011:00		
-A03006:011:01		
-A03006:011:02		
-A03006:011:03		
-A03106:012:00		
-A03106:012:01		
-A03106:012:02		
-A03106:012:03		
-A03106:012:04		
-A03106:012:05		
-A03106:012:06		
-A03106:012:07		
-A03106:012:08		
-A03200:022:00		
-A03200:023:00		
-A03200:024:00		
-A03200:025:00		
-A03200:026:00		
-A07200:006:00		
-A07200:007:00		
-A07200:008:00		
-A07200:009:00		
-A07200:010:00		
-A07200:010:01		
-A15000:000:00		
-A15000:000:01		
-A15000:000:02		
-A15000:001:00		
-A15000:002:00		
-A15000:003:00		
-A15000:004:00		
-A15000:004:01		
-A15000:004:02		
-B05000:020:11		
-B05000:020:12		
-B05000:020:13		
-B05000:021:11		
-B05000:021:13		
-B05000:021:14		
-B05000:022:11		
-B05000:022:12		
-B10000:005:00		
-B10000:006:00		
-B10000:007:00		
-B10000:008:00		
-B10000:009:00		
-B11000:014:00		
-B11000:015:00		
-B11000:016:00		
-B11000:017:00		
-B11000:018:00		
-B16200:000:00		
-B16200:000:02		
-B16200:000:03		
-B16200:000:04		
-B16200:000:05		
-B16200:000:06		
-B16200:000:08		
-B16200:000:09		
-B16200:000:10		
-B16200:000:11		
-B16200:000:12		
-B16200:000:13		
-B16200:000:14		
-B16200:000:15		
-B16200:000:16		
-B16200:000:17		
-B16200:000:18		
-C01000:002:00		
-C01000:002:01		
-C01000:002:02		
-C01000:003:00		
-C01000:003:01		
-C01000:004:00		
-C01000:004:01		
-C08000:091:00		
-C08000:092:00		
-C08000:093:00		
-C08000:094:00		
-C08000:113:00		
-C08000:113:01		
-C08000:113:02		
-F08000:000:00		
-F08000:000:01		
-F08000:000:02		
-F08000:000:03		
-F08000:000:04		
-F08000:000:05		
-F08000:000:06		
-F08000:000:07		
-F08000:000:08		
-F08000:000:09		
-F08000:000:10		
-F08000:000:11		
-F08000:000:12		
-F08000:000:13		
-F08000:000:14		
-F08000:000:15		
-F08000:000:16		
-F08000:000:17		
-F08000:000:18		
-F08000:000:19		
-F08000:000:20		
-F08000:000:21		
-F08000:000:22		
-F24000:000:00		
-F24000:000:02		
-F24000:000:03		
-F24000:000:05		
-F24000:000:06		
-F24000:000:07		
-F24000:000:08		
-F24000:000:09		
-F24000:000:10		
-F24000:000:11		
-F24000:000:12		
-F24000:000:13		
-F24000:000:14		
-F24000:000:15		
-F24000:000:16		
-F24000:000:17		
-F24000:000:18		
-F24000:000:19		
-F24000:000:20		
-F24000:000:21		
-F24000:000:22		
-F24000:000:23		
-F24000:000:24		
-F24000:000:27		
-F24001:000:00		
-F24001:000:01		
-G01000:004:00		
-G01000:004:01		
-G01000:004:02		
-G03000:015:00		
-G03000:015:01		
-G03000:015:02		
-G03000:015:03		
-G03000:015:04		
-G03000:015:05		
-G03000:015:06		
-G03000:015:08		
-G03000:015:09		
-G03000:015:10		
-G03000:015:11		
-G03000:015:12		
-G03000:015:13		
-G03000:015:14		
-G03000:015:15		
-G03000:015:16		
-G03000:015:17		
-G03000:015:18		
-G03000:015:19		
-G03000:015:20		
+A03000:036:02	Taiyo	Okay, today let's all go check out the spot on that map.
+A03000:036:03	Boku	Yeah, yeah. // Huh, where was it again?
+A03000:036:04	Uncle	Next to the cabbage field on Tonari Island!
+# NOTE callback: Uncle read the last map (A03200:056:14); Mame's "Everyone, assemble by Tonari Island's cabbage field!" (B03000:018:220)
+A03000:036:05		Swim there by yourself? // Or go zooming over with Taiyo and the others?
+# NOTE byuun, "zoom" (glossary); the prompt for the choice at :06. Same frame at D06000:001:21
+A03000:036:06		Swim there myself{n}Zoom over with Taiyo
+# NOTE choice: two options, order kept; same second option at D06000:001:22
+A03000:036:07	Taiyo	Then we'll head over on our own too. Meet you there!
+# NOTE same words at D06000:001:23
+A03000:036:08	Taiyo	Then let's go together. // You coming too, Kimiko?
+# NOTE first sentence as D06000:001:24
+A03000:036:09	Kimiko	Yes, of course.
+A03006:011:00	Uncle	This is tasty. Why don't we take some next door? // Hashimoto's there in the daytime, too.
+# NOTE Uncle calls Sayuri by her family name, as A03000:038:07; the baby misunderstanding (bible 4.3): she has left (C01000:005:00)
+A03006:011:01	Aunt	She's not there anymore.
+A03006:011:02	Taiyo	Huh? What do you mean?
+A03006:011:03	Aunt	That's not for kids to worry about.
+A03106:012:00	Taiyo	Still, the last key for that cave... // where on earth could it be?
+# NOTE callback: Father's cave (A03201:012:06) and the door that needs a key (G03000:015:01)
+A03106:012:01	Aunt	Hmm, just listening to you, it all sounds so complicated... // it's giving me a headache.
+A03106:012:02	Uncle	...Ah!
+A03106:012:03	Aunt	What?
+A03106:012:04	Uncle	Hmm, something... // I almost remembered something about a key, but...
+# NOTE callback: the big old key in the storehouse (A03005:011:05); he runs for it at D06000:001:02
+A03106:012:05	Kimiko	What is it?
+A03106:012:06	Uncle	Hmm, I can't remember.
+A03106:012:07		At that moment, I too was beginning to remember something...
+A03106:012:08	Boku	What was it again?
+A03200:022:00	Aunt	When the pond water drained out, didn't you nearly drown? // Don't do anything too dangerous, okay?
+# NOTE placement: after the pond drains (G07000:000, Day 21)
+A03200:023:00	Aunt	This year's summer vacation is almost over too, huh... // Boku, do your best so you don't leave anything undone.
+A03200:024:00	Aunt	Boku, how's the Rubber-Monster collecting going? // They say there are lots of them at the bottom of the sea, // but I wonder why?
+# NOTE callback: Akkun's erasers thrown in the sea (C08000:167:02)
+A03200:025:00	Aunt	Boku, are you writing lots in your picture diary? // If something sticks in your mind, write it in your picture diary right away. // I think it'll change how you spend your summer vacation.
+# NOTE callback: Boku still keeps a picture diary 25 years later (I40000:000:02)
+A03200:026:00	Aunt	Boku, are there lots of bugs you haven't caught yet? // If you go there at a different time than usual, // you might meet some new bugs.
+A07200:006:00	Grandma	I hear the pond on Acchi Island is gone. // You know, that pond is called Acchi-ike. Acchi ike: "Go away!"
+# JOKE Acchi-ike (Acchi Pond) also reads acchi ike, "go away (over there)!", and the pond has gone away. D-009.10: the meaning is said in the line that jokes about it. Pair: Noa's pond gag (A15000:000:02)
+# NOTE placement: after the pond drains (G07000:000, Day 21)
+A07200:007:00	Grandma	Grandma's room is a little way off from the other rooms, // so sometimes I don't notice when dinner's ready. // Well? Isn't that a terribly sad story...
+A07200:008:00	Grandma	Grandma's room is a little way off from the other rooms, // so when autumn comes near and it gets quiet around here, I can hear the insects singing. // Well? Aren't you jealous...
+# NOTE first sentence word-identical to A07200:007:00; the sad story and the enviable one share one frame
+A07200:009:00	Grandma	"On a long autumn night... // what does my neighbor do, I wonder..." // It's still summer, but the moon at night, at least, // already has a touch of autumn about it...
+# NOTE Grandma mixes "aki no yonaga" (the long autumn nights) into Basho's haiku "aki fukaki, tonari wa nani o suru hito zo" (deep autumn: my neighbor, what does he do?); kept as a quoted verse. Same verse word-identical at A07200:010:00
+A07200:010:00	Grandma	"On a long autumn night... // what does my neighbor do, I wonder..." // So, Boku, what were you doing?
+A07200:010:01	Boku	I was thinking, "But it's not autumn yet!"
+# JOKE Boku answers the poem's "what does the neighbor do?" literally, with a tsukkomi on the season; kept
+A15000:000:00	Manga Big Sis	Honored Mother looked all startled // and told me to go to Acchi Island and take a look at the pond. // What on earth is going on?
+# UNSURE Q20 Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
+# NOTE placement: after the pond drains (G07000:000, Day 21)
+A15000:000:01	Boku	Um...
+A15000:000:02	Manga Big Sis	She's not doing some gag like "Go pond-er it", is she?
+# JOKE ike ni ike ("go to the pond", with ike pond / ike go): Noa suspects her mother of a pun in the order itself. English: "go to the pond" becomes "go pond-er it", a pond pun on the same order. Pair to Grandma's Acchi-ike pun (A07200:006:00); the bible pairs the two
+A15000:001:00	Manga Big Sis	Come to think of it, when does the new term start at my school again... // Do you know, pardner?
+A15000:002:00	Manga Big Sis	Hmm, I can't come up with any good ideas. // Hey, pardner, show me your picture diary. // Got any material?
+A15000:003:00	Manga Big Sis	Hmm, I can't come up with any good ideas. // I just can't think of any love-story plots between two boys...
+# NOTE first sentence word-identical to A15000:002:00
+A15000:004:00	Boku	Big Sis, the stuff on your desk... // what are you making?
+A15000:004:01	Manga Big Sis	Oh, that? I draw the animation frames, // and shoot them one frame at a time on 8 mm film.
+A15000:004:02	Boku	Wow, so that's what they call high-tech, huh.
+B05000:020:11	Mr. Yoshida	Say, me and that lady... // how did we look to you, kiddo?
+B05000:020:12	Boku	...So-so, I guess.
+B05000:020:13	Mr. Yoshida	What's that supposed to mean?
+B05000:021:11	Boku	Hey, do you want Sayuri to come back?
+B05000:021:13	Boku	Hmm, I see.
+B05000:021:14	Mr. Yoshida	...Yeah, sort of.
+B05000:022:11	Boku	Hey, isn't Sayuri ever coming back?
+B05000:022:12	Mr. Yoshida	Ah, even if you ask me that, // I've got no idea at all.
+B10000:005:00	Grandma	"The pond's water... drained out, flowed away, and now it's gone." // How's that for a senryu, a little comic poem?
+# NOTE senryuu: in-line gloss (glossary); the verse is quoted as one line. Callback: Mr. Yoshida's "The pond water... flowed off to who knows where..." (B05000:016:11)
+# NOTE placement: after the pond drains (G07000:000, Day 21)
+B10000:006:00	Grandma	A while back, when they did the land reclamation work, // lots of horseshoe crabs died.
+B10000:007:00	Grandma	Around here, a while back, there was a big land reclamation project. // The factories across the sea were built then.
+# NOTE callback: the coast reclaimed 25 km out in one ending (I40010:000:01)
+B10000:008:00	Grandma	Around here, even in typhoon season, there's no real damage. // Well, I do bring the potted plants inside, of course.
+B10000:009:00	Grandma	Around here, we run short of water every summer. // So I save water on the potted plants too, and give them just a little at a time.
+B11000:014:00	Aunt	I heard from Mayumi that all the water drained out of the pond. // That must have given you a fright.
+# NOTE placement: after the pond drains (G07000:000, Day 21)
+B11000:015:00	Aunt	Clear skies again today. // The big thunderclouds over the sea look just like an octopus.
+B11000:016:00	Aunt	I do like laundry, // but some people take their shirts off inside out. // If I washed them like that, they'd probably just wear them inside out, I bet...
+B11000:017:00	Aunt	Today and tomorrow, the forecast says clear skies! // If the weather's this nice every single day, // who needs a weather forecast?
+B11000:018:00	Aunt	These hot days just keep coming, huh. Perfect for laundry, though.
+B16200:000:00		In the bamboo grove at night, there was a pale-skinned girl...
+# NOTE callback: the crescent-moon night (B16200:001:00, "a pale-skinned girl")
+B16200:000:02		Above the bamboo grove hung a big, round full moon, // and I could see wisps of torn cloud, blown by the night wind, // drifting quietly toward the peak of the eastern hills...
+# NOTE callback: the crescent moon over the same grove (B16200:001:02) and "wisps of torn cloud" (E06200:000:09); the full moon around the 20th (A03000:021:07)
+B16200:000:03	Boku	Is the princess really Princess Kaguya after all?
+# NOTE callback: Grandma's Princess Kaguya (A03000:021:06)
+B16200:000:04		While I was thinking that...
+B16200:000:05	Tomoko	Oh? Boku, what's the matter?
+B16200:000:06	Tomoko	It seems my family is short of money lately...
+# NOTE serious (bible tone notes): played straight. Callback: Aunt's "not rich like the Shiroyas" (A03105:006:06)
+B16200:000:08		It seemed Tomoko had been searching there for something she'd lost.
+B16200:000:09	Tomoko	It's my ruler set. I'm sure I dropped it around here.
+# NOTE callback: found at B27000:002:01, returned at C08000:011:00 (bible Callbacks)
+B16200:000:10	Boku	Huh. // But why don't you look in the daytime, when it's brighter?
+B16200:000:11	Tomoko	Because in the daytime, my father // is right next door, at the post office. // He'd find out I lost it, // and I... can't make him worry. // Hey, you didn't really think I was Princess Kaguya, out in the bamboo grove at night, did you?
+# NOTE callback: her worrier father practises diving in the bath (B03000:009:00); the post office is next to the bamboo grove (B03000:018:56)
+B16200:000:12	Boku	Huh! It's not like that, but... // the grown-ups said the number of kids at the secret base doesn't add up, // so I thought... // maybe one of the kids on this island has some mysterious secret?
+# NOTE "doesn't add up" as the skipper's recounts (C05000:010-015); keep the mystery (bible 4.2)
+B16200:000:13	Tomoko	...That story... // you'd better not think about it too hard.
+B16200:000:14	Boku	Huh? What do you mean?
+B16200:000:15	Tomoko	You just shouldn't!
+B16200:000:16	Tomoko	I'm glad you helped me look today.
+B16200:000:17	Boku	But we didn't find anything, though. // I'll come look around here again in the daytime.
+B16200:000:18	Tomoko	Okay, thank you. Bye!
+C01000:002:00	Pettan	I really do want her to come back, huh...
+# NOTE callback: she is back (A03110:005:00)
+C01000:002:01	Junior	Huh? Who do you mean?
+C01000:002:02	Pettan	...
+C01000:003:00	Pettan	That lady had a job making books in the city, they say. // Something went wrong at her company, // so maybe that's why she went back to the city...
+C01000:003:01	Junior	I heard that from the auntie at the Shimanamis'.
+C01000:004:00	Pettan	That lady going back to the city... // was it really our fault?
+# NOTE serious (bible tone notes): the brothers blame themselves for the baby question (B05000:004:02)
+C01000:004:01	Junior	...I wonder.
+C08000:091:00	Taiyo	Don't be shocked when you see what my special training's done!
+C08000:092:00	Taiyo	Tch! I should've asked somebody to train with me. // Doing it alone is no fun.
+C08000:093:00	Taiyo	I'm starting to see exactly what each bug's good at.
+C08000:094:00	Taiyo	I'm in special training right now. // If I don't work hard now, I'll regret it.
+# NOTE "in special training right now" as C08000:080:00
+C08000:113:00	Taiyo	From today, I'm doing training camp here, just in the daytime! // I'm getting ready for the main tournament, and I'm totally fired up!
+# NOTE gasshuku, "training camp" (glossary); the diary DIAC:186, 496
+C08000:113:01	Pettan	That's awesome!
+C08000:113:02	Taiyo	And so, let's go all out again today. // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); final use C08004:000:22
+F08000:000:00	Taiyo	Okay, that's everybody here.
+F08000:000:01	Boku	What's here, I wonder?
+F08000:000:02	Pettan	Then let's dig!
+F08000:000:03	Kimiko	Isn't this a cookie tin?
+F08000:000:04	Tomoko	Or biscuits, maybe?
+F08000:000:05	Mame	But it's too old to eat.
+F08000:000:06		I worked up my nerve and opened the lid of the old sweets tin. // And then...
+F08000:000:07		What came out, probably collected by children sometime in the late 1950s, // was nothing but old toys: menko slap cards, beigoma spinning tops and the like.
+# NOTE lint warns on 1950: the Japanese says Showa sanjuu-nendai (Showa 30s, 1955-64), given as "the late 1950s"; expected, matching the 1959 message in the castle (G03000:014:00); menko and beigoma glossed once (glossary). Callback: Aunt calls them filthy, Uncle is offended (A03106:005:03)
+F08000:000:08	Taiyo	It's awesome treasure, but... // is this stuff actually awesome?
+# JOKE sugee otakara dakedo... kore tte sugee no ka na: Taiyo calls it amazing, then doubts it; kept
+F08000:000:09	Junior	It's super mysterious, but it's mysterious, huh.
+# JOKE Junior's empty echo of his brother's "awesome, but is it awesome?"; kept as a tautology
+F08000:000:10	Mame	What is it, I wonder...
+F08000:000:11	Tomoko	Hey, this must be something precious to someone, // so let's leave it be.
+F08000:000:12	Pettan	Huh? You mean bury it back?
+F08000:000:13	Tomoko	Yes. I'm sure it's precious to someone.
+F08000:000:14	Taiyo	Well, sure, even if we kept it, // it's hard to say if we'd be happy or sad...
+F08000:000:15	Kimiko	And there weren't any sweets in it, either.
+F08000:000:16	Mame	Too bad.
+F08000:000:17		Just then I noticed // another map hidden behind the toys.
+F08000:000:18		On that old map, probably the real one, a spot on the south side of this island was marked with an X, // and someone in a later time had written these words on it:
+# NOTE callback: Father drew a treasure map as a boy (A03201:012:06), UNSURE link (bible Callbacks)
+F08000:000:19	Boku	Join the power, heart and weight of seven, and the door will open. // That is the proof of friendship...
+# NOTE the map's words as ITEM:026:000; word-identical at F24000:000:11 (bible Callbacks)
+F08000:000:20		I found the Real Old Map.
+# NOTE item name as ITEM:028:026
+F08000:000:21		The spot marked with an X on the map // seemed to be somewhere deeper into this island.
+F08000:000:22	Taiyo	Hmm, "heart and weight"... I don't really get it. // For now, that's it for today. Dismissed!
+# NOTE "Dismissed!" as C08000:140:02
+F24000:000:00	Boku	"Heart and weight"... yeah, I don't get it either.
+# NOTE echoes Taiyo's F08000:000:22
+F24000:000:02	Boku	Wh-what are you doing here?
+F24000:000:03	Taiyo	Well, I was kinda curious, so... // ...I followed you. Figure anything out?
+F24000:000:05	Taiyo	There's a big hole up there, right? // Maybe there's something in it?
+F24000:000:06	Boku	Where, where?
+F24000:000:07	Boku	...I can't see anything.
+F24000:000:08	Taiyo	Huh? Really?
+F24000:000:09	Taiyo	M-maybe this thing... // opens if a bunch of people get up on top of it?
+F24000:000:10	Boku	Then how many people do we need?
+F24000:000:11	Kimiko	Join the power, heart and weight of seven, and the door will open. // That is the proof of friendship...
+# NOTE word-identical to F08000:000:19 (bible Callbacks)
+F24000:000:12	Boku	Exactly seven! // But why did everybody come all the way out here?
+# NOTE callback: "they're all seven" (A03000:025:04); seven with Mame, and the adults' count of six (bible 4.2)
+F24000:000:13	Kimiko	Because we were worried, that's why. About you.
+F24000:000:14	Pettan	Coming here by yourself? That's real shellfish of you!
+# JOKE Pettan says asekusai ("smells of sweat") for mizukusai ("smells of water": standoffish, leaving your friends out), and Junior corrects him (:15). English: a sea-flavoured slip, "shellfish" for "selfish", corrected the same way
+F24000:000:15	Junior	Selfish.
+F24000:000:16	Boku	Actually, I...
+F24000:000:17		I thought I'd say something outrageous // and give everyone a shock...
+F24000:000:18	Boku	I'm planning to keep the treasure all to myself...
+# NOTE callback: "And then I keep all the treasure to myself!" (A03200:046:19), the diary's hitorijime (DIAC:627, DIAC:775)
+F24000:000:19	Kimiko	What? Going by yourself is dangerous!
+# JOKE she answers the wrong half: worried about him going alone, not about the treasure; kept
+F24000:000:20	Tomoko	Yes!
+F24000:000:21	Boku	Wh-what's with these people?
+# NOTE callback: Taiyo's "What's with these people?" (A03000:024:10), same words (bible Callbacks)
+F24000:000:22	Junior	Yeah! If you got lost, we'd be at a loss!
+# JOKE sounan shitara, sou nan da yo, "if you get stranded (sounan), that's how it is (sou nan da)", a sound pun. English: lost / at a loss, a pun doing the same job
+F24000:000:23	Mame	It'd be a big deal, you know.
+F24000:000:24	Taiyo	And so... // heh! Everybody really is the best crew ever!
+F24000:000:27	Taiyo	Okay, let's all go into the castle! // Join the power and heart of seven!
+# NOTE callback: the map's "Join the power, heart and weight of seven" (F24000:000:11), Taiyo drops the weight as the Japanese does
+F24001:000:00	Taiyo	Can't be helped. Guess I'll tag along again.
+F24001:000:01	Kimiko	Just getting all the way here is hard work, you know.
+G01000:004:00	Taiyo	What, you're giving up?
+G01000:004:01	Pettan	Can't be helped.
+G01000:004:02	Kimiko	Then, whenever you want to go together again, // please come here.
+G03000:015:00	Taiyo	We finally made it! Is this where the treasure is?
+G03000:015:01	Boku	But it looks like the door won't open without a key.
+# NOTE callback: the key turns out literal (D06000:001:12); Mame's "an actual key" (B05000:049:00)
+G03000:015:02	Pettan	Aww, after we came all the way here?
+G03000:015:03	Tomoko	Mame, did you figure anything out?
+G03000:015:04	Mame	Yep! It says to kick this pillar as hard as you can!
+# NOTE kerun da tte, "they say / it says": Mame's prophecy; she never names her source
+G03000:015:05	Taiyo	Okay, leave it to me!
+G03000:015:06	Taiyo	Hyah!
+G03000:015:08	Taiyo	Y-you guys okay?
+G03000:015:09	Kimiko	S-sunlight's coming in.
+G03000:015:10	Pettan	Looks like we made a shortcut, // so we don't have to go through that tricky maze.
+G03000:015:11	Junior	For today, isn't that alone a big success?
+G03000:015:12	Boku	All that's left is...
+G03000:015:13		Go home and sleep{n}Come what may{n}Find the key
+# NOTE choice: three options, order kept; each finishes "All that's left is..." (:12). The middle one is the proverb ato wa no to nare yama to nare (after this, let it turn to field or mountain: come what may)
+G03000:015:14	Boku	...right?
+# UNSURE which replies (:14-:17) follow which option; read so: :14 and :17 Boku's tags, :15-:16 the others' verdict on a silly answer
+G03000:015:15	Taiyo	Are you an idiot or what?
+G03000:015:16	Kimiko	I really do think so, don't you?
+G03000:015:17	Boku	...Yeah.
+G03000:015:18	Taiyo	But the problem is where it is, huh.
+G03000:015:19	Pettan	We just need a locksmith on our island.
+# NOTE kagi-ya, a key shop (locksmith); also the old fireworks cheer "Kagiya!", but nothing here plays on that. Literal; the laugh is at the idea
+G03000:015:20	Everyone	Ahahahaha...

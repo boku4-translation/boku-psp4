@@ -429,6 +429,20 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B05200:038:01 | AQ:025:004 | "giving big brother an iron club" / the password round "Give an ogre... an iron club" |
 | C03000:004:06 | C01000:005:00 | Bijin-chan as "Pretty Lady" (also A03000:038:03) |
 | A03012:005:01 | B24201:014:00 | the drum showdown; Taiyo's "if the kiddo hadn't run away" branch |
+| A03000:036:05 | D06000:001:21 | "Swim (Go) there by yourself? Or go zooming over with Taiyo and the others?" prompt, choice "Zoom over with Taiyo", replies "Then we'll head over on our own too. Meet you there!" / "Then let's go together.": same words both days |
+| A07200:007:00 | A07200:008:00 | Grandma's "my room is a little way off from the other rooms": first sentence word-identical, a sad story then an enviable one |
+| A07200:009:00 | A07200:010:00 | Grandma's quoted Basho verse "On a long autumn night... what does my neighbor do, I wonder...": word-identical |
+| A07200:006:00 | A15000:000:02 | the pond puns: Grandma's Acchi-ike = "Go away!", Noa's ike ni ike as "Go pond-er it" (two English puns, one each) |
+| B10000:005:00 | B05000:016:11 | Grandma's senryu "The pond's water... drained out, flowed away, and now it's gone." / Mr. Yoshida's "The pond water... flowed off to who knows where..." |
+| A03106:011:07 | A03106:011:08 | "not ready for the scrap heap yet" / "Nobody's throwing you on any scrap heap" |
+| A03106:011:10 | A03200:047:07 | Aunt: he gets the mosquito bites instead of her / "go and get bitten all over by mosquitoes" |
+| B05000:018:13 | B05000:019:13 | "Guess I worried for nothing": same words |
+| D08001:012:00 | B05000:019:11 | Mayumi: Mr. Yoshida looked into the maps too / he says so himself |
+| B21200:002:02 | C05000:001:06 | Boku turns the stock line on the skipper: "Boy, what an infuriating old man..." |
+| B21200:004:02 | A03006:006:11 | "That's my line!" (Boku, after Grandma) |
+| F24000:000:14 | F24000:000:15 | Pettan's "shellfish" for "selfish" (asekusai for mizukusai), Junior corrects |
+| A03000:035:05 | A03000:035:07 | "donation" taken for an animal / "a donkey?" / "I could eat a horse" |
+| D06000:001:14 | D06000:001:15 | "thanks, big sister" / "Oh my!" (the Mayumi big-sister gag) |
 
 ## 6. Tone notes
 
@@ -531,6 +545,28 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | B05200:009:13 | oite iku (drop off) heard as left behind by mistake | "leaves it" / "left behind" | kept |
 | B05200:038:01 | oni ni kanabou with onii-chan for oni | "like giving big brother an iron club" (AQ:025 shape) | adapted |
 | A10200:003:00-02 | Noa's grand "inheritance" talk is leftover ohagi | literal | kept |
+
+### Map script, Days 20 to 24 (S09 B6), from the `# JOKE` notes
+| Id | The joke in the Japanese | English | Status |
+|---|---|---|---|
+| A07200:006:00 | Acchi-ike (Acchi Pond) reads acchi ike, "go away!", and the pond went away | "that pond is called Acchi-ike. Acchi ike: 'Go away!'" (D-009.10, meaning said in the line) | kept |
+| A15000:000:02 | Noa suspects ike ni ike ("go to the pond", ike/ike) is her mother's gag | "Go pond-er it" | adapted |
+| A07200:010:01 | Boku answers Basho's "what does my neighbor do?" with "it's not autumn yet" | literal | kept |
+| F08000:000:08-09 | "awesome treasure, but is it awesome?"; Junior's "mysterious, but mysterious" | literal | kept |
+| F24000:000:14-15 | asekusai ("sweaty") for mizukusai ("standoffish"), corrected | "shellfish" / "Selfish." | adapted |
+| F24000:000:19 | Boku says he'll hog the treasure; Kimiko only hears "going alone is dangerous" | literal | kept |
+| F24000:000:22 | sounan shitara sou nan da yo (stranded / that's how it is) | "If you got lost, we'd be at a loss!" | adapted |
+| A03000:035:05-07 | kizou (donation) taken for an animal; kapibara; kapibara yori hara hetta | "donation" / "a donkey?" / "never mind donkeys, I could eat a horse" | adapted |
+| A03106:011:06 | Taiyo: there was no friendship before today | literal | kept |
+| A03106:011:07-08 | sutete mono ja nee (not to be thrown away) taken literally by Aunt | "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" | adapted |
+| A03106:011:10 | Aunt's "precious" husband is a mosquito decoy and a heater | literal | kept |
+| D06000:001:15 | Mayumi's delight at "big sister" | "Oh my!" | kept |
+| G07000:000:31 | the drain key did exactly what its name says | "It does exactly what its name says!" | kept |
+| A03000:040:03-08 | harusame (glass noodles) holds same (shark): which part of a shark? Kimiko: then the haru | "fuka are same, sharks... which part of a same are harusame noodles?" / "the haru part?" | adapted |
+| B21200:002:02 | Boku turns the skipper's "infuriating brat" back on him | "Boy, what an infuriating old man..." | kept |
+| B21200:003:02 | "the number of people is dropping" taken as people stopping being people | literal | kept |
+| A03000:037:07 | turtle names Kamekichi, Super Kametaro (kame = turtle), or Kimiko | names kept (glossary) | kept |
+| A03200:043:04 | Aunt's youkai antenna (GeGeGe no Kitaro's ghost-sensing hair) | "My yokai antenna went ping-ping" | kept |
 
 ### System text (S08), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
