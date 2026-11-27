@@ -1,63 +1,76 @@
 id	speaker	text
-A03200:056:02		
-A03200:056:03		
-A03200:056:04		
-A03000:019:02		
-A03000:019:03		
-A03000:019:04		
-A10200:010:00		
-B05000:004:00		
-B05000:004:01		
-B05000:004:02		
-B05000:004:03		
-B05000:004:04		
-B05000:004:05		
-B05000:004:06		
-B05200:007:11		
-B05200:007:12		
-B05200:008:11		
-B05200:008:12		
-B05200:008:13		
-B05200:009:11		
-B05200:009:12		
-B05200:009:13		
-B05200:010:11		
-B05200:010:12		
-B05200:011:11		
-B05200:011:12		
-B05200:012:11		
-B05200:012:12		
-B05200:036:00		
-B05200:036:01		
-B05200:037:00		
-B05200:037:01		
-B05200:038:00		
-B05200:038:01		
-B05200:039:00		
-B05200:039:01		
-B05200:039:02		
-B05200:040:00		
-B05200:040:01		
-B05200:040:02		
-B05200:040:03		
-B23100:001:00		
-B23100:001:01		
-B23100:002:00		
-B23100:002:02		
-B23100:003:02		
-B23100:004:02		
-B23100:005:02		
-C01000:005:00		
-C01000:005:01		
-C01000:005:02		
-C01000:005:03		
-C01000:005:04		
-C01000:005:05		
-C01000:005:06		
-D08001:013:00		
-D08001:013:01		
-D08001:013:02		
-D08001:013:03		
-D08001:013:04		
-B05000:023:11		
-B05000:023:12		
+A03200:056:02	Boku	I found a really, really old map at the very top of the far end of Tonari Island. // Way across the sea, from the factory with the red-and-white chimneys, // I could see white smoke slowly puffing up, too.
+# NOTE map-dinner opener "I found a really, really old map..." as A03200:057:02-A03200:062:02; Mr. Yoshida's hint "the rocky peak at the edge of the world" (B05000:017:12)
+A03200:056:03	Grandma	My, you went all the way out there? // That's dangerous, isn't it.
+A03200:056:04	Uncle	Oh, it's fine, it's fine.
+A03000:019:02	Taiyo	Well then, from today I'm gonna be busy.
+A03000:019:03	Aunt	What are you talking about?
+A03000:019:04	Taiyo	Heh, that's a secret!
+A10200:010:00	Taiyo	Tomorrow's finally the bug sumo team contest... // I've been waiting and waiting for this day. // Kiddo, don't you get scared tomorrow and run away!
+# NOTE placement: the team contest is the 25th, so this line belongs to Day 24 (bible 3)
+B05000:004:00	Junior	The other day, by the pier, we ran into Princess Tomoko's mom.
+B05000:004:01	Sayuri	Oh, you mean Mayumi.
+B05000:004:02	Pettan	Hey, Pop, back then Postal Beard // said a b-baby was on the way... // could that maybe be... about you two, Pop?
+# NOTE callback: the baby misunderstanding (C03000:004:01); Sayuri leaves (C01000:005:00)
+B05000:004:03	Mr. Yoshida	H-hey! Don't say stupid things! // I'm so sorry. // Y-you, that's way too rude, even for you.
+# NOTE moushiwake nai is said to Sayuri, the rest to Pettan
+B05000:004:04	Sayuri	...But Mayumi and the others, // what were they talking about, I wonder?
+B05000:004:05	Pettan	Then what's the baby about?
+B05000:004:06	Mr. Yoshida	Haven't the faintest idea.
+B05200:007:11	Boku	Hey, mister, the lady who was here in the daytime... // does she like you?
+B05200:007:12	Mr. Yoshida	W-well, I couldn't tell you. // Maybe she's just teasing me...
+B05200:008:11	Boku	Hey, mister, do you like this shop?
+B05200:008:12	Mr. Yoshida	Yeah, of course.
+B05200:008:13	Boku	Me too.
+B05200:009:11	Boku	Hey, mister, the stuff you sell in this shop... // where do you buy it?
+B05200:009:12	Mr. Yoshida	A supplier comes by and leaves it here.
+B05200:009:13	Boku	Leaves it? // Huh, so it's stuff somebody left behind...
+# JOKE oite iku (drop off) heard as leaving something behind by mistake; "leaves it" / "left behind" carries the same double meaning
+B05200:010:11	Boku	Hey, mister, this shop's croquettes... // who eats the most of them?
+B05200:010:12	Mr. Yoshida	...Me, I guess?
+B05200:011:11	Boku	Hey, mister, how long has this shop been open?
+B05200:011:12	Mr. Yoshida	We moved here when I was a kid. // So about 30 years now.
+B05200:012:11	Boku	Hey, mister, is this shop making money?
+B05200:012:12	Mr. Yoshida	Whoa, that's the one thing you're not allowed to ask.
+B05200:036:00	Pettan	The upside of entering the contest is... // basically, it's the taking part that counts.
+B05200:036:01	Junior	And there are "prizes" you can't get unless you enter.
+# NOTE shouhin (prize) is set off with spaces in the Japanese; quotes keep the stress
+B05200:037:00	Pettan	Listen. // The 25th is the team contest, // and the 26th is the singles contest. // Just don't forget those two.
+# NOTE callback: the tournament dates (C08005:001:29)
+B05200:037:01	Junior	And there are "prizes" you can't get unless you win the contest, they say.
+B05200:038:00	Pettan	What you need for the singles contest is, above all, a really strong bug.
+B05200:038:01	Junior	Train it at the dojo, and have it learn moves in matches. // As long as you remember that, // it's like giving big brother an iron club!
+# JOKE the proverb oni ni kanabou (give an ogre an iron club: make the strong stronger) with onii-chan (big brother) said for oni (ogre); English keeps the proverb's shape as the password round AQ:025 ("Give an ogre... an iron club") with "big brother" in the ogre's place
+B05200:039:00	Pettan	What you need for the team contest is, above all, balance in the team.
+B05200:039:01	Junior	You can't catch many sumo bugs on this island, // so whatever you get, raise it slow and steady. That's the idea, right?
+B05200:039:02	Pettan	Exactly!
+B05200:040:00	Pettan	Now I'm gonna work out our strategy for the bug sumo contest!
+B05200:040:01	Junior	Uh-huh, uh-huh.
+B05200:040:02	Pettan	And so, to be continued tomorrow!
+B05200:040:03	Junior	Big brother, you've got way too little stick-to-it-iveness.
+B23100:001:00	Taiyo	When it counts, I come through!
+B23100:001:01	Boku	As your rival, I'll cheer for you too!
+B23100:002:00	Taiyo	Hey, kiddo... // what are we even living for, huh...
+B23100:002:02	Taiyo	I kinda like Kimiko. // But she says she likes boys who are way, way more tanned.
+# NOTE callback: Kimiko likes Boku's tan (B10200:011:08); Taiyo finds her cute (A16200:005:02)
+B23100:003:02	Taiyo	Our school's got so few kids // that no matter how hard we try, we can't make a baseball team.
+B23100:004:02	Taiyo	No matter how hard I try, I can never get 100 on a kanji writing test. // I can read 'em, but I can't write 'em! // You don't know how painful that is, do ya?
+B23100:005:02	Taiyo	No matter how much I eat, I get hungry again right away. // Being a growing boy is really tough!
+C01000:005:00	Junior	'Cause you said that stuff about a baby, big brother, // Pretty Lady went back to the city!
+# NOTE serious (bible tone notes): Junior missing a mother, played straight. Bijin-chan as C03000:004:06
+# UNSURE glossary Bijin-chan: "Pretty Lady" pending review
+C01000:005:01	Pettan	S-sorry.
+C01000:005:02	Junior	I... I kind of thought that lady... // might become like a mom to us.
+C01000:005:03	Pettan	D-don't be stupid! That's not fair to Mom.
+C01000:005:04	Junior	But not a mom. Like a mom.
+C01000:005:05	Pettan	It's still not fair to Mom, so knock it off!
+C01000:005:06	Junior	...Sorry.
+D08001:013:00	Mayumi	I heard about the drum contest. A big win, I hear! // Congratulations!
+D08001:013:01	Boku	Thanks, big sister!
+D08001:013:02	Mayumi	Oh my, "big sister"! How nice!
+# NOTE callback: "How nice! Not 'auntie', but 'big sister'!" (D08000:015:04, bible Callbacks)
+D08001:013:03	Mayumi	I heard about the drum contest. // Auntie was counting on you, though...
+# NOTE she calls herself obachan, "Auntie", as D08000:015:06
+D08001:013:04	Boku	Sorryyy for letting you down!
+B05000:023:11	Boku	Huh? Where's the big sister?
+B05000:023:12	Mr. Yoshida	Huh! Oh, Hashimoto. // Something came up, and she went back to the city, it seems.
