@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import base64
 import html
+from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -40,10 +41,31 @@ class Renderer:
         self.layout = translation.Layout.load(lang)
         self.atlas, self.palettes = dialogue_atlas(sysdata)
         self.bg = background()
+        self.missing: list[str] = []    # characters of the last `pages` call that have no glyph (drawn as a placeholder)
+
+    def _drawable(self, row: translation.Row) -> translation.Row:
+        """`row` with every character that has no glyph replaced by `?` (a space if even that is missing),
+        so a render never crashes on text lint or the build reports; the characters go to `self.missing`."""
+        cm = self.layout.charmap
+        self.missing = []
+
+        def fix(text: str) -> str:
+            out = []
+            for m in translation._TAG.finditer(text):
+                tok = m.group(0)
+                if len(tok) == 1 and tok not in cm:
+                    self.missing.append(tok)
+                    tok = "?" if "?" in cm else " "
+                out.append(tok)
+            return "".join(out)
+
+        text, speaker = fix(row.text), fix(row.speaker)
+        return replace(row, text=text, speaker=speaker) if (text, speaker) != (row.text, row.speaker) else row
 
     def pages(self, row: translation.Row, ja: translation.Japanese | None = None) -> list[np.ndarray]:
         """The row's pages as the game gets them: system text and choices as the build words them (S08)."""
         box = self.layout.box
+        row = self._drawable(row)
         if ja is not None and ja.unwrapped(row.id):
             words = translation.system_words(row, self.layout)
             box = translation.system_box(self.layout, row.id) or box
@@ -75,6 +97,9 @@ def run_render(lang: str, promote: bool, log=print) -> int:
             continue
         for k, page in enumerate(r.pages(row, ja), start=1):
             (out / f"{row.id.replace(':', '_')}-{k}.png").write_bytes(png(page))
+        if r.missing:
+            log(f"render: {row.id}: no glyph for {' '.join(f'U+{ord(c):04X}' for c in sorted(set(r.missing)))}"
+                ", drawn as a placeholder")
         n += 1
         if promote and status.get(row.id) == "checked":
             status[row.id] = "rendered"

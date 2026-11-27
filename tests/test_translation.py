@@ -252,3 +252,31 @@ def test_dash_warns_unless_row_has_dash_note_and_status_set_is_gated(tmp_path, m
     assert st["A:000:00"] == "checked"
     assert translation.set_status("en", ["C:000:00"], "drafted", force=True)["set"] == 1
     assert translation.load_status("en")["C:000:00"] == "drafted"
+
+
+def test_added_content_check_reads_kanji_and_fullwidth_numbers_but_still_flags_absent_ones():
+    # Catches: "numbers not in the Japanese" warning firing when the Japanese writes the number in kanji
+    from boku4 import lint
+
+    def k(*cps):
+        return "".join(map(chr, cps))
+    positional = k(0x4e94, 0x3007)                      # 50
+    classic = [(k(0x4e8c, 0x5341, 0x56db), "24"), (k(0x5341, 0x56db), "14"), (k(0x4e03, 0x5341, 0x4e94), "75"),
+               (k(0x767e), "100"), (k(0x4e8c, 0x767e, 0x4e94, 0x5341), "250"), (k(0x5343), "1000"),
+               (k(0x4e09, 0x5341), "30")]
+    assert lint._digits("50 yen", kanji=True) - lint._digits(positional, kanji=True) == {}
+    for ja, n in classic:
+        assert not lint._digits(n) - lint._digits("x" + ja, kanji=True), ja
+    assert not lint._digits("7") - lint._digits(k(0xff17), kanji=True)          # full-width digit
+    assert lint._digits("51") - lint._digits(positional, kanji=True)              # truly absent stays flagged
+
+
+def test_render_draws_a_placeholder_for_a_character_without_a_glyph_and_reports_it():
+    # Catches: `boku4 render` crashing on a row with a character the Latin font lacks (U+2122)
+    from boku4 import reader
+
+    r = reader.Renderer.__new__(reader.Renderer)
+    r.layout = type("L", (), {"charmap": {"a": 1, "?": 2, " ": 3}})()
+    row = translation.Row("X:1", "", "a" + chr(0x2122) + "{n}a", "f", 1)
+    assert r._drawable(row).text == "a?{n}a"
+    assert r.missing == [chr(0x2122)]

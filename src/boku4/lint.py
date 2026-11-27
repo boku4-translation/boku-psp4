@@ -51,8 +51,37 @@ def _ja_cells(notation: str) -> int:
     return len(re.sub(r"\{[^}]*\}", "", notation)) + len(re.findall(r"\{G:[0-9A-Fa-f]+\}", notation))
 
 
-def _digits(s: str) -> Counter:
-    return Counter(re.findall(r"\d+", unicodedata.normalize("NFKC", s)))
+_KANJI_DIGIT = {c: i for i, c in enumerate("\u3007\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u4e03\u516b\u4e5d")}
+_KANJI_UNIT = {"\u5341": 10, "\u767e": 100, "\u5343": 1000}
+_KANJI_BIG = {"\u4e07": 10_000}
+_KANJI_RUN = re.compile("[" + "".join(_KANJI_DIGIT) + "".join(_KANJI_UNIT) + "".join(_KANJI_BIG) + "]+")
+
+
+def _kanji_number(run: str) -> str:
+    """A run of kanji numerals as digits: positional (\u4e94\u3007 = 50) when it has no unit, else classic
+    (\u4e8c\u5341\u56db = 24, \u4e8c\u767e\u4e94\u5341 = 250; a bare unit counts 1, \u5341\u56db = 14)."""
+    if not any(c in _KANJI_UNIT or c in _KANJI_BIG for c in run):
+        return "".join(str(_KANJI_DIGIT[c]) for c in run)
+    total = part = cur = 0
+    for c in run:
+        if c in _KANJI_DIGIT:
+            cur = _KANJI_DIGIT[c]
+        elif c in _KANJI_UNIT:
+            part += (cur or 1) * _KANJI_UNIT[c]
+            cur = 0
+        else:  # \u4e07 (ten thousand)
+            total += (part + cur or 1) * _KANJI_BIG[c]
+            part = cur = 0
+    return str(total + part + cur)
+
+
+def _digits(s: str, kanji: bool = False) -> Counter:
+    """The numbers in `s` (full-width digits folded). `kanji`: Japanese text, whose kanji numerals count too."""
+    s = unicodedata.normalize("NFKC", s)
+    found = re.findall(r"\d+", s)
+    if kanji:
+        found += [_kanji_number(m) for m in _KANJI_RUN.findall(s)]
+    return Counter(found)
 
 
 def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, rep: Report) -> dict:
@@ -141,7 +170,7 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
         n_en = len(r.text)
         if n_en >= ADDED_MIN_CHARS and n_en / n_ja > ADDED_RATIO and "NOTE" not in kinds:
             rep.warn(f"{w}: {n_en} chars for {n_ja} Japanese cells: check for added content")
-        extra = _digits(r.text) - _digits(jtext)
+        extra = _digits(r.text) - _digits(jtext, kanji=True)
         if extra:
             rep.warn(f"{w}: numbers not in the Japanese: {' '.join(sorted(extra))}")
     missing = [g for g in ja.members if g not in defaults]
