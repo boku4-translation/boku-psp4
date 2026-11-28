@@ -30,7 +30,8 @@ A03000:020:04	Mother	Do you want to come home with us too?
 A03000:020:05	Father	Either way, there won't be any bullet-train seats left now.
 A03000:020:06	Mother	Oh, right.
 A03012:005:00	Aunt	Yesterday's bon dance sure was lively.
-A03012:005:01	Taiyo	If the kiddo hadn't run away, it would've been even livelier. // What a letdown.
+A03012:005:01	Taiyo	If Boku hadn't run away, it would've been even livelier. // What a letdown.
+# NOTE Boku-chan as plain "Boku" (D-009.4): Taiyo's everyday address, no extra teasing; the dig is in the words (S11 kiddo sweep)
 A03012:005:02	Boku	Sorry.
 A03012:005:03	Taiyo	Well, no matter who challenges me, nobody's a match for yours truly.
 A03012:005:04	Kimiko	You were pretty cool.
@@ -47,6 +48,7 @@ A03012:005:11	Uncle	The fellow at Shiomachi Pier.
 A03012:005:12	Boku	Seventy-Five?
 A03012:005:13	Uncle	Yeah, that's right.
 A03200:010:00	Kayo-chan	Auntie's going home tomorrow. // Next time we meet, call me Kayo-chan, okay?
+# NOTE placement: Kimiko's family leaves on the first train of Day 18 (A03006:005), so "tomorrow" is Day 17 evening; move to day17 requested in S11 (also A03200:012, A03200:013, A04200:007)
 # NOTE callback: "Call me Kayo-chan, the way my friends do" (A04201:001:02)
 # JOKE she calls herself obachan (auntie) and in the same breath asks to be called the cute Kayo-chan; "Auntie's" keeps the contrast
 A03200:010:01	Boku	Okay, got it, Kayo-chan!
@@ -79,14 +81,14 @@ A10200:003:02	Kimiko	The leftover ohagi, the sweet rice balls.
 # JOKE Noa's grand "inheritance" talk is about leftover sweets; kept
 A10200:004:00	Boku	Hey, Kimiko... // didn't you really want to go home with your mom?
 A10200:004:01	Kimiko	Yes, but... I've already decided, so it's all right.
-# NOTE she decides to stay at A03114:006 (Day 17 in the file split; the placement is the heuristic's)
+# NOTE placement: she decides to stay at A03114:006 (Day 17 dinner), so this row is Day 17 night or later; move to day17 requested in S11 (also A10200:015:00)
 A10200:005:00	Kimiko	This year's obon was quite fun, wasn't it.
 A10200:015:00	Taiyo	Kimiko... // good thing you didn't end up going home.
-A10200:016:00	Taiyo	Kiddo, if you slack off too much, // you won't do well at the bug sumo contest on the 25th.
+A10200:016:00	Taiyo	Boku, if you slack off too much, // you won't do well at the bug sumo contest on the 25th.
 B03000:002:00	Tomoko	The other night was so sudden, it startled me... // Running into you in a place like that... // I thought you were a suigun ghost, Boku...
 # NOTE callback: the night in the bamboo grove (B16200:001)
 B03000:003:00	Tomoko	There's a bowling alley across the harbor. Did you know? // It was a great big bowling alley, // but now it's closed down...
-B03000:004:00	Tomoko	Fish are mysterious, aren't they. // How do they sleep at night? // If they fell asleep in the water, I'd think they'd drown...
+B03000:004:00	Tomoko	Fish are mysterious, aren't they. // How do they sleep at night, I wonder? // If they fell asleep in the water, I'd think they'd drown...
 B03000:005:00	Tomoko	How big does sand have to be before it's called sand, I wonder? // If you look closely, it's just a heap of tiny, tiny pebbles...
 B03000:006:00	Tomoko	Sometimes bits of glass worn round by the waves wash up on the beach. // They're as pretty as jewels.
 B03000:007:00	Tomoko	No matter how big a sand mountain you build, // the next day it's gone. // Mysterious, isn't it...
@@ -100,8 +102,8 @@ B03000:011:00	Mame	The other day I rode the ferry with Princess Tomoko. // I don
 B03000:011:01	Boku	How come?
 B03000:011:02	Mame	Mysterious, isn't it. // For some reason, the captain never notices Mame...
 # NOTE senchou-san, "the captain", as B03000:018:210; a zashiki-warashi clue, kept ambiguous (bible 4.2)
-B03000:012:00	Mame	Sometimes there are bugs in the sand and the dirt... // in heat like this, don't they get roasted? // Mysterious.
-B03000:013:00	Mame	Hey, boys sometimes catch crabs around here... // what do they catch them for?
+B03000:012:00	Mame	Sometimes there are bugs in the sand and the dirt... // in heat like this, don't they get roasted, I wonder? // Mysterious.
+B03000:013:00	Mame	Hey, boys sometimes catch crabs around here... // what do they catch them for, I wonder?
 B03000:013:01	Boku	That's for putting in girls' shoes, // or down the backs of their swimsuits.
 B03000:013:02	Mame	...
 B03000:014:00	Mame	I played rock-paper-scissors with a crab just now.

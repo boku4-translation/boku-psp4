@@ -21,8 +21,8 @@ A03005:010:03	Aunt	This time of year, the people who farm there should be leavin
 A03005:010:04	Taiyo	Maybe they just forgot to open it.
 A03005:010:05	Uncle	Banging on it with a hammer won't open it, huh. // Then the only way is to take the screws out with a screwdriver.
 # NOTE callback: Boku turns the screws (F05000:001:04-07); tonkachi "hammer", doraibaa "screwdriver" (glossary)
-A03005:010:06	Grandma	What are you all plotting mischief about?
-# NOTE akuji no soudan, "plotting mischief", as Aunt's A03000:018:03
+A03005:010:06	Grandma	What mischief are you all plotting together?
+# NOTE akuji no soudan, "plotting mischief", as Aunt's A03000:018:03; minna de as "together"
 A03005:010:07	Kimiko	This house is a little scary sometimes.
 A03005:010:08	Aunt	Come to think of it, where's our screwdriver?
 A03005:010:09	Uncle	Huh? In the toolbox. Same place as the hammer.

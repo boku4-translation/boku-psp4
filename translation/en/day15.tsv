@@ -1,5 +1,5 @@
 id	speaker	text
-A03013:013:02	Uncle	I can help you with the drum from the morning again today.
+A03013:013:02	Uncle	I can coach your drum practice again today, starting in the morning.
 A03013:013:03	Taiyo	Listen, tonight's the big drum showdown! // Don't you run away.
 # NOTE kessen, "showdown", as Uncle's A03013:015:08 ("the 15th is the showdown")
 A03201:010:02	Uncle	And so, once again, everyone, // please make your way to the school field!
@@ -60,8 +60,8 @@ B02201:002:13	Boku	When I was little, // there was a dog in the neighborhood I w
 B02201:002:14	Kayo-chan	What was his name?
 B02201:002:15	Boku	Tora!
 # NOTE Tora-chan as "Tora", as B10000:026:10 (glossary); the name he could not remember at B10000:026:09
-B02201:002:16	Kayo-chan	That was the dog?
-# UNSURE sore tte inu?, read as her checking that Tora is the dog's name (tora means tiger); no tiger gloss added
+B02201:002:16	Kayo-chan	That's a dog's name?
+# NOTE sore tte inu?: surprise at the name (tora means tiger), so a question about the name, not about which dog; no tiger gloss added (D-001.3). Settled in S11 (S10 flag)
 B02201:002:17	Boku	...Yeah.
 B02201:002:18	Boku	I ate lots of shrimp. // They came with dinner, tons and tons of them.
 B02201:002:19	Kayo-chan	Were they good?
@@ -93,7 +93,7 @@ B24201:006:01	Uncle No. 2	Big Brother always won, though.
 B24201:009:00	Uncle	Oh, I'm really busy right now.
 B24201:009:01	Uncle	I said I'm really busy, geez.
 # NOTE same shape as B24201:011:00-01
-B24201:010:00	Uncle	Nervous, kiddo? Relax, relax.
+B24201:010:00	Uncle	Nervous, Boku? Relax, relax.
 B24201:010:01	Uncle	Relax, relax.
 B24201:013:00	Taiyo	Go on, hurry up and go see the lantern floating. // It'll be over before you know it.
 B24201:013:01	Taiyo	It's on the beach in front of our house, y'know.

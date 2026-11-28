@@ -6,7 +6,7 @@ A03200:056:04	Uncle	Oh, it's fine, it's fine.
 A03000:019:02	Taiyo	Well then, from today I'm gonna be busy.
 A03000:019:03	Aunt	What are you talking about?
 A03000:019:04	Taiyo	Heh, that's a secret!
-A10200:010:00	Taiyo	Tomorrow's finally the bug sumo team contest... // I've been waiting and waiting for this day. // Kiddo, don't you get scared tomorrow and run away!
+A10200:010:00	Taiyo	Tomorrow's finally the bug sumo team contest... // I've been waiting and waiting for this day. // Boku, don't you get scared tomorrow and run away!
 # NOTE placement: the team contest is the 25th, so this line belongs to Day 24 (bible 3)
 B05000:004:00	Junior	The other day, by the pier, we ran into Princess Tomoko's mom.
 B05000:004:01	Sayuri	Oh, you mean Mayumi.
@@ -33,11 +33,11 @@ B05200:011:12	Mr. Yoshida	We moved here when I was a kid. // So about 30 years n
 B05200:012:11	Boku	Hey, mister, is this shop making money?
 B05200:012:12	Mr. Yoshida	Whoa, that's the one thing you're not allowed to ask.
 B05200:036:00	Pettan	The upside of entering the contest is... // basically, it's the taking part that counts.
-B05200:036:01	Junior	And there are "prizes" you can't get unless you enter.
-# NOTE shouhin (prize) is set off with spaces in the Japanese; quotes keep the stress
-B05200:037:00	Pettan	Listen. // The 25th is the team contest, // and the 26th is the singles contest. // Just don't forget those two.
+B05200:036:01	Junior	And there are prizes you can't get unless you enter.
+# NOTE shouhin (prize) is set off with spaces in the Japanese for stress only; no quote marks (style guide: nobody is quoted). Same at B05200:037:01
+B05200:037:00	Pettan	Listen. The 25th is the team contest, // and the 26th is the singles contest. // Just don't forget those two.
 # NOTE callback: the tournament dates (C08005:001:29)
-B05200:037:01	Junior	And there are "prizes" you can't get unless you win the contest, they say.
+B05200:037:01	Junior	And there are prizes you can't get unless you win the contest, they say.
 B05200:038:00	Pettan	What you need for the singles contest is, above all, a really strong bug.
 B05200:038:01	Junior	Train it at the dojo, and have it learn moves in matches. // As long as you remember that, // it's like giving big brother an iron club!
 # JOKE the proverb oni ni kanabou (give an ogre an iron club: make the strong stronger) with onii-chan (big brother) said for oni (ogre); English keeps the proverb's shape as the password round AQ:025 ("Give an ogre... an iron club") with "big brother" in the ogre's place
@@ -50,7 +50,7 @@ B05200:040:02	Pettan	And so, to be continued tomorrow!
 B05200:040:03	Junior	Big brother, you've got way too little stick-to-it-iveness.
 B23100:001:00	Taiyo	When it counts, I come through!
 B23100:001:01	Boku	As your rival, I'll cheer for you too!
-B23100:002:00	Taiyo	Hey, kiddo... // what are we even living for, huh...
+B23100:002:00	Taiyo	Hey, Boku... // what are we even living for, huh...
 B23100:002:02	Taiyo	I kinda like Kimiko. // But she says she likes boys who are way, way more tanned.
 # NOTE callback: Kimiko likes Boku's tan (B10200:011:08); Taiyo finds her cute (A16200:005:02)
 B23100:003:02	Taiyo	Our school's got so few kids // that no matter how hard we try, we can't make a baseball team.
@@ -60,7 +60,7 @@ C01000:005:00	Junior	'Cause you said that stuff about a baby, big brother, // Pr
 # NOTE serious (bible tone notes): Junior missing a mother, played straight. Bijin-chan as C03000:004:06
 # NOTE Bijin-chan = "Pretty Lady" (D-015.1)
 C01000:005:01	Pettan	S-sorry.
-C01000:005:02	Junior	I... I kind of thought that lady... // might become like a mom to us.
+C01000:005:02	Junior	I... I was kind of hoping that lady... // might become like a mom to us.
 C01000:005:03	Pettan	D-don't be stupid! That's not fair to Mom.
 C01000:005:04	Junior	But not a mom. Like a mom.
 C01000:005:05	Pettan	It's still not fair to Mom, so knock it off!

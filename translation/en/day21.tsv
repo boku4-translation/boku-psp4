@@ -18,7 +18,7 @@ A03106:011:04	Taiyo	Huh, you don't get it? Friendship, friendship!
 A03106:011:05	Boku	So what about before?
 A03106:011:06	Taiyo	Heh, there wasn't any.
 # JOKE Taiyo's friendship only started today; kept
-A03106:011:07	Uncle	Still, I could run hard just fine. // Guess this old body's not ready for the scrap heap yet!
+A03106:011:07	Uncle	Still, I could run hard just fine. // Guess my youth's not ready for the scrap heap yet!
 # JOKE sutete mono ja nee ("not something to throw away": not bad yet); Aunt takes the "throw away" literally (:08). English: "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" keeps the same word for both
 # NOTE callback: Uncle's run to the storehouse (D06000:001:02, :19); the diary DIAC:166, 476
 A03106:011:08	Aunt	Nobody's throwing you on any scrap heap. // You're precious to us.
@@ -36,7 +36,7 @@ B27000:002:01		I found Tomoko's Ruler Set.
 # NOTE item name as ITEM:028:022; callback: lost at B16200:000:09, returned at C08000:011:00
 D06000:001:00	Boku	Huh? Uncle, what about work?
 D06000:001:01	Boku	Huh? Uncle, what's up?
-D06000:001:02	Uncle	Quiet, I've got no time for that now. // Phew, that was a run, that was a run...
+D06000:001:02	Uncle	Quiet, I've got no time for that now. // Phew, what a run, what a run...
 D06000:001:03	Uncle	Say, say, you said you were donating stuff...
 # NOTE kizou, "donating", as A03000:035:02
 D06000:001:04	Mayumi	What's the matter? In such a hurry...
@@ -59,7 +59,7 @@ D06000:001:16	Taiyo	Oh, there you are! I knew you'd be here. // Huh, why's Honor
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 D06000:001:17	Boku	I already found the key.
 D06000:001:18	Taiyo	Tch! You beat me to it.
-D06000:001:19	Uncle	Phew, still, it's been ages since I ran like that. // Well then, kiddo, Taiyo, give it your best!
+D06000:001:19	Uncle	Phew, still, it's been ages since I ran like that. // Well then, Boku, Taiyo, give it your best!
 D06000:001:20	Both	Okay!
 D06000:001:21		Go to the old castle by yourself? Or go zooming over with Taiyo and the others?
 # NOTE same frame as A03000:036:05; kojou, "the old castle" (glossary)

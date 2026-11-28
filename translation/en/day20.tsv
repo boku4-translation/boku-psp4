@@ -42,9 +42,9 @@ A07200:006:00	Grandma	I hear the pond on Acchi Island is gone. // You know, that
 A07200:007:00	Grandma	Grandma's room is a little way off from the other rooms, // so sometimes I don't notice when dinner's ready. // Well? Isn't that a terribly sad story...
 A07200:008:00	Grandma	Grandma's room is a little way off from the other rooms, // so when autumn comes near and it gets quiet around here, I can hear the insects singing. // Well? Aren't you jealous...
 # NOTE first sentence word-identical to A07200:007:00; the sad story and the enviable one share one frame
-A07200:009:00	Grandma	"On a long autumn night... // what does my neighbor do, I wonder..." // It's still summer, but the moon at night, at least, // already has a touch of autumn about it...
+A07200:009:00	Grandma	"On a long autumn night... what does my neighbor do, I wonder..." // It's still summer, but the moon at night, at least, // already has a touch of autumn about it...
 # NOTE Grandma mixes "aki no yonaga" (the long autumn nights) into Basho's haiku "aki fukaki, tonari wa nani o suru hito zo" (deep autumn: my neighbor, what does he do?); kept as a quoted verse. Same verse word-identical at A07200:010:00
-A07200:010:00	Grandma	"On a long autumn night... // what does my neighbor do, I wonder..." // So, Boku, what were you doing?
+A07200:010:00	Grandma	"On a long autumn night... what does my neighbor do, I wonder..." // So, Boku, what were you doing?
 A07200:010:01	Boku	I was thinking, "But it's not autumn yet!"
 # JOKE Boku answers the poem's "what does the neighbor do?" literally, with a tsukkomi on the season; kept
 A15000:000:00	Manga Big Sis	Honored Mother looked all startled // and told me to go to Acchi Island and take a look at the pond. // What on earth is going on?
@@ -60,7 +60,7 @@ A15000:003:00	Manga Big Sis	Hmm, I can't come up with any good ideas. // I just 
 A15000:004:00	Boku	Big Sis, the stuff on your desk... // what are you making?
 A15000:004:01	Manga Big Sis	Oh, that? I draw the animation frames, // and shoot them one frame at a time on 8 mm film.
 A15000:004:02	Boku	Wow, so that's what they call high-tech, huh.
-B05000:020:11	Mr. Yoshida	Say, me and that lady... // how did we look to you, kiddo?
+B05000:020:11	Mr. Yoshida	Say, me and that lady... // how did we look to you, Boku?
 B05000:020:12	Boku	...So-so, I guess.
 B05000:020:13	Mr. Yoshida	What's that supposed to mean?
 B05000:021:11	Boku	Hey, do you want Sayuri to come back?
@@ -132,8 +132,8 @@ F08000:000:03	Kimiko	Isn't this a cookie tin?
 F08000:000:04	Tomoko	Or biscuits, maybe?
 F08000:000:05	Mame	But it's too old to eat.
 F08000:000:06		I worked up my nerve and opened the lid of the old sweets tin. // And then...
-F08000:000:07		What came out, probably collected by children sometime in the late 1950s, // was nothing but old toys: menko slap cards, beigoma spinning tops and the like.
-# NOTE lint warns on 1950: the Japanese says Showa sanjuu-nendai (Showa 30s, 1955-64), given as "the late 1950s"; expected, matching the 1959 message in the castle (G03000:014:00); menko and beigoma glossed once (glossary). Callback: Aunt calls them filthy, Uncle is offended (A03106:005:03)
+F08000:000:07		What came out, probably collected by children sometime in the late fifties or early sixties, // was nothing but old toys: menko slap cards, beigoma spinning tops and the like.
+# NOTE Showa sanjuu-nendai (the Showa 30s, 1955-64) as "the late fifties or early sixties", in words so no year is added; fits the 1959 message in the castle (G03000:014:00); menko and beigoma glossed once (glossary). Callback: Aunt calls them filthy, Uncle is offended (A03106:005:03)
 F08000:000:08	Taiyo	It's awesome treasure, but... // is this stuff actually awesome?
 # JOKE sugee otakara dakedo... kore tte sugee no ka na: Taiyo calls it amazing, then doubts it; kept
 F08000:000:09	Junior	It's super mysterious, but it's mysterious, huh.
@@ -210,10 +210,10 @@ G03000:015:12	Boku	All that's left is...
 G03000:015:13		Go home and sleep{n}Come what may{n}Find the key
 # NOTE choice: three options, order kept; each finishes "All that's left is..." (:12). The middle one is the proverb ato wa no to nare yama to nare (after this, let it turn to field or mountain: come what may)
 G03000:015:14	Boku	...right?
-# UNSURE which replies (:14-:17) follow which option; read so: :14 and :17 Boku's tags, :15-:16 the others' verdict on a silly answer
+# NOTE branches from the bytecode (S11: M_G03000 event 15, op 0x05 on var 0xB4 after the 0x24 choice): options 1-2 (Go home and sleep, Come what may) show :14-:16, option 3 (Find the key) shows :17-:19; both then :20. So :16 is Kimiko agreeing that he is an idiot, and :17 is Boku's tag on "Find the key"
 G03000:015:15	Taiyo	Are you an idiot or what?
 G03000:015:16	Kimiko	I really do think so, don't you?
-G03000:015:17	Boku	...Yeah.
+G03000:015:17	Boku	...right.
 G03000:015:18	Taiyo	But the problem is where it is, huh.
 G03000:015:19	Pettan	We just need a locksmith on our island.
 # NOTE kagi-ya, a key shop (locksmith); also the old fireworks cheer "Kagiya!", but nothing here plays on that. Literal; the laugh is at the idea

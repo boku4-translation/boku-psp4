@@ -15,10 +15,11 @@ A04000:008:00	Manga Big Sis	Whew, now the relatives have gone home, it's sooo qu
 # NOTE first sentence the same as A04000:007:00. JOKE "this country" for her family's quiet house; kept
 A10000:008:00	Aunt	The drum contest was wonderful! Congratulations!
 A10000:008:01	Aunt	The drum contest... too bad. // I was counting on you.
-B03000:019:00	Kimiko	I got top-secret info from Pettan! // Mr. Yoshida used to be the rival of Taiyo's father, // and long ago he was one of the detective gang // that hunted for the suigun treasure together.
-# NOTE callback: the parents' gang, the Kocchi Island Boy Detectives (A01200:000:02, G03000:014:00)
+B03000:019:00	Kimiko	I got top-secret info from Pettan! // Mr. Yoshida used to be the rival of Taiyo's father, // and long ago he was one of the Boy Detectives who hunted for the suigun treasure together.
+# NOTE tanteidan as the glossary's "Kocchi Island Boy (and Girl) Detectives" (A01200:000:02, G03000:014:00), so it reads as the same gang; page breaks as the Japanese (two)
 B03000:020:00	Kimiko	I got top-secret info from Junior! // He wet the bed again last night.
-B03000:021:00	Kimiko	I got top-secret info from Mame! // Princess Tomoko can do 20 push-ups.
+B03000:021:00	Kimiko	I got top-secret info from Mame! // Princess Tomoko can do as many as 20 push-ups.
+# NOTE nijukkai mo: the mo (as many as) is the point of the gossip
 B03000:022:00	Kimiko	I got top-secret info from Princess Tomoko! // Taiyo was a crybaby until he started elementary school.
 B03000:023:00	Kimiko	The girls on this island are all so cheerful and nice.
 B03000:024:00	Kimiko	Obon is over and everyone went home, // so it's a little lonely. // That's why we sit together like this as much as we can.

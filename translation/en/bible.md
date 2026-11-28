@@ -428,7 +428,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B03000:014:02 | B03000:015:02 | Mame's "I could never, ever say that": word-identical tail |
 | B05200:038:01 | AQ:025:004 | "giving big brother an iron club" / the password round "Give an ogre... an iron club" |
 | C03000:004:06 | C01000:005:00 | Bijin-chan as "Pretty Lady" (also A03000:038:03) |
-| A03012:005:01 | B24201:014:00 | the drum showdown; Taiyo's "if the kiddo hadn't run away" branch |
+| A03012:005:01 | B24201:014:00 | the drum showdown; Taiyo's "if Boku hadn't run away" branch |
 | A03000:036:05 | D06000:001:21 | "Swim (Go) there by yourself? Or go zooming over with Taiyo and the others?" prompt, choice "Zoom over with Taiyo", replies "Then we'll head over on our own too. Meet you there!" / "Then let's go together.": same words both days |
 | A07200:007:00 | A07200:008:00 | Grandma's "my room is a little way off from the other rooms": first sentence word-identical, a sad story then an enviable one |
 | A07200:009:00 | A07200:010:00 | Grandma's quoted Basho verse "On a long autumn night... what does my neighbor do, I wonder...": word-identical |
