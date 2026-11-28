@@ -153,6 +153,24 @@ def load_locked(lang: str) -> dict[str, tuple[str, str]]:
     return out
 
 
+def lock(lang: str, ids: list[str], ruling: str) -> tuple[int, int]:
+    """Add rows to locked.tsv with the digest of their current wording (owner-ruled; lint then refuses any
+    change). An id already locked keeps its entry unless its digest is the same (then only the ruling is kept).
+    Returns (added, already locked)."""
+    if not ruling:
+        raise ValueError("a lock needs the ruling that made it (for example D-009.8)")
+    rows = {r.id: r for r in load(lang)}
+    unknown = [i for i in ids if i not in rows or not (rows[i].text or rows[i].speaker)]
+    if unknown:
+        raise ValueError(f"no translated row for {', '.join(unknown[:5])}")
+    p = lang_dir(lang) / "locked.tsv"
+    have = load_locked(lang)
+    lines = [f"{i}\t{rows[i].digest()}\t{ruling}\n" for i in dict.fromkeys(ids) if i not in have]
+    body = p.read_text(encoding="utf-8") if p.is_file() else "id\tdigest\truling\n"
+    p.write_text(body + "".join(lines), encoding="utf-8", newline="\n")
+    return len(lines), len(set(ids)) - len(lines)
+
+
 # --- the Japanese side (local only) ------------------------------------------------------
 
 @dataclass

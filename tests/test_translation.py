@@ -253,6 +253,18 @@ def test_dash_warns_unless_row_has_dash_note_and_status_set_is_gated(tmp_path, m
     assert translation.set_status("en", ["C:000:00"], "drafted", force=True)["set"] == 1
     assert translation.load_status("en")["C:000:00"] == "drafted"
 
+    # Catches: `lock` writing a digest lint can't match, double-locking a row, or locking an empty row.
+    assert translation.lock("en", ["A:000:00", "A:000:00"], "D-009.8") == (1, 0)
+    assert translation.lock("en", ["A:000:00"], "D-009.8") == (0, 1)
+    rep = lint.Report()
+    lint.check_rows("en", ja, layout, rep)
+    assert not [m for m in rep.errors if "locked" in m]
+    try:
+        translation.lock("en", ["D:000:00"], "D-009.8")
+        raise AssertionError("an empty row was locked")
+    except ValueError:
+        pass
+
 
 def test_added_content_check_reads_kanji_and_fullwidth_numbers_but_still_flags_absent_ones():
     # Catches: "numbers not in the Japanese" warning firing when the Japanese writes the number in kanji

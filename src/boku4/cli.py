@@ -112,6 +112,22 @@ def _lint(args: argparse.Namespace) -> int:
     return lint.run(args.lang, args.verbose, args.stats)
 
 
+def _lock(args: argparse.Namespace) -> int:
+    from boku4 import translation
+
+    ids = list(args.ids)
+    if args.from_tsv:
+        lines = Path(args.from_tsv).read_text(encoding="utf-8").splitlines()[1:]
+        ids += [ln.split("\t", 1)[0] for ln in lines if ln.strip() and not ln.startswith("#")]
+    try:
+        added, had = translation.lock(args.lang, ids, args.ruling)
+    except ValueError as e:
+        print(f"boku4 lock: {e}", file=sys.stderr)
+        return 2
+    print(f"lock: {added} rows added to locked.tsv ({args.ruling}), {had} already locked")
+    return 0
+
+
 def _status(args: argparse.Namespace) -> int:
     from boku4 import translation
 
@@ -238,6 +254,13 @@ def build_parser() -> argparse.ArgumentParser:
     li.add_argument("-v", "--verbose", action="store_true", help="also list overrides")
     li.add_argument("--stats", action="store_true", help="also print status, dash and comment counts")
     li.set_defaults(func=_lint)
+
+    lk = sub.add_parser("lock", help="lock rows' current wording in locked.tsv under an owner ruling")
+    lk.add_argument("--lang", default="en")
+    lk.add_argument("--ruling", required=True, help="the DECISIONS entry, e.g. D-009.8")
+    lk.add_argument("--from", dest="from_tsv", help="a TSV whose first column lists the ids (header skipped)")
+    lk.add_argument("ids", nargs="*")
+    lk.set_defaults(func=_lock)
 
     ss = sub.add_parser("status", help="status counts per file, or --set a status on TSV files / row ids")
     ss.add_argument("--lang", default="en")
