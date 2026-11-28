@@ -1,10 +1,10 @@
 id	speaker	text
 EBOT:000:000		Boku no Natsuyasumi 4
-EBOT:000:001		%d) %s's memories, August %d
+EBOT:000:001		%d) %s's Memories, August %d
 EBOT:000:002		%d) Favorites / Boku no Natsuyasumi 4
 EBOT:000:003		You can free up space by deleting other games'{n}save data.{n}{n}Go to the delete screen?
 EBOT:000:004		There is not enough free space on the Memory Stick™.{n}{n}To save this game's data, you need{n}at least %s more free space.{n}{n}
-EBOT:000:005		The Memory Stick™ is not inserted.{n}Do you want to start the game anyway?
+EBOT:000:005		No Memory Stick™ is inserted.{n}Start the game anyway?
 EBOT:001:000		Miyama Stag Beetle
 EBOT:001:001		Giant Stag Beetle
 EBOT:001:002		Small Stag Beetle
