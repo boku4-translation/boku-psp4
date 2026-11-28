@@ -283,7 +283,7 @@ def build_parser() -> argparse.ArgumentParser:
         Path(a.iso) if a.iso else None, a.base, a.check,
         [int(x) for x in a.days.split(",")] if a.days else None))
 
-    pl = sub.add_parser("play", help="open PPSSPP on a day's warp state for a person to play; F12 screenshots -> work/play/")
+    pl = sub.add_parser("play", help="open PPSSPP on a day's warp state for a person to play; F10 screenshots -> work/play/")
     pl.add_argument("day", type=int)
     pl.add_argument("--iso", help="ISO (default: build/boku4-en.iso); its state set must match it")
     pl.set_defaults(func=lambda a: __import__("boku4.states").states.play(Path(a.iso) if a.iso else None, a.day))

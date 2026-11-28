@@ -385,7 +385,7 @@ STATE_KEYS = {"Save State": "1-132", "Load State": "1-134"}   # F2 / F4 (PPSSPP 
 def ensure_state_keys(controls: Path, extra: dict[str, str] | None = None) -> None:
     """`save_state` posts F2. PPSSPP rewrites controls.ini and can drop the Save State mapping
     (it happened between S06 and S07), so put the F2/F4 mappings back before every launch."""
-    lines = controls.read_text(encoding="utf-8").splitlines() if controls.is_file() else ["[ControlMapping]"]
+    lines = controls.read_text(encoding="utf-8-sig").splitlines() if controls.is_file() else ["[ControlMapping]"]   # PPSSPP writes a BOM
     have = {ln.split("=")[0].strip() for ln in lines if "=" in ln}
     missing = [f"{k} = {v}" for k, v in {**STATE_KEYS, **(extra or {})}.items() if k not in have]
     if not missing:

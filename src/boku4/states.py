@@ -254,12 +254,12 @@ def run(iso: Path | None, base: bool, do_check: bool, days: list[int] | None) ->
     return make_days(iso, days)
 
 
-SCREENSHOT_KEY = {"Screenshot": "1-142"}   # F12 (PPSSPP keycode), for `play`
+SCREENSHOT_KEY = {"Screenshot": "1-140"}   # F10 (PPSSPP keycode; F12 toggles the debugger), for `play`
 
 
 def play(iso: Path | None, day: int, log=print) -> int:
     """`boku4 play DAY`: open PPSSPP on the day's warp state for a person to play (owner spot-checks).
-    Blocks until PPSSPP is closed, then copies the F12 screenshots taken meanwhile to work/play/."""
+    Blocks until PPSSPP is closed, then copies the F10 screenshots taken meanwhile to work/play/."""
     import subprocess
 
     iso = iso or config.BUILD / "boku4-en.iso"

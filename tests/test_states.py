@@ -45,3 +45,14 @@ def test_parse_days():
     assert sweep.parse_days(None) == list(range(1, 32))
     with pytest.raises(ValueError):
         sweep.parse_days("30-32")
+
+
+def test_key_mappings_join_the_existing_section_when_controls_ini_has_a_bom(tmp_path):
+    # Catches: a BOM before [ControlMapping] (PPSSPP writes one) making ensure_state_keys add a second
+    # section, which PPSSPP then reads instead of the real one (S11: every button but the arrows unmapped).
+    from boku4 import ppsspp
+    c = tmp_path / "controls.ini"
+    c.write_text(chr(0xFEFF) + "[ControlMapping]\nCircle = 1-52\n", encoding="utf-8")
+    ppsspp.ensure_state_keys(c, {"Screenshot": "1-140"})
+    lines = c.read_text(encoding="utf-8-sig").splitlines()
+    assert lines.count("[ControlMapping]") == 1 and "Circle = 1-52" in lines and "Screenshot = 1-140" in lines
