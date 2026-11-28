@@ -1,6 +1,6 @@
 id	speaker	text
 A03000:030:02	Aunt	Taiyo, show Boku around the island today.
-A03000:030:03	Taiyo	Yeah, okay. // So I'll wait for you outside the front door after this.
+A03000:030:03	Taiyo	Yeah, okay. So I'll wait for you outside the front door after this.
 A03001:005:00	Uncle	Alright, let's eat!
 A03001:005:01	Everyone	Let's eeeat!
 # NOTE same as A03101:005:07
@@ -12,7 +12,7 @@ A03001:005:06	Boku	You're on!
 A03001:005:07	Aunt	Hey! No speed-eating!
 # NOTE callback: Aunt says it again on the last morning (A03009:005:11); same words
 A03102:011:00	Boku	I went to Acchi Island!
-A03102:011:01	Aunt	Oh, did you? // Did you take the boat?
+A03102:011:01	Aunt	Oh, did you? Did you take the boat?
 A03102:011:03	Uncle	Even if you swam, Acchi Island's not all that far, // but at that port there's no way to climb up out of the sea.
 A03102:011:04	Taiyo	Just hang a rope or something down the quay wall beforehand.
 # NOTE callback: Mame's prophecy of a handy rope at Acchi Island's port (B03000:018:211)
@@ -45,8 +45,8 @@ A03200:056:18	Uncle	That's the idea.
 A03200:056:19	Taiyo	No way.
 A03200:062:02	Boku	I found a really, really old map at the graves. // There was a little grave at the edge of the cemetery.
 # NOTE callback: Mr. Yoshida's hint, the small grave with a view of the Spirit Tree (B05000:017:12)
-A03200:062:03	Grandma	That one's the grave of the mynah bird // the boatman out back used to keep.
-A03200:062:04	Uncle	Dummy, don't be silly. // That's the grave of the finch we kept here at home.
+A03200:062:03	Grandma	That one's the grave of the mynah bird the boatman out back used to keep.
+A03200:062:04	Uncle	Dummy, don't be silly. That's the grave of the finch we kept here at home.
 # NOTE running gag: each "dummy" scolder gets scolded (A03105:006:07-08, A03107:006:03-06); baka is "dummy" as at A03200:046:09
 A03200:062:05	Aunt	Don't go saying dummy in front of the kids.
 A08200:019:00	Manga Big Sis	Yo!
@@ -80,7 +80,7 @@ A08200:025:21	Manga Big Sis	Against who?
 A08200:025:22	Boku	Against Honored Mother.
 # NOTE Boku copies Noa's hahaue for the aunt
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
-A08200:025:23	Manga Big Sis	Huh? You're such a dope, pardner. // You're a freeloader here.
+A08200:025:23	Manga Big Sis	Huh? You're such a dope, pardner. You're a freeloader here.
 A08200:025:24	Boku	Yeah.
 A08200:025:25	Manga Big Sis	Pick a fight with Honored Mother, and you're out, just like that.
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
@@ -115,7 +115,7 @@ B08000:009:04	Taiyo	It's fine, it's fine. Don't be shy!
 B08000:009:06	Taiyo	Tch, nothing here today!
 B08000:009:07	Boku	What are you doing?
 B08000:009:08	Taiyo	See, sometimes bugs hide under the concrete blocks lying on the ground, // so I flip the blocks over to check. // There's blocks all over the place, so you try looking too!
-B08000:009:10	Taiyo	If you walk straight down this road, // you get to Shiomachi Pier, where you got off the bus yesterday.
+B08000:009:10	Taiyo	If you walk straight down this road, you get to Shiomachi Pier, where you got off the bus yesterday.
 B08000:009:12	Taiyo	In other words, it's a place you don't need to go // until you want to run back home. // Listen, no matter what happens, you can never go to Shiomachi Pier!
 # NOTE callback: the secret base is at the pier (B29000:000:15)
 B08000:009:13	Boku	...That sounds like // you'd be in trouble if I went there.
@@ -141,7 +141,7 @@ B09000:000:15	Taiyo	Ooh! You interested? // Heh, then go check that out for your
 B11000:025:00	Boku	The lady I met on Acchi Island // knew all about you and Uncle.
 B11000:025:01	Aunt	Everyone on Acchi Island knows us. // It's the island right next door, after all.
 B11000:026:00	Aunt	Well now, today's laundry is almost done...
-B11000:027:00	Aunt	When you hang the laundry out here, // everything ends up smelling like the sea.
+B11000:027:00	Aunt	When you hang the laundry out here, everything ends up smelling like the sea.
 B17000:002:00	Taiyo	You're slow!
 B17000:002:01	Boku	Am I?
 B17000:002:02	Taiyo	That thing behind me is the only post office on this island! // My friend Tomoko's dad runs it, nice and small.
@@ -156,7 +156,7 @@ B17000:002:10	Taiyo	Ugh, totally busted. // Ahaha! There's no way that's true! /
 # NOTE Taiyo blurts barebare (busted) before his stock denial (B08000:009:14)
 B17000:002:11	Taiyo	The islands around here are close together, // so if you're a good swimmer, you can swim to the next island and go ashore. // Well, there are a few tricks to it.
 B17000:002:12	Boku	There's no way anybody can swim all the way to the next island.
-B17000:002:13	Taiyo	Argh, how infuriating! // If I say you can, you can.
+B17000:002:13	Taiyo	Argh, how infuriating! If I say you can, you can.
 # NOTE hara tatsu, the same word as the skipper's stock "What an infuriating brat!" (glossary); kept as "infuriating"
 B17000:002:14	Boku	No way.
 B17000:002:15	Taiyo	Can too!
@@ -164,7 +164,7 @@ B17000:002:16	Boku	No waaay!
 B17000:002:17		Our rivalry grew and grew...
 B17000:002:18	Taiyo	Fine, whatever! // Listen, you, mess with me too much // and you'll be sailing into the Age of Great Regrets!
 # JOKE daikoukai jidai, "the Age of Great Voyages" (the Age of Discovery), with koukai (voyage) swapped for its homophone koukai (regret). English keeps the sailing frame so "the Age of Great Regrets" echoes the history-book name
-B17000:002:19	Boku	You're the scaredy-cat, scaredy-caterpillar! // A crybaby stung by a...
+B17000:002:19	Boku	You're the scaredy-cat, scaredy-caterpillar! A crybaby stung by a...
 # JOKE yowamushi kemushi, the rhyming kids' taunt (weakling, caterpillar), kept as scaredy-cat / scaredy-caterpillar; then the proverb nakittsura ni hachi (a bee on a crying face: one trouble on top of another), finished by the choice B17000:002:20
 B17000:002:20		A!{n}Bee!{n}Bee Gees!
 # NOTE choice (preset 14): three options, order kept; the replies are :21 (What's that?), :22 (not scared of a bee), :23 (impressed)
@@ -185,7 +185,7 @@ B17000:019:01	Postal Beard	This is the mark of a man who lives on Acchi Island. 
 B17000:020:00	Post Office Man	Yes, yes, hello. // Oh my, would you be Boku?
 B17000:020:01	Boku	How do you know about me?
 B17000:020:02	Post Office Man	Well, I'm the mailman, so I pick up all sorts of things // from all sorts of people with these ears of mine.
-B17000:020:03	Boku	You pick things up with your ears? // You must be really handy, mister.
+B17000:020:03	Boku	You pick things up with your ears? You must be really handy, mister.
 # JOKE komimi ni hasamu (to overhear, literally "pinch in your little ear"); Boku takes it literally and calls him dexterous, and the man's next line says he is short of hands. English: "pick up" taken literally, "handy", then "short-handed"
 B17000:020:04	Post Office Man	This job gets so busy that we're often short-handed. // Oh, yes, that bicycle outside: // whenever I'm not using it, you can ride it.
 B17000:020:05	Boku	Okay, thanks, mister.
@@ -222,9 +222,9 @@ D04000:003:00	Boku	Why did your family move away, big sister?
 D04000:003:01	Sayuri	My father's company let a lot of people go.
 D04000:003:02	Boku	...?
 D04000:004:00	Boku	Hey, is your bearded grandpa doing okay?
-D04000:004:01	Sayuri	My bearded grandpa // died twenty years ago now.
+D04000:004:01	Sayuri	My bearded grandpa died twenty years ago now.
 # NOTE callback: she still quotes him (D06000:000:09, D09000:000:05)
-D04000:005:00	Sayuri	Hello. // We really did meet again.
+D04000:005:00	Sayuri	Hello. We really did meet again.
 # NOTE callback: her promise at the first meeting (D09002:001:19)
 D04000:005:02	Sayuri	I said I'd show you around, didn't I? // Then, introductions first.
 D04000:005:03	Boku	Okay. // I'm Boku. Everyone calls me Boku. // I'm an elementary-school kid at a city school, // and just for summer vacation I'm staying at my uncle's.
@@ -240,12 +240,12 @@ D04000:005:10	Sayuri	Because I always played here when I was little. // Oh, and 
 D04000:005:11	Sayuri	Past that forest we came through, there's also a little shrine and a cape.
 # NOTE same words as D09000:000:14
 D06000:000:00	Sayuri	Okay, time for a social studies lesson. // Did you know it doesn't rain much around here?
-D06000:000:01	Boku	I didn't. // Huh, really?
-D06000:000:02	Sayuri	That's why we make ponds like this one // and store up the rainwater.
+D06000:000:01	Boku	I didn't. Huh, really?
+D06000:000:02	Sayuri	That's why we make ponds like this one and store up the rainwater.
 D06000:000:03	Boku	Uh-huh. // So what do you do with the water? // Swim in it?
-D06000:000:04	Sayuri	Bzzt! // It's for when there's a fire.
+D06000:000:04	Sayuri	Bzzt! It's for when there's a fire.
 D06000:000:05	Boku	Oh, I get it. If you're in the pond, you won't get burned.
-D06000:000:06	Sayuri	Hmm, that's not quite it, // but... close enough.
+D06000:000:06	Sayuri	Hmm, that's not quite it, but... close enough.
 D06000:000:07	Sayuri	This pond has a long, proud history. // They say it was made back in the Warring States period, // when the suigun built their castle on the next island.
 D06000:000:08	Boku	Why does a castle on the next island have anything to do with this pond?
 D06000:000:09	Sayuri	Right, it's a mystery, isn't it. // But that's what my bearded grandpa said.
@@ -261,37 +261,37 @@ D08000:014:00	Mayumi	My family were the lords who ruled this island, long ago. /
 D08000:015:00	Woman in Kimono	Oh, you're a kid I don't see on these islands. // But from the look of you... // the son of the third son of the Shimanamis, // the house by the swimming beach on Kocchi Island?
 # NOTE callback: Boku's family is the youngest brother's (A03104:005:03)
 D08000:015:01	Boku	Is that right or wrong?
-D08000:015:02	Woman in Kimono	Probably right. // Your face is the spitting image.
+D08000:015:02	Woman in Kimono	Probably right. Your face is the spitting image.
 D08000:015:03	Boku	Who are you, big sister?
-D08000:015:04	Woman in Kimono	How nice! // Not "auntie", but "big sister"!
+D08000:015:04	Woman in Kimono	How nice! Not "auntie", but "big sister"!
 # NOTE oneesan / obachan: "big sister" / "auntie" (glossary); same line at D08000:015:14 and D08001:013:02
 D08000:015:05	Boku	Then, auntie, who are you, auntie?
 D08000:015:06	Woman in Kimono	Ahh, I shouldn't have said it. // Auntie here is Mayumi, // the eldest daughter of the Aoike family of Acchi Island, // and now I'm married, the madam of the Shiroya house.
-D08000:015:08	Mayumi	Probably right. // I'm the person in question, after all.
+D08000:015:08	Mayumi	Probably right. I'm the person in question, after all.
 D08000:015:09	Sayuri	Mayumi, I finished clearing the mikan branches.
-D08000:015:10	Mayumi	Oh, thanks. // While you're at it, take a look at the thinning too.
-D08000:015:11	Sayuri	Okay, got it. // Is this year an off year? Or an on year?
-D08000:015:12	Mayumi	Over there's an off year, I think. // The fruit's smaller than last year, see?
+D08000:015:10	Mayumi	Oh, thanks. While you're at it, take a look at the thinning too.
+D08000:015:11	Sayuri	Okay, got it. Is this year an off year? Or an on year?
+D08000:015:12	Mayumi	Over there's an off year, I think. The fruit's smaller than last year, see?
 D08000:015:13	Sayuri	True. Then I'll thin out a few.
-D08000:015:14	Mayumi	How nice! // Not "auntie", but "big sister"!
+D08000:015:14	Mayumi	How nice! Not "auntie", but "big sister"!
 D09000:000:00	Boku	Hey, can I pick these mikan tangerines and eat them?
 # NOTE first mikan in dialogue: in-line gloss (glossary)
-D09000:000:01	Sayuri	Huh? A few would be okay, // but let's not right now.
+D09000:000:01	Sayuri	Huh? A few would be okay, but let's not right now.
 D09000:000:03	Sayuri	Because these are mikan you eat in winter. // What month is it now?
 D09000:000:04	Boku	Um... August. // If you eat them now, do they still not have any vitamins?
 D09000:000:05	Sayuri	They might have a little, // but they're not tasty yet. // Anyway, that's what my bearded grandpa said.
-D09000:000:07	Sayuri	Hey, you said you're staying at your uncle's. // Whereabouts?
+D09000:000:07	Sayuri	Hey, you said you're staying at your uncle's. Whereabouts?
 D09000:000:08	Boku	On Kocchi Island over there, by the swimming beach. // ...Can you see it from here?
 D09000:000:09	Sayuri	The Shimanamis'?
 D09000:000:10	Boku	Oh, bingo!
 D09000:000:11	Sayuri	Well! If it's that house, // I know your uncle and your aunt too. // Until I changed schools in junior high, we played together every day.
 D09000:000:13	Sayuri	Well then, that's the end of our Almost-All-Around-the-Island Tour.
 D09000:000:14	Sayuri	Past that forest we came through, there's also a little shrine and a cape. // Today was fun, wasn't it.
-D09000:000:15	Boku	Yeah, for me too. // Thank you, big sister.
-D09000:000:16	Sayuri	Not at all. // Thank you for a fun time, too.
+D09000:000:15	Boku	Yeah, for me too. Thank you, big sister.
+D09000:000:16	Sayuri	Not at all. Thank you for a fun time, too.
 D09002:001:00	Sayuri	Huh? Did you come here by yourself? // Where's your father, or your mother?
 D09002:001:01	Boku	...Do you maybe think I'm a lost kid?
-D09002:001:02	Sayuri	Oh, you're not? // What a relief.
+D09002:001:02	Sayuri	Oh, you're not? What a relief.
 D09002:001:04	Sayuri	Me?
 D09002:001:05	Sayuri	I'm not lost.
 D09002:001:06	Boku	Then, big sister, are you from this island?
@@ -299,17 +299,17 @@ D09002:001:07	Sayuri	About half, these days.
 D09002:001:08	Boku	How come half?
 D09002:001:09	Sayuri	I lived here when I was a kid. // My father worked at the shipyard down there.
 D09002:001:10	Boku	And now?
-D09002:001:11	Sayuri	I live in a big city. // I work in publishing.
+D09002:001:11	Sayuri	I live in a big city. I work in publishing.
 D09002:001:12	Sayuri	Do you know what publishing is?
 D09002:001:13	Boku	...Pudding?
 # JOKE Boku hears shuppansha (publisher) as pan-ya (bakery); English: "publishing" heard as "pudding", as the diary (DIAC:089, DIAC:399) and A03102:011:11
 D09002:001:14	Sayuri	Pudding would be nice too. // The only ones who eat what I make are goats, though.
 # JOKE goats eat paper, so only goats eat what a publisher makes; the pudding joke stays alive (bible Callbacks, DIAC:709)
 D09002:001:16	Sayuri	Are you staying here for a while?
-D09002:001:17	Boku	Yeah! For summer vacation // I'm staying at my uncle's, with my relatives.
+D09002:001:17	Boku	Yeah! For summer vacation I'm staying at my uncle's, with my relatives.
 D09002:001:18	Sayuri	I see.
 D09002:001:19	Sayuri	If we meet again, I'll show you around this island then. // Today big sister has some errands, so I can't, though.
-D09002:001:20	Sayuri	Today big sister has some errands, // so I can't, though.
+D09002:001:20	Sayuri	Today big sister has some errands, so I can't, though.
 D13000:000:00	Boku	Ah, what's that gi-normous bridge over there?
 D13000:000:01	Sayuri	I don't know the names of the bridges one by one, // but all the bridges here link up, and all together they're called the Strait Bridge. // This side is Honshu, and that side is Shikoku...
 D13000:000:02	Boku	Uh-huh, but it goes over this island, // and if it's waaay up in the sky like that, // the people on this island can't use it.
@@ -317,10 +317,10 @@ D13000:000:03	Sayuri	Yes, that's true.
 D13000:000:04	Sayuri	That flower blooming past the bushes, // it's pretty, isn't it?
 D13000:000:05	Boku	Is it?
 D13000:000:06	Sayuri	Oh, boys aren't interested in flowers, are they.
-D13000:000:07	Boku	But I'm doing a picture diary, // so I want to know that flower's name.
+D13000:000:07	Boku	But I'm doing a picture diary, so I want to know that flower's name.
 D13000:000:08	Sayuri	That's fushiguro sennou. // A pretty flower that blooms deep in the forest in summer. // But it blooms quietly, where hardly anyone sees it. A slightly sad flower.
 # NOTE name kept (glossary, no common English name); Boku garbles it in the diary (DIAC:091, DIAC:711)
-D13000:000:10	Sayuri	Then write everything so far in your picture diary // before you forget, okay?
+D13000:000:10	Sayuri	Then write everything so far in your picture diary before you forget, okay?
 D13000:000:11	Boku	Okay, thanks. // ...I want to write about the mikan trees here in my diary too.
 D13000:000:12	Sayuri	Then shall we head back to the mikan?
 D13000:000:13	Boku	Yeah, I'm for that!

@@ -13,7 +13,7 @@ A03013:015:08	Uncle	Tomorrow night, the 14th, is practice that counts as the rea
 A03013:015:09	Grandma	Come to think of it, what time is everyone coming?
 A03013:015:10	Aunt	You mean the great family gathering? // Everybody should be here by this evening.
 # NOTE callback: the gathering opens with "It's six o'clock!" (A03112:006:00); Grandma's plan to bring everyone home (A03101:005:01)
-A03013:015:11	Grandma	Is that so. // It'll get lively, then.
+A03013:015:11	Grandma	Is that so. It'll get lively, then.
 A03112:006:00	Uncle	It's six o'clock!
 # JOKE parody of the opening of the TV variety show Hachiji da yo! Zenin shuugou ("It's eight o'clock! Everyone, assemble!"), moved to dinner time; the reply is the glossary's "Everyone, assemble!" (E06200:000:04)
 A03112:006:01	Everyone	Everyone, assemble!
@@ -52,7 +52,7 @@ A03201:005:00	Aunt	With this many people, the kitchen sure is a lot of work. // 
 A03201:005:01	Mother	Mm-hm, exactly.
 A03201:005:02	Aunt	It's just like obon or New Year.
 A03201:012:02	Father	So you're collecting the suigun maps.
-A03201:012:04	Father	Come to think of it, // I wonder what happened to the map I drew back then?
+A03201:012:04	Father	Come to think of it, I wonder what happened to the map I drew back then?
 A03201:012:05	Aunt	What map?
 A03201:012:06	Father	You know, when we were kids we played pirates, // and I made a pretty fine treasure map. // Oh, and we went to a cave too.
 # NOTE callback: the real map annotated by "someone later" (F08000:000:18, UNSURE link); the cave's last key (A03106:012:00)
@@ -62,8 +62,8 @@ A03201:012:09	Aunt	Because it's dangerous, that's what.
 A03201:012:10	Uncle	No it's not.
 A03201:012:11	Taiyo	What cave?
 A03201:012:12	Boku	Where is it?
-A03201:012:13	Uncle	Never mind, never mind. // If you don't know yet, that's fine.
-A04201:001:00	Kayo-chan	Hello. // Do you remember me?
+A03201:012:13	Uncle	Never mind, never mind. If you don't know yet, that's fine.
+A04201:001:00	Kayo-chan	Hello. Do you remember me?
 A04201:001:01	Boku	Hmm?
 A04201:001:02	Kayo-chan	I'm Kimiko's mama, and my name is Kayoko. // Call me Kayo-chan, the way my friends do.
 # NOTE the one-time in-line gloss of Kayo-chan (D-009.5: the joke is the cute -chan); callback: "call me Kayo-chan next time" (A03200:010:00)
@@ -88,7 +88,7 @@ A05001:003:05	Sis	Boo-hoo, boo-hoo! // When we get back home, you're getting the
 A05001:003:06	Sis	When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
 A05001:004:00	Sis	Big brother and I fight like cats and dogs.
 # NOTE ken'en no naka (dog and monkey): the English idiom with the same meaning
-A05001:004:01	Kimiko	You mean you don't get along? // Why?
+A05001:004:01	Kimiko	You mean you don't get along? Why?
 A05001:004:02	Boku	'Cause you're mean, that's why!
 A05001:004:03	Sis	Ah, big brother's scaaary.
 A05001:004:04	Kimiko	I don't think she's mean. // Your sister and I became friends right away.
@@ -102,9 +102,9 @@ B24001:002:01	Uncle	Don-to, don-to, don-to, got it?
 B24001:003:00	Kimiko	Come on, let's hurry and do it, Boku.
 B24001:003:01	Kimiko	I thought you'd be a little better than that.
 B24001:003:02	Kimiko	You've gotten fairly good.
-B24001:003:03	Kimiko	You've gotten really good. // I'm amazed!
+B24001:003:03	Kimiko	You've gotten really good. I'm amazed!
 B24001:004:00	Taiyo	Oh, you wanna hear my drumming again?
-B24001:004:01	Taiyo	Can't be helped, I guess. // But this is the last time, okay?
+B24001:004:01	Taiyo	Can't be helped, I guess. But this is the last time, okay?
 B24001:004:02	Taiyo	And there you go, done and dusted!
 B24001:004:03	Taiyo	Aw, don't call me over if you don't want anything.
 B24001:007:00	Taiyo	Heh, today's finally the real thing! // I figured you'd chicken out and run, but you came to practice after all. // So, first watch my technique and learn something.

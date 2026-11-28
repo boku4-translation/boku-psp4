@@ -7,11 +7,11 @@ A03003:009:04	Uncle	I don't have that kind of energy anymore.
 A03003:009:05	Aunt	Is business at the shipyard bad again?
 # NOTE koujou (factory) means the shipyard here (D02000:001:04)
 A03003:009:06	Uncle	It's always bad.
-A03105:006:00	Boku	I flipped up a board over the creek // and caught a bug in the water!
+A03105:006:00	Boku	I flipped up a board over the creek and caught a bug in the water!
 A03105:006:01	Taiyo	Ooh, nice one.
-A03105:006:02	Boku	But I didn't have anything to put it in, // so I let it go right away...
+A03105:006:02	Boku	But I didn't have anything to put it in, so I let it go right away...
 A03105:006:03	Uncle	I think Yoshida's had a plastic tank.
-A03105:006:04	Aunt	That's for sale, isn't it? // It's real expensive.
+A03105:006:04	Aunt	That's for sale, isn't it? It's real expensive.
 A03105:006:05	Grandma	Don't we have a spare case that strawberries came in?
 # NOTE callback: Tomoko gives one (C08000:011:05)
 A03105:006:06	Aunt	Nope. We hardly ever buy strawberries here. // We're not rich like the Shiroyas on Acchi Island.

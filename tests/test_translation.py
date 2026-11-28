@@ -280,3 +280,20 @@ def test_render_draws_a_placeholder_for_a_character_without_a_glyph_and_reports_
     row = translation.Row("X:1", "", "a" + chr(0x2122) + "{n}a", "f", 1)
     assert r._drawable(row).text == "a?{n}a"
     assert r.missing == [chr(0x2122)]
+
+
+def test_page_break_lint_flags_extra_breaks_only_when_the_english_fits_without_them():
+    # Catches: the S10 habit of ` // ` where the Japanese has no {p} passing lint, or the rule nagging a row
+    # that overflows the Japanese page count anyway (a break at a sentence end beats the wrap's own split).
+    from boku4 import lint
+    cm = {ch: 0x100 + k for k, ch in enumerate("ab ")}
+    table = bytearray(2048)
+    for ch, c in cm.items():
+        table[c] = 0x80 | 4 if ch == " " else 8
+    layout = translation.Layout(cm, vwf.Widths(bytes(table)),
+                                vwf.Box(x=0, y=0, line_pitch=18, max_width=40, lines_per_page=1,
+                                        fixed_advance=18), "{speaker}: {text}")
+    row = lambda t: translation.Row("A:000:00", "", t, "day01.tsv", 2)
+    assert lint.page_break_problems(row("ab // ab"), "x", layout)          # fits one page without the break
+    assert not lint.page_break_problems(row("ab // ab"), "x{p:120}y", layout)
+    assert not lint.page_break_problems(row("aaaa // bbbb"), "x", layout)  # 2 pages anyway: break kept

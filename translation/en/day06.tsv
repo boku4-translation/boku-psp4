@@ -11,7 +11,7 @@ C05000:021:01	Boku	Old man, you're grinning all goofy.
 C05000:022:00	Seventy-Five	Taiyo said there are lots of empty bottles // on the seabed around this boat. // You're not tossing them in left and right, are you?
 C05000:022:01	Boku	No I'm nooot...
 A03000:027:02	Taiyo	Kimiko, how do you write your name?
-A03000:027:03	Kimiko	The first character looks like the katakana "ha" and "mu", ham, // and the second is "child".
+A03000:027:03	Kimiko	The first character looks like the katakana "ha" and "mu", ham, and the second is "child".
 # JOKE her name's first kanji (ko of Kimiko) splits into the katakana ha + mu, so it reads "ham child"; Grandma makes her Ham-chan (:04), Aunt hears a hamster (:05). English spells the pieces out so "ham" lands (glossary Ham-chan)
 A03000:027:04	Grandma	Then Kimiko is Ham-chan, isn't she.
 # NOTE Ham-chan keeps -chan where its joke needs it (D-009.5)
@@ -75,7 +75,7 @@ B05000:051:00	Mame	Is it true you cheated in the race? // What an awful person. 
 B05000:051:01	Mame	Is it true you lost the race to Kimiko? // That surprised me.
 B05000:052:00	Mame	Isn't the man at Yoshida's kind of wonderful?
 B05000:053:00	Boku	Hey, Mame, where do you live?
-B05000:053:01	Mame	It's a secret. // I haven't told anyone.
+B05000:053:01	Mame	It's a secret. I haven't told anyone.
 # NOTE thread: nobody knows Mame's address (C08000:111, bible 4.2)
 B05000:054:00	Boku	Hey, how come you know everything, Mame?
 B05000:054:01	Mame	Because I came from the future.
@@ -127,12 +127,12 @@ B08000:010:18	Boku	O-okay.
 B08000:010:19	Boku	Everybody just does whatever they want!
 # NOTE same words as the diary DIAC:423
 B11000:020:00	Aunt	I hear you cheated? // You have to race fair and square.
-B11000:020:01	Aunt	Losing the race to Kimiko? // How pathetic.
+B11000:020:01	Aunt	Losing the race to Kimiko? How pathetic.
 B11000:021:00	Aunt	Today's laundry is hereby finished! // Next episode: tomorrow.
 # NOTE jikai (next time), the TV-serial sign-off; Aunt plays her laundry like a show
 B11000:022:00	Aunt	The laundry looks just like the flags a boat flies after a big catch, doesn't it? // I just love doing laundry.
 # NOTE tairyou-bata (big-catch flags), glossed in the line
-B11000:023:00	Aunt	Oh, before obon I have to get out the yukata, the summer kimonos, // and air them in the shade...
+B11000:023:00	Aunt	Oh, before obon I have to get out the yukata, the summer kimonos, and air them in the shade...
 # NOTE first yukata in play order: in-line gloss (glossary); bare at A03000:024:02
 B21200:012:00	Boku	Come out, Seventy-Five!
 B21200:012:01	Boku	Hey, is the mikan orchard out back yours, old man?
@@ -140,13 +140,13 @@ B21200:012:02	Seventy-Five	That's right. // Listen, don't you steal any. // Thos
 # NOTE callback: Sayuri's "these are mikan you eat in winter" (D09000:000:03); the mikan thief thread (B21200:005, B21200:006)
 B21200:013:01	Seventy-Five	I was napping in the yard just now and got bitten by mosquitoes. // See, my face is all swollen, right?
 B21200:013:02	Boku	Huh? It looks the same as always.
-B21200:013:03	Seventy-Five	Why, you... // What an infuriating brat!
+B21200:013:03	Seventy-Five	Why, you... What an infuriating brat!
 # NOTE stock line "What an infuriating brat!" (glossary, D-009.8)
 B21200:014:01	Seventy-Five	Your house has been kind of lively lately.
 B21200:014:02	Boku	'Cause Kimiko's here.
 B21200:014:03	Seventy-Five	Huh. // Lively's nice. // Well, good night!
 B21200:014:04	Boku	Good night!
-B21200:015:01	Seventy-Five	Hey, hey. // I'm going to bed now, so keep it down.
+B21200:015:01	Seventy-Five	Hey, hey. I'm going to bed now, so keep it down.
 B21200:015:02	Boku	Huh? A grown-up goes to bed this early?
 B21200:015:03	Seventy-Five	Sailors get up early, you know...
 # NOTE stock: "sailors get up early" (bible), again at B21200:009:01
@@ -164,7 +164,7 @@ B21200:016:08	Seventy-Five	'Cause I haven't got a soul in the world, that's why.
 B21200:016:09	Boku	A sole? Like the fish?
 # JOKE tengai kodoku (all alone in the world) misheard as tenpura moudoku (tempura, deadly poison), a food mix-up; English: "not a soul" heard as the fish sole (tongue sole is one of the game's fish)
 B21200:016:10	Seventy-Five	Alone means alone. // Oh, have you played the 50-yen game at the shop?
-B21200:016:11	Seventy-Five	I see. // It's fun. I like it.
+B21200:016:11	Seventy-Five	I see. It's fun. I like it.
 B21200:016:13	Boku	Hmm, maybe he's already asleep?
 C02000:000:00	Kimiko	So you're a sportsman, then, Taiyo.
 C02000:000:01	Taiyo	Pretty much. // Though don't go hitting me with English like "sportsman". // Say it in Japanese.
@@ -184,11 +184,11 @@ C05000:023:06	Seventy-Five	Then I've got a spare. // From tomorrow I'll leave it
 # NOTE "Then I've got a spare" as C05000:028:04
 C05000:023:07	Boku	Oh, th-thanks, old man.
 C05000:023:08	Boku	Hey, old man, where do you live?
-C05000:023:09	Seventy-Five	Huh? I'm on Kocchi Island. // Same neighborhood as your uncle.
+C05000:023:09	Seventy-Five	Huh? I'm on Kocchi Island. Same neighborhood as your uncle.
 C05000:023:11	Seventy-Five	Come visit my place at night. // 'Course, I won't be serving you a thing.
 C05000:023:12	Boku	Okay, got it, you old fart.
 # NOTE kuso-oyaji, the pair to his kusogaki ("brat"); "old fart" keeps it rude but fond, and fits his fart poem (B21200:016:06)
-C05000:023:13	Seventy-Five	Honestly, talking to you makes my guts boil, // you little brat.
+C05000:023:13	Seventy-Five	Honestly, talking to you makes my guts boil, you little brat.
 C05000:023:14		At that time, I forgot to ask Seventy-Five where his house was... // But oh well. // At night I'd just peek into the houses one by one. // That's what I thought.
 # NOTE callback: Boku finds the house (B21200:016:00)
 C08000:053:00	Junior	We're in special training right now. // Huh? Did my brother say the same thing?
@@ -212,7 +212,7 @@ C08000:114:05	Pettan	So we see how things go at the contest on the 10th, // and 
 # NOTE callback: the 25th tournament (C08005:001:27), the 10th (C08000:023:09)
 C08000:114:06	Boku	Will I be ready in time?
 C08000:114:07	Pettan	Tch. Just be grateful you get to compete at all.
-C08000:114:08	Taiyo	And so... // Everyone, to your posts!
+C08000:114:08	Taiyo	And so... Everyone, to your posts!
 # NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); Boku says it at the farewell (C08000:110:07)
 C08000:114:09	Everyone	Yeah!
 C08000:140:00		Leave the secret base?

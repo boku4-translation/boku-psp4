@@ -1,18 +1,18 @@
 id	speaker	text
 A03000:021:02	Boku	I saw a girl in the bamboo grove at night.
-A03000:021:03	Aunt	A girl? // A girl, all by herself?
+A03000:021:03	Aunt	A girl? A girl, all by herself?
 A03000:021:05		But for some reason, I didn't tell anyone that it was Tomoko...
 # NOTE callback: Boku saw her (B16200:001:05)
 A03000:021:06	Grandma	You probably saw Princess Kaguya, the moon princess from the bamboo. // On the night of the full moon, she goes home to the moon. // She must have been getting ready.
 # NOTE Kaguya-hime: first use, in-line gloss (glossary). Callback: "is she really Princess Kaguya?" (B16200:000:03)
-A03000:021:07	Uncle	This month... // the full moon's around the 20th, or just after.
+A03000:021:07	Uncle	This month... the full moon's around the 20th, or just after.
 # NOTE callback: "this month's full moon was lovely" (A03107:018:00); Uncle's "errand after the 20th" (A03200:047:04)
 A03106:006:00	Aunt	Turns out it's tomorrow night.
 A03106:006:01	Uncle	Everybody's coming?
 A03106:006:02	Aunt	That's right.
 A03106:006:03	Kimiko	By everybody, do you mean my papa and mama are coming too?
 # NOTE Kimiko says papa / mama, as at A03112:006:06-08; against Boku's stiff "Father and Mother" (:05)
-A03106:006:04	Aunt	That's right. // And Boku's dad and mom, too.
+A03106:006:04	Aunt	That's right. And Boku's dad and mom, too.
 A03106:006:05	Boku	So my Father and Mother are coming too...
 # NOTE chichi-haha, Boku's stiff "Father and Mother" (D-009.2); callback: the parents introduce themselves the same way (A03112:006:02-04)
 A03106:006:06	Aunt	What's with that stuffy way of saying it?
@@ -35,7 +35,7 @@ B05000:005:05	Sayuri	Here, 150 yen.
 B05000:005:06	Sayuri	Here, 200 yen.
 B05000:005:07	Sayuri	Here, 250 yen.
 B05000:005:08	Boku	Thanks, big sister!
-B05000:005:09	Sayuri	Hey, Yoshida, // this kid's had perfect attendance lately.
+B05000:005:09	Sayuri	Hey, Yoshida, this kid's had perfect attendance lately.
 # NOTE Sayuri calls him Yoshida-kun, a schoolmate's address: "Yoshida" without "Mr." (glossary; DIAC:749)
 B05000:005:10	Mr. Yoshida	But he doesn't do a thing for sales.
 B05000:005:11	Sayuri	Thanks, come again!
@@ -51,7 +51,7 @@ B05000:009:09	Sayuri	Well? I'm getting the hang of minding the shop, aren't I?
 B05000:009:10	Mr. Yoshida	...
 B05000:009:11	Sayuri	Oh my, there's no need to ignore me, is there?
 B05000:009:12	Mr. Yoshida	I didn't mean it like that.
-B05000:010:09	Sayuri	How's this? // Is this all right?
+B05000:010:09	Sayuri	How's this? Is this all right?
 B05000:010:10	Mr. Yoshida	Like I keep saying, you don't have to push yourself // to mind the shop...
 B05000:010:11	Sayuri	But you don't try to send me away, do you...
 B05000:011:11	Sayuri	Hello. We meet again.
@@ -59,17 +59,17 @@ B05000:011:12	Sayuri	Hello. Whose kid are you?
 B05000:011:13	Mr. Yoshida	Oh, this kid's staying at the Shimanamis' next door, // just for summer vacation.
 B05000:011:14	Sayuri	I've got quite a lot of free time this summer, // so shall I come and mind the shop for you?
 B05000:011:15	Mr. Yoshida	Huh? That's, uh, a bit much...
-B05000:058:00	Sayuri	Hello. // Do you have stamps?
-B05000:058:01	Mr. Yoshida	Ah, there's a post office on the back street. // Go over there.
-B05000:058:02	Sayuri	Oh, right. // The post office Papa runs.
+B05000:058:00	Sayuri	Hello. Do you have stamps?
+B05000:058:01	Mr. Yoshida	Ah, there's a post office on the back street. Go over there.
+B05000:058:02	Sayuri	Oh, right. The post office Papa runs.
 # NOTE papa-san: Mayumi's husband, Postal Beard, as the Shiroya household calls him
-B05000:058:03	Pettan	Hey, Pop, // get us a band-aid!
+B05000:058:03	Pettan	Hey, Pop, get us a band-aid!
 # NOTE callback: the brothers shout for a band-aid again when Sayuri comes back (B05000:002:03-04)
 B05000:058:04	Junior	Band-aid! Band-aid!
 B05000:058:05	Mr. Yoshida	What are you talking about? On top of the cupboard! // You can reach it yourselves.
 B05000:058:06	Sayuri	...Yoshida?
 B05000:058:07	Mr. Yoshida	...Uh, yeah.
-B05000:058:08	Sayuri	I'd forgotten! // You're Yoshida, aren't you? We were friends.
+B05000:058:08	Sayuri	I'd forgotten! You're Yoshida, aren't you? We were friends.
 # NOTE callback: they dated in junior high (A03201:011:05)
 B05000:058:09	Mr. Yoshida	...Yeah.
 B05000:058:10	Sayuri	I kept in touch with the others even after I moved, // but with you, Yoshida, that was the last of it...
@@ -79,9 +79,9 @@ B05000:058:14	Pettan	Lady, what's your name?
 B05000:058:15	Sayuri	Me? I'm Sayuri Hashimoto.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 B05000:058:16	Junior	Are you Pop's old girlfriend?
-B05000:058:17	Mr. Yoshida	Hey! // What kind of rude thing is that to say!
+B05000:058:17	Mr. Yoshida	Hey! What kind of rude thing is that to say!
 B05000:058:18	Both	Waaah!
-B05000:058:19	Sayuri	The band-aid... // I guess they don't need it?
+B05000:058:19	Sayuri	The band-aid... I guess they don't need it?
 B05000:058:21	Sayuri	I'm staying at Mayumi's till the end of August. // She's not an Aoike anymore. She's a Shiroya now.
 B05000:058:22	Mr. Yoshida	I know. // It's the island right across the water. // ...You two still close?
 B05000:058:23	Sayuri	Yes. I come over here now and then. // But this is the first year I've stayed this long. // My name's still Hashimoto, you know.

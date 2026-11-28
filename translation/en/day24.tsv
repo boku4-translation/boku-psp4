@@ -8,7 +8,7 @@ A03000:037:05	Aunt	Huh? You think so?
 A03000:037:06		Give the turtle a name.
 A03000:037:07		Kamekichi{n}Super Kametaro{n}Kimiko
 # NOTE choice: three options, order kept; names as the glossary and the diary (DIAC:068-070, 378-380, 688-690). JOKE kame is "turtle": Kamekichi and Kametaro are classic pet-turtle names; the third names it after Kimiko
-A03000:037:08		Right after dinner, try writing in your picture diary. // The turtle's name will show up.
+A03000:037:08		Right after dinner, try writing in your picture diary. The turtle's name will show up.
 A03200:043:02	Aunt	Hey, what were you all doing under the bridge today?
 A03200:043:03	Taiyo	Huh, how'd you know?
 A03200:043:04	Aunt	My yokai antenna went ping-ping, that's how!

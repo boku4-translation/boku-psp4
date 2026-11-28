@@ -3,7 +3,7 @@ A03000:036:02	Taiyo	Okay, today let's all go check out the spot on that map.
 A03000:036:03	Boku	Yeah, yeah. // Huh, where was it again?
 A03000:036:04	Uncle	Next to the cabbage field on Tonari Island!
 # NOTE callback: Uncle read the last map (A03200:056:14); Mame's "Everyone, assemble by Tonari Island's cabbage field!" (B03000:018:220)
-A03000:036:05		Swim there by yourself? // Or go zooming over with Taiyo and the others?
+A03000:036:05		Swim there by yourself? Or go zooming over with Taiyo and the others?
 # NOTE byuun, "zoom" (glossary); the prompt for the choice at :06. Same frame at D06000:001:21
 A03000:036:06		Swim there myself{n}Zoom over with Taiyo
 # NOTE choice: two options, order kept; same second option at D06000:001:22
@@ -142,7 +142,7 @@ F08000:000:10	Mame	What is it, I wonder...
 F08000:000:11	Tomoko	Hey, this must be something precious to someone, // so let's leave it be.
 F08000:000:12	Pettan	Huh? You mean bury it back?
 F08000:000:13	Tomoko	Yes. I'm sure it's precious to someone.
-F08000:000:14	Taiyo	Well, sure, even if we kept it, // it's hard to say if we'd be happy or sad...
+F08000:000:14	Taiyo	Well, sure, even if we kept it, it's hard to say if we'd be happy or sad...
 F08000:000:15	Kimiko	And there weren't any sweets in it, either.
 F08000:000:16	Mame	Too bad.
 F08000:000:17		Just then I noticed // another map hidden behind the toys.
@@ -167,7 +167,7 @@ F24000:000:09	Taiyo	M-maybe this thing... // opens if a bunch of people get up o
 F24000:000:10	Boku	Then how many people do we need?
 F24000:000:11	Kimiko	Join the power, heart and weight of seven, and the door will open. // That is the proof of friendship...
 # NOTE word-identical to F08000:000:19 (bible Callbacks)
-F24000:000:12	Boku	Exactly seven! // But why did everybody come all the way out here?
+F24000:000:12	Boku	Exactly seven! But why did everybody come all the way out here?
 # NOTE callback: "they're all seven" (A03000:025:04); seven with Mame, and the adults' count of six (bible 4.2)
 F24000:000:13	Kimiko	Because we were worried, that's why. About you.
 F24000:000:14	Pettan	Coming here by yourself? That's real shellfish of you!
@@ -204,7 +204,7 @@ G03000:015:05	Taiyo	Okay, leave it to me!
 G03000:015:06	Taiyo	Hyah!
 G03000:015:08	Taiyo	Y-you guys okay?
 G03000:015:09	Kimiko	S-sunlight's coming in.
-G03000:015:10	Pettan	Looks like we made a shortcut, // so we don't have to go through that tricky maze.
+G03000:015:10	Pettan	Looks like we made a shortcut, so we don't have to go through that tricky maze.
 G03000:015:11	Junior	For today, isn't that alone a big success?
 G03000:015:12	Boku	All that's left is...
 G03000:015:13		Go home and sleep{n}Come what may{n}Find the key

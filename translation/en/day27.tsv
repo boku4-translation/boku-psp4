@@ -7,7 +7,7 @@ A03000:016:04	Taiyo	Where are you going?
 A03000:016:05	Uncle	The Shiroyas' place on Acchi Island.
 A03000:016:06	Kimiko	That's Tomoko's house, isn't it.
 A03000:016:07	Boku	Uncle, can I come along?
-A03000:016:08	Uncle	Sure. // Let's take the boat over together.
+A03000:016:08	Uncle	Sure. Let's take the boat over together.
 A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And no cutting the rope, got it?
 # UNSURE tsuna, "the rope": which rope he means is not said (the ferry's mooring rope?); kept plain
 A03000:016:12	Uncle	...So, anyway, I'm truly very sorry.
@@ -40,7 +40,7 @@ A03200:054:03	Aunt	What! That rare one?
 A03200:054:04	Boku	Y-you know about it too, Aunt?
 A03200:054:05	Aunt	Mm-hm, mm-hm.
 A03200:054:06	Kimiko	Boku, you're the only winner now, aren't you.
-A03200:054:07	Taiyo	Tch, it bugs me, // but I'm not gonna lose!
+A03200:054:07	Taiyo	Tch, it bugs me, but I'm not gonna lose!
 B05000:044:00	Mame	Mame has to get in a time machine after all // and go back to the world of the future.
 # NOTE callback: "Because I came from the future" (B05000:054:01, bible 4.2); keep the mystery
 B05000:044:01	Boku	Hmm. Got any proof of that?
@@ -58,7 +58,7 @@ B05100:000:05	Mame	Yeah...
 B05100:001:00	Pettan	Kiddo, how does it feel, solving the suigun mystery?
 B05100:001:01	Junior	It's what you worked so hard for, // so it must feel super good. // Like the morning after a night you didn't wet the bed, right?
 # NOTE callback: Junior wets the bed (B03000:020:00)
-B05100:002:00	Pettan	Once there's a Yoshida's all over Japan, // the next goal is overseas.
+B05100:002:00	Pettan	Once there's a Yoshida's all over Japan, the next goal is overseas.
 B05100:002:01	Junior	We're gonna build a Yoshida's on every island overseas. // Amazing, right?
 B05100:003:00	Pettan	When we grow up, we're planning to open more Yoshida's. // We're gonna put one on every island in Japan.
 B05100:003:01	Junior	That's the first goal, to start with.
@@ -97,7 +97,7 @@ B05200:030:01	Junior	Yeah! Not for Pop... // I'd like her to be my own bride, th
 # NOTE callback: Junior wished she'd be "like a mom" (C01000:005:02)
 B05200:031:00	Pettan	You sure look happy!
 B05200:031:01	Junior	Yeah, 'cause having a lady at home whenever you come back... // for the house of Yoshida, that's groundbreaking!
-B05200:032:00	Junior	Hey, look, look! // Big sister Sayuri gave me this tank top!
+B05200:032:00	Junior	Hey, look, look! Big sister Sayuri gave me this tank top!
 # NOTE shatsu: the tank tops Sayuri brought (A03000:016:22)
 B05200:032:01	Pettan	Tch! You're way too excited! // Pathetic, getting all happy over a tank top...
 # NOTE callback: Pettan is just as happy (B05000:002:08, C01000:000:01)
@@ -124,7 +124,7 @@ C08000:008:09	Tomoko	I start junior high next year... // and they say in junior 
 C08000:009:09	Tomoko	In a few more days, // my elementary-school summer vacations will be over. // It's kind of sad...
 # NOTE serious (bible tone notes): the end of her childhood
 C08000:009:10	Boku	But there's still summer vacation in junior high.
-C08000:009:11	Tomoko	Yes, that's true. // I have to cheer up!
+C08000:009:11	Tomoko	Yes, that's true. I have to cheer up!
 C08000:037:00	Junior	Big brother learned the word "originality", // so now he wants to use it everywhere. // What a pain...
 # NOTE callback: Pettan's "originality" (C08000:061:02)
 C08000:038:00	Junior	Hey, pardner...
@@ -135,7 +135,7 @@ C08000:061:00	Pettan	Aah, with bug sumo contests back to back, // me and my bugs
 # JOKE Pettan says pettan-pettan (his own name) for hetoheto ("worn out"), Boku corrects him (:01), and he calls it originality (:02). English: "pettan-pettaned out" for "tuckered out", corrected the same way (bible Callbacks C08005:001:12)
 C08000:061:01	Boku	Don't you mean "tuckered out"?
 C08000:061:02	Pettan	Hmph. From now on, it's all about originality.
-C08000:062:00	Pettan	Hey, pardner, on the last day, when you go home, // do you take the bus to the station?
+C08000:062:00	Pettan	Hey, pardner, on the last day, when you go home, do you take the bus to the station?
 # NOTE callback: Noa's "pardner" caught by Pettan too (B29000:000:15, bible Callbacks)
 C08000:062:01	Boku	...Yeah, I think so, but... // why do you call me "pardner"?
 C08000:062:02	Pettan	Huh? Did I say that?

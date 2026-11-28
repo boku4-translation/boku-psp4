@@ -7,7 +7,7 @@ C05000:001:03		Buy a ticket and ride{n}Ride with my ticket{n}Just kidding! Nyah-
 C05000:001:07		Now I had {num:104} boat tickets left.
 # NOTE {num:104} is the tickets-left counter (research/text-effects.md), kept in place
 C05000:001:08		That used up all my boat tickets.
-C05000:002:00	Seventy-Five	Yo, brat. // Hope that photo from earlier came out nice.
+C05000:002:00	Seventy-Five	Yo, brat. Hope that photo from earlier came out nice.
 # NOTE callback: the last frame of the film (C08004:000:19, bible Callbacks)
 C05000:002:01	Boku	Nobody was counting on your skills, old man.
 C05000:002:02	Seventy-Five	Ugh, here it comes. There it is... // ...How infuriating!
@@ -66,13 +66,13 @@ C08000:110:14	Boku	You guys really are the worst! // I love you guys like crazy!
 # NOTE the diary pair DIAC:502 / 503 ("I told them straight")
 C08000:110:15	Everyone	Yeeeah!
 C08004:000:00	Boku	What's this called?
-C08004:000:01	Seventy-Five	Oh, that's a tripod. // Three legs, so it's a tripod.
+C08004:000:01	Seventy-Five	Oh, that's a tripod. Three legs, so it's a tripod.
 # JOKE sankyaku, "three legs", is the word for a tripod; Boku asks what the old man is, then (:02), counting his legs. English "tri-pod" holds "three" the same way; the cheek stays unspoken, as in the Japanese
 C08004:000:02	Boku	Then what about you, old man?
 C08004:000:03	Seventy-Five	Huh?
 C08004:000:04	Taiyo	C'mon, kiddo, hurry up and get in line!
 C08004:000:05	Kimiko	Hurry!
-C08004:000:06	Seventy-Five	Okay, here we go! // For the memory of everyone's youth!
+C08004:000:06	Seventy-Five	Okay, here we go! For the memory of everyone's youth!
 # NOTE seishun, "youth" (the springtime of life); Junior asks what it is (:08)
 C08004:000:07	Pettan	What's that?
 C08004:000:08	Junior	What's "youth"?
@@ -82,7 +82,7 @@ C08004:000:11	Tomoko	Ooh, I like it!
 C08004:000:12	Junior	Wow, I never would've thought of that.
 C08004:000:13	Pettan	That's the best!
 C08004:000:14	Mame	Nice!
-C08004:000:15	Seventy-Five	Okay, here we go. // Ready, set...
+C08004:000:15	Seventy-Five	Okay, here we go. Ready, set...
 C08004:000:16	Everyone	For everyone's summer vacation memories!
 C08004:000:19	Seventy-Five	Oh, that was the last frame?
 C08004:000:20	Kimiko	It really was the last frame, wasn't it.

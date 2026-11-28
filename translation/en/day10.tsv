@@ -3,14 +3,14 @@ A03000:023:02	Taiyo	Alright! Today I'm going all out, // and I'm gonna smash 'em
 A03000:023:03	Aunt	What kind of silly thing are you saying now?
 A03000:023:04	Kimiko	You're getting scolded.
 A03000:023:05	Boku	Huh? Is something happening today?
-A03000:023:06	Taiyo	Oh right, you don't come by the base much, // so you don't know, huh.
+A03000:023:06	Taiyo	Oh right, you don't come by the base much, so you don't know, huh.
 A03000:023:07		That day's bug sumo preliminary // was a secret from the grown-ups...
 # NOTE callback: everyone knew anyway (A03000:022:02-07)
 A03000:023:08		Ding-dong-ding-dong! An announcement from the tournament office. // Today's contest is a preliminary, so everyone can get a taste of a team contest. // To enter, you need at least five sumo bugs. // Anyone who hasn't collected five bugs that can do sumo yet... // or anyone thinking, hmm, maybe that means me... // hurry to the Spirit Tree and gather some bugs! // If you sadly still don't have five or more, // go to the hill behind the elementary school and catch some tiger beetles! // Tiger beetles stroll along without a care near the creek, on the path to the broken bridge. // Please note: this announcement has nothing to do with anyone who goes, "I'm not entering today's contest!" // Want to hear the announcement again?
 # NOTE pinpon panpon, "ding-dong-ding-dong" (glossary); the wave dashes framing the office's name become a plain sentence; hanmyou, "tiger beetle" (glossary)
 A03008:012:00	Aunt	Oh, by the way, Boku, and Kimiko too, // have you ridden the boat yet?
 A03008:012:01	Boku	I haven't.
-A03008:012:03	Aunt	Then why not try it? // You can buy a ticket book at the shop next door.
+A03008:012:03	Aunt	Then why not try it? You can buy a ticket book at the shop next door.
 # NOTE kaisuuken, "ticket book" (glossary; ITEM:020 "a ferry ticket book from Yoshida's")
 A03008:012:04	Uncle	You can also go straight to the boat and buy a ticket from the boatman. // Buy direct and they sell 'em one at a time, // so when you're short on cash, that's handier.
 A03008:012:05	Kimiko	Where does that boat go?
@@ -18,7 +18,7 @@ A03008:012:06	Uncle	To Acchi Island. // That's where the shipyard I work at is.
 A03008:012:07	Boku	Do you have to pay for a ticket to come back too?
 A03008:012:08	Uncle	Nope, tickets are round-trip. // Coming back from Acchi Island, you can ride without one.
 # NOTE same idea as the skipper's "Tickets are round-trip" (C05000:001:15)
-A03107:006:00	Grandma	Go on, don't hold back. // Eat plenty.
+A03107:006:00	Grandma	Go on, don't hold back. Eat plenty.
 A03107:006:01	Boku	Another... mountain of shrimp?
 # NOTE callback: "Do you like boiled shrimp?" (A03102:006:01); the shrimp stop after the lantern floating (B02201:002:22)
 A03107:006:02		Say you like a dish just once, and from then on it shows up in huge helpings, again and again... // Surely everyone has had that happen at some relative's house...

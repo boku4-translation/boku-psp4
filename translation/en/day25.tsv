@@ -23,7 +23,7 @@ A03200:055:08	Taiyo	Tch, even Honored Mother...
 A03200:055:09	Kimiko	Never mind that. Shouldn't you tell them you won the championship?
 A03200:055:10	Boku	I won the bug sumo championship.
 # NOTE yuushou, "won the championship", as the diary DIAC:168 / 478
-A03200:055:11	Aunt	Wow! That's amazing. // Congratulations, Boku!
+A03200:055:11	Aunt	Wow! That's amazing. Congratulations, Boku!
 A03200:055:12	Uncle	Congrats, kiddo. You did it, huh.
 A03200:055:13	Grandma	That's my grandkids for you!
 A04000:003:00	Manga Big Sis	I heard. Top of the class, huh... // Oh, I mean at the bug sumo contest.
@@ -59,7 +59,7 @@ A07200:002:02	Grandma	...Come to think of it, you're right.
 A07200:003:00	Grandma	When Grandma was young, // there was no such thing as TV yet. // We had radios and gramophones, though.
 A07200:003:01	Boku	A gramophone? // Is that a phone for grammas?
 # JOKE chikuonki (gramophone) heard as akachinki (red antiseptic), a sound-alike; Grandma half agrees (:02). English: "gramophone" heard as a gramma-phone, and her "it does sound a bit like one" still works (D-009.13)
-A07200:003:02	Grandma	Hmm... // I suppose it does sound a bit like one...
+A07200:003:02	Grandma	Hmm... I suppose it does sound a bit like one...
 A07200:004:00	Grandma	When Grandma was young, // there were no refrigerators yet. // We had to go all the way to the ice shop to buy ice.
 A07200:004:01	Boku	Huh? If there weren't any refrigerators, // how did the ice shop make its ice?
 A07200:004:02	Grandma	Huh? Now that is a mystery...
@@ -71,10 +71,10 @@ A10000:004:00	Aunt	When you kids go home, I'm going to be lonely... // Food real
 A10000:005:00	Aunt	The light pickles I make here, // I put them in the fridge as soon as they're done. // They're called oshinko, quick pickles: pickles you make with the summer heat.
 # NOTE oshinko, "quick pickles", the same gloss as A10000:011:00 (bible Callbacks)
 A10000:006:00	Aunt	Oh, by the way, Boku, did you know what a doma is?
-A10000:006:01	Boku	Doma? // ...Is that a little dome?
+A10000:006:01	Boku	Doma? ...Is that a little dome?
 # JOKE doma (the earthen-floor room) read backwards is mado (window), so Boku guesses "the opposite of a window". No English reversal works, so the English guess is a sound-alike house word, dome; Aunt's "not it, but good thinking" (:02) still fits. The room is glossed in the next line (A10000:007:00)
-A10000:006:02	Aunt	No, it's not. // But good for you, thinking of that.
-A10000:007:00	Aunt	This doma, the earthen-floor room, gets a breeze, // so it's nice and cool, isn't it?
+A10000:006:02	Aunt	No, it's not. But good for you, thinking of that.
+A10000:007:00	Aunt	This doma, the earthen-floor room, gets a breeze, so it's nice and cool, isn't it?
 # NOTE doma, "the earthen-floor room" (glossary, the prophecy card B03000:018:34)
 B34001:002:00	Taiyo	Listen, this is really, really a secret!
 B34001:002:01	Boku	Okay! // Huh? The school's entrance is open.
@@ -92,4 +92,4 @@ C08002:014:02	Tomoko	Are you all right?
 C08002:014:03	Junior	What do I do if I need to pee?
 # NOTE callback: Junior's toilet worry at the preliminary (C08001:014:03-04); Pettan's answer keeps "sneak home"
 C08002:014:04	Pettan	I told you, that's the only time // you sneak home.
-C08002:014:05	Taiyo	And now, the team contest main tournament... // staaart!
+C08002:014:05	Taiyo	And now, the team contest main tournament... staaart!

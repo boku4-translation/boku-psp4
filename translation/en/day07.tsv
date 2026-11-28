@@ -10,7 +10,7 @@ A03000:026:09	Kimiko	No, I wouldn't.
 A03000:026:10	Taiyo	Then race me!
 A03000:026:11	Kimiko	All right.
 A03000:026:12	Grandma	Taiyo, aren't you a grade above her?
-A03000:026:13	Taiyo	Oh, right. // Then you race Boku.
+A03000:026:13	Taiyo	Oh, right. Then you race Boku.
 A03000:026:14	Boku	Why me?
 A03000:026:15	Taiyo	You okay with a boy losing to a girl?
 A03000:026:16	Boku	That's why I don't want to run, 'cause I'd hate to lose!
@@ -19,14 +19,14 @@ A03000:026:17	Taiyo	What happened to the Boys' Alliance's iron bond?
 A03000:026:18	Boku	...Huh?
 A03000:026:19	Taiyo	Kiddo, take the shortcut. // Go between these two houses. // That way's the fastest!
 # NOTE callback: Kimiko "it was Taiyo's idea" (B19000:000:03, B01000:006:00)
-A03000:026:20	Taiyo	Okay, let's start! // The finish is on top of the platform in the middle of the playground.
+A03000:026:20	Taiyo	Okay, let's start! The finish is on top of the platform in the middle of the playground.
 A03000:026:21	Taiyo	Ready... set... go!
 A03000:026:22	Taiyo	Whoa, fast!
 A16200:003:00	Boku	Hey, remember the glorious Boys' Alliance?
 # NOTE "glorious" as the birth narration (A17200:001:03)
 A16200:003:01	Taiyo	Never heard of it.
 A16200:004:00	Taiyo	Whoa there. We're rivals again, // so don't come talking to me all buddy-buddy.
-A16200:005:00	Taiyo	Kimiko's lively, // and she's a pretty nice girl, huh.
+A16200:005:00	Taiyo	Kimiko's lively, and she's a pretty nice girl, huh.
 A16200:005:02	Taiyo	And she's a little bit cute, too.
 # NOTE callback: "she likes tanned boys" (B23100:002:02)
 A16200:005:03	Boku	Whaaat?
@@ -37,20 +37,20 @@ A16200:005:06		It was the moment of the deplorable collapse of the Boys' Allianc
 # NOTE mirrors "It was the moment of the glorious birth of the Boys' Alliance!" (A17200:001:03), bible Callbacks
 A16200:005:07	Taiyo	Listen, from today you and me are rivals again, got it?
 B19000:000:00	Taiyo	That was a real close one.
-B19000:000:01	Kimiko	No fair! // You took a shortcut!
-B19000:000:02	Taiyo	No, seriously, you're fast! // I kinda see you in a new light.
+B19000:000:01	Kimiko	No fair! You took a shortcut!
+B19000:000:02	Taiyo	No, seriously, you're fast! I kinda see you in a new light.
 B19000:000:03	Kimiko	Hmph, and you're the one who made him cheat!
 B19000:000:04	Boku	Huh? You heard that?
 B19000:000:05	Kimiko	Yes.
 B19000:000:06	Taiyo	This is the worst ending since the Boys' Alliance was founded.
 B19000:000:07	Kimiko	I won't forgive you.
 # NOTE callback: Boku's apology at the test of courage (B29200:000:10)
-B19000:000:08	Taiyo	So anyway... // see ya, kiddo.
+B19000:000:08	Taiyo	So anyway... see ya, kiddo.
 B20000:021:00	Kimiko	I win!
 B20000:021:01	Taiyo	You lost?
 B20000:021:02	Boku	...Yeah.
 B20000:021:03	Taiyo	Kimiko, beating a boy? You're seriously fast. // I really see you in a new light now.
-B20000:021:04	Kimiko	And you ran fair and square too, Boku, // without taking the shortcut.
+B20000:021:04	Kimiko	And you ran fair and square too, Boku, without taking the shortcut.
 # NOTE callback: she spreads that he's nice (A03200:039:01, B11000:012:01)
 B20000:021:05	Boku	Huh, you heard that?
 B20000:021:07	Taiyo	Looks like she got one over on us again.

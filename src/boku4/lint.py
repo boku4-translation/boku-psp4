@@ -11,7 +11,7 @@ from __future__ import annotations
 import re
 import unicodedata
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 from boku4 import config, ebtext, systext, textcodec, translation, vwf
@@ -45,6 +45,21 @@ def _where(r: translation.Row) -> str:
 
 def _ja_pages(notation: str) -> int:
     return notation.count("{p:") + 1
+
+
+def page_break_problems(r: translation.Row, jtext: str, layout: translation.Layout) -> list[str]:
+    """Forced ` // ` breaks beyond the Japanese `{p}` codes (S10 review habit). Wrong only when the English fits
+    the Japanese page count without them; a row that overflows anyway may keep a break at a sentence end instead
+    of the wrap's own split. Fewer breaks (merged pages) are fine: English page times come from length
+    (asm/pagetime.asm), not from the Japanese N."""
+    forced, ja_p = r.text.count(translation.PAGE_SEP), jtext.count("{p:")
+    if forced > ja_p:
+        flat = replace(r, text=r.text.replace(translation.PAGE_SEP, " "))
+        need = len(vwf.pages(layout.words(flat) + [vwf.END], layout.widths, layout.box))
+        if need <= ja_p + 1:
+            return [f"{forced} ` // ` for {ja_p} Japanese page breaks, and the English fits {ja_p + 1} page(s) "
+                    "without them: drop the extra breaks"]
+    return []
 
 
 def _ja_cells(notation: str) -> int:
@@ -161,6 +176,9 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             rep.warn(f"{w}: a word is wider than the box and was split ({longest} cells)")
         if len(placed) > _ja_pages(jtext) + EXTRA_PAGES:
             rep.warn(f"{w}: {len(placed)} English pages for {_ja_pages(jtext)} Japanese")
+        for m in page_break_problems(r, jtext, layout):
+            stats["page breaks"] += 1
+            rep.warn(f"{w}: {m}")
         # effects
         if Counter(textcodec.effects(jtext)) != Counter(textcodec.effects(r.text)) and "EFFECT" not in kinds:
             rep.err(f"{w}: effects differ from the Japanese ({' '.join(textcodec.effects(jtext)) or 'none'})"

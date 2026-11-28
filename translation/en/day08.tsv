@@ -13,7 +13,7 @@ A03000:025:07	Kimiko	I think it's seven too...
 A03000:025:08	Grandma	Sounds like you've got a zashiki-warashi, a house spirit.
 # NOTE first zashiki-warashi in play order: short in-line gloss (glossary); Grandma explains it fully at A07200:014:00. Keep the mystery (bible 4.2)
 A03000:025:09	Taiyo	Wh-what's that?
-A03005:005:00	Aunt	Oh right, Taiyo. // When you're done eating, go buy some detergent.
+A03005:005:00	Aunt	Oh right, Taiyo. When you're done eating, go buy some detergent.
 A03005:005:01	Taiyo	Mm, okay.
 A03005:005:02	Grandma	Listen. // The man next door is always out at the front of the shop, // so when you buy something from the back door, // you call him real loud.
 A03005:005:03	Boku	Hey, when I want to buy nails, // will he come if I shout real loud at the back door too?
@@ -25,11 +25,11 @@ A03005:005:07	Boku	The back door of the shop?
 A03005:005:08	Aunt	That's right. There's a way in from the side of the shop, isn't there?
 A03005:005:09	Boku	Is that a storeroom back there?
 A03005:005:10	Aunt	That's right. Detergent and things, // and nails and screws and such are kept back there too.
-A03105:005:00	Boku	I fixed the bridge // and went all the way to the forest on the other side of the island!
-A03105:005:01	Uncle	Kocchi Forest, huh. // It's nice and green there, a good spot.
+A03105:005:00	Boku	I fixed the bridge and went all the way to the forest on the other side of the island!
+A03105:005:01	Uncle	Kocchi Forest, huh. It's nice and green there, a good spot.
 A03105:005:02	Grandma	Back in the Meiji days, they say a fire nobody could explain // burned that hill bare once, // but then they planted trees, and now it's grown into a great big forest.
 # NOTE the Japanese spells out the reading of fushinbi (a fire of unknown cause) in brackets; the English says it plainly
-A03105:005:03	Aunt	There are a few hidden side paths in there, // so be careful when you go.
+A03105:005:03	Aunt	There are a few hidden side paths in there, so be careful when you go.
 A03105:005:04	Uncle	Keep going and you get to the swimming beach at the Far Beach. // What you see from there is Tonari Island. // It's shallow, so you can swim across to the other shore.
 A03105:005:05	Aunt	Hey, don't go teaching him dangerous stuff.
 # NOTE as A03102:011:05
@@ -39,7 +39,7 @@ B12001:006:00	Aunt	We live right nearby, but we hardly ever come to the graves. 
 B13002:002:00	Boku	Uncle, what are you fishing for?
 B13002:002:01	Uncle	Hm? Today it's chinu. // Chinu means black sea bream. // They're smart fellows, // so this is pretty tough fishing.
 # NOTE chinu, the local name (glossary, DIAC:651)
-B13002:002:02	Uncle	They're smart fellows, // so this is pretty tough fishing.
+B13002:002:02	Uncle	They're smart fellows, so this is pretty tough fishing.
 D08000:005:00	Postal Beard	In the end, I suppose we'll have to donate the things in the storehouse // to a city or prefectural museum. // Keeping them as they are costs too much every year, // and so much of it is valuable that we can't sell it either.
 # NOTE callback: the donation (A03005:011:00, A03000:035:02)
 D08000:005:01	Mayumi	It's a shame, though. // Ahh, our ancestors will be cross with us. // For now, I'll leave the doors open for a while and let some air in.

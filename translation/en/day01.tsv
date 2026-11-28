@@ -30,7 +30,7 @@ A03200:017:04	Grandma	Now, now, listen properly to the end.
 A03200:017:05	Boku	...
 A03200:017:06	Grandma	The tanuki chanted a spell and began to drum on its belly, pom-poko, pom-poko. // And before his very eyes, the water in the pond was sucked down into a great big hole, and in no time at all it was gone! // On the bottom of the pond, old Heisuke found the hammer he'd dropped, safe and sound, and he was overjoyed! // Then the tanuki said, "This great hole is the gateway to the other world, where our castle stands." // Led along by the tanuki, old Heisuke passed through the kingdom of the oni, the ogres, deep under the dark earth, and the Dragon Palace at the bottom of the sea... // until at last, so they say, he reached their castle...
 A03200:018:02	Boku	So, Grandma, tell me the rest of the folk tale!
-A03200:018:03	Grandma	Tsk, tsk. It's not a folk tale. // It's the story of our family's ancestor.
+A03200:018:03	Grandma	Tsk, tsk. It's not a folk tale. It's the story of our family's ancestor.
 A03200:018:05	Grandma	Old Heisuke set off with the tanuki he'd rescued, toward their castle. // And one day, on the bank of a big pond, his precious hammer, the tool of his trade, // went plop! into the water.
 A03200:018:06	Boku	A hammer?
 A03200:018:07	Grandma	That's right! Our family have been shipwrights since long, long ago, you see... // Poor old Heisuke didn't know what to do, so he called out to the spirit of the pond: // "Please give me back my precious golden hammer!"
@@ -147,7 +147,7 @@ A06000:003:06	Aunt	Hmm, they're fresh food, so within 24 hours, I'd say.
 A06000:003:07	Boku	Okay, got it, Aunt. // 24 hours is about five days, right?
 A06000:003:08	Aunt	It's one day.
 A06000:003:45	Boku	But I still don't have a fishing rod.
-A06000:003:46	Aunt	Oh my, really? // I wonder if we've got a spare one at home?
+A06000:003:46	Aunt	Oh my, really? I wonder if we've got a spare one at home?
 A06200:008:00	Aunt	Now all that's left is getting tomorrow's breakfast ready. // What should I make...
 A06200:009:00	Boku	Aunt, you were eating something again, weren't you?
 # NOTE callback: the ice-cream accusation, same shape at A06200:005:00 and A06200:007:00
@@ -375,7 +375,7 @@ B03000:018:168	Mame	Looks like somebody's sneaking something to eat.
 B03000:018:169	Mame	Maybe Grandma wants someone to talk to?
 B03000:018:170	Mame	They say the washroom is next to the bath. Brush your teeth properly every day, okay?
 B03000:018:171	Mame	Maybe once in a while you should try taking a bath with somebody.
-B03000:018:172	Mame	Looks like somebody's in the earthen-floor room at night... // What are they doing, I wonder?
+B03000:018:172	Mame	Looks like somebody's in the earthen-floor room at night... What are they doing, I wonder?
 B03000:018:173	Mame	Looks like the thing you're looking for is somewhere around there.
 B03000:018:174	Mame	Looks like Big Sis is working hard, moving her body around. // What on earth is she doing?
 B03000:018:175	Mame	Going to a girls' room at night... it makes your heart pound, doesn't it?
@@ -388,7 +388,7 @@ B03000:018:181	Mame	The man at Yoshida's is a pretty nice guy, you know.
 B03000:018:182	Mame	Sometimes everybody gathers in front of Yoshida's in the evening.
 B03000:018:183	Mame	Looks like Yoshida's is lively even at night.
 B03000:018:184	Mame	If you're looking for something, I'd try Yoshida's back door for now.
-B03000:018:185	Mame	Anyway, behind a sign looks suspicious. // Which sign could it be?
+B03000:018:185	Mame	Anyway, behind a sign looks suspicious. Which sign could it be?
 B03000:018:186	Mame	Even a place like that showed up in a prophecy... It surprised Mame too!
 B03000:018:187	Mame	Is somebody out in the garden, looking at the sea at night?
 B03000:018:188	Mame	Looks like someone will show you around. Do your best to keep up!
@@ -416,7 +416,7 @@ B03000:018:208	Mame	It's the bus stop where you first got off the bus. // Looks 
 B03000:018:209	Mame	Looks like you'd better check that little boat carefully. // Like around the suspicious basket... maybe?
 B03000:018:210	Mame	Maybe it means the captain's place at Shiomachi Pier? Why not try going?
 # NOTE senchou-san, "the captain" (the skipper, Seventy-Five); Aunt says sendou-san, "the boatman" (A06000:002:40)
-B03000:018:211	Mame	Looks like there's a handy rope at Acchi Island's port. // Oops, the rest is a secret.
+B03000:018:211	Mame	Looks like there's a handy rope at Acchi Island's port. Oops, the rest is a secret.
 # NOTE callback: Taiyo's rope at the quay (A03102:011:04)
 B03000:018:212	Mame	How about going to Acchi Island? // Taking the boat is best the first time!
 B03000:018:213	Mame	I recommend the big field right after you cross to Acchi Island.
@@ -434,7 +434,7 @@ B03000:018:223	Mame	It's a little scary around the old castle, // but be brave a
 B03000:018:224	Mame	Looks like you can practice the drum up on the drum tower on the playground. // Mame wants to try too, but Mame's afraid of heights...
 # NOTE callback: Mame afraid of heights, then Uncle No. 2 (B24201:008:00)
 B03000:018:225	Mame	Looks like an important message is hidden around there...
-B03000:018:226	Mame	Looks like you forgot to pick something up around there. // What could it be?
+B03000:018:226	Mame	Looks like you forgot to pick something up around there. What could it be?
 B03000:018:227	Mame	They say something's hidden there. // But how do you even get to Wasure Island? // Good luck finding it!
 B03000:018:228	Mame	Looks like fishing in the sea is the way to go. // While you're at it, reel in a great big fish!
 B03000:018:229	Mame	Diving in the sea and gathering empty bottles might be good too. // You can trade the bottles you find for money.
@@ -464,7 +464,7 @@ B05000:037:00	Mr. Yoshida	Yo, welcome! // Oh, a face I haven't seen before. Whos
 B05000:037:01		I'm visiting next door{n}I'm on a world cruise{n}I'm on a heartbreak journey
 # NOTE choice (preset 14): three options, order kept
 B05000:037:02	Boku	I came to visit the house next door for summer break.
-B05000:037:03	Mr. Yoshida	Heh, is that so. // So you're one of the Shimanamis' relatives.
+B05000:037:03	Mr. Yoshida	Heh, is that so. So you're one of the Shimanamis' relatives.
 B05000:037:04	Boku	I'm sailing around the world on a luxury cruise ship.
 B05000:037:05	Mr. Yoshida	Heh, ain't that fancy. // The sea around here's shallow, though, so any way you look at it, you'd run aground.
 B05000:037:06	Boku	I wandered all over Japan on a journey to mend my broken heart.
@@ -500,8 +500,8 @@ B05200:056:04	Pettan	I'm Pettan.
 B05200:056:05	Junior	I'm Junior!
 B05200:056:06	Pettan	We're brothers. Don't you forget it!
 B05200:056:07	Pettan	You know I can't swim very well, // and you're saying that on purpose, aren't you?
-B06000:001:00		There are nails on the shelf. // But I already have some, so I don't need any...
-B06000:001:01		There's a box of nails. // Um, ten for 20 yen means... two yen each?
+B06000:001:00		There are nails on the shelf. But I already have some, so I don't need any...
+B06000:001:01		There's a box of nails. Um, ten for 20 yen means... two yen each?
 B06000:001:02	Boku	Mister! Mister! // Misterrr, come on!
 B06000:001:03	Mr. Yoshida	Hm, what's the matter, shouting so loud?
 B06000:001:04	Boku	Hey, can I buy some of these nails?
@@ -511,7 +511,7 @@ B06000:001:08	Boku	I'll do it another time.
 B06000:001:09	Mr. Yoshida	Oh, all right.
 B10000:019:00	Grandma	I hear you found the secret base. // A place the kids keep secret... // Grandma hasn't the faintest idea where that might be.
 B10000:020:00	Grandma	Nice weather today. // Then again, it's like that all summer.
-B10000:021:00	Grandma	These potted plants... // I've been growing them ever since I married into this house.
+B10000:021:00	Grandma	These potted plants... I've been growing them ever since I married into this house.
 B10000:022:00	Grandma	Green things are happy when you water them every day. // See? Aren't they pretty?
 B10000:023:00	Grandma	Tired from riding the bullet train all that way? // The Echo goes like sound, and the Light goes like light. // You came at the speed of light, so it must have been awfully fast, eh?
 # JOKE the bullet trains Kodama ("echo") and Hikari ("light"): Grandma claims the Light runs at light speed. English uses the names' meanings (glossary); Boku's reply works as before
@@ -540,7 +540,7 @@ B10000:026:05		At that moment, for some reason, I...
 B10000:026:06	Boku	Hey, have we met somewhere before?
 B10000:026:08		...realized that my uncle's dog looked like a black dog from the neighborhood // that I'd been good friends with when I was little.
 B10000:026:09	Boku	What was that dog's name again?
-B10000:026:10	Boku	You look like Tora. // He was my friend.
+B10000:026:10	Boku	You look like Tora. He was my friend.
 B10000:026:11		He might have been bigger, I think, // but he was pitch black, just like this dog. One day he died and was gone, // and I couldn't even remember whether he had a grave or not...
 # NOTE callback: Boku says nearly the same at the lantern floating (B02201:002:13); word both alike
 B10001:001:00	Boku	Shimanami.
@@ -564,7 +564,7 @@ B10001:001:15	Girl	Oh, from our uncle's family... // That was today, huh. // Hey
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B10001:001:16	Aunt	We're not doing anything. He's here till the end of August.
 B10001:001:17	Boku	What's your name, Big Sis?
-B10001:001:18	Girl	Me? // I'm Manga Big Sis!
+B10001:001:18	Girl	Me? I'm Manga Big Sis!
 B10001:001:19	Manga Big Sis	Okay, is this all your luggage? // Ooh, a Bug-Catching Kit!
 B10001:001:20	Boku	Yeah, I'm going to catch lots of bugs and put them in my picture diary.
 B10001:001:21	Manga Big Sis	I see, you're doing a picture diary for your free-research project. // Are you gonna write about me too?
@@ -578,10 +578,10 @@ B10001:001:28	Manga Big Sis	And let him use that desk over there. // It's not li
 B10001:001:29	Taiyo	He's already using it, geez.
 B20000:011:00	Pettan	Collecting Rubber-Monsters sure costs money, huh.
 B20000:011:01	Junior	It's a really hard problem.
-B20000:012:00	Pettan	This is where the roads meet, // so all kinds of people come by.
-B20000:012:01	Junior	Sometimes as many as five people pass in one day. // Amazing, right?
-B20000:013:00	Pettan	There are bug sumo contests, // so how come there aren't any Rubber-Monster contests?
-B20000:013:01	Junior	Isn't it 'cause it'd be too sad // if somebody took your strong rare Rubber-Monster?
+B20000:012:00	Pettan	This is where the roads meet, so all kinds of people come by.
+B20000:012:01	Junior	Sometimes as many as five people pass in one day. Amazing, right?
+B20000:013:00	Pettan	There are bug sumo contests, so how come there aren't any Rubber-Monster contests?
+B20000:013:01	Junior	Isn't it 'cause it'd be too sad if somebody took your strong rare Rubber-Monster?
 B20000:014:00	Pettan	Are Rubber-Monsters popular at your school too?
 B20000:014:01	Junior	Bet they can't match the craze on this island, though.
 B20000:015:00	Junior	But big brother, stealing stuff from our own shop // and selling it to your friends is wrong.
@@ -589,18 +589,18 @@ B20000:015:01	Pettan	Tch. Listen, collecting all 30 Rubber-Monsters // is super 
 B20000:015:02	Junior	Sure, getting all 30 is tough, but...
 C05000:001:02	Seventy-Five	So, what do you want with yours truly?
 C05000:001:04	Seventy-Five	You only just got here today. // Crossing over there on your own is a bit much. // Wait till tomorrow.
-C05000:001:05	Seventy-Five	Once you buy a boat ticket, we leave right away. // That okay?
+C05000:001:05	Seventy-Five	Once you buy a boat ticket, we leave right away. That okay?
 C05000:001:06	Seventy-Five	Huh? You don't even have a boat ticket. // Boy, what an infuriating brat!
 # NOTE stock line "What an infuriating brat!" (glossary, D-009.8); kusogaki and gaki are both "brat"
 C05000:001:09	Boku	Just kidding! Nyah-nyah!
 # NOTE locked catchphrase wording (D-009.8)
-C05000:001:10	Seventy-Five	You're kidding me! // Boy, what an infuriating brat!
+C05000:001:10	Seventy-Five	You're kidding me! Boy, what an infuriating brat!
 C05000:001:11	Seventy-Five	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!
 # NOTE stock departure line (glossary): the same words every time, Acchi Island Port at D01000:001:07
 # UNSURE the reading of the ship's name Ogo (glossary)
 C05000:001:12	Boku	Oh, a doggy!
 C05000:001:13	Boku	Hey, over a distance like to this island, // could even a doggy swim back?
-C05000:001:14	Seventy-Five	Hmm, dunno. // Well, a person could swim it, probably.
+C05000:001:14	Seventy-Five	Hmm, dunno. Well, a person could swim it, probably.
 C05000:001:15	Seventy-Five	So anyway, // when you want the boat back, stand at the end of this port and shout real loud. // Tickets are round-trip, so you don't need one for the way back. // See ya! Thanks for riding with us!
 C05000:005:00	Seventy-Five	The secret base is lively again today... // Something going on?
 C05000:005:01	Boku	That's a secret, old man!
@@ -612,29 +612,29 @@ C05000:017:00	Seventy-Five	Tonight there's a bon dance on the school field. // B
 C05000:017:01	Boku	Huh? Of course I knew, old man!
 C05000:017:02	Seventy-Five	Dang it! What an infuriating brat!
 C05000:018:00	Seventy-Five	The base seems kind of lively today... // Oh, when I say base, I don't mean the US military base. // I mean the kids' secret base.
-C05000:024:00	Seventy-Five	The Seto Inland Sea has calm waves all year round. // Perfect for a boat trip.
+C05000:024:00	Seventy-Five	The Seto Inland Sea has calm waves all year round. Perfect for a boat trip.
 C05000:025:00	Seventy-Five	Another great day for a boat trip. // They don't call it smooth sailing for nothing.
 # JOKE biyori (fair weather) is written with the characters for "sun" and "calm"; the skipper reads the word as proof of the calm. English swaps in a word observation that does the same job (D-009.13)
 C05000:026:00	Seventy-Five	I hear your uncle at the Shimanamis' gave you homework: // collect the suigun maps and solve the mystery. // Well, do your best, little detective.
-C05000:027:00	Seventy-Five	Coming to the sea without a fishing rod... // yeah, normally that'd be a problem.
+C05000:027:00	Seventy-Five	Coming to the sea without a fishing rod... yeah, normally that'd be a problem.
 C05000:028:00	Seventy-Five	Yo, you doing okay, brat?
 C05000:028:01	Boku	How about you, old man?
 C05000:028:02	Seventy-Five	Boy, what an infuriating brat! // Oh, you got a fishing rod?
 C05000:028:03	Boku	Nope.
 C05000:028:04	Seventy-Five	Then I've got a spare. I'll lend it to you. // I'll bring it tomorrow.
 C05000:028:05	Boku	Oh, th-thanks.
-C08005:002:00		There's a pile of tires. // What is this place for, anyway?
+C08005:002:00		There's a pile of tires. What is this place for, anyway?
 C08005:003:00		A small oil drum sits there all by itself.
 C08005:004:00		A big oil drum sits there, big as can be.
-C08005:005:00		There's a little sofa. // What is this place for, anyway?
+C08005:005:00		There's a little sofa. What is this place for, anyway?
 C10000:000:00	Mame	Heh, you met Sayuri, didn't you... // Mame knows everything.
 C10000:001:00	Mame	Aww, for a girl, staying in a place like this... // I might get way too tanned. // I'd better be careful!
 C10000:002:00	Mame	Mame's fortune-telling is pretty sharp today too. // Oh wait, it's a prophecy, not fortune-telling. // My mistake, my mistake.
 # NOTE stock line "It's a prophecy, not fortune-telling" (glossary, D-009.8)
 C10000:003:00	Mame	Don't you think Tomoko's a little bit of an odd girl? // But be nice to her, okay?
-C10000:004:00	Girl in a Swimsuit	Hello. // You're Boku, right?
+C10000:004:00	Girl in a Swimsuit	Hello. You're Boku, right?
 C10000:004:01	Boku	Huh, how do you know my nickname?
-C10000:004:02	Girl in a Swimsuit	Ehehe. // Mame knows everything.
+C10000:004:02	Girl in a Swimsuit	Ehehe. Mame knows everything.
 C10000:004:03	Boku	What's your name?
 C10000:004:04	Mame	Mei Kawanuma. // I'm teeny, so everyone calls me Mame. It means "bean".
 # NOTE one-time gloss of Mame, "bean" (glossary); -chan dropped (D-009.5)
@@ -649,12 +649,12 @@ C10000:010:02	Boku	Yeah, that's right, but...
 C10000:010:03	Girl in a Swimsuit	I'm Tomoko Shiroya. I live across the water on Acchi Island. // Everyone calls me Princess.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 C10000:010:04	Boku	Why Princess?
-C10000:010:05	Tomoko	I don't really know, // but they say if I were a boy, it would be Lord.
+C10000:010:05	Tomoko	I don't really know, but they say if I were a boy, it would be Lord.
 # NOTE hime / tono: "Princess" / "Lord" (D-009.5); callback D08000:003:01
-C10000:010:06	Tomoko	Really, please don't shake it. // I'll fall into the sea.
+C10000:010:06	Tomoko	Really, please don't shake it. I'll fall into the sea.
 D01000:001:03		What will you do?{n}Jump into the sea{n}Call the boat back
 # NOTE choice (preset 15): prompt row plus two options, order kept
-D01000:001:04	Boku	Old maaan! // Boat old maaan!
+D01000:001:04	Boku	Old maaan! Boat old maaan!
 D01000:001:05	Seventy-Five	Huh? How'd you get over here? // Were you on my boat just now?
 D01000:001:06	Boku	Yeah, obviously.
 D01000:001:07	Seventy-Five	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Acchi Island Port!
@@ -669,14 +669,14 @@ E01000:001:02		The bridge came out surprisingly nice, // and somehow it made me 
 E01000:001:03		The bridge was finally finished, but the boards weren't long enough, // and it looked pretty clumsy.
 # NOTE callback: Taiyo's "the boards aren't long enough" (E01201:000:08)
 E01000:001:04		I tried to fix the bridge, but it looks like the boards I have aren't long enough.
-H06000:000:00	Aunt	Here we are. You must be worn out. // Is your luggage heavy?
+H06000:000:00	Aunt	Here we are. You must be worn out. Is your luggage heavy?
 H06000:000:01	Boku	Nope, I'm okay.
 H06000:000:02	Mystery Old Guy	Yo!
 H06000:000:03	Boku	Yo!
 H06000:000:04	Mystery Old Guy	Who're you, kid?
 H06000:000:05	Boku	Old man, who're YOU, kid?
 # JOKE omae dare da bouzu / ossan koso dare da bouzu: Boku throws the line back word for word, calling the old man "kid". English keeps the parroted "kid" and adds the address so it reads as cheek
-H06000:000:06	Aunt	He's a relative of ours. // Can you say hello properly?
+H06000:000:06	Aunt	He's a relative of ours. Can you say hello properly?
 H06000:000:07	Boku	Old man, are you Seventy-Five?
 H06000:000:08	Seventy-Five	That's right, a sailor! // See that pretty island across the harbor...
 H06000:000:10	Seventy-Five	My boat goes from this Shiomachi Pier over to that island. // It's the island over there, acchi, so it's Acchi Island.

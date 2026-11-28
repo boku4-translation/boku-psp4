@@ -1,7 +1,7 @@
 id	speaker	text
 A03000:024:02	Aunt	Kimiko, about the bon dance on the 14th and 15th: // if you don't mind a hand-me-down from Big Sis here, // there's a yukata. Want to wear it?
 # NOTE yukata glossed at B11000:023:00 (Day 6); bare here
-A03000:024:03	Kimiko	Yes, I'll wear it! // Thank you so much.
+A03000:024:03	Kimiko	Yes, I'll wear it! Thank you so much.
 A03000:024:04	Aunt	Want to wear one too, Boku? // If you don't mind another of Big Sis's hand-me-downs, // there's one more. A super cute one.
 # NOTE callback: Aunt's "I was kind of looking forward to it" (:08)
 A03000:024:05	Boku	A girl's one?
@@ -20,26 +20,26 @@ A03106:014:03	Taiyo	We go to Tonari Island a lot for swimming at school.
 A03106:014:04	Kimiko	Swimming?
 A03106:014:05	Taiyo	Yeah, our school's got no pool, // so we do swimming in the sea. // If you can't swim 200 meters, you can't move up to sixth grade.
 A03106:014:06	Kimiko	Eeek...
-A03106:014:07	Taiyo	Once you're in junior high, // you do the long-distance swim: five whole kilometers.
+A03106:014:07	Taiyo	Once you're in junior high, you do the long-distance swim: five whole kilometers.
 A03106:014:08	Kimiko	W-wouldn't you die?
 A03106:014:09	Taiyo	That's why you swim your hardest.
 A03106:014:10	Kimiko	I see... // It seems I could never be a child of this island.
 # NOTE echoes her later fear of becoming "this house's child" (A03114:006:01)
-A03200:053:02	Taiyo	I went and saw the bridge you fixed. // What a lousy repair job.
+A03200:053:02	Taiyo	I went and saw the bridge you fixed. What a lousy repair job.
 # NOTE callback: "Lousy repair, right?" at the bridge (E01201:000:12)
 A03200:053:03	Boku	Huh? You can't see how cool it is?
 A03200:053:04	Taiyo	Nope.
 A03200:053:05	Kimiko	Then let's all go see it sometime.
-A03200:053:06	Taiyo	Wanna go now? // We can make it a test of courage, too.
+A03200:053:06	Taiyo	Wanna go now? We can make it a test of courage, too.
 # NOTE kimodameshi, a test of courage (glossary); the night walk explains it, so no further gloss
-A03200:053:07	Kimiko	All right. // It doesn't seem far.
+A03200:053:07	Kimiko	All right. It doesn't seem far.
 A03200:053:08	Taiyo	Then after this, everybody meet at the fixed bridge! // Kiddo, don't you run away.
 A03200:053:09	Boku	Hmph, look who's talking!
 A03200:053:10	Uncle	You know, until not long ago, // there was no bridge, no expressway, nothing at all up there. // Just a narrow mountain path. // It was handy for getting to the Far Beach.
 A03200:053:11	Aunt	Come to think of it, we went on a test of courage up there at night too.
 A03200:053:12	Grandma	That's when you two had your first kiss, wasn't it?
 # NOTE callback: Mayumi remembers Uncle confessing to her in junior high (D08000:001:00)
-A03200:053:13	Uncle	Hey... // why'd you go and tell my mother that, of all things?
+A03200:053:13	Uncle	Hey... why'd you go and tell my mother that, of all things?
 A03200:053:14	Aunt	...Sorry.
 A03200:053:15		And so we ended up going on a night expedition. // The meeting place was the hill behind the school.
 # NOTE same shape as A03000:028:09 ("And so I ended up... The meeting place was...")
@@ -49,7 +49,7 @@ B16200:001:02		That night, if I remember right, above the bamboo grove // hung a
 # NOTE callback: the full moon over the same grove at B16200:000:02 (Day 20); Grandma's Princess Kaguya (A03000:021:06)
 B16200:001:03	Boku	Hah, hah, hah... hah...
 B16200:001:04		In the middle of running away, I caught a glimpse of the girl's pale profile.
-B16200:001:05	Boku	I-it's Princess Tomoko. // Why is she in a place like that...
+B16200:001:05	Boku	I-it's Princess Tomoko. Why is she in a place like that...
 # NOTE callback: Boku tells no one it was her (A03000:021:05); Mame knows (B05000:048:00)
 B17000:004:00	Postal Beard	It seems Mr. Shimanami is over at our house on Acchi Island today... // I wonder what on earth his business is?
 # NOTE hub line; belongs to Uncle's visit to settle "the baby" (A03000:016, Day 27)
@@ -57,7 +57,7 @@ B17000:004:01	Postal Beard	Boku, please take good care of the letter.
 B17000:004:02	Boku	Okay, leave it to me!
 B17000:004:03	Postal Beard	You took a letter addressed to your friend. // Did you hand it to them properly?
 B17000:004:04	Boku	Oh, come to think of it...
-B17000:004:05	Postal Beard	Then please give it to them // before you forget.
+B17000:004:05	Postal Beard	Then please give it to them before you forget.
 B17000:004:06	Postal Beard	Oh, you delivered the letter properly.
 B17000:004:07	Postal Beard	Well then, here's a present from me!
 B17000:004:08		I got a Jet Cider!
@@ -78,9 +78,9 @@ B17000:004:21	Boku	Okay, got it.
 B17000:004:22		I was given a letter to deliver.
 # NOTE as the diary DIAC:121 ("I was given an important letter to deliver")
 B17000:004:23	Postal Beard	Right now there's something for Yoshida's, though.
-B17000:004:24	Boku	Oh, I'm next door, // so I'll take it.
+B17000:004:24	Boku	Oh, I'm next door, so I'll take it.
 B17000:004:25	Postal Beard	Right now there's something for the captain at Shiomachi Pier, though.
-B17000:004:26	Boku	The captain? He's my friend, // so I'll take it.
+B17000:004:26	Boku	The captain? He's my friend, so I'll take it.
 B17000:004:27	Postal Beard	No, no! // I really can't hand it to somebody outside the family.
 B17000:004:28	Boku	Oh, so that's how it works.
 B17000:010:00	Postal Beard	Have you seen my Tomoko lately? // It seems she has something on her mind...
@@ -90,7 +90,7 @@ B17000:012:00	Postal Beard	Lately, when an address is written small, it's hard t
 B17000:013:00	Postal Beard	Hello. // Another perfect day for delivering the mail. // Now, let's get to work!
 B17000:014:00	Postal Beard	Ahh, busy, busy. // This is a small town, // but with the shipyard and the factories, lots of letters come.
 # NOTE "Ahh, busy, busy" as B17000:016:00
-B29200:000:00	Boku	Oh, you came by yourself. // ...What's wrong? Are you okay?
+B29200:000:00	Boku	Oh, you came by yourself. ...What's wrong? Are you okay?
 B29200:000:01	Kimiko	I-it's a little scary after all, maybe...
 B29200:000:02	Boku	Then let's go on together from here!
 B29200:000:04	Kimiko	...Thanks.
@@ -99,13 +99,13 @@ B29200:000:06	Kimiko	I was faster in the race, // so if we have to run, I might 
 B29200:000:07	Kimiko	But Boku, you cheated in the race...
 B29200:000:08	Boku	That wasn't cheating, it was strategy!
 B29200:000:09	Kimiko	You're still saying that... // I don't want to go with someone like that.
-B29200:000:10	Boku	...Then... // ...I'm sorry I cheated.
+B29200:000:10	Boku	...Then... ...I'm sorry I cheated.
 # NOTE callback: "I won't forgive you" (B19000:000:07)
 B29200:000:11	Kimiko	Why are you suddenly... apologizing?
 B29200:000:12	Boku	Because I can't leave a girl alone on a dark mountain!
-B29200:000:13	Kimiko	...Oh. // Th-thanks.
+B29200:000:13	Kimiko	...Oh. Th-thanks.
 D08001:014:00	Boku	Hey, why are the storehouse doors open?
-D08001:014:01	Mayumi	That's so mold doesn't grow. // We're letting some air in.
+D08001:014:01	Mayumi	That's so mold doesn't grow. We're letting some air in.
 # NOTE callback: D08000:005:01 "let some air in"
 D08001:014:02	Boku	Burglars will get in too.
 # JOKE kaze o ireru (let the wind in) / dorobou mo hairu (thieves get in too): the same verb "get in", kept
@@ -132,7 +132,7 @@ E01201:000:10	Kimiko	The safety management is very poor.
 E01201:000:11	Boku	Grrr! I worked really hard making it, // you don't have to say such mean things!
 E01201:000:12	Taiyo	See? Lousy repair, right?
 E01201:000:13	Kimiko	Huh? No, it isn't.
-E01201:000:14	Tomoko	It's pretty good. // Did you really make this, Boku?
+E01201:000:14	Tomoko	It's pretty good. Did you really make this, Boku?
 E01201:000:15	Kimiko	Didn't someone else actually do it?
 E01201:000:17		Somehow, I felt quite deflated.
 E01201:000:18	Taiyo	So, let's head into the forest from here and do the test of courage! // My partner is...
@@ -149,10 +149,10 @@ E01201:000:28	Boku	Should we get going too?
 E01201:000:30	Boku	I kinda don't feel like it anymore... // I worked hard on that bridge, too...
 E01201:000:31	Kimiko	I see... // But let's do our best and go! // I know, why don't we run and pass the two ahead of us?
 E01201:000:32	Boku	Huh?
-E01201:000:33	Kimiko	Okay, here I go. // Ready, set, go!
-E01201:000:34	Boku	Aww... // you'll just get scared again if you go alone...
+E01201:000:33	Kimiko	Okay, here I go. Ready, set, go!
+E01201:000:34	Boku	Aww... you'll just get scared again if you go alone...
 # NOTE callback: she does (B29200:000:01, E06200:000:00); diary DIAC:122, 432
-E06200:000:00	Kimiko	Why didn't you hurry up and come? // It's scary!
+E06200:000:00	Kimiko	Why didn't you hurry up and come? It's scary!
 E06200:000:01	Boku	Then don't go off by yourself!
 E06200:000:02	Kimiko	You just have to come faster, that's all! // Hey, is the field Taiyo talked about that way, I wonder...
 E06200:000:03	Kimiko	It's pitch dark.
@@ -172,17 +172,17 @@ E06200:000:12	Boku	Your hand's cold, Kimiko.
 E06200:000:13	Kimiko	Yours is warm, Boku.
 # NOTE callback: "your heart is warm" (A14200:006:01); diary DIAC:433 "Girls have cold hands"
 E06200:000:14	Boku	Are you cold?
-E06200:000:15	Kimiko	No, I'm not. // It's summer.
+E06200:000:15	Kimiko	No, I'm not. It's summer.
 E06200:000:16	Boku	Okay then.
 E06200:000:17	Kimiko	Shall we run a little again? // It looks a bit brighter from here on, // so this time, why don't we try to pass Taiyo and the others?
 E06200:000:18	Boku	Yeah, let's try!
-E06200:000:19	Kimiko	Then let's go. // Ready, set...
+E06200:000:19	Kimiko	Then let's go. Ready, set...
 E06200:000:20	Boku	Go!
 E11200:000:00	Taiyo	I'm first!
 E11200:000:01	Tomoko	I'm second!
 E11200:000:02	Kimiko	I'm third!
 E11200:000:03	Boku	I'm fourth.
-E11200:000:04	Kimiko	We ran so hard, // but we couldn't pass them.
+E11200:000:04	Kimiko	We ran so hard, but we couldn't pass them.
 E11200:000:05	Boku	Too bad.
 E11200:000:06	Taiyo	Hey, you two have gotten kinda chummy, haven't you? // You took a long time, too.
 E11200:000:07	Boku	No we haven't.
@@ -192,8 +192,8 @@ E11200:000:09	Taiyo	This is the Far Beach! // If you swim from here, Tonari Isla
 E11200:000:10	Boku	Huh, so there was a shortcut here.
 E11200:000:11	Taiyo	Oh, do you know how to lower the bridge at the pier?
 # NOTE callback: the little bridge you can only cross by day (H06000:000:12)
-E11200:000:12	Tomoko	Yes, no problem! // Today was fun.
+E11200:000:12	Tomoko	Yes, no problem! Today was fun.
 E11200:000:13	Kimiko	For me too!
 E11200:000:14	The Girls	Hee hee hee...
-E11200:000:15	Tomoko	Bye, everyone. // Good night.
+E11200:000:15	Tomoko	Bye, everyone. Good night.
 E11200:000:16	All Three	Good niiight!

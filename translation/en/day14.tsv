@@ -23,11 +23,11 @@ A03013:014:18	Mother	Noa, why a monster?
 # NOTE callback: "Big Sis is being a monster in Osaka" (A03112:006:10)
 A03013:014:19	Manga Big Sis	Rawr!
 # NOTE gaoo, "Rawr!" (glossary)
-A03201:011:00	Uncle	Well, we're done eating, // so everybody, off to the school field! Go on, go on!
-A03201:011:01	Father	The school, huh. // Those days sure bring back memories.
+A03201:011:00	Uncle	Well, we're done eating, so everybody, off to the school field! Go on, go on!
+A03201:011:01	Father	The school, huh. Those days sure bring back memories.
 A03201:011:02	Uncle No. 2	Come to think of it, back when I was in elementary school, // before Hashimoto moved away, // we all took a group photo to remember it, didn't we. // Big Brother had nothing to do with it, // but he was smack in the middle, practically the star...
 # NOTE callback: the sepia photo of seven children with the uncle "in the middle" (A01000:001:00); Hashimoto is Sayuri (bible Callbacks)
-A03201:011:03	Father	Oh, speaking of which, // whatever happened between Yoshida from the shop and her?
+A03201:011:03	Father	Oh, speaking of which, whatever happened between Yoshida from the shop and her?
 A03201:011:04	Uncle	Huh? Who was that again?
 A03201:011:05	Uncle No. 2	Come on, you remember. // They were going out right after we started junior high.
 # NOTE callback: Sayuri's "we were friends" (B05000:058:08)
@@ -42,16 +42,16 @@ B20000:001:00	Pettan	It's obon again today, it's obon!
 B20000:001:01	Junior	Bon dance again today!
 B20000:002:00	Pettan	It's obon, it's obon!
 B20000:002:01	Junior	Bon dance, bon dance!
-B23201:004:00	Sis	Why don't you go dance? // I'll watch and see if you're any good.
+B23201:004:00	Sis	Why don't you go dance? I'll watch and see if you're any good.
 B23201:004:01	Boku	How was my dancing?
 B23201:004:02	Sis	That was too short to tell. // At least dance till the end of the first verse.
 B23201:004:03	Sis	You weren't in step with anyone at all. // It was kind of embarrassing. Zero points.
 B23201:004:04	Sis	You got a little better, but you've still got a long way to go. // About 50 points, I'd say.
-B23201:004:05	Sis	That was super good. // I'll give you 100 points.
+B23201:004:05	Sis	That was super good. I'll give you 100 points.
 B24201:004:00		Start{n}Dance?{n}Yes{n}No{n}Stop dancing?{n}Yes{n}No{n}Press the button to start dancing{n}End
 # NOTE a multi-row prompt list for the dance (nine rows); row count and order kept as in the Japanese
 B24201:004:01	Father	Want to get in line behind me? // Dancing together, father and son, is nice once in a while, right?
-B24201:004:02	Father	Aw, and here I went to the trouble of asking. // Too bad...
+B24201:004:02	Father	Aw, and here I went to the trouble of asking. Too bad...
 B24201:007:00	Uncle No. 2	My big brother's drumming is the best, after all!
 B24201:007:01	Uncle No. 2	I'd better do my best too.
 B24201:008:00	Uncle No. 2	Truth is, your uncle here is afraid of heights.
@@ -59,7 +59,7 @@ B24201:008:00	Uncle No. 2	Truth is, your uncle here is afraid of heights.
 B24201:008:01	Uncle No. 2	But festivals are special.
 B24201:011:00	Uncle	Oh, I'm busy right now.
 B24201:011:01	Uncle	I said I'm busy, geez.
-B24201:012:00	Uncle	Lots of people this year. // This is a big success!
+B24201:012:00	Uncle	Lots of people this year. This is a big success!
 B24201:015:00	Taiyo	Honored Father's drumming is the best, after all!
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B24201:015:01	Taiyo	I'm gonna do my best too!

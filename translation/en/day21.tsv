@@ -61,7 +61,7 @@ D06000:001:17	Boku	I already found the key.
 D06000:001:18	Taiyo	Tch! You beat me to it.
 D06000:001:19	Uncle	Phew, still, it's been ages since I ran like that. // Well then, kiddo, Taiyo, give it your best!
 D06000:001:20	Both	Okay!
-D06000:001:21		Go to the old castle by yourself? // Or go zooming over with Taiyo and the others?
+D06000:001:21		Go to the old castle by yourself? Or go zooming over with Taiyo and the others?
 # NOTE same frame as A03000:036:05; kojou, "the old castle" (glossary)
 D06000:001:22		Go by myself{n}Zoom over with Taiyo
 # NOTE choice: two options, order kept; second option as A03000:036:06
@@ -104,7 +104,7 @@ G07000:000:25	Pettan	You okay, Junior?
 G07000:000:26	Junior	Yeah... big brotheeer!
 G07000:000:27	Taiyo	Heh, anyway, good thing everybody's safe.
 G07000:000:28	Boku	Yeah! It sure is.
-G07000:000:29	Mayumi	See? I told you. // That was the key that drains the pond.
+G07000:000:29	Mayumi	See? I told you. That was the key that drains the pond.
 # NOTE callback: "why does this key have such a funny name?" (D06000:001:13); the key's name stays literal (glossary)
 G07000:000:30	Boku	...I see.
 G07000:000:31	Taiyo	It does exactly what its name says!
