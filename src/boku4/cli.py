@@ -283,6 +283,11 @@ def build_parser() -> argparse.ArgumentParser:
         Path(a.iso) if a.iso else None, a.base, a.check,
         [int(x) for x in a.days.split(",")] if a.days else None))
 
+    pl = sub.add_parser("play", help="open PPSSPP on a day's warp state for a person to play; F12 screenshots -> work/play/")
+    pl.add_argument("day", type=int)
+    pl.add_argument("--iso", help="ISO (default: build/boku4-en.iso); its state set must match it")
+    pl.set_defaults(func=lambda a: __import__("boku4.states").states.play(Path(a.iso) if a.iso else None, a.day))
+
     sw = sub.add_parser("sweep", help="load each day state, reach the first dialogue, write dayNN.png and a labelled sheet.png")
     sw.add_argument("--iso", help="ISO (default: build/boku4-en.iso); its state set (`boku4 states <iso>`) must match it")
     sw.add_argument("--days", help="days, e.g. 1-31 or 3,5,9-12 (default: 1-31)")

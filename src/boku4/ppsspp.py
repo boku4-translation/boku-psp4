@@ -382,12 +382,12 @@ def launch(exe: Path, iso: Path, port: int = DEFAULT_PORT, boot_timeout: float =
 STATE_KEYS = {"Save State": "1-132", "Load State": "1-134"}   # F2 / F4 (PPSSPP keycodes)
 
 
-def ensure_state_keys(controls: Path) -> None:
+def ensure_state_keys(controls: Path, extra: dict[str, str] | None = None) -> None:
     """`save_state` posts F2. PPSSPP rewrites controls.ini and can drop the Save State mapping
     (it happened between S06 and S07), so put the F2/F4 mappings back before every launch."""
     lines = controls.read_text(encoding="utf-8").splitlines() if controls.is_file() else ["[ControlMapping]"]
     have = {ln.split("=")[0].strip() for ln in lines if "=" in ln}
-    missing = [f"{k} = {v}" for k, v in STATE_KEYS.items() if k not in have]
+    missing = [f"{k} = {v}" for k, v in {**STATE_KEYS, **(extra or {})}.items() if k not in have]
     if not missing:
         return
     i = next((k for k, ln in enumerate(lines) if ln.strip() == "[ControlMapping]"), None)

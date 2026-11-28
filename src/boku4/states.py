@@ -252,3 +252,44 @@ def run(iso: Path | None, base: bool, do_check: bool, days: list[int] | None) ->
         if make_base(iso):
             return 1
     return make_days(iso, days)
+
+
+SCREENSHOT_KEY = {"Screenshot": "1-142"}   # F12 (PPSSPP keycode), for `play`
+
+
+def play(iso: Path | None, day: int, log=print) -> int:
+    """`boku4 play DAY`: open PPSSPP on the day's warp state for a person to play (owner spot-checks).
+    Blocks until PPSSPP is closed, then copies the F12 screenshots taken meanwhile to work/play/."""
+    import subprocess
+
+    iso = iso or config.BUILD / "boku4-en.iso"
+    if day not in DAYS:
+        log(f"play: day {day} is not 1-31")
+        return 2
+    try:
+        require_matching(iso)
+    except StaleStates as e:
+        log(f"play: {e}")
+        return 1
+    src = day_path(day, iso)
+    if not src.is_file():
+        log(f"play: no state for day {day} (run `uv run boku4 states {iso}`)")
+        return 1
+    exe = config.ppsspp()
+    system = exe.parent / "memstick" / "PSP" / "SYSTEM"
+    ppsspp.write_harness_ini(system / ppsspp.HARNESS_INI, config.debugger_port(),
+                             general={"ScreenshotsAsPNG": "True"})
+    ppsspp.ensure_state_keys(system / "controls.ini", SCREENSHOT_KEY)
+    shots = exe.parent / "memstick" / "PSP" / "SCREENSHOT"
+    before = set(shots.rglob("*.png")) if shots.is_dir() else set()
+    log(f"play: day {day} on {iso.name}; close the PPSSPP window when you're done")
+    subprocess.run([str(exe), f"--config={ppsspp.HARNESS_INI}", f"--state={src.resolve()}", str(iso.resolve())])
+    new = sorted(set(shots.rglob("*.png")) - before) if shots.is_dir() else []
+    if new:
+        out = config.WORK / "play"
+        out.mkdir(parents=True, exist_ok=True)
+        stamp = time.strftime("%H%M%S")
+        for k, f in enumerate(new, 1):
+            shutil.copy2(f, out / f"day{day:02d}-{stamp}-{k}.png")
+        log(f"play: {len(new)} screenshot(s) -> {out}")
+    return 0
