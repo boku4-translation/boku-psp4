@@ -34,6 +34,7 @@ A03200:053:06	Taiyo	Wanna go now? We can make it a test of courage, too.
 # NOTE kimodameshi, a test of courage (glossary); the night walk explains it, so no further gloss
 A03200:053:07	Kimiko	All right. It doesn't seem far.
 A03200:053:08	Taiyo	Then after this, everybody meet at the fixed bridge! // Kiddo, don't you run away.
+# NOTE kiddo kept for Boku-chan: Taiyo's dare before the test of courage; the Boku-chan is the taunt (D-009.4)
 A03200:053:09	Boku	Hmph, look who's talking!
 A03200:053:10	Uncle	You know, until not long ago, there was no bridge, no expressway, nothing at all up there. // Just a narrow mountain path. // It was handy for getting to the Far Beach.
 A03200:053:11	Aunt	Come to think of it, we went on a test of courage up there at night too.
@@ -68,9 +69,9 @@ B17000:004:11	Postal Beard	Hmm, sorry, there isn't.
 B17000:004:12	Postal Beard	There's nothing for anybody right now.
 B17000:004:14	Postal Beard	Right now there's something for Mr. Shimanami, though.
 B17000:004:15	Boku	I'm living at my uncle's, // so I'll take it to him.
-B17000:004:16	Postal Beard	Right now there's something for Ms. Noa Shimanami, though.
+B17000:004:16	Postal Beard	Right now there's something for Miss Noa Shimanami, though.
 B17000:004:17	Boku	If it's for Big Sis, // I live in the same house, so I'll take it to her.
-B17000:004:18	Postal Beard	Right now there's something for Ms. Kimiko Shimanami, though.
+B17000:004:18	Postal Beard	Right now there's something for Miss Kimiko Shimanami, though.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 B17000:004:19	Boku	If it's for Kimiko, // I'm her cousin and I'm staying in the same house, so I'll take it to her.
 B17000:004:20	Postal Beard	Oh, then maybe I'll ask you. // Now, don't you lose it.

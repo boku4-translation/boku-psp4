@@ -1,0 +1,191 @@
+id	file	phrase	note
+C05000:001:06	day01.tsv	What an infuriating brat!	stock: 'Boy, what an infuriating brat!' (sore ni shite mo, 'Boy,')
+C05000:001:10	day01.tsv	What an infuriating brat!	stock with 'Boy,' after 'You're kidding me!'
+C05000:028:02	day01.tsv	What an infuriating brat!	stock with 'Boy,'
+C05000:017:02	day01.tsv	What an infuriating brat!	stock after 'Dang it!' (kussou); no 'Boy,' as the Japanese has no sore ni shite mo
+B21200:013:03	day06.tsv	What an infuriating brat!	stock after 'Why, you...' (kono yarou)
+C05000:005:02	day01.tsv	What an infuriating brat!	deliberate variant 'What a really infuriating brat!' (hontou ni)
+B05200:000:02	day30.tsv	What an infuriating brat!	deliberate variant 'What a really infuriating brat!' (hontou ni), last day
+B21200:004:03	day22.tsv	What an infuriating brat!	deliberate variant 'Honestly, what an infuriating brat...' (mattaku, trailing off)
+C05000:023:02	day06.tsv	What an infuriating brat!	deliberate variant: the 'guts boil' form (harawata ga niekurikaeru)
+C05000:023:13	day06.tsv	What an infuriating brat!	deliberate variant: 'Honestly, talking to you makes my guts boil, you little brat.' (gakincho)
+B21200:003:03	day22.tsv	What an infuriating brat!	deliberate variant 'what a baffling brat' (wake wakannai gaki)
+B21200:002:02	day22.tsv	What an infuriating brat!	deliberate variant: Boku turns it on the skipper, 'Boy, what an infuriating old man...' (D-010 joke)
+C05000:001:09	day01.tsv	Just kidding! Nyah-nyah!	
+C05000:001:03	day29.tsv	Just kidding! Nyah-nyah!	third option of the boarding choice; word-identical
+B03000:018:02	day01.tsv	Mame knows everything!	deliberate variant 'Mame really knows everything!' (hontou ni), after 'Ehehe.'
+B03000:018:231	day01.tsv	Mame knows everything!	deliberate variant 'Mame really knows everything!' (hontou ni)
+C10000:000:00	day01.tsv	Mame knows everything!	'Mame knows everything.' with a full stop, the Japanese has no exclamation
+C10000:004:02	day01.tsv	Mame knows everything!	'Mame knows everything.' with a full stop, after 'Ehehe.'
+B05000:048:02	day11.tsv	Mame knows everything!	'Mame knows everything.' with a full stop, after 'Heh heh,'
+C10000:002:00	day01.tsv	It's a prophecy, not fortune-telling	inside 'Oh wait, it's a prophecy, not fortune-telling.'
+C08005:001:17	day04.tsv	It's a prophecy, not fortune-telling	deliberate variant 'What Mame does is prophecy.' (the Japanese is the short Mame no wa yogen da yo)
+C08000:114:08	day06.tsv	Everyone, to your posts!	'And so... Everyone, to your posts!' (first use)
+C08000:115:04	any.tsv	Everyone, to your posts!	'And so... Everyone, to your posts!'
+C08000:113:02	day20.tsv	Everyone, to your posts!	after 'And so, let's go all out again today.'
+C08000:112:05	day24.tsv	Everyone, to your posts!	after 'And with that, we've got plenty of spirit again today!' (tte tokoro de ... juubun)
+C08000:111:15	day27.tsv	Everyone, to your posts!	after the bacchiri frame '...And so, we're all fired up again today!'
+C08000:110:07	day29.tsv	Everyone, to your posts!	Boku's farewell order, bacchiri frame
+C08004:000:22	day29.tsv	Everyone, to your posts!	final use, bacchiri frame
+A03200:018:09	day01.tsv	Now, now, listen to the end!	
+A03200:019:08	day01.tsv	Now, now, listen to the end!	
+A03200:016:04	day01.tsv	Now, now, listen to the end!	
+A03200:017:04	day01.tsv	Now, now, listen to the end!	deliberate variant 'Now, now, listen properly to the end.' (saigo made chanto); pairs with Boku's 'you said folk tale yourself!'
+A03200:018:08	day01.tsv	That's just like a folk tale!	after 'Whaaat?'
+A03200:019:07	day01.tsv	That's just like a folk tale!	'That's just like a folk tale.' with a full stop: the Japanese has no exclamation
+A03200:019:09	day01.tsv	That's just like a folk tale!	deliberate variant 'Then it really, truly is just like a folk tale!' (hontou ni)
+B05200:056:03	day01.tsv	I'm Boku!	
+B10001:001:14	day01.tsv	I'm Boku!	'I'm Boku.' with a full stop: the Japanese (Boku wa Boku) has no exclamation
+D04000:005:03	day02.tsv	I'm Boku!	'I'm Boku.' inside his self-introduction (Boku wa Boku, no exclamation)
+B05000:032:13	day01.tsv	Thanks, come again!	Mr. Yoshida
+B05000:037:09	day01.tsv	Thanks, come again!	Mr. Yoshida, followed by 'Come by and play every day if you like.'
+B05000:005:11	day12.tsv	Thanks, come again!	Sayuri
+B05000:002:12	day28.tsv	Thanks, come again!	Both (Sayuri and Mr. Yoshida)
+C05000:001:11	day01.tsv	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!	D-015.3; Ogo reading UNSURE (glossary)
+D01000:001:07	day01.tsv	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Acchi Island Port!	D-015.3; Acchi form
+A03200:015:00	day01.tsv	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da...	Grandma's chant; tail 'Gimme-more-da... you-get-none-da...'
+A03013:014:07	day14.tsv	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da...	obon version: same opening, then 'To-daaay is o-booon-da...'
+C08001:010:00	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother's been saying since this morning, over and over.' (no urusai in the Japanese)
+C08001:010:01	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother keeps saying, over and over, all high and mighty.' (erasou ni)
+C08002:010:00	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother's been saying over and over since this morning, and he's so noisy.'
+C08002:010:01	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother keeps saying, over and over, and he's so noisy.'
+C08003:010:00	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother's been saying over and over since this morning, and he's so noisy.' (no page break, as the Japanese)
+C08003:010:01	any.tsv	...is what big brother's been saying / keeps saying	'...is what big brother keeps saying, over and over, and he's so noisy.'
+B03000:018:23	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:24	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:25	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:26	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:27	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:28	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:29	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:30	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:31	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:32	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:33	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:34	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:35	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:36	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:37	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:38	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:39	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:40	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:41	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:42	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:43	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:44	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:45	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:46	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:47	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:48	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:49	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:50	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:51	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:52	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:53	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:54	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:55	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:56	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:57	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:58	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:59	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:60	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:61	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:62	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:63	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:64	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:65	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:66	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:67	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:68	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:69	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:70	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:71	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:72	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:73	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:74	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:75	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:76	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:77	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:78	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:79	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:80	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:81	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:82	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:83	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:84	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:85	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:86	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:87	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:88	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:89	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:90	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:91	day01.tsv	Today's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:92	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:93	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:94	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:95	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:96	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:97	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:98	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:99	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:100	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:101	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:102	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:103	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:104	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:105	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:106	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:107	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:108	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:109	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:110	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:111	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:112	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:113	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:114	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:115	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:116	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:117	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:118	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:119	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:120	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:121	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:122	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:123	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:124	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:125	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:126	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:127	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:128	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:129	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:130	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:131	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:132	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:133	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:134	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:135	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:136	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:137	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:138	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:139	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:140	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:141	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:142	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:143	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:144	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:145	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:146	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:147	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:148	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:149	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:150	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:151	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:152	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:153	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:154	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:155	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:156	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:157	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:158	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:159	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004
+B03000:018:160	day01.tsv	Tomorrow's prophecy:	prophecy card; place name as the glossary / DIAL:004

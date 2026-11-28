@@ -46,6 +46,7 @@ B19000:000:06	Taiyo	This is the worst ending since the Boys' Alliance was founde
 B19000:000:07	Kimiko	I won't forgive you.
 # NOTE callback: Boku's apology at the test of courage (B29200:000:10)
 B19000:000:08	Taiyo	So anyway... see ya, kiddo.
+# NOTE kiddo kept for Boku-chan: Taiyo sneaks off after Kimiko catches him out; the parting Boku-chan is a brush-off (D-009.4)
 B20000:021:00	Kimiko	I win!
 B20000:021:01	Taiyo	You lost?
 B20000:021:02	Boku	...Yeah.

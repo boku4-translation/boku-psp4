@@ -409,6 +409,7 @@ A17000:004:01		There's a small bookshelf. In it there's a book called How to Pol
 A17200:000:00	Taiyo	Listen, the Boys' Alliance is a man's promise, bound by an iron bond. // Don't you lose to the girls.
 # NOTE placement: Days 5 to 7, between the alliance's birth (A17200:001:03) and its collapse (A16200:005:06). Callback: "the Boys' Alliance's iron bond" (A03000:026:17)
 B01000:000:00	Taiyo	Kiddo, you're probably getting pretty good at swimming by now. // Heh, you're no match for me, though.
+# NOTE kiddo kept for Boku-chan: Taiyo talks down to Boku ('you're no match for me') (D-009.4)
 # NOTE placement: any day, Kocchi Island Beach in the daytime
 B01000:001:00	Taiyo	Before I was born, they built the steelworks across the water, // and at first, everybody was pretty surprised, I hear. // Before they reclaimed it, it was all sea over there.
 # NOTE placement: any day, Kocchi Island Beach. Callback: Grandma on the land reclamation (B10000:007:00)
@@ -471,7 +472,7 @@ B02100:009:01	Kimiko	Of course I am!
 B02100:009:02	Kimiko	When I was little, I built castles on the sand. // Mine were foreign castles, but Taiyo's were Japanese castles, he says.
 # NOTE callback: Taiyo's side of the same talk (B02100:005:00)
 B03200:001:00	Kimiko	I heard it from Princess Tomoko's mother... // Princess Tomoko taking part in the old castle expedition // is being kept a secret from her father, who works at the post office.
-# NOTE placement: after the castle trip (Day 20 or later, F24000:000), Kocchi Island Beach at night (B03200 is the night beach; Mame's "the seaside at night is sort of romantic", B03000:018:180). Callback: Postal Beard is relieved Tomoko "was off doing something else" (B17000:005:00), her worrier father (B03000:009:00), bible Callbacks
+# NOTE placement: after the castle trip (Day 20 or later, F24000:000), Kocchi Island Beach at night (B03200 is the night beach; Mame's "the seaside at night is sort of romantic", B03000:018:180). Callback: Postal Beard is relieved Tomoko "wasn't with you kids" (B17000:005:00), her worrier father (B03000:009:00), bible Callbacks
 B03200:001:02	Kimiko	Her father is quite the worrier, // so if he heard about it, he might get such a shock that he'd faint, she says...
 B03200:002:00	Kimiko	The summer sea at night gives me a kind of restless feeling in my chest. // A feeling that makes my heart flutter... // Tonight I found out clearly that it's because of you, Boku...
 # NOTE placement: any night after Kimiko arrives (Day 5 or later), the beach at night. The three B03200:002-004 lines share the first sentence word for word, as the Japanese
@@ -501,6 +502,7 @@ B05200:033:01	Junior	That's right, that's right! Don't you forget it!
 B05200:033:02	Pettan	Heh heh... look who's sneaking in, // the guy who didn't get a single good result.
 B05200:033:03	Junior	Totally. Boku, you really let us down.
 B05200:034:00	Pettan	Well, the kiddo doing well at the contest // just means he was what they call a garden hose.
+# NOTE kiddo kept for Boku-chan: Pettan's backhanded put-down of Boku's win (D-009.4)
 # NOTE placement: the evening of the team contest (Day 25), Yoshida's; :03 "Tomorrow's the singles contest"
 # JOKE Pettan says biniiru hoosu (a vinyl garden hose) for daaku hoosu (a dark horse), and Junior corrects him (:01); English hose / horse is the same slip
 B05200:034:01	Junior	Big brother, don't you mean a dark horse?
@@ -860,6 +862,7 @@ C08000:120:07	Junior	I see.
 C08000:120:08	Pettan	Sadly, the basic rule is: // if it loses a match, it can't enter any more matches that day. You gotta stick to that one. // But even if it loses a match, the dojo and the training gear can still be used, no problem, // so don't worry. // Also, matches come in Strong and Weak. // If you think your opponent's too strong, feel free to switch to Weak, my good man.
 # NOTE kuretamae, a stiff, bossy "if you please": "my good man" keeps Pettan playing teacher
 C08000:120:09	Taiyo	Well, Weak suits the kiddo just fine anyway.
+# NOTE kiddo kept for Boku-chan: Taiyo's dig that Weak suits Boku (everyone laughs) (D-009.4)
 C08000:120:10	Everyone	Ahahaha...
 C08000:121:00	Taiyo	Today's lecture is about team contests and teams!
 # NOTE placement: any day after the base is found, the secret base (the team lesson; the diary DIAC:195)
@@ -868,6 +871,7 @@ C08000:121:02	Taiyo	First, pick five bugs and make a team. That's where it start
 C08000:121:03	Pettan	Also, the order you send them out matters. // Making your strongest one the Captain isn't the only strategy.
 # NOTE taishou, "Captain" (glossary team-match positions)
 C08000:121:04	Taiyo	Right, right, you can set up your team near the bug cage! // The kiddo seems kinda scatterbrained, so don't mess it up.
+# NOTE kiddo kept for Boku-chan: Taiyo calls Boku scatterbrained (everyone laughs) (D-009.4)
 C08000:121:05	Everyone	Gyahahaha...
 C08000:122:00	Taiyo	Today's lecture: I'll speak passionately about training gear and bug abilities.
 # NOTE placement: any day after the base is found, the secret base (the gear lesson; the diary DIAC:196). Stats as VIEW:001 (Stamina, Push)
@@ -995,6 +999,7 @@ C08000:159:02	Boku	A vehicle monster?
 C08000:159:03	Junior	I want that one!
 C08000:159:04	Mame	Mame wants it too!
 C08000:159:05	Pettan	Th-that's the... // the voucher for the legendary Station 21 that I hid up on the mountain... // To think the hero who'd find it // would be the kiddo... Amazing! Great! What a guy! // ...Well, see ya.
+# NOTE kiddo kept for Boku-chan: Pettan's grudging, mock-grand praise of the hero who found the voucher (D-009.4)
 C08000:159:06	Boku	...It's a voucher, so give it to me...
 C08000:159:07	Pettan	Wh-what are you saying! The nerve! // Hmm, okay, I get it. // I'm a man too, so here's the deal... // If you want it that bad, take it from me with your own strength!
 C08000:159:08	Boku	Aww, come on...
@@ -1067,7 +1072,7 @@ C08001:016:21	Taiyo	Everybody, thanks for all your hard work!
 C08001:016:23	Junior	I'm so happy!
 C08001:016:24	Mame	I'll never forget this day as long as I live!
 C08001:016:26	Taiyo	And so, I declare closed the 1st Bug Sumo Team Contest Preliminary, // hosted by the Shiomachi Pier Under-the-Bridge Base!
-# NOTE tournament title formula, mirroring the opening C08001:014:00 ("And now, I declare open // the 1st Bug Sumo Team Contest Preliminary, // hosted by...!"), bible Callbacks
+# NOTE tournament title formula, mirroring the opening C08001:014:00 ("And now, I declare open the 1st Bug Sumo Team Contest Preliminary, hosted by the Shiomachi Pier Under-the-Bridge Base!"), bible Callbacks
 C08001:016:27	Everyone	Hip, hip, hooray!
 # NOTE ei ei oo closing the contest: "Hip, hip, hooray!" (D-015.2; the send-off cheer E01201:000:27 is "Let's go!")
 C08002:006:09	Tomoko	I wonder if the bugs understand it's a bug sumo contest? // They don't, do they.

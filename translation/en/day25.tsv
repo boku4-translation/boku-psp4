@@ -44,7 +44,7 @@ A06200:004:00	Aunt	Oh! Did you see me again?
 A06200:004:01	Boku	...Huh? See what?
 A06200:004:02	Aunt	...You really are a kind boy, Boku.
 A06200:005:00	Boku	Aunt! You were eating ice cream again, weren't you?
-# NOTE callback: same shape as A06200:009:00 ("Aunt, you were eating something again, weren't you?")
+# NOTE callback: same shape as A06200:007:00 (mata, "again"); A06200:006:00 and A06200:009:00 have yappari ("I knew it")
 A06200:005:01	Aunt	Oh, what's the harm! // It's my one and only luxury!
 A06200:006:00	Boku	Aunt! I knew it, you were eating ice cream, weren't you?
 A06200:006:01	Aunt	...Oh, I'm sorry. // Whenever you catch me, it's always the very last one... // There's none left today. Sorry...

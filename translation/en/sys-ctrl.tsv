@@ -20,5 +20,5 @@ CTRL:039:013		{G:033}
 # NOTE a down arrow, kept as the game's own glyph cell.
 CTRL:039:014		{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}{G:01E}
 # NOTE a rule line of full-width dashes, kept as the game's own cells; 24 instead of 28 so it fits 448 px at our cell advance.
-CTRL:039:015		Sub-screen: Bug-catching kit / Fishing gear / Write in diary
+CTRL:039:015		Sub-screen: Bug-Catching Kit / Fishing Gear / Write in Diary
 CTRL:039:016		Items / Food / Rubber-Monsters / Medals / Settings

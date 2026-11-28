@@ -1,5 +1,5 @@
 id	speaker	text
-ITEM:000:000		Always go to the radio exercises (morning exercises in the park) during summer break! Kids who stay up till 11 at night oversleep and can't make it.
+ITEM:000:000		Always go to the morning radio exercises during summer break! Kids who stay up till 11 at night oversleep and can't make it.
 # NOTE rajio taiso glossed once, per the glossary.
 ITEM:001:000		A handout from school that gets a mark each time you brush your teeth. You can brush at the bathroom sink. Do your best: three times a day, morning, noon and night!
 ITEM:002:000		They're supposed to be old maps the suigun hid, but somehow they're always in places people long ago wouldn't hide things. Weird, huh?
@@ -11,7 +11,7 @@ ITEM:006:000		The key that drains the reservoir pond, borrowed from the Shiroyas
 ITEM:007:000		"Stolen" is such a nasty word. I just borrowed it from Uncle's house without asking. Screwdriver... so does it drive a car?
 # JOKE "doraibaa" is both a screwdriver and a driver (of a car); English keeps the same joke on "driver".
 ITEM:008:000		Now I can always tell the time. Don't forget to put it back in Grandma's room before going home.
-ITEM:009:000		The magnifying glass that came with the bug-catching kit. With this, even the tiniest bug looks nice and big.
+ITEM:009:000		The magnifying glass that came with the Bug-Catching Kit. With this, even the tiniest bug looks nice and big.
 ITEM:010:000		A super-amazing plastic tank made of deluxe plastic. I saved up and finally bought it. It's my real treasure!
 ITEM:011:000		A strawberry case from Tomoko that works as a tank too. It crackles when you touch it. Look inside and you see sparkly light.
 ITEM:012:000		A long, long board from the hill behind the school. Carrying a board this long around... I'm surprisingly tough and strong.
@@ -30,10 +30,10 @@ ITEM:023:000		A letter for Uncle's house that the post office gave me to bring. 
 # NOTE the address uses the kochi-fish spelling of Kocchi (glossary). Ogo is the glossary's reading of the city (UNSURE there).
 ITEM:024:000		A letter for Manga Big Sis that the post office gave me to bring. 1 Maehama, Kocchi Island. To Miss Noa Shimanami. Is it about some kind of prize draw?
 ITEM:025:000		A letter for Kimiko that the post office gave me to bring. The sender is... it might be a secret, so let's not read it.
-ITEM:026:000		The real old map, found at last. "Join the power, heart and weight of seven and the door will open. That is the proof of friendship."
-# NOTE callback: must match F08000:000:19 and F24000:000:11 (bible), not drafted yet; this wording is the proposal.
-ITEM:027:000		A photo we took to remember everyone's summer. I'll never, ever, for sure, probably forget that summer.
-# NOTE "zettai kitto, tabun wasurenai": the joke is the slide from "definitely" to "probably". Callback C08004:000:10 ("for everyone's summer memories").
+ITEM:026:000		The real old map, found at last. "Join the power, heart and weight of seven, and the door will open. That is the proof of friendship."
+# NOTE callback: word-identical to the map's words at F08000:000:19 and F24000:000:11 (bible)
+ITEM:027:000		A photo we took for everyone's summer vacation memories. I'll never, ever, for sure, probably forget that summer.
+# NOTE "zettai kitto, tabun wasurenai": the joke is the slide from "definitely" to "probably". Callback C08004:000:16 ("For everyone's summer vacation memories!").
 ITEM:028:000		Radio Exercise Card
 ITEM:028:001		Toothbrushing Calendar
 ITEM:028:002		Old Map
