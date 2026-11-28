@@ -118,3 +118,14 @@ The owner's answers to [QUESTIONS.md](QUESTIONS.md) batch 4 (S09 draft): Q23-Q25
 | D-015.4 | Taiyo's and Noa's "chichiue / hahaue" (Q20) | "Honored Father" / "Honored Mother"; Grandma's joke "Honored Granny" ("Most Honored Granny" / "Most Honored Mother" for the -sama forms). |
 | D-015.5 | Full-name order (Q21) | Given name first: "Mei Kawanuma", "Tomoko Shiroya", "Sayuri Hashimoto", the mailbox "Yukio / Mako Shimanami". |
 | D-015.6 | Boku's "poop" slip (Q22) | "Yeah, hell... hello. Ah! I said 'hell'!" (option A). |
+
+## D-016: S11 spot-check (locked, 2026-11-28)
+The owner played days 1, 4, 6, 9, 14, 20, 25 and 30 of the English build from the warp states (`boku4 play`) and took the recommendations on the three questions.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-016.1 | M2 text | Approved: "generally pretty good". The owner's line fixes are applied (C05000:001:02, B05200:056:00, B03000:009:00; A03012:005:03 with the first, same *oresama*). |
+| D-016.2 | Word order | Some lines read "backwards": they keep the Japanese clause order (reason or condition first, then the main clause). English puts the main clause first where that reads more naturally. The owner's example: "He sometimes practices diving in the bathtub, so he can save me right away if I'm ever drowning in the sea." Also avoid stiff stock phrases for plain pronouns ("yours truly" for *oresama*). |
+| D-016.3 | "kiddo" | Kept only where someone teases Boku (the 9 rows with a `# NOTE`); elsewhere Boku-chan is "Boku" (as D-009.4). |
+| D-016.4 | Ending check | The PPSSPP check of a category ending and the fallback moves to S17 (research/endings.md "Reaching an ending in PPSSPP"). |
+| D-016.5 | Untranslated text found | Day 1: the bug-net button hint (a field-prompt texture, S12) and the Yoshida shop's menus (the "what will you do?" choice, still vertical, and the buy screen: items, prices, header, buttons), which the S05 inventory missed. The shop is a new text surface. |

@@ -33,7 +33,7 @@ A03012:005:00	Aunt	Yesterday's bon dance sure was lively.
 A03012:005:01	Taiyo	If Boku hadn't run away, it would've been even livelier. // What a letdown.
 # NOTE Boku-chan as plain "Boku" (D-009.4): Taiyo's everyday address, no extra teasing; the dig is in the words (S11 kiddo sweep)
 A03012:005:02	Boku	Sorry.
-A03012:005:03	Taiyo	Well, no matter who challenges me, nobody's a match for yours truly.
+A03012:005:03	Taiyo	Well, no matter who challenges me, nobody's a match for me.
 A03012:005:04	Kimiko	You were pretty cool.
 A03012:005:05	Taiyo	Ehehe, right?
 A03012:005:06	Kimiko	Boku, you were cool.
@@ -75,7 +75,7 @@ B03000:005:00	Tomoko	How big does sand have to be before it's called sand, I won
 B03000:006:00	Tomoko	Sometimes bits of glass worn round by the waves wash up on the beach. // They're as pretty as jewels.
 B03000:007:00	Tomoko	No matter how big a sand mountain you build, // the next day it's gone. // Mysterious, isn't it...
 B03000:008:00	Tomoko	When you play on the beach, before you know it the tide comes in, // and the spot where you were sitting is in the sea. // How mysterious...
-B03000:009:00	Tomoko	My father is a terrible worrier. // So he can save me right away if I ever drown in the sea, // he sometimes practices diving in the bath. // Hard to believe, isn't it.
+B03000:009:00	Tomoko	My father worries way too much. // He sometimes practices diving in the bathtub, // so he can save me right away if I'm ever drowning in the sea. // Hard to believe, isn't it.
 # NOTE callback: Tomoko hides things so her worried father won't fret (B16200:000:11)
 B03000:010:00	Mame	Huh, so that's how the stars lined up...
 B03000:010:02	Mame	You met someone somewhere at night and talked about a secret, didn't you.
