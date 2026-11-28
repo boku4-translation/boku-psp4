@@ -24,7 +24,7 @@ A03200:055:09	Kimiko	Never mind that. Shouldn't you tell them you won the champi
 A03200:055:10	Boku	I won the bug sumo championship.
 # NOTE yuushou, "won the championship", as the diary DIAC:168 / 478
 A03200:055:11	Aunt	Wow! That's amazing. Congratulations, Boku!
-A03200:055:12	Uncle	Congrats, kiddo. You did it, huh.
+A03200:055:12	Uncle	Congrats, Boku. You did it, huh.
 A03200:055:13	Grandma	That's my grandkids for you!
 A04000:003:00	Manga Big Sis	I heard. Top of the class, huh... // Oh, I mean at the bug sumo contest.
 A04000:004:00	Manga Big Sis	Even after I go back to school, I think I'll remember our living room now and then... // A really nice breeze comes in here, you know.
@@ -68,7 +68,7 @@ A07200:005:01	Grandma	Hm? Let's see... what was there, now... // ...I'll think i
 A07200:005:02	Boku	Okay, got it.
 A10000:003:00	Aunt	Boku, you did really well. Congratulations! // Oh, I mean the secret base's contest. // That makes a good memory, doesn't it!
 A10000:004:00	Aunt	When you kids go home, I'm going to be lonely... // Food really does taste better when you eat with lots of people.
-A10000:005:00	Aunt	The light pickles I make here, // I put them in the fridge as soon as they're done. // They're called oshinko, quick pickles: pickles you make with the summer heat.
+A10000:005:00	Aunt	The light pickles I make here, I put them in the fridge as soon as they're done. // They're called oshinko, quick pickles: pickles you make with the summer heat.
 # NOTE oshinko, "quick pickles", the same gloss as A10000:011:00 (bible Callbacks)
 A10000:006:00	Aunt	Oh, by the way, Boku, did you know what a doma is?
 A10000:006:01	Boku	Doma? ...Is that a little dome?

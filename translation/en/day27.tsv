@@ -8,8 +8,8 @@ A03000:016:05	Uncle	The Shiroyas' place on Acchi Island.
 A03000:016:06	Kimiko	That's Tomoko's house, isn't it.
 A03000:016:07	Boku	Uncle, can I come along?
 A03000:016:08	Uncle	Sure. Let's take the boat over together.
-A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And no cutting the rope, got it?
-# UNSURE tsuna, "the rope": which rope he means is not said (the ferry's mooring rope?); kept plain
+A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And don't you go breaking your rope, got it?
+# NOTE said to Ultra, who answers (A03000:016:10): tsuna kiru na, "don't break your rope"; the dog got loose (B10200:007:02) and fathered Vivian's puppies, which is why Uncle is off to apologise (S11: not addressed to Boku)
 A03000:016:12	Uncle	...So, anyway, I'm truly very sorry.
 # NOTE callback: "I'd better go over and settle things properly" (A03200:048:04)
 A03000:016:13	Mayumi	Oh no, not at all. We're the ones who should...
@@ -55,15 +55,15 @@ B05100:000:02	Junior	Yeah!
 B05100:000:03	Tomoko	The smoke from the steelworks... // it's rising awfully straight today.
 B05100:000:04	Kimiko	There's no wind, is there...
 B05100:000:05	Mame	Yeah...
-B05100:001:00	Pettan	Kiddo, how does it feel, solving the suigun mystery?
-B05100:001:01	Junior	It's what you worked so hard for, // so it must feel super good. // Like the morning after a night you didn't wet the bed, right?
+B05100:001:00	Pettan	Boku, how does it feel, solving the suigun mystery?
+B05100:001:01	Junior	It's what you worked so hard for, so it must feel super good. // Like the morning after a night you didn't wet the bed, right?
 # NOTE callback: Junior wets the bed (B03000:020:00)
 B05100:002:00	Pettan	Once there's a Yoshida's all over Japan, the next goal is overseas.
 B05100:002:01	Junior	We're gonna build a Yoshida's on every island overseas. // Amazing, right?
 B05100:003:00	Pettan	When we grow up, we're planning to open more Yoshida's. // We're gonna put one on every island in Japan.
 B05100:003:01	Junior	That's the first goal, to start with.
 B05100:004:00	Pettan	When we grow up, we're gonna open lots of Yoshida's.
-B05100:004:01	Junior	Pop runs the main store, // and big brother and me each run a branch. // Super cool, right?
+B05100:004:01	Junior	Pop runs the main store, // and big brother and me each run a branch. Super cool, right?
 B05100:063:00	Tomoko	Still, Boku... // how did you ever figure out that the key in our storehouse was the key to the cave under the old castle? // My father was v-e-r-y surprised.
 # NOTE ka, na, ri spelled out for stress; v-e-r-y keeps it
 B05100:064:00	Tomoko	What should I be when I grow up, I wonder... // I still can't think of anything... // Everyone's so good at thinking up their futures. // I'm impressed...
@@ -72,25 +72,25 @@ B05100:065:00	Tomoko	I can't think at all of what I should be when I grow up, so
 B05100:066:00	Tomoko	What should I be when I grow up, I wonder... // I can't think of anything at all...
 B05100:075:00	Mame	You solved the suigun map mystery // a little bit thanks to Mame, you know. // So be sure to thank me...
 B05100:076:00	Mame	Well now, this might be the last time, // so I'm giving it my all!
-B05100:077:00	Mame	Everyone's been a little cold lately. // Did something happen, I wonder? // Kids' hearts are more complicated than you'd think...
+B05100:077:00	Mame	Everyone's been a little cold lately. Did something happen, I wonder? // Kids' hearts are more complicated than you'd think...
 B05100:078:00	Mame	Aww, summer vacation's almost over, // and everyone seems kind of busy, // so Mame's a little lonely...
-B05100:093:00	Kimiko	You actually solved the mysteries of the suigun and the old castle... // All I can solve is my summer homework, // so I was amazed...
+B05100:093:00	Kimiko	You actually solved the mysteries of the suigun and the old castle... // All I can solve is my summer homework, so I was amazed...
 B05100:094:00	Kimiko	When I grow up, I'll do work handling money, like a bank, // and I might be the one at the center of dragging the whole world into a great recession... // that's what Mame says. Do you think it's true?
 # NOTE callback: the narrator's "leveraged currency trading... a once-in-a-century recession" (B08000:010:12)
 B05100:095:00	Kimiko	Mame says I should become an idol singer when I grow up. // Do you think I could?
 # NOTE callback: the narrator's idol-singer future (B08000:010:11)
 B05100:096:00	Kimiko	When I grow up, I'll be a genius physicist, // and I might do an experiment in Europe that makes a black hole... // that's what Mame says. What could she mean?
 # NOTE callback: the narrator's particle-collision future (B08000:010:13)
-B05100:097:00	Taiyo	Still, kiddo, you sure solved a whole bunch of mysteries // and cracked the secret under the old castle... // That's my rival for you!
+B05100:097:00	Taiyo	Still, Boku, you sure solved a whole bunch of mysteries // and cracked the secret under the old castle... // That's my rival for you!
 B05100:098:00	Taiyo	When I grow up, being an athlete might be nice... // but which sport? That's the tough part...
 B05100:099:00	Taiyo	When I grow up, taking over from Honored Father and building ships might be nice too... // If a ship I built went all the way to a country on the other side of the Earth, // I could really brag about it.
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
-B05100:100:00	Taiyo	When I grow up, I want to be an astronaut... // I bet the sunset you see from space // is really, really huge!
+B05100:100:00	Taiyo	When I grow up, I want to be an astronaut... // I bet the sunset you see from space is really, really huge!
 B05200:002:09	Sayuri	You've been coming by every night lately. // I'm so glad.
 B05200:003:09	Boku	Are you used to minding the shop now?
 # NOTE callback: "I'm getting the hang of minding the shop" (B05000:009:09)
 B05200:003:10	Sayuri	Yes, I'm fine now. // At night I mind the shop on my own, so keep coming by, okay?
-B05200:004:09	Sayuri	Good evening! // Well, a lot has happened, // but let's keep getting along from now on, okay?
+B05200:004:09	Sayuri	Good evening! // Well, a lot has happened, but let's keep getting along from now on, okay?
 B05200:004:10	Boku	Yeah, same here.
 B05200:030:00	Pettan	You really like Sayuri that much?
 B05200:030:01	Junior	Yeah! Not for Pop... // I'd like her to be my own bride, that's how much!
@@ -121,11 +121,11 @@ C02000:002:00	Tomoko	Everyone says the sunsets here are pretty, // but I like th
 C02000:003:00	Tomoko	I kind of like it up on the bridge... // A nice breeze blows, // and sometimes the tide even carries the smell // of the far, far open ocean...
 C08000:008:09	Tomoko	I start junior high next year... // and they say in junior high you don't have to go to the morning radio exercises over summer vacation! // Super lucky!
 # NOTE rajio taisou, "morning radio exercises" (glossary)
-C08000:009:09	Tomoko	In a few more days, // my elementary-school summer vacations will be over. // It's kind of sad...
+C08000:009:09	Tomoko	In a few more days, my elementary-school summer vacations will be over. // It's kind of sad...
 # NOTE serious (bible tone notes): the end of her childhood
 C08000:009:10	Boku	But there's still summer vacation in junior high.
 C08000:009:11	Tomoko	Yes, that's true. I have to cheer up!
-C08000:037:00	Junior	Big brother learned the word "originality", // so now he wants to use it everywhere. // What a pain...
+C08000:037:00	Junior	Big brother learned the word "originality", // so now he wants to use it everywhere. What a pain...
 # NOTE callback: Pettan's "originality" (C08000:061:02)
 C08000:038:00	Junior	Hey, pardner...
 # NOTE callback: Noa spreads "pardner" (B29000:000:11-13, D-009.7)
@@ -158,4 +158,4 @@ C08000:111:11	Taiyo	Oh, here she comes.
 C08000:111:12	Mame	Huh? What's up, everyone? // What's wrong, Princess Tomoko?
 C08000:111:13	Tomoko	Mm-mm, it's nothing. // Never mind, never mind.
 C08000:111:15	Taiyo	...And so, we're all fired up again today! // Everyone, to your posts!
-# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); first sentence as C08000:112:05
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); to iu wake de ... kiai wa bacchiri, "And so, ... we're all fired up", the frame of C08000:110:07 and C08004:000:22. C08000:112:05 differs in the Japanese (tte tokoro de ... kiai wa juubun), so its English differs

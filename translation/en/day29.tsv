@@ -37,24 +37,24 @@ C08000:030:00	Mame	Boku, you were like a rocker. // And I don't mean a rocking c
 C08000:031:00	Mame	Sometimes, even when someone takes my photo, // I'm not in it.
 # NOTE a zashiki-warashi clue, kept ambiguous (bible 4.2)
 C08000:031:01	Boku	...?
-C08000:035:00	Junior	Kiddo, you really let 'em have it just now. // When it counts, you come through!
+C08000:035:00	Junior	Boku, you really let 'em have it just now. // When it counts, you come through!
 # NOTE yaru toki wa yaru, "when it counts, you come through", as Taiyo's B23100:001:00
 C08000:036:00	Junior	I love being in photos.
-C08000:059:00	Pettan	In the end, what kind of guy the kiddo really is... // I never figured it out, right to the end. // A real mystery, that one.
+C08000:059:00	Pettan	In the end, what kind of guy Boku really is... // I never figured it out, right to the end. // A real mystery, that one.
 C08000:060:00	Pettan	It's been ages since I had my picture taken.
 C08000:083:00	Kimiko	Boku, that was quite a good speech.
 C08000:084:00	Kimiko	I'm a little bit confident about how I look in photos. // The trick is turning your face 45 degrees.
 C08000:086:00	Taiyo	It's kinda lonely, man!
 C08000:087:00	Taiyo	Even without taking photos, // I'll remember this summer perfectly. // ...Till next week or so.
 # NOTE callback: "This summer, I'll remember every bit of it, forever and ever!" (B08000:003:02)
-C08000:110:00	Taiyo	Okay, I've got an announcement. // Today we say goodbye to the kiddo and Kimiko. // Well, we already took the goodbye photo yesterday, // so do the rest of your goodbyes on your own.
+C08000:110:00	Taiyo	Okay, I've got an announcement. // Today we say goodbye to Boku and Kimiko. // Well, we already took the goodbye photo yesterday, // so do the rest of your goodbyes on your own.
 C08000:110:01	Pettan	Hey, don't you have anything to say, Taiyo?
-C08000:110:02	Taiyo	Huh? M-me? I've got nothing... // I know! Kiddo, one last favor.
+C08000:110:02	Taiyo	Huh? M-me? I've got nothing... // I know! Boku, one last favor.
 C08000:110:03	Boku	What?
 C08000:110:04	Taiyo	Please! Give the order in my place.
 C08000:110:05	Boku	Huh? Me?
 C08000:110:06	Taiyo	Yeah.
-C08000:110:07	Boku	Oh, all right. // Here goes. // And so, we took the photo yesterday, and we're all fired up! // Everyone, to your posts!
+C08000:110:07	Boku	Oh, all right. Here goes. // And so, we took the photo yesterday, and we're all fired up! // Everyone, to your posts!
 # NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8): Boku says Taiyo's order (C08000:114:08, bible Callbacks)
 C08000:110:09		Choose what you want to say.
 C08000:110:10		Made lots of friends{n}You guys are the worst!
@@ -70,7 +70,7 @@ C08004:000:01	Seventy-Five	Oh, that's a tripod. Three legs, so it's a tripod.
 # JOKE sankyaku, "three legs", is the word for a tripod; Boku asks what the old man is, then (:02), counting his legs. English "tri-pod" holds "three" the same way; the cheek stays unspoken, as in the Japanese
 C08004:000:02	Boku	Then what about you, old man?
 C08004:000:03	Seventy-Five	Huh?
-C08004:000:04	Taiyo	C'mon, kiddo, hurry up and get in line!
+C08004:000:04	Taiyo	C'mon, Boku, hurry up and get in line!
 C08004:000:05	Kimiko	Hurry!
 C08004:000:06	Seventy-Five	Okay, here we go! For the memory of everyone's youth!
 # NOTE seishun, "youth" (the springtime of life); Junior asks what it is (:08)

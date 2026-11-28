@@ -4,13 +4,13 @@ A03110:005:00	Taiyo	Looks like the lady at Yoshida's came back.
 A03110:005:01	Aunt	Oh, really? // Hey, you! You just went all starry-eyed!
 # NOTE hana no shita ga nobiru ("the space under your nose stretches"), the idiom for a man going soft over a woman; said plainly
 A03110:005:02	Uncle	Wh-wh-wh-whoa, what's gotten into her all of a sudden?
-A03200:042:02	Uncle	It's nearly the end of the month, huh. // Before the kiddo and Kimiko go home, // how about some night fishing again? // Taiyo, you're coming, right?
+A03200:042:02	Uncle	It's nearly the end of the month, huh. // Before Boku and Kimiko go home, // how about some night fishing again? // Taiyo, you're coming, right?
 # NOTE callback: the Day 11 invitation (A03200:044:02-09), same shape (bible Callbacks)
 A03200:042:03	Taiyo	Heh, of course!
 A03200:042:05	Kimiko	It's still scary, so may I pass?
 # NOTE as A03200:044:05, with yappari ("still", "after all")
-A03200:042:06	Uncle	Sure, sure, that's quite all right. // So, kiddo, are you coming with us?
-# NOTE second sentence word-identical to A03200:044:06
+A03200:042:06	Uncle	Sure, sure, that's quite all right. // So, Boku, are you coming with us?
+# NOTE second sentence word-identical to A03200:044:06 (day11); Boku-chan as "Boku", a plain invitation (D-009.4)
 A03200:042:07	Uncle	Now, now, you're coming anyway, right? // On the way there and back, you'll get to see a lovely, lovely moon.
 A03200:042:08	Uncle	There we go, one hooked!
 # JOKE hai, iccho tsureta, "there, one caught": Uncle talks as if he had reeled Boku in like a fish; "one hooked" keeps it
@@ -49,6 +49,6 @@ B05000:002:12	Both	Thanks, come again!
 C01000:000:00	Pettan	While we're at it, let's all take a souvenir photo.
 # NOTE kinen shashin, "souvenir photo", as the item ITEM:028:027; callback: the photo is taken (C08004:000:06)
 C01000:000:01	Junior	Big brother, you like that tank top that much, huh.
-C01000:000:02	Pettan	Huh? Don't talk nonsense. // Well, it's a new tank top and all, // and the kiddo and the others are still here, so...
-C01000:000:03	Pettan	Well, it's a new tank top and all, // and the kiddo and the others are still here, so...
+C01000:000:02	Pettan	Huh? Don't talk nonsense. // Well, it's a new tank top and all, and Boku and the others are still here, so...
+C01000:000:03	Pettan	Well, it's a new tank top and all, // and Boku and the others are still here, so...
 # NOTE word-identical to the tail of C01000:000:02

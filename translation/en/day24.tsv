@@ -43,5 +43,7 @@ C08000:112:02	Pettan	And so, today in the daytime, // everybody's getting togeth
 # NOTE gasshuku, "training camp" (glossary)
 C08000:112:03	Kimiko	This is kind of exciting.
 C08000:112:04	Mame	Sure is!
-C08000:112:05	Taiyo	And with that, we're fired up again today! // Everyone, to your posts!
-# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8)
+C08000:112:05	Taiyo	And with that, we've got plenty of spirit again today! // Everyone, to your posts!
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); tte tokoro de ... kiai wa juubun da, "plenty of spirit", not the bacchiri ("all fired up") frame of C08000:111:15
+A10200:010:00	Taiyo	Tomorrow's finally the bug sumo team contest... // I've been waiting and waiting for this day. // Boku, don't you get scared tomorrow and run away!
+# NOTE placement: the team contest is the 25th, so this line belongs to Day 24 (bible 3; moved from day19 in S11)

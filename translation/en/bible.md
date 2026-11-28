@@ -452,13 +452,13 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A03000:016:15 | DIAC:479:000 | "one more puppy" / "The baby turned out to be puppies" |
 | B05100:094:00 | B05100:096:00 | Kimiko's three futures end "...that's what Mame says" (B05100:095:00 opens "Mame says") |
 | C08000:038:00 | C08000:062:00 | Junior and Pettan both catch "pardner" and both deny it |
-| C08000:111:15 | C08000:112:05 | "And so, we're all fired up again today! // Everyone, to your posts!" |
+| C08000:111:15 | C08000:110:07 | "And so, ... we're all fired up! // Everyone, to your posts!" (to iu wake de ... bacchiri; also C08004:000:22); C08000:112:05 differs ("plenty of spirit", tte tokoro de ... juubun) |
 | C08000:110:07 | C08004:000:22 | "And so, we took (we've taken) the photo, and we're all fired up! // Everyone, to your posts!" (Boku, then Taiyo) |
 | C08004:000:06 | C08004:000:16 | the skipper's "For the memory of everyone's youth!" / the chorus "For everyone's summer vacation memories!" |
 | A03200:042:09 | A03200:044:09 | Day 28: "this time we won't meet up on the way" / Day 11: "first, wait for me in front of the post office" |
 | A04200:009:08 | I40001:000:00 | "a regular insect professor" (Uncle's medal line) / "I ended up an insect professor": same words |
 | B10200:011:02 | MEDA:002:020 | Kimiko's "still snow-white" / the Suntan medal's "Still Snow-White" |
-| A16200:001:12 | DIAC:484:000 | Taiyo "I put my all into beating you!" / the diary "He'd put his all into beating me" |
+| A16200:001:12 | DIAC:484:000 | Taiyo "I put my all into beating you!" / the diary "It seems he'd put his all into beating me" |
 | A03106:005:03 | A03106:005:04 | Aunt calls the cookie-tin toys "filthy old things"; Uncle takes offense (they were his gang's, UNSURE) |
 | A05200:014:00 | A08200:025:33 | Noa's goal of four more years of New Year money / "But I still get New Year money!" |
 | A10200:019:02 | D04000:005:05 | "Quit copying me!" (Taiyo, earlier Sayuri) |
