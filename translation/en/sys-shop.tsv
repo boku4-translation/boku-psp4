@@ -1,5 +1,5 @@
 id	speaker	text
-# NOTE The shop menu (Yoshida's, and the same list in B06 and C05). 000-002 and 034 are the vertical choice (prompt, two options, the goodbye option last); 003-006 the buy screen; 007-017 the bottle-return screen; 018-028 the goods; 029-033 the "you have" box. 000 shares "What will you do?" with the other choices.
+# NOTE The shop menu (Yoshida's, and the same list in B06 and C05). 000-002 and 034 are the choice (prompt, two options, the goodbye option last; vertical in the game, drawn horizontally by asm/shopmenu.asm); 003-006 the buy screen; 007-017 the bottle-return screen; 018-028 the goods; 029-033 the "you have" box. 000 shares "What will you do?" with the other choices.
 SHOP:001:001		Buy something
 SHOP:001:002		Return bottles
 # NOTE also the bottle screen's title (007 shares this row). The shop pays for empty bottles (glossary: akibin).
@@ -25,7 +25,7 @@ SHOP:001:021		Ferry Tickets (5)
 SHOP:001:022		Monster Chocolate
 SHOP:001:027		Nails (10)
 SHOP:001:029		You have
-SHOP:001:030		none
+SHOP:001:030		None
 SHOP:001:031		{empty}
 # NOTE 031-033 are the counter words drawn after the number ("N pieces / bottles / sheets I have"); English shows the number alone under "You have".
 SHOP:001:032		{empty}

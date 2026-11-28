@@ -13,7 +13,7 @@ A03001:005:07	Aunt	Hey! No speed-eating!
 # NOTE callback: Aunt says it again on the last morning (A03009:005:11); same words
 A03102:011:00	Boku	I went to Acchi Island!
 A03102:011:01	Aunt	Oh, did you? Did you take the boat?
-A03102:011:03	Uncle	Even if you swam, Acchi Island's not all that far, // but at that port there's no way to climb up out of the sea.
+A03102:011:03	Uncle	Acchi Island's not all that far, even if you swim, // but at that port there's no way to climb up out of the sea.
 A03102:011:04	Taiyo	Just hang a rope or something down the quay wall beforehand.
 # NOTE callback: Mame's prophecy of a handy rope at Acchi Island's port (B03000:018:211)
 A03102:011:05	Aunt	Hey, no teaching him dangerous stuff!
@@ -24,7 +24,7 @@ A03102:011:08	Uncle	Long ago, all the men on Acchi Island had a custom of growin
 # NOTE callback: Postal Beard says the same (B17000:019:01)
 A03102:011:09	Boku	So that means... he's a person from long ago?
 A03102:011:10	Uncle	No, that's not what I mean, // but the Shiroyas are a family that goes way back, too.
-A03102:011:11	Boku	Oh yeah, at the mikan orchard on Acchi Island I met a lady. // She's half from that island, and now she makes pudding.
+A03102:011:11	Boku	Oh yeah, I met a lady at the mikan orchard on Acchi Island. // She's half from that island, and now she makes pudding.
 # JOKE Boku heard shuppansha (publisher) as pan-ya (bakery) at D09002:001:13; English: he heard "publishing" as "pudding" (DIAC:089, bible Callbacks)
 A03102:011:12	Aunt	Heh, who could that be?
 A03200:056:05	Uncle	So that means there are four more old maps to find. // Well, finding them all is flat-out impossible, I'd say.
@@ -62,7 +62,7 @@ A08200:025:03	Aunt	You, hitting a little kid... // what are you thinking?
 A08200:025:04	Manga Big Sis	I'm still a kid too, you know.
 A08200:025:05	Aunt	What are you talking about! With a grown-up chest like that!
 A08200:025:06	Boku	Big Sis, why did you get hit too?
-A08200:025:07	Manga Big Sis	'Cause you said something dirty, pardner, // so me and Honored Mother ended up in a full-on brawl, didn't we!
+A08200:025:07	Manga Big Sis	Me and Honored Mother ended up in a full-on brawl, you know, // 'cause you said something dirty, pardner!
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A08200:025:08	Boku	It's my fault?
 A08200:025:09	Manga Big Sis	Yes, that's exactly right!
@@ -90,7 +90,7 @@ A08200:025:27	Manga Big Sis	Whoa, he's treating me like a grown-up.
 A08200:025:28	Boku	Aren't you a grown-up, Big Sis?
 A08200:025:29	Manga Big Sis	Right now, I switch, depending.
 A08200:025:30	Boku	Switch... depending?
-A08200:025:31	Manga Big Sis	Yep! The stuff grown-ups do, I do it too, and I want to...
+A08200:025:31	Manga Big Sis	Yep! I do the stuff grown-ups do too, and I want to...
 A08200:025:33	Manga Big Sis	But I still get New Year money!
 A08200:026:00	Boku	If it was me, I'd think taking a bath together // was kind of embarrassing...
 A08200:026:01	Manga Big Sis	Huh? You're the one who came in after me, pardner.
@@ -133,7 +133,7 @@ B09000:000:07	Boku	Huh.
 B09000:000:08	Taiyo	And that old scroll also wrote about the Spirit Tree growing right next to it!
 B09000:000:09		When I stood beneath that great, great tree // and looked up at the green treetops spreading overhead, // there was a world where the summer wind and dazzling sunlight // were dancing quietly...
 B09000:000:10	Boku	Why is this tree the Spirit Tree?
-B09000:000:11	Taiyo	Nobody knows why! // But long ago, for the people sailing the sea around here, // this big tree stood in for a lighthouse. // It was like a landmark, it seems.
+B09000:000:11	Taiyo	Nobody knows why! // But long ago, this big tree stood in for a lighthouse // for the people sailing the sea around here. // It was like a landmark, it seems.
 # NOTE callback: the Spirit Tree as the sailors' landmark (A03200:015:05, B20000:005:00)
 B09000:000:13	Taiyo	Also, this tree has one more big thing about it // that no other tree on this island has.
 B09000:000:14	Boku	Could it be... a stag beetle and rhino beetle tree?
@@ -173,7 +173,7 @@ B17000:002:20		A!{n}Bee!{n}Bee Gees!
 B17000:002:21	Taiyo	What's that supposed to be?
 B17000:002:22	Taiyo	Heh, I'm not scared!
 B17000:002:23	Taiyo	Oh, not bad!
-B17000:015:00	Postal Beard	I heard about you from my Tomoko. // Please be good friends with her.
+B17000:015:00	Postal Beard	I heard about you from my Tomoko. // Be good friends with her, okay?
 B17000:016:00	Postal Beard	Ahh, busy, busy again today. // It's not "raining cats and dogs", and it's not "pearls before swine"... // ...Huh? What's the saying for when you're busy?
 # JOKE he reaches for neko no te mo karitai (so busy you'd borrow a cat's paws) and lands on other animal sayings, neko ni koban (gold coins to a cat) and buta ni shinju (pearls before swine). English: wrong animal sayings, the right one (busy as a bee) never comes. Callback: his proverb mix-ups (B17000:014:00)
 B17000:017:00	Boku	Is post office work hard?
@@ -187,7 +187,7 @@ B17000:020:01	Boku	How do you know about me?
 B17000:020:02	Post Office Man	Well, I'm the mailman, so I pick up all sorts of things // from all sorts of people with these ears of mine.
 B17000:020:03	Boku	You pick things up with your ears? You must be really handy, mister.
 # JOKE komimi ni hasamu (to overhear, literally "pinch in your little ear"); Boku takes it literally and calls him dexterous, and the man's next line says he is short of hands. English: "pick up" taken literally, "handy", then "short-handed"
-B17000:020:04	Post Office Man	This job gets so busy that we're often short-handed. // Oh, yes, that bicycle outside: // whenever I'm not using it, you can ride it.
+B17000:020:04	Post Office Man	This job gets so busy that we're often short-handed. // Oh, yes, that bicycle outside: // you can ride it whenever I'm not using it.
 B17000:020:05	Boku	Okay, thanks, mister.
 B17000:020:06		I secretly gave this man a nickname: Postal Beard...
 # NOTE the label changes here (D-009.6); callback B17000:020:07
@@ -284,7 +284,7 @@ D09000:000:07	Sayuri	Hey, you said you're staying at your uncle's. Whereabouts?
 D09000:000:08	Boku	On Kocchi Island over there, by the swimming beach. // ...Can you see it from here?
 D09000:000:09	Sayuri	The Shimanamis'?
 D09000:000:10	Boku	Oh, bingo!
-D09000:000:11	Sayuri	Well! If it's that house, I know your uncle and your aunt too. // Until I changed schools in junior high, we played together every day.
+D09000:000:11	Sayuri	Well! If it's that house, I know your uncle and your aunt too. // We played together every day, until I changed schools in junior high.
 D09000:000:13	Sayuri	Well then, that's the end of our Almost-All-Around-the-Island Tour.
 D09000:000:14	Sayuri	Past that forest we came through, there's also a little shrine and a cape. // Today was fun, wasn't it.
 D09000:000:15	Boku	Yeah, for me too. Thank you, big sister.
@@ -306,15 +306,15 @@ D09002:001:13	Boku	...Pudding?
 D09002:001:14	Sayuri	Pudding would be nice too. // The only ones who eat what I make are goats, though.
 # JOKE goats eat paper, so only goats eat what a publisher makes; the pudding joke stays alive (bible Callbacks, DIAC:709)
 D09002:001:16	Sayuri	Are you staying here for a while?
-D09002:001:17	Boku	Yeah! For summer vacation I'm staying at my uncle's, with my relatives.
+D09002:001:17	Boku	Yeah! I'm staying at my uncle's for summer vacation, with my relatives.
 D09002:001:18	Sayuri	I see.
-D09002:001:19	Sayuri	If we meet again, I'll show you around this island then. // Today big sister has some errands, so I can't, though.
-D09002:001:20	Sayuri	Today big sister has some errands, so I can't, though.
+D09002:001:19	Sayuri	If we meet again, I'll show you around this island then. // I can't today, though. Big sister has some errands.
+D09002:001:20	Sayuri	I can't today, though. Big sister has some errands.
 D13000:000:00	Boku	Ah, what's that gi-normous bridge over there?
-D13000:000:01	Sayuri	I don't know the names of the bridges one by one, // but all the bridges here link up, and all together they're called the Strait Bridge. // This side is Honshu, and that side is Shikoku...
+D13000:000:01	Sayuri	I don't know the name of each bridge, // but all the bridges here link up, and all together they're called the Strait Bridge. // This side is Honshu, and that side is Shikoku...
 D13000:000:02	Boku	Uh-huh, but it goes over this island, // and if it's waaay up in the sky like that, the people on this island can't use it.
 D13000:000:03	Sayuri	Yes, that's true.
-D13000:000:04	Sayuri	That flower blooming past the bushes, // it's pretty, isn't it?
+D13000:000:04	Sayuri	See that flower blooming past the bushes? // It's pretty, isn't it?
 D13000:000:05	Boku	Is it?
 D13000:000:06	Sayuri	Oh, boys aren't interested in flowers, are they.
 D13000:000:07	Boku	But I'm doing a picture diary, so I want to know that flower's name.

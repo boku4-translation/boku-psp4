@@ -1,5 +1,5 @@
 id	speaker	text
-A03200:056:02	Boku	I found a really, really old map at the very top of the far end of Tonari Island. // Way across the sea, from the factory with the red-and-white chimneys, // I could see white smoke slowly puffing up, too.
+A03200:056:02	Boku	I found a really, really old map at the very top of the far end of Tonari Island. // I could also see white smoke slowly puffing up // from the factory with the red-and-white chimneys, way across the sea.
 # NOTE map-dinner opener "I found a really, really old map..." as A03200:057:02-A03200:062:02; Mr. Yoshida's hint "the rocky peak at the edge of the world" (B05000:017:12)
 A03200:056:03	Grandma	My, you went all the way out there? // That's dangerous, isn't it.
 A03200:056:04	Uncle	Oh, it's fine, it's fine.
@@ -12,7 +12,7 @@ B05000:004:02	Pettan	Hey, Pop, back then Postal Beard // said a b-baby was on th
 # NOTE callback: the baby misunderstanding (C03000:004:01); Sayuri leaves (C01000:005:00)
 B05000:004:03	Mr. Yoshida	H-hey! Don't say stupid things! // I'm so sorry. // Y-you, that's way too rude, even for you.
 # NOTE moushiwake nai is said to Sayuri, the rest to Pettan
-B05000:004:04	Sayuri	...But Mayumi and the others, // what were they talking about, I wonder?
+B05000:004:04	Sayuri	...But what were Mayumi and the others // talking about, I wonder?
 B05000:004:05	Pettan	Then what's the baby about?
 B05000:004:06	Mr. Yoshida	Haven't the faintest idea.
 B05200:007:11	Boku	Hey, mister, the lady who was here in the daytime... // does she like you?
@@ -51,10 +51,10 @@ B23100:001:01	Boku	As your rival, I'll cheer for you too!
 B23100:002:00	Taiyo	Hey, Boku... // what are we even living for, huh...
 B23100:002:02	Taiyo	I kinda like Kimiko. // But she says she likes boys who are way, way more tanned.
 # NOTE callback: Kimiko likes Boku's tan (B10200:011:08); Taiyo finds her cute (A16200:005:02)
-B23100:003:02	Taiyo	Our school's got so few kids // that no matter how hard we try, we can't make a baseball team.
+B23100:003:02	Taiyo	Our school's got so few kids // that we can't make a baseball team, no matter how hard we try.
 B23100:004:02	Taiyo	No matter how hard I try, I can never get 100 on a kanji writing test. // I can read 'em, but I can't write 'em! // You don't know how painful that is, do ya?
 B23100:005:02	Taiyo	No matter how much I eat, I get hungry again right away. // Being a growing boy is really tough!
-C01000:005:00	Junior	'Cause you said that stuff about a baby, big brother, // Pretty Lady went back to the city!
+C01000:005:00	Junior	Big brother, Pretty Lady went back to the city // 'cause you said that stuff about a baby!
 # NOTE serious (bible tone notes): Junior missing a mother, played straight. Bijin-chan as C03000:004:06
 # NOTE Bijin-chan = "Pretty Lady" (D-015.1)
 C01000:005:01	Pettan	S-sorry.
@@ -71,4 +71,4 @@ D08001:013:03	Mayumi	I heard about the drum contest. // Auntie was counting on y
 # NOTE she calls herself obachan, "Auntie", as D08000:015:06
 D08001:013:04	Boku	Sorryyy for letting you down!
 B05000:023:11	Boku	Huh? Where's the big sister?
-B05000:023:12	Mr. Yoshida	Huh! Oh, Hashimoto. // Something came up, and she went back to the city, it seems.
+B05000:023:12	Mr. Yoshida	Huh! Oh, Hashimoto. // Seems something came up, and she went back to the city.

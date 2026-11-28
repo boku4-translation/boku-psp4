@@ -49,12 +49,12 @@ B16200:001:01	Boku	Who... is that?
 B16200:001:02		That night, if I remember right, above the bamboo grove // hung a beautiful crescent moon... // and the summer night wind blew softly, quietly, // from the seashore toward the hills.
 # NOTE callback: the full moon over the same grove at B16200:000:02 (Day 20); Grandma's Princess Kaguya (A03000:021:06)
 B16200:001:03	Boku	Hah, hah, hah... hah...
-B16200:001:04		In the middle of running away, I caught a glimpse of the girl's pale profile.
+B16200:001:04		As I ran away, I caught a glimpse of the girl's pale profile.
 B16200:001:05	Boku	I-it's Princess Tomoko. Why is she in a place like that...
 # NOTE callback: Boku tells no one it was her (A03000:021:05); Mame knows (B05000:048:00)
 B17000:004:00	Postal Beard	Today, over at our place on Acchi Island, // it seems Mr. Shimanami has come to visit... // I wonder what on earth his business is?
 # NOTE hub line; belongs to Uncle's visit to settle "the baby" (A03000:016, Day 27). Three pages as the Japanese: he muses in pieces
-B17000:004:01	Postal Beard	Boku, please take good care of the letter.
+B17000:004:01	Postal Beard	Boku, I'm counting on you with the letter.
 B17000:004:02	Boku	Okay, leave it to me!
 B17000:004:03	Postal Beard	You took a letter addressed to your friend. // Did you hand it to them properly?
 B17000:004:04	Boku	Oh, come to think of it...
@@ -74,7 +74,7 @@ B17000:004:17	Boku	If it's for Big Sis, // I live in the same house, so I'll tak
 B17000:004:18	Postal Beard	Right now there's something for Miss Kimiko Shimanami, though.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 B17000:004:19	Boku	If it's for Kimiko, // I'm her cousin and I'm staying in the same house, so I'll take it to her.
-B17000:004:20	Postal Beard	Oh, then maybe I'll ask you. // Now, don't you lose it.
+B17000:004:20	Postal Beard	Oh, then I'll leave it to you. // Now, don't you lose it.
 B17000:004:21	Boku	Okay, got it.
 B17000:004:22		I was given a letter to deliver.
 # NOTE as the diary DIAC:121 ("I was given an important letter to deliver")
@@ -87,9 +87,9 @@ B17000:004:28	Boku	Oh, so that's how it works.
 B17000:010:00	Postal Beard	Have you seen my Tomoko lately? // It seems she has something on her mind...
 # NOTE callback: Tomoko's family money worries (B16200:000:06)
 B17000:011:00	Postal Beard	Hmm, maybe I drank a bit too much last night. // But I'll put my back into work again today.
-B17000:012:00	Postal Beard	Lately, when an address is written small, it's hard to read, and that's a bother... // Maybe my eyes are getting old. I'll have to get new glasses.
+B17000:012:00	Postal Beard	These days, when an address is written small, I have a hard time reading it. What a bother... // Maybe my eyes are getting old. I'll have to get new glasses.
 B17000:013:00	Postal Beard	Hello. // Another perfect day for delivering the mail. Now, let's get to work!
-B17000:014:00	Postal Beard	Ahh, busy, busy. // This is a small town, // but with the shipyard and the factories, lots of letters come.
+B17000:014:00	Postal Beard	Ahh, busy, busy. // This is a small town, // but we get lots of letters because of the shipyard and the factories.
 # NOTE "Ahh, busy, busy" as B17000:016:00
 B29200:000:00	Boku	Oh, you came by yourself. ...What's wrong? Are you okay?
 B29200:000:01	Kimiko	I-it's a little scary after all, maybe...
@@ -106,7 +106,7 @@ B29200:000:11	Kimiko	Why are you suddenly... apologizing?
 B29200:000:12	Boku	Because I can't leave a girl alone on a dark mountain!
 B29200:000:13	Kimiko	...Oh. Th-thanks.
 D08001:014:00	Boku	Hey, why are the storehouse doors open?
-D08001:014:01	Mayumi	That's so mold doesn't grow. We're letting some air in.
+D08001:014:01	Mayumi	We're letting some air in so mold doesn't grow.
 # NOTE callback: D08000:005:01 "let some air in"
 D08001:014:02	Boku	Burglars will get in too.
 # JOKE kaze o ireru (let the wind in) / dorobou mo hairu (thieves get in too): the same verb "get in", kept
@@ -131,7 +131,7 @@ E01201:000:08	Taiyo	I think the boards aren't long enough...
 # NOTE callback: E01000:001:03 "the boards weren't long enough"
 E01201:000:09	Tomoko	It's the kind of structure that makes you doubt the builder's taste.
 E01201:000:10	Kimiko	The safety management is very poor.
-E01201:000:11	Boku	Grrr! I worked really hard making it, // you don't have to say such mean things!
+E01201:000:11	Boku	Grrr! I worked really hard making it. // You don't have to say such mean things!
 E01201:000:12	Taiyo	See? Lousy repair, right?
 E01201:000:13	Kimiko	Huh? No, it isn't.
 E01201:000:14	Tomoko	It's pretty good. Did you really make this, Boku?
@@ -149,7 +149,7 @@ E01201:000:27	Everyone	Let's go!
 # NOTE ei ei oo before setting off = "Let's go!" (D-015.2); the closing cheers after the bug sumo contests (C08001:016:27, C08003:016:27) stay "Hip, hip, hooray!"
 E01201:000:28	Boku	Should we get going too?
 E01201:000:30	Boku	I kinda feel all down now... // I worked so hard on that bridge, too...
-E01201:000:31	Kimiko	I see... But let's do our best and go! // I know, why don't we run and pass the two ahead of us?
+E01201:000:31	Kimiko	I see... But let's keep going anyway! // I know, why don't we run and pass the two ahead of us?
 E01201:000:32	Boku	Huh?
 E01201:000:33	Kimiko	Okay, here I go. Ready, set, go!
 E01201:000:34	Boku	Aww... you'll just get scared again if you go alone...

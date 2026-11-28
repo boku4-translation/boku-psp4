@@ -1,0 +1,10 @@
+id	file	kind	before	after
+DIAC:720:000	sys-diac.tsv	order	I found out where the treasure is. To keep it all to myself, what comes next is the important part.	I found out where the treasure is. What comes next is the important part, if I'm going to keep it all to myself.
+DIAC:815:000	sys-diac.tsv	stiff	The team contest is with teams. Can I enter too?	For the team contest, you make a team. Can I enter too?
+AQ:017:007	sys-aq.tsv	stiff	belongs to the great me!	belongs to me!
+AQ:020:006	sys-aq.tsv	stiff	is the great me!	is me!
+AQ:040:007	sys-aq.tsv	stiff	except the great me!	except me!
+MONK:009:000	sys-monk.tsv	stiff	In real strength, the No. 2 of the Wicked Six. Full of ambition, he's after the top spot.	By strength alone, he's the Wicked Six's No. 2. Full of ambition, he's after the top spot.
+SHOP:001:030	sys-shop.tsv	review	none	None
+KIGA:002:010	sys-kiga.tsv	review	Bare	No shirt
+TAIK:002:001	sys-taik.tsv	review	If it's the same color, any button is OK.	Any button of the same color is OK.

@@ -28,7 +28,7 @@ A03106:012:05	Kimiko	What is it?
 A03106:012:06	Uncle	Hmm, I can't remember.
 A03106:012:07		At that moment, I too was beginning to remember something...
 A03106:012:08	Boku	What was it again?
-A03200:022:00	Aunt	When the pond water drained out, didn't you nearly drown? // Don't do anything too dangerous, okay?
+A03200:022:00	Aunt	Didn't you nearly drown when the pond water drained out? // Don't do anything too dangerous, okay?
 # NOTE placement: after the pond drains (G07000:000, Day 21)
 A03200:023:00	Aunt	This year's summer vacation is almost over too, huh... // Boku, do your best so you don't leave anything undone.
 A03200:024:00	Aunt	Boku, how's the Rubber-Monster collecting going? // They say there are lots of them at the bottom of the sea, // but I wonder why?
@@ -67,7 +67,7 @@ B05000:021:11	Boku	Hey, do you want Sayuri to come back?
 B05000:021:13	Boku	Hmm, I see.
 B05000:021:14	Mr. Yoshida	...Yeah, sort of.
 B05000:022:11	Boku	Hey, isn't Sayuri ever coming back?
-B05000:022:12	Mr. Yoshida	Ah, even if you ask me that, // I've got no idea at all.
+B05000:022:12	Mr. Yoshida	Ah, you can ask me all you want, // but I've got no idea at all.
 B10000:005:00	Grandma	"The pond's water... drained out, flowed away, and now it's gone." // How's that for a senryu, a little comic poem?
 # NOTE senryuu: in-line gloss (glossary); the verse is quoted as one line. Callback: Mr. Yoshida's "The pond water... flowed off to who knows where..." (B05000:016:11)
 # NOTE placement: after the pond drains (G07000:000, Day 21)
@@ -132,7 +132,7 @@ F08000:000:03	Kimiko	Isn't this a cookie tin?
 F08000:000:04	Tomoko	Or biscuits, maybe?
 F08000:000:05	Mame	But it's too old to eat.
 F08000:000:06		I worked up my nerve and opened the lid of the old sweets tin. // And then...
-F08000:000:07		What came out, probably collected by children sometime in the late fifties or early sixties, // was nothing but old toys: menko slap cards, beigoma spinning tops and the like.
+F08000:000:07		Inside was nothing but old toys: menko slap cards, beigoma spinning tops and the like. // Children had probably collected them sometime in the late fifties or early sixties.
 # NOTE Showa sanjuu-nendai (the Showa 30s, 1955-64) as "the late fifties or early sixties", in words so no year is added; fits the 1959 message in the castle (G03000:014:00); menko and beigoma glossed once (glossary). Callback: Aunt calls them filthy, Uncle is offended (A03106:005:03)
 F08000:000:08	Taiyo	It's awesome treasure, but... // is this stuff actually awesome?
 # JOKE sugee otakara dakedo... kore tte sugee no ka na: Taiyo calls it amazing, then doubts it; kept
@@ -142,7 +142,7 @@ F08000:000:10	Mame	What is it, I wonder...
 F08000:000:11	Tomoko	Hey, this must be something precious to someone, // so let's leave it be.
 F08000:000:12	Pettan	Huh? You mean bury it back?
 F08000:000:13	Tomoko	Yes. I'm sure it's precious to someone.
-F08000:000:14	Taiyo	Well, sure, even if we kept it, it's hard to say if we'd be happy or sad...
+F08000:000:14	Taiyo	Well, sure, it's hard to say if keeping it would make us happy or sad...
 F08000:000:15	Kimiko	And there weren't any sweets in it, either.
 F08000:000:16	Mame	Too bad.
 F08000:000:17		Just then I noticed // another map hidden behind the toys.
@@ -188,11 +188,11 @@ F24000:000:23	Mame	It'd be a big deal, you know.
 F24000:000:24	Taiyo	And so... // heh! Everybody really is the best crew ever!
 F24000:000:27	Taiyo	Okay, let's all go into the castle! // Join the power and heart of seven!
 # NOTE callback: the map's "Join the power, heart and weight of seven" (F24000:000:11), Taiyo drops the weight as the Japanese does
-F24001:000:00	Taiyo	Can't be helped. Guess I'll tag along again.
+F24001:000:00	Taiyo	Jeez, fine. Guess I'll tag along again.
 F24001:000:01	Kimiko	Just getting all the way here is hard work, you know.
 G01000:004:00	Taiyo	What, you're giving up?
-G01000:004:01	Pettan	Can't be helped.
-G01000:004:02	Kimiko	Then, whenever you want to go together again, // please come here.
+G01000:004:01	Pettan	Oh well.
+G01000:004:02	Kimiko	Then please come here // whenever you want to go together again.
 G03000:015:00	Taiyo	We finally made it! Is this where the treasure is?
 G03000:015:01	Boku	But it looks like the door won't open without a key.
 # NOTE callback: the key turns out literal (D06000:001:12); Mame's "an actual key" (B05000:049:00)
@@ -205,7 +205,7 @@ G03000:015:06	Taiyo	Hyah!
 G03000:015:08	Taiyo	Y-you guys okay?
 G03000:015:09	Kimiko	S-sunlight's coming in.
 G03000:015:10	Pettan	Looks like we made a shortcut, so we don't have to go through that tricky maze.
-G03000:015:11	Junior	For today, isn't that alone a big success?
+G03000:015:11	Junior	Isn't that alone a big success for today?
 G03000:015:12	Boku	All that's left is...
 G03000:015:13		Go home and sleep{n}Come what may{n}Find the key
 # NOTE choice: three options, order kept; each finishes "All that's left is..." (:12). The middle one is the proverb ato wa no to nare yama to nare (after this, let it turn to field or mountain: come what may)

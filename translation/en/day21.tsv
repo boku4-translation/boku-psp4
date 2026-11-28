@@ -1,5 +1,5 @@
 id	speaker	text
-A03000:035:02	Aunt	The Shiroyas donating the things in their storehouse... // they say it's happening soon.
+A03000:035:02	Aunt	You know how the Shiroyas are donating the things in their storehouse? // They say it's happening soon.
 # NOTE callback: the donation (D08000:005:00, A03005:011:00)
 A03000:035:03	Uncle	You mean they'll be taken away soon?
 A03000:035:04	Aunt	Yeah.
@@ -42,7 +42,7 @@ D06000:001:03	Uncle	Say, say, you said you were donating stuff...
 D06000:001:04	Mayumi	What's the matter? In such a hurry...
 D06000:001:05	Uncle	H-have they taken it away already?
 D06000:001:06	Mayumi	The things in the storehouse?
-D06000:001:07	Uncle	Yeah. In there, there's something // that we absolutely, absolutely need...
+D06000:001:07	Uncle	Yeah. There's something in there // that we absolutely, absolutely need...
 D06000:001:08	Boku	Uncle, did you figure out about the key too?
 # NOTE callback: Uncle almost remembers the key (A03106:012:04)
 D06000:001:09	Uncle	So that means you kids finally made it all the way to that door?

@@ -63,7 +63,7 @@ A04000:015:00		There are old travel magazines and books about anime.
 # NOTE placement: any day, the living room
 A04000:016:00		There's a phone and a beat-up old phone book, worn to pieces... // Get a new one, geez...
 # NOTE placement: any day, the living room
-A04200:012:00	Boku	Oh yeah, from the man at the post office, // I brought a letter for Mr. Shimanami.
+A04200:012:00	Boku	Oh yeah, I've got a letter for Mr. Shimanami // from the man at the post office.
 # NOTE placement: any day after Boku takes Uncle's letter at the post office (B17000:004:14-15, Day 9 in the file split), the living room at night. Item "Letter for Uncle's House" (ITEM:028:023)
 A04200:012:01		I gave Uncle the letter.
 A04200:012:02	Uncle	Huh, Boku, you sure do all kinds of things.
@@ -100,7 +100,7 @@ A04200:018:05	Uncle	'Cause we cling tight to the ships and go clang-clang.
 A04200:019:00	Uncle	Listen, the suigun maps are scattered across the islands around here. // So the info you need most is, first off, how to spread out where you can go.
 # NOTE placement: any night early in the summer, before Boku has reached the other islands
 A04200:019:01	Boku	I see. Thanks for the hint, Uncle. // How to spread out where I can go is what matters, huh.
-A05200:008:00	Boku	Oh yeah, from Postal Beard, I brought a letter for you, Big Sis.
+A05200:008:00	Boku	Oh yeah, I've got a letter for you from Postal Beard, Big Sis.
 # NOTE placement: any day after Boku takes Noa's letter (B17000:004:16-17), while Noa is home: nights of Days 1 to 5 (she leaves for Osaka on Day 6, A03006:006:00, B08000:010:17) or Days 14 to 28 (still in Osaka at the Day 13 dinner, A03112:006:09-10; back on Day 14, A03013:014:18-19; leaves on Day 29, A03000:015). If the letter is taken on Day 9 (B17000:004), Day 14 or later. The veranda at night. Item "Letter for Manga Big Sis" (ITEM:028:024)
 A05200:008:01		I gave Manga Big Sis the letter.
 A05200:008:02	Manga Big Sis	Ugh! Of all the letters, it had to be this one?
@@ -148,7 +148,7 @@ A06000:006:15		The black sea bream I caught is in here. // It's thick and meaty,
 A06000:006:16		The red sea bream I caught is in here. // Sea bream really are the king of fish. Even in the fridge, it's got a big presence.
 A06000:006:17		The striped beakfish I caught is in here. // You can see its stripes clearly. I guess that means it's still lively.
 A06000:006:18		The fresh mackerel I caught is in here. // It's so lively it looks sparkly, even in the fridge.
-A06000:006:19		The fresh sea bass I caught is in here. // It made me remember a little how hard it was to reel in.
+A06000:006:19		The fresh sea bass I caught is in here. // It reminded me a little of how hard it was to reel in.
 A06000:006:20		The cutlassfish I caught is in here. // It's so long it's coiled round and round in the fridge. That's kind of sad...
 A06000:006:21		The mullet I caught is in here. // Bora, mullet, sounds a bit like Boku, but I'm going to eat it without holding back.
 # JOKE bora (mullet) and Boku sound alike (glossary bora); the Japanese name is said once so the likeness reads
@@ -275,7 +275,7 @@ A10200:007:02	Taiyo	You raise stink bugs and unleash a deadly gas attack! // Nex
 # EFFECT {G:51F} is a raw glyph cell for the first kanji of kuridasu (to unleash); the English word needs no glyph, so the tag is dropped (as A03102:011:07)
 A10200:009:00	Taiyo	Boku, you did pretty good today. // Well, maybe it's 'cause I let my guard down, I guess.
 # NOTE placement: the evening of a contest day (Day 25 or 26), the A10200 scene
-A10200:009:01	Taiyo	If you don't get a good result, no matter how hard you tried, it doesn't count. // Today you get what that means, right?
+A10200:009:01	Taiyo	No matter how hard you try, it doesn't count if you don't get a good result. // Today you get what that means, right?
 A10200:011:00	Taiyo	Put everybody's strength together and you can solve anything! // This time I really got that! // Oh yeah, near the locked door in the old castle, // somebody left a message that bugged me... // Did you notice it too, Boku?
 # NOTE placement: Day 20 or later (the seven get into the castle, F24000:000, and see the message by the locked door, G03000:014:00), the A10200 scene. Callback: the 1959 message by the door (G03000:014:00), bible Callbacks
 A10200:012:00	Taiyo	Hey, Boku, show me your homework answers. // Oh, we go to different schools, so the homework's different...
@@ -313,7 +313,7 @@ A14000:004:00		Mixed in with the manga, there seem to be some children's paperba
 # NOTE placement: any day, room inspection
 A14000:005:00		There's a stack of anime magazines whose names are three letters of the alphabet...
 # NOTE placement: any day, room inspection
-A14200:000:00	Boku	Oh yeah, from Postal Beard, I brought a letter for you, Kimiko.
+A14200:000:00	Boku	Oh yeah, I've got a letter for you from Postal Beard, Kimiko.
 # NOTE placement: any day after Boku takes Kimiko's letter (B17000:004:18-19), the girls' room. Item "Letter for Kimiko" (ITEM:028:025)
 A14200:000:01		I gave Kimiko the letter.
 A14200:000:02	Kimiko	Oh, th-thank you very much. // Boku, you really do all kinds of things, don't you...
@@ -395,9 +395,9 @@ A16001:000:04	Taiyo	If you wanna make the radio exercises, you gotta go to bed e
 A16001:000:05		In the end, nobody would even wake me up anymore...
 A16200:002:00	Taiyo	You're pretty good at bug sumo, Boku! // I see you in a new light!
 # NOTE placement: the evening after a bug sumo contest (Day 10, 25 or 26). "I see you in a new light" as B19000:000:02
-A16200:002:01	Taiyo	At bug sumo, Boku, you've gotta try harder.
+A16200:002:01	Taiyo	Boku, you've gotta try a little harder at bug sumo.
 A16200:002:02	Taiyo	How come you didn't enter? // What a disappointing rival!
-A17000:000:00	Taiyo	I've made up my mind: when it counts, I come through! // Starting tomorrow, I'm starting super-tough training for the bug sumo contest! // ...So today I'm gonna rest up good, // 'cause I've decided it's my day to build my strength.
+A17000:000:00	Taiyo	I've made up my mind: when it counts, I come through! // Tomorrow I'm starting super-tough training for the bug sumo contest! // ...So today I'm gonna rest up good, // 'cause I've decided it's my day to build my strength.
 # NOTE placement: before the training camp (Day 20, C08000:113:00), the boys' room. Callback: "When it counts, I come through!" (B23100:001:00)
 A17000:001:00		Which do you want to look at?{n}Bug-Catching Kit{n}Picture Diary
 # NOTE placement: any day, Boku's desk. Choice: prompt row plus two options, order kept (Bug-Catching Kit, MEMO:003:001)
@@ -471,7 +471,7 @@ B02100:009:00	Boku	Huh, are you still mad?
 B02100:009:01	Kimiko	Of course I am!
 B02100:009:02	Kimiko	When I was little, I built castles on the sand. // Mine were foreign castles, but Taiyo's were Japanese castles, he says.
 # NOTE callback: Taiyo's side of the same talk (B02100:005:00)
-B03200:001:00	Kimiko	I heard it from Princess Tomoko's mother... // Princess Tomoko taking part in the old castle expedition // is being kept a secret from her father, who works at the post office.
+B03200:001:00	Kimiko	I heard it from Princess Tomoko's mother... // Princess Tomoko took part in the old castle expedition, // but it's being kept a secret from her father, who works at the post office.
 # NOTE placement: after the castle trip (Day 20 or later, F24000:000), Kocchi Island Beach at night (B03200 is the night beach; Mame's "the seaside at night is sort of romantic", B03000:018:180). Callback: Postal Beard is relieved Tomoko "wasn't with you kids" (B17000:005:00), her worrier father (B03000:009:00), bible Callbacks
 B03200:001:02	Kimiko	Her father is quite the worrier, // so if he heard about it, he might get such a shock that he'd faint, she says...
 B03200:002:00	Kimiko	The summer sea at night gives me a kind of restless feeling in my chest. // A feeling that makes my heart flutter... // Tonight I found out clearly that it's because of you, Boku...
@@ -537,7 +537,7 @@ B08000:004:00	Taiyo	Well, even if they call it cheating, a win's a win, so don't
 B08000:004:01	Taiyo	Losing to a girl? What're you doing?
 B08000:006:00	Boku	What are you doing?
 # NOTE placement: any day, in front of the house (the shed of the Day 2 tour, B08000:009:02)
-B08000:006:01	Taiyo	I was looking at the map of the islands around here again. // Sometimes, looking at the map and thinking, is there anywhere I haven't been lately... // that's a good thing to do, you know...
+B08000:006:01	Taiyo	I was looking at the map of the islands around here again. // Sometimes it's a good idea, you know, to look at the map // and think, is there anywhere I haven't been lately...
 B08000:007:01	Taiyo	I was looking at the map of the islands around here. // To collect sumo bugs efficiently, // first you need to know where all the trees around here are. // The trees with sumo bugs are probably this island's Spirit Tree, // and maybe one more on Tonari Island...
 # NOTE placement: any day after the base (Day 4), in front of the house. Callback: the tree on Tonari Island (F11000:000:00), Mame's "Tonari Island's Great Big Sawtooth Oak" (B03000:018:83)
 B08000:008:00	Taiyo	Listen, from today I'm your rival!
@@ -585,7 +585,7 @@ B10200:009:02	Uncle	...Is what Aunt Kayo told me over the obon holidays.
 B10200:010:00	Uncle	The night sea and the moon together // are an important motif in Japanese painting.
 # NOTE placement: any night, the garden
 B10200:010:02	Uncle	...Is what Grandma told me just now.
-B10200:012:00	Boku	Oh yeah, from Postal Beard, I brought a letter for you, Kimiko.
+B10200:012:00	Boku	Oh yeah, I've got a letter for you from Postal Beard, Kimiko.
 # NOTE placement: after Boku takes Kimiko's letter (B17000:004:18-19), the garden at night; word-identical to A14200:000:00
 B10200:013:00	Kimiko	When I listen to the waves on the night sea, // I start to feel kind of sleepy. // Just now, I actually dozed off a little, standing up...
 # NOTE placement: any night after Kimiko arrives (Day 5 or later), the garden; Mame's "Is somebody out in the garden, looking at the sea at night?" (B03000:018:187)
@@ -709,7 +709,7 @@ B23201:010:00	Mame	Tonight I went round and round dancing again, // and I got di
 # NOTE placement: the bon dance, Day 15 (the second night: "again", "after all"); :011 is Day 14
 B23201:011:00	Mame	I went round and round dancing, and got dizzy... // so tonight, no prophecies, okay?
 # NOTE placement: the bon dance, Day 14
-B24201:000:00	Sayuri	After this tonight, go down to the sea and see the lantern floating too. // The lantern floating is prettiest on the beach // in front of your uncle's house.
+B24201:000:00	Sayuri	Later tonight, go down to the sea and see the lantern floating too. // The lantern floating is prettiest on the beach // in front of your uncle's house.
 # NOTE placement: the bon dance, Day 15; :01 after Boku wins the drum showdown. Callback: Kayo-chan at the lanterns on that beach (B02201:002:01)
 B24201:000:01	Sayuri	You won! Congratulations! // Next, don't forget to go down to the sea and see the lantern floating. // The lantern floating is prettiest on the beach // in front of your uncle's house.
 B24201:001:00	Sayuri	It's been ages since I went to a bon dance. // Mayumi and her husband should've come too...
@@ -727,11 +727,11 @@ B25000:004:00		~Chapter Two~ // Huh, what's that? Wondering about it, Michio // 
 # NOTE placement: the school backstop
 B25000:005:00		~Chapter Three~ // Hey! Who's the rude so-and-so trying to listen to the sounds inside my belly? // Michio was so startled he jumped up and bumped his head on a branch. // I'm Michio. W-who are you, mister?
 # NOTE placement: the school backstop
-B25000:006:04		~Chapter Four~ // I'm the zelkova tree that has lived in this forest for 400 years. Got a problem with that? // I'm an old-timer, as you can see, but lately, around my knees, // I've been itchy, so itchy, I can't stand it. // Hey, boy, the hollow right in front of you: // stick both your hands in there and see what's inside, would you?
+B25000:006:04		~Chapter Four~ // I'm the zelkova tree that has lived in this forest for 400 years. Got a problem with that? // I'm an old-timer, as you can see, but lately, around my knees, // I've been itchy, so itchy, I can't stand it. // Hey, boy, there's a hollow right in front of you. // Stick both your hands in there and have a look inside, would you?
 # NOTE placement: the school backstop
 B25000:007:00		~Chapter Five~ // When Michio timidly reached into the hollow, // there was the baseball Michio had been looking for. // Oh, mister, that's my ball! // What? So you're the reason I've been so grumpy and irritable! // The angry zelkova opened its big hollow wide, // and in no time at all swallowed Michio up, gulp, whole...
 # NOTE placement: the school backstop; gaburi / pakkuri, "gulp" (glossary)
-B25000:008:00		~Final Chapter~ Some time after that, // the zelkova was cut down and turned into lumber. // It became the material for the backstop fence built on the school field. // Michio's friends all say the same thing: // The green of this fence is the color of the cap of Michio, who disappeared that day. // ~The End~
+B25000:008:00		~Final Chapter~ Some time after that, // the zelkova was cut down and turned into lumber. // It became the material for the backstop fence built on the school field. // Michio's friends all say the same thing: // The green of this fence is the color of Michio's cap. Michio's been gone ever since that day. // ~The End~
 # NOTE placement: the school backstop. Callback: Kimiko's "Could it be true?" (B25000:002:00)
 B25201:005:01	Grandma	Listen. In this dance, there's a part // where you clap three times, cha-cha, cha-CHAN! // If you start from that third clap, you'll dance it just fine. // The spot behind Grandma's empty, and it's lonely, // so will you dance with me?
 # NOTE placement: the bon dance, Day 14 or 15; cha-cha-n-ga-chan, "cha-cha, cha-CHAN" (glossary)
@@ -762,7 +762,7 @@ B26201:006:00	Junior	Pop and the lady are getting along super well. // Somehow i
 # NOTE placement: the bon dance, Day 14 or 15 (Mr. Yoshida and Sayuri, B24201:002-003); :01-02 after the drum showdown. Junior missing a mother (bible tone notes), played straight
 B26201:006:01	Junior	Congratulations! You worked hard and won!
 B26201:006:02	Junior	You lost, but you tried hard!
-B26201:007:00	Junior	Pop and the lady, before anybody noticed, // got this close... // For me, it makes me as happy as can be...
+B26201:007:00	Junior	Before anybody noticed, Pop and the lady // got this close... // Me, I couldn't be happier...
 # NOTE placement: the bon dance, Day 14 or 15
 B26201:008:00	Pettan	Pop and the lady really do get along, huh. // I hope it's okay... // Huh? Why am I worrying about this...
 # NOTE placement: the bon dance, Day 14 or 15
@@ -837,7 +837,7 @@ C08000:115:04	Taiyo	And so... Everyone, to your posts!
 C08000:116:00	Taiyo	Heh, it's finally time to bring this guy out! // King Ookuwa X! // This guy's one of the ultimate forms of the giant stag beetle!
 # NOTE placement: a tournament match against Taiyo (Day 25 or 26); the kids' bug names as the glossary (BASE:022:036-040). Callback: the diary "What's King Ookuwa X?" (DIAC:194)
 C08000:116:01	Mame	Ultimate form means it's amazing?
-C08000:116:02	Taiyo	Yeah, I've raised it right up to the very limit // you can get to growing it normally!
+C08000:116:02	Taiyo	Yeah, I've raised it right up to the very limit // of how far you can grow one normally!
 C08000:117:00	Junior	Hiratan is the strongest flat stag beetle. // I taught it lots of counter-moves, // but it's so strong // that sometimes even I, its owner, get scared.
 # NOTE placement: a tournament match against Junior (Day 25 or 26)
 C08000:117:01	Pettan	Even so, // don't wet the bed three nights in a row.
@@ -879,9 +879,9 @@ C08000:122:01	Junior	We've been waiting!
 C08000:122:02	Taiyo	Behind the bug cage, or rather, // up above it, there's all sorts of gear, right? // That's the training gym, with all the bug training gear. // It can raise your bug's individual abilities, // like stamina and pushing power.
 C08000:122:03	Junior	If you overdo it, they can get worn out, // so you have to go easy.
 C08000:122:04	Taiyo	Yeah, and each piece of gear can only be used once a day. // It's first come, first served, so watch out.
-C08000:122:05	Pettan	Then, about the bugs' different abilities, // a little explanation from me.
+C08000:122:05	Pettan	Then I'll explain a little // about the bugs' different abilities.
 C08000:122:06	Taiyo	Go ahead!
-C08000:122:07	Pettan	Bugs have all kinds of abilities. // Like we were just saying, // by training them with the training gear, // you can raise each one separately. // In other words, thinking about your bug's strong points // and weak points, and using the training gear well, // is one of the tricks to training bugs.
+C08000:122:07	Pettan	Bugs have all kinds of abilities. // Like we were just saying, // by training them with the training gear, // you can raise each one separately. // In other words, one of the tricks to training bugs // is thinking about your bug's strong points and weak points // and using the training gear well.
 C08000:124:00	Taiyo	Oh yeah, our bugs that lose get put up for bug swaps. // If you don't know how, anyway, // check the notebook on the desk here.
 # NOTE placement: any day after the base is found, the secret base; the Bug Swap Notebook (glossary, MSUM:004:011)
 C08000:125:00	Pettan	Oh, Boku, remember this. // Win ten times, and you can give your bug a name.
@@ -926,8 +926,8 @@ C08000:130:04	Junior	Aww, isn't that really hard? // Good luck, Boku.
 C08000:130:05		At that time, I didn't yet know what kind of secret it was.
 C08000:131:00	Taiyo	No way... Super Kabuton, beaten... // Today's the worst!
 # NOTE placement: a tournament day, after Boku beats Super Kabuton
-C08000:131:01	Mame	Well, can't be helped, can't be helped.
-C08000:133:00	Pettan	Th-the legendary Station 21... // Can't be helped, I'll give it to you, but take good care of it, okay... // Sniff...
+C08000:131:01	Mame	Oh well, what can you do, what can you do.
+C08000:133:00	Pettan	Th-the legendary Station 21... // I've got no choice, so I'll give it to you, but take good care of it, okay... // Sniff...
 # NOTE placement: after Boku wins Station 21 off Pettan in Rubber-Monster sumo (C08000:159:07), the secret base. Callback: the voucher on Mount Ookochi (H06000:001:01)
 C08000:135:00	Junior	Say the password.
 # NOTE placement: any day, the entrance to the secret base: Junior keeps the password (bible 2); the rounds are AQ (sys-aq.tsv)
@@ -1008,13 +1008,13 @@ C08000:164:00	Taiyo	Boku, // just banging both sides of the ring without thinkin
 C08000:164:01	Pettan	When your Rubber-Monster's about to fall, // stop banging and let it settle.
 C08000:164:02	Taiyo	And when the other guy's about to fall, you bang hard, all at once, and knock it over.
 C08000:164:03	Mame	Rubber-Monsters move toward the side you bang.
-C08000:164:04	Pettan	Yeah, that's right. Sometimes banging only the left side // to make your Rubber-Monster back up might be one way to go.
+C08000:164:04	Pettan	Yeah, that's right. Sometimes one thing you might try is banging only the left side // to make your Rubber-Monster back up.
 C08000:164:05	Taiyo	And on that note, // Boku's Rubber-Monster sumo // has gotten pretty good, // so our open lectures on Rubber-Monsters end here.
 C08000:164:06	Pettan	If we teach him any more, we'll have one more rival!
 C08000:164:08	Boku	Thank you for everything!
 C08000:165:00	Taiyo	Listen, in For Keeps mode, if you lose twice, // the losing Rubber-Monster gets taken by your opponent, // so watch out for that!
 # NOTE placement: any day after the base is found, the secret base; rea mon-keshi, "rare Rubber-Monsters" (glossary). Callback: Pettan's "it'd be too sad if somebody took your strong rare Rubber-Monster" (B20000:013:01)
-C08000:165:01	Pettan	Only when a Rubber-Monster you really want shows up, // go all out in For Keeps mode.
+C08000:165:01	Pettan	Only go all out in For Keeps mode // when a Rubber-Monster you really want shows up.
 C08000:165:02	Pettan	Oh, and also, there are rare Rubber-Monsters. // There's only one of each in the whole prefecture: precious, deluxe stuff. With the other ones, // there are lots of the same one, and different colors too.
 C08000:165:03	Junior	Basically, they're worth different amounts.
 C08000:167:00	Taiyo	Oh yeah, if you want to get lots of Rubber-Monsters, // don't just look at the shop: // searching in the sea is one way, too.
@@ -1065,7 +1065,7 @@ C08001:016:13	Taiyo	Runner-up: Pettan!
 C08001:016:14	Taiyo	Runner-up: Junior!
 C08001:016:15	Taiyo	Runner-up: Mame!
 C08001:016:17	Taiyo	Then, a word from the winner.
-C08001:016:18	Boku	Somehow I worked hard and won!
+C08001:016:18	Boku	I worked hard and somehow managed to win!
 C08001:016:19	Boku	I won again!
 C08001:016:20	Boku	Winning this much... it's like a dream!
 C08001:016:21	Taiyo	Everybody, thanks for all your hard work!

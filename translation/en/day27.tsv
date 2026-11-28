@@ -13,9 +13,9 @@ A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And don't
 A03000:016:12	Uncle	...So, anyway, I'm truly very sorry.
 # NOTE callback: "I'd better go over and settle things properly" (A03200:048:04)
 A03000:016:13	Mayumi	Oh no, not at all. We're the ones who should...
-A03000:016:14	Uncle	Which house raises the baby... // let's talk it over properly and decide.
+A03000:016:14	Uncle	Let's talk it over properly // and decide which house raises the baby.
 # NOTE callback: "a baby, all of a sudden" (C03000:004:01); the baby misunderstanding (bible 4.3)
-A03000:016:15	Mayumi	Well, what's done is done, so it can't be helped... // and one more puppy at our house wouldn't hurt...
+A03000:016:15	Mayumi	Well, what's done is done, there's nothing we can do... // and one more puppy at our house wouldn't hurt...
 A03000:016:16	Boku	But who says only one is going to be born?
 # NOTE callback: Boku asked Ultra "How many do you think?" (B10000:024:00)
 A03000:016:17	Mayumi	...Oh, that's true. // But splitting them half and half seems so cruel.
@@ -47,7 +47,7 @@ B05000:044:01	Boku	Hmm. Got any proof of that?
 B05000:044:02	Mame	Proof I came from the future? As if there'd be any such thing... // If I left proof, I'd cause a time paradox. // You haven't done your reading, have you. Read more science fiction.
 B05000:045:00	Mame	Mame has to get in a time machine soon // and go back to the world of the future.
 # NOTE same frame as B05000:044:00
-B05000:045:02	Mame	Oh, you really don't believe me, do you... // Then your memory, at least, I won't erase.
+B05000:045:02	Mame	Oh, you really don't believe me, do you... // Then I won't erase your memory, at least.
 B05000:045:03	Boku	Th-thanks...
 B05100:000:00	Pettan	Summer at the beach is almost over, huh.
 B05100:000:01	Taiyo	But this summer was hot in all kinds of ways!
@@ -75,7 +75,7 @@ B05100:076:00	Mame	Well now, this might be the last time, // so I'm giving it my
 B05100:077:00	Mame	Everyone's been a little cold lately. Did something happen, I wonder? // Kids' hearts are more complicated than you'd think...
 B05100:078:00	Mame	Aww, summer vacation's almost over, // and everyone seems kind of busy, // so Mame's a little lonely...
 B05100:093:00	Kimiko	You actually solved the mysteries of the suigun and the old castle... // All I can solve is my summer homework, so I was amazed...
-B05100:094:00	Kimiko	When I grow up, I'll do work handling money, like a bank, // and I might be the one at the center of dragging the whole world into a great recession... // that's what Mame says. Do you think it's true?
+B05100:094:00	Kimiko	When I grow up, I'll do work handling money, like a bank, // and I might be the key figure who drags the whole world into a great recession... // that's what Mame says. Do you think it's true?
 # NOTE callback: the narrator's "leveraged currency trading... a once-in-a-century recession" (B08000:010:12)
 B05100:095:00	Kimiko	Mame says I should become an idol singer when I grow up. // Do you think I could?
 # NOTE callback: the narrator's idol-singer future (B08000:010:11)
@@ -135,7 +135,7 @@ C08000:061:00	Pettan	Aah, with bug sumo contests back to back, // me and my bugs
 # JOKE Pettan says pettan-pettan (his own name) for hetoheto ("worn out"), Boku corrects him (:01), and he calls it originality (:02). English: "pettan-pettaned out" for "tuckered out", corrected the same way (bible Callbacks C08005:001:12)
 C08000:061:01	Boku	Don't you mean "tuckered out"?
 C08000:061:02	Pettan	Hmph. From now on, it's all about originality.
-C08000:062:00	Pettan	Hey, pardner, on the last day, when you go home, do you take the bus to the station?
+C08000:062:00	Pettan	Hey, pardner, when you go home on the last day, do you take the bus to the station?
 # NOTE callback: Noa's "pardner" caught by Pettan too (B29000:000:15, bible Callbacks)
 C08000:062:01	Boku	...Yeah, I think so, but... // why do you call me "pardner"?
 C08000:062:02	Pettan	Huh? Did I say that?

@@ -3,7 +3,7 @@ A03200:057:02	Boku	I found a really, really old map deep in this island's forest
 # NOTE map-dinner opener as A03200:056:02-A03200:062:02 ("I found a really, really old map..."); the Star Field, Mr. Yoshida's hint "the bank of the Milky Way" (B05000:017:12)
 A03200:057:03	Taiyo	Huh? What field do you mean?
 A03200:057:04	Aunt	For a kid who grew up on this island like Taiyo, // a wide sky is just normal, // so he probably can't tell which place you mean.
-A03000:025:02	Taiyo	Right now, our kids' army, // counting Kimiko, should be seven of us, // but the captain at the pier says there's six.
+A03000:025:02	Taiyo	Right now, our kids' army // should be seven of us, counting Kimiko, // but the captain at the pier says there's six.
 # NOTE senchou, "the captain" (glossary): the skipper's recounts (C05000:010-015). kodomo gundan, "our kids' army", Taiyo's pair to the "girls' army" (A17200:001:02)
 A03000:025:04	Taiyo	The Seven Samurai, Wild 7, Ultra Seven, they're all seven, right? // And he says six?
 # NOTE 1985 references kept (bible tone notes). Callback: "Exactly seven!" (F24000:000:12)
@@ -30,7 +30,7 @@ A03105:005:01	Uncle	Kocchi Forest, huh. It's nice and green there, a good spot.
 A03105:005:02	Grandma	Back in the Meiji days, they say a suspicious fire burned that hill bare once, // but then they planted trees, and now it's grown into a great big forest.
 # NOTE fushinbi, a fire of suspicious origin (suspected arson); the Japanese gives the reading in brackets, the English says it plainly
 A03105:005:03	Aunt	There are a few hidden side paths in there, so be careful when you go.
-A03105:005:04	Uncle	Keep going and you get to the swimming beach at the Far Beach. // What you see from there is Tonari Island. It's shallow, so you can swim across to the other shore.
+A03105:005:04	Uncle	Keep going and you get to the swimming beach at the Far Beach. // From there you can see Tonari Island. It's shallow, so you can swim across to the other shore.
 A03105:005:05	Aunt	Hey, don't go teaching him dangerous stuff.
 # NOTE as A03102:011:05
 A03105:005:06	Uncle	It's fine. Nothing to it.

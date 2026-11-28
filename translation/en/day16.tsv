@@ -9,12 +9,12 @@ C05000:011:01	Boku	Why?
 C05000:011:02	Seventy-Five	That kid's really quick on his feet, // so he must know the ninja trick of splitting himself in two.
 # NOTE bunshin no jutsu, the ninja clone technique, said plainly
 C05000:011:03	Boku	Huh?
-C05000:012:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, if it comes to that, the cause can only be Pettan.
+C05000:012:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, at this point, it's gotta be Pettan.
 C05000:012:02	Seventy-Five	That one's a scary brat. // Once he snuck onto my boat // and tried to sink it by drilling a hole in the bottom.
 C05000:013:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, maybe Taiyo's the culprit.
 C05000:013:02	Seventy-Five	Ever since he was little, he's been good at fooling me.
 C05000:014:00	Seventy-Five	I knew it, the number of kids doesn't add up. // Hmm, Tomoko's looking suspicious.
-C05000:014:02	Seventy-Five	A pretty girl with black hair, that alone makes her kind of suspicious, doesn't it.
+C05000:014:02	Seventy-Five	Just being a pretty girl with black hair makes her kind of suspicious, doesn't it.
 C05000:015:00	Seventy-Five	Hmm, it's still weird.
 C05000:015:01	Boku	What is?
 C05000:015:02	Seventy-Five	Well, the number of kids hanging around. // Every time I count, it's different.
@@ -39,7 +39,7 @@ A03012:005:05	Taiyo	Ehehe, right?
 A03012:005:06	Kimiko	Boku, you were cool.
 A03012:005:07	Taiyo	Tch, I lost at the drum, // but I'm never losing at anything else!
 # NOTE callback: the rivalry redeclared (bible 4.3, A16200:004:00)
-A03012:005:08	Aunt	Come to think of it, during the lantern floating, a ship's whistle was sounding. // Usually it's only on New Year's Eve.
+A03012:005:08	Aunt	Come to think of it, a ship's whistle was sounding during the lantern floating. // Usually it's only on New Year's Eve.
 # NOTE callback: the 108 whistles at New Year (A03107:007:05) and the whistle Kayo-chan heard (B02201:002:23). Serious from here (bible tone notes)
 A03012:005:09	Uncle	He lost his parents and his relatives too, in August, the year the war ended.
 A03012:005:10	Kimiko	Who was sounding the whistle?
@@ -47,7 +47,7 @@ A03012:005:11	Uncle	The fellow at Shiomachi Pier.
 # NOTE shiomachi sanbashi sa: Uncle names the skipper by his pier, as at A03007:005:00 (glossary, Shiomachi Pier)
 A03012:005:12	Boku	Seventy-Five?
 A03012:005:13	Uncle	Yeah, that's right.
-A03200:027:00	Aunt	When I was a kid, relatives all getting together like this // was so much fun.
+A03200:027:00	Aunt	When I was a kid, it was so much fun // when the relatives all got together like this.
 A03200:028:00	Aunt	Boku, your dad and mom went home ahead of you, // but aren't you lonely?
 # NOTE Aunt says otousan, okaasan, "your dad and mom", as A03106:006:04
 A04200:008:00	Grandma	Maybe I ate a bit too much dinner...
@@ -84,7 +84,7 @@ B03000:011:00	Mame	The other day I rode the ferry with Princess Tomoko. // I don
 B03000:011:01	Boku	How come?
 B03000:011:02	Mame	Mysterious, isn't it. // For some reason, the captain never notices Mame...
 # NOTE senchou-san, "the captain", as B03000:018:210; a zashiki-warashi clue, kept ambiguous (bible 4.2)
-B03000:012:00	Mame	Sometimes there are bugs in the sand and the dirt... // in heat like this, don't they get roasted, I wonder? // Mysterious.
+B03000:012:00	Mame	Sometimes there are bugs in the sand and the dirt... // don't they get roasted in heat like this, I wonder? // Mysterious.
 B03000:013:00	Mame	Hey, boys sometimes catch crabs around here... // what do they catch them for, I wonder?
 B03000:013:01	Boku	That's for putting in girls' shoes, // or down the backs of their swimsuits.
 B03000:013:02	Mame	...
@@ -100,11 +100,11 @@ B03000:016:02	Mame	But the waves come up close here, // so the sand's damp and f
 B03000:017:00	Mame	Summer beach sand gets hot enough to burn you, // but at the water's edge it's wet, so it's not so hot. // I recommend it!
 B21200:006:01	Seventy-Five	Lately, mikan have been disappearing from the orchard out back. // There's still more than three months till they're ripe. // Who on earth is eating them, I wonder?
 # NOTE the green-mikan thief thread (B21200:005:01, D08001:011:00)
-B21200:007:01	Seventy-Five	There's a mikan orchard behind my place, // and the school field's right next to it, // so I'm always on edge // that the kids'll get up to mischief.
+B21200:007:01	Seventy-Five	There's a mikan orchard behind my place, // and the school field's right next to it, // so I'm always on edge, // worried the kids'll get up to mischief.
 B21200:008:01	Seventy-Five	The Shiroyas' house on Acchi Island has a mighty fine storehouse. // If you haven't been inside yet, // ask the lady there and she'll show you. // It's so grand, you'll be moved!
 B21200:009:01	Seventy-Five	Who's that, in the middle of the night? // Sailors get up early, you know. Let me sleep already.
 # NOTE stock "Sailors get up early" (B21200:015:03)
-B21200:010:01	Seventy-Five	In the daytime, an old friend's been visiting the Yoshidas, it seems. // Did you know?
+B21200:010:01	Seventy-Five	Looks like an old friend's been visiting the Yoshidas during the day. // Did you know?
 B21200:011:01	Seventy-Five	Your uncle came asking me something. // Did something happen at the Shiroyas' on Acchi Island?
 B21200:011:02	Boku	...I dunno.
 C03000:002:00	Taiyo	I think Princess Tomoko holds the key to the mystery.
@@ -116,7 +116,7 @@ C03000:003:02	Junior	The more you think about it, the deeper the mystery gets.
 C03000:004:00	Taiyo	Huh? It's Postal Beard.
 C03000:004:01	Postal Beard	All the same, a baby, all of a sudden... // ...it's a problem.
 # NOTE the baby misunderstanding starts here (bible 4.3); callback: which house raises the baby (A03000:016:14)
-C03000:004:02	Mayumi	Well, it's up to them, so it can't be helped.
+C03000:004:02	Mayumi	Well, it's up to them. There's nothing we can do.
 C03000:004:03	Postal Beard	I suppose so.
 C03000:004:05	Junior	Hey, hey, that lady just now is Princess Tomoko's mama, right?
 C03000:004:06	Pettan	Yeah. From the house where Pretty Lady's staying.
@@ -124,10 +124,10 @@ C03000:004:06	Pettan	Yeah. From the house where Pretty Lady's staying.
 # NOTE Bijin-chan = "Pretty Lady" (D-015.1)
 C03000:004:07	Junior	A baby... what's that about?
 C03000:004:08	Taiyo	Who knows.
-D19000:000:00	Uncle No. 2	Kimiko, before I knew it, you've grown so big.
+D19000:000:00	Uncle No. 2	Kimiko, you've grown so big without my even noticing.
 D19000:000:01	Kimiko	I ate a little too much over summer vacation...
 # JOKE he means grown up, she hears grown fat; kept
-D19000:001:00	Uncle No. 2	Going on a date with my own daughter like this once in a while is nice, isn't it.
+D19000:001:00	Uncle No. 2	It's nice to go on a date with my own daughter like this once in a while, isn't it.
 # NOTE callback: the diary "Kimiko and her papa were on a date" (DIAC:457)
 D19000:001:01	Kimiko	Huh? What's a date?
 D19000:001:02	Uncle No. 2	This way, we can also confirm the differences // in how we each see things.

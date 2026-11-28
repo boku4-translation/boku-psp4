@@ -9,7 +9,7 @@ A03200:058:03	Uncle	Ah, there's a poem stone up there, isn't there?
 A03200:058:04	Aunt	"Through the islands' hush, I see where the suigun passed. Is this all they left, this Castle of Summer Grasses?" // That's the one, right? It's a nice poem. // Though as I recall, the poet was a pretty shady character.
 # NOTE the tanka (5-7-5-7-7) told as two lines; render the poem once and reuse it at D21000:000:06 (bible Callbacks). "Castle of Summer Grasses" is the glossary name (F10000:000), echoing Basho's summer-grass haiku
 # NOTE callback: "the poet was shady" / all monuments on this island are suspicious (D02000:006:00)
-A03200:058:05	Grandma	The Castle of Summer Grasses, eh. // For the suigun castle on Tonari Island, the view from that cape is the best of all.
+A03200:058:05	Grandma	The Castle of Summer Grasses, eh. // That cape's got the best view of the suigun castle on Tonari Island.
 A03000:028:02	Boku	Morning. What's up?
 A03000:028:03	Manga Big Sis	Fwaah... morning. // It's morning, but I woke up by mistake.
 A03000:028:04	Boku	I don't think that was a mistake.
@@ -18,7 +18,7 @@ A03000:028:06	Boku	Yeah! How come you're returning a book to the elementary scho
 A03000:028:07	Manga Big Sis	A little before summer break, I borrowed a book from my old homeroom teacher. // Okay, I'm heading out now, so let's meet at the elementary-school playground.
 # NOTE callback: "before summer break" turns out to be seven years ago (B24000:000:01); tannin datta, "who was my homeroom teacher", is the hint
 A03000:028:09		And so I ended up going for a walk with Manga Big Sis. // The meeting place was the elementary-school playground.
-A03004:005:00	Aunt	At this year's bon dance, isn't it your turn to do the children's drum, Taiyo?
+A03004:005:00	Aunt	Taiyo, isn't it your turn to do the children's drum at this year's bon dance?
 A03004:005:01	Taiyo	Yep.
 A03004:005:02	Aunt	Huh, so you knew already.
 A03004:005:03	Uncle	On this island, everybody gets their turn before the end of sixth grade.
@@ -59,7 +59,7 @@ B05100:102:00	Taiyo	The seaside's nice and cool in the evening, huh?
 B08000:005:00	Taiyo	Geez, Big Sis sure did a pointless thing. // A secret base doesn't mean anything unless you find it yourself...
 # NOTE callback: Taiyo blames Noa for exposing the base (C08000:109:00)
 B24000:000:00	Boku	Did you return the book already?
-B24000:000:01	Manga Big Sis	Yeah, I went to return it, // but the teacher wasn't there today... // After all, it's been seven years since I borrowed it.
+B24000:000:01	Manga Big Sis	Yeah, I went to return it, // but the teacher wasn't there today... // I mean, it's been seven years since I borrowed it.
 # NOTE callback: "a little before summer break" (A03000:028:07)
 B24000:000:02	Boku	You said you borrowed it before summer break. // Which summer break was that?
 B24000:000:03	Manga Big Sis	Oh, never mind that. // This playground gets lively at obon. // It's where they hold the bon dance.
@@ -79,7 +79,7 @@ B29000:000:03	Manga Big Sis	They live in the water. Something-Goro, I think.
 B29000:000:04	Boku	Goro?
 B29000:000:05	Manga Big Sis	If you want to keep them, you need a tank or some kind of container, though.
 B29000:000:06	Boku	Goro, like a guy named Goro?
-B29000:000:07	Manga Big Sis	Yep! For a container, even a strawberry case works fine.
+B29000:000:07	Manga Big Sis	Yep! Even a strawberry case works fine as a container.
 # NOTE callback: the strawberry case (A03105:006:05, C08000:011:07)
 B29000:000:08	Boku	So that's how it is...
 B29000:000:09	Manga Big Sis	Ah! The bridge is broken! // Now you can't get to the other side of the island, pardner.
@@ -99,7 +99,7 @@ B29000:000:21	Manga Big Sis	Kanpyo rolls, the gourd-strip sushi, are unforgivabl
 B29000:000:22	Boku	Huh? Where did she go?
 B29000:000:23		Manga Big Sis went on ahead by herself.
 B29000:000:24	Boku	Leaving me behind is so mean...
-B29000:000:25		I thought it over... // Even if I found the base by myself, unless I went with Big Sis today, // they wouldn't let me in.
+B29000:000:25		I thought it over... // Even if I found the base by myself, // they wouldn't let me in unless I went with Big Sis today.
 B29000:000:26	Boku	I have to find the base today, no matter what! // Come to think of it, Big Sis said Shiomachi Pier just now...
 B29000:000:27	Boku	Or... was it kanpyo rolls?
 C03000:001:00	Boku	Hey, Big Sis, // why didn't you bring me all the way here?
@@ -115,7 +115,7 @@ C08000:028:00	Tomoko	The cardboard boxes and oil drums in this base // are for h
 C08000:029:00	Tomoko	I was surprised too, the first time I found this place. // Were you surprised, Boku?
 C08000:057:00	Junior	The secret base is a secret base because it's secret, they say. // I didn't know that till today!
 # NOTE Junior repeats Pettan's line (C08000:081:00); same first sentence
-C08000:058:00	Junior	Nice to meet you! // My big brother says we don't welcome you, so I can't talk much, though...
+C08000:058:00	Junior	Nice to meet you! // I can't talk much, though. My big brother says we don't welcome you...
 C08000:081:00	Pettan	The secret base is a secret base 'cause it's secret! // Outsiders better not hang around too much.
 C08000:082:00	Pettan	Well, nice to meetcha! // Not that we welcome you one bit!
 C08000:104:00	Taiyo	When we play here, fishermen come by sometimes. // If they leave trash behind, I give 'em a real hard stare.
@@ -124,7 +124,7 @@ C08000:106:00	Taiyo	I knew it, you're kinda acting all big-city, aren't you?
 # NOTE yappari, "I knew it"; tokaikko buru is an accusation of city-kid airs, which Boku denies (:01)
 C08000:106:01	Boku	No I'm nooot...
 C08000:107:00	Taiyo	You being in this base feels kinda weird, just like I thought. // Well, I'll probably get used to it eventually.
-C08000:108:00	Taiyo	Listen, on the islands around here, // there aren't many beetles left of the kinds that are good for bug sumo... // So whatever you catch, // the important thing is to raise it carefully, for a long time.
+C08000:108:00	Taiyo	Listen, on the islands around here, // there aren't many kinds of beetles left that are good for bug sumo... // So whatever you catch, // the important thing is to raise it carefully, for a long time.
 C08000:109:00	Taiyo	Ahh, thanks to Big Sis, this place got found out.
 C08005:001:00	Manga Big Sis	Now then, everybody! Come on out, come on out!
 C08005:001:01	Boku	Huh?
@@ -155,7 +155,7 @@ C08005:001:24	Boku	Rubber-Monster matches?
 C08005:001:25	Taiyo	Yeah, monster erasers, Rubber-Monsters. We make 'em fight in the ring.
 # NOTE the Japanese says the full name monsutaa keshigomu here; English names both halves (D-009.12)
 C08005:001:26	Boku	You do bug sumo too?
-C08005:001:27	Taiyo	Yeah, stag beetles and longhorn beetles. // We make 'em battle it out hard in the same ring as the Rubber-Monsters! // Bug sumo is mostly about the matches, // but you can also make your bugs stronger, slow and steady, at the dojo. // This base has training gear too, so it's a blast! // On the 25th, at the end of the month, there's a crazy-huge tournament.
+C08005:001:27	Taiyo	Yeah, stag beetles and longhorn beetles. // We make 'em battle it out hard in the same ring as the Rubber-Monsters! // Bug sumo is mostly about the matches, // but you can also make your bugs stronger, slow and steady, at the dojo. // This base has training gear too, so it's a blast! // There's a crazy-huge tournament on the 25th, at the end of the month.
 # NOTE callback: preliminary on the 10th, main on the 25th (C08000:114:05)
 C08005:001:28	Boku	A tournament?
 C08005:001:29	Taiyo	Yeah! The 25th is the team contest, the 26th is the singles contest. // Heh, it's a super-big tournament.

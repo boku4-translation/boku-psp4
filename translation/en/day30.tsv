@@ -48,13 +48,13 @@ A04200:009:04	Uncle	Ooh, you worked hard!
 A04200:009:06	Uncle	Wow, that's something. I see you in a new light!
 A04200:009:08	Uncle	What! That makes you a regular insect professor! // You did it, Boku!
 # NOTE konchuu hakase, "insect professor": the same words in the insect ending (I40001:000:00); the diary's "Professor Bug-Bug" (DIAC:792)
-A04200:009:09	Uncle	Well, in anything, trying hard is what counts most.
+A04200:009:09	Uncle	Well, whatever you do, trying hard is what counts most.
 A07200:000:00	Grandma	Boku, how many empty bottles did you pick up this summer?
 A07200:000:02	Grandma	I see. You'll have to try a little harder.
 A07200:000:04	Grandma	Hmm, well, you tried harder than I'd have guessed.
 A07200:000:06	Grandma	What? Why, that's wonderful. Is it true? // You can do it when you try.
 A07200:000:08	Grandma	What? Is it true? Why, that's wonderful. // I see you in a new light. Bravo, bravo!
-A07200:000:09	Grandma	Well, in anything, trying hard is the best thing.
+A07200:000:09	Grandma	Well, whatever you do, trying hard is the best thing.
 # NOTE same thought as Uncle's A04200:009:09
 A16200:001:00	Taiyo	Boku, this summer... // what did you put your all into?
 # NOTE not a player choice: the game shows Boku's line (:02-:11) for his best medal, and picks the Day 32 epilogue (I40000-I40011) separately, so the two can differ (research/endings.md)
@@ -127,4 +127,4 @@ D08001:006:00	Mayumi	Oh? You're still over here? // When are you going home?
 D08001:006:01	Boku	I'm going home tomorrow.
 D08001:006:02	Mayumi	Will you come again next year?
 D08001:006:03	Boku	Yeah! // ...Oh, I don't know.
-D08001:006:04	Mayumi	Then if you can come next year, let's meet again.
+D08001:006:04	Mayumi	Then let's meet again next year, if you can come.

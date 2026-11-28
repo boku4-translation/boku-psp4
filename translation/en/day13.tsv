@@ -44,10 +44,10 @@ A03201:003:02	Father	Not that much different?
 A03201:003:03	Mother	Mm, maybe you've gotten smaller.
 # NOTE callback: the diary's "Or did Father get smaller?" (DIAC:446)
 A03201:003:04	Father	Don't be ridiculous.
-A03201:004:00	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
+A03201:004:00	Uncle No. 2	Hello, Boku. // I hope you and our Kimiko get along.
 A03201:004:01	Kayo-chan	Be nice to her, okay?
-A03201:004:02	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
-A03201:005:00	Aunt	Sure enough, with this many people, the kitchen's a lot of work. // It's just like obon or New Year.
+A03201:004:02	Uncle No. 2	Hello, Boku. // I hope you and our Kimiko get along.
+A03201:005:00	Aunt	The kitchen sure is a lot of work with this many people. // It's just like obon or New Year.
 # JOKE it is obon; Aunt's set phrase for a busy house misses that. Literal keeps it
 A03201:005:01	Mother	Mm-hm, exactly.
 A03201:005:02	Aunt	It's just like obon or New Year.
@@ -73,16 +73,16 @@ A04201:001:05	Kayo-chan	Only call me Kayo-chan when you need me, okay?
 # NOTE same "only when you need me" as :04 (bible Callbacks)
 A04201:002:00	Grandma	Sure enough, with this many people around, // for a second I can't tell who's who.
 A04201:002:01	Grandma	Oh, once I see their faces, I can tell, of course.
-A04201:003:00	Uncle	Having lots of people around is lively and nice, after all. // It's just like when we were kids.
+A04201:003:00	Uncle	It sure is lively and nice with lots of people around. // It's just like when we were kids.
 # NOTE echoes his first-dinner line (A03101:005:00)
 A04201:003:01	Father	Yeah, you said it.
-A04201:003:02	Uncle	Having lots of people around is lively and nice, after all.
+A04201:003:02	Uncle	It sure is lively and nice with lots of people around.
 A05001:003:00	Boku	You two got so chummy. // What are you talking about?
 A05001:003:01	Kimiko	She was telling me about all the mean things // you've done to your little sister, Boku.
 A05001:003:02	Boku	Huh? That's all lies, obviously.
 A05001:003:03	Sis	Waaah! // Big brother said something mean!
 # NOTE uwaan, "Waaah!" (glossary)
-A05001:003:04	Kimiko	She's such a cute little sister, // so why would you say that?
+A05001:003:04	Kimiko	Why would you say that, // when she's such a cute little sister?
 A05001:003:05	Sis	Boo-hoo, boo-hoo! // When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
 # NOTE ihihi, "ee-hee-hee", the same spelling every time (glossary); callback: Aunt's spanking threat (A03000:038:11)
 A05001:003:06	Sis	When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
@@ -94,7 +94,7 @@ A05001:004:03	Sis	Ah, big brother's scaaary.
 A05001:004:04	Kimiko	I don't think she's mean. // Your sister and I became friends right away.
 A05001:004:05	Sis	Hmph, fine, fine. // You just wait! // When we get home, I'll throw out all your toys for you. // Ee-hee-hee!
 A05001:004:06	Sis	When we get home, I'll throw out all your toys for you. // Ee-hee-hee!
-B24001:001:00	Uncle	Also, with the drum, how you feel when you hit it matters. // If your heart isn't straight, the sound won't come out straight. // Stand up straight and keep the rhythm steady with both hands.
+B24001:001:00	Uncle	And how you feel when you hit the drum matters too. // If your heart isn't straight, the sound won't come out straight. // Stand up straight and keep the rhythm steady with both hands.
 B24001:001:01	Uncle	Stand up straight and keep the rhythm steady with both hands.
 B24001:002:00	Uncle	Listen, Boku. With the drum, you don't keep the rhythm going don, don, don. // In your head, you go don-to, don-to, don-to, // and you hit it while keeping that rhythm.
 # NOTE rhythm words as the glossary: "don, don, don" / "don-to, don-to" (bible Callbacks, :01 the same)
@@ -104,15 +104,15 @@ B24001:003:01	Kimiko	I thought you'd be a little better than that.
 B24001:003:02	Kimiko	You've gotten fairly good.
 B24001:003:03	Kimiko	You've gotten really good. I'm amazed!
 B24001:004:00	Taiyo	Oh, you wanna hear my drumming again?
-B24001:004:01	Taiyo	Can't be helped, I guess. But this is the last time, okay?
+B24001:004:01	Taiyo	Ugh, fine, I guess. But this is the last time, okay?
 B24001:004:02	Taiyo	And there you go, done and dusted!
 B24001:004:03	Taiyo	Aw, don't call me over if you don't want anything.
 B24001:007:00	Taiyo	Heh, today's finally the real thing! // I figured you'd chicken out and run, but you came to practice after all. // So, first watch my technique and learn something.
 B24001:007:01		Listen to Taiyo play?
 B24001:007:04	Taiyo	Heh, I've got it perfect!
-B24001:008:00	Taiyo	Oh, you snuck out of the grave visit to practice too, huh? // Then first, watch my technique and use it as a model.
+B24001:008:00	Taiyo	Oh, you snuck out of the grave visit to practice too, huh? // Then first, watch my technique and learn from it.
 B24001:008:04	Taiyo	Heh, that's spot-on!
-B24001:009:00	Taiyo	Oh, here comes my rival! // First, watch my drumming and use it as a model.
+B24001:009:00	Taiyo	Oh, here comes my rival! // First, watch my drumming and learn from it.
 B24001:009:01	Taiyo	Heh, that's how it's done!
 B24001:012:00		Practice the drum?{n}(Note: it goes up to verse three,{n}so it's pretty long.)
 # NOTE prompt rows kept as in the Japanese (three rows); the Japanese long-dash brackets around the note become parentheses (D-014)

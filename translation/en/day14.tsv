@@ -10,7 +10,7 @@ A03013:014:06	Aunt	We have arrived safely, just a little while ago.
 A03013:014:07	Grandma	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da... // To-daaay is o-booon-da... // Ev-ery-bo-dy came-to-seee-you...
 # JOKE Grandma's money-counting nembutsu, the obon version: starts word-identical to A03200:015:00 (bible Callbacks), then sings "today is obon, we all came to see you" in the same drawn-out chant
 A03013:014:09	Aunt	What nice weather!
-A03013:014:10	Uncle	Yeah. // It was a summer day just like this when our old man died.
+A03013:014:10	Uncle	Yeah. Our old man died // on a summer day just like this one.
 A03013:014:11	Uncle No. 2	It was midwinter!
 # JOKE Uncle misremembers; everyone corrects him in turn (bible Callbacks A03013:014:10-11), then Grandma's punchline (:16)
 A03013:014:12	Father	The end of December.
@@ -27,7 +27,7 @@ A03201:011:00	Uncle	Well, we're done eating, so everybody, off to the school fie
 A03201:011:01	Father	The school, huh. Those days sure bring back memories.
 A03201:011:02	Uncle No. 2	Come to think of it, back when I was in elementary school, // before Hashimoto moved away, // we all took a group photo to remember it, didn't we. // Big Brother had nothing to do with it, // but he was smack in the middle, practically the star...
 # NOTE callback: the sepia photo of seven children with the uncle "in the middle" (A01000:001:00); Hashimoto is Sayuri (bible Callbacks)
-A03201:011:03	Father	Oh, speaking of which, whatever happened between Yoshida from the shop and her?
+A03201:011:03	Father	Oh, speaking of which, whatever happened with her and Yoshida from the shop?
 A03201:011:04	Uncle	Huh? Who was that again?
 A03201:011:05	Uncle No. 2	Come on, she was around. // They were going out right after we started junior high.
 # NOTE callback: Sayuri's "we were friends" (B05000:058:08)
@@ -51,17 +51,17 @@ B23201:004:04	Sis	You got a little better, but you've still got a long way to go
 B23201:004:05	Sis	That was super good. I'll give you 100 points.
 B24201:004:00		Start{n}Dance?{n}Yes{n}No{n}Stop dancing?{n}Yes{n}No{n}Press the button to start dancing{n}End
 # NOTE a multi-row prompt list for the dance (nine rows); row count and order kept as in the Japanese
-B24201:004:01	Father	Want to get in line behind me? // Dancing together, father and son, is nice once in a while, right?
+B24201:004:01	Father	Want to get in line behind me? // It's nice for a father and son to dance together once in a while, right?
 B24201:004:02	Father	Aw, and here I went to the trouble of asking. Too bad...
-B24201:007:00	Uncle No. 2	My big brother's drumming is the best, after all!
-B24201:007:01	Uncle No. 2	I'd better do my best too, after all.
+B24201:007:00	Uncle No. 2	My big brother's drumming really is the best!
+B24201:007:01	Uncle No. 2	Guess I'd better do my best too.
 B24201:008:00	Uncle No. 2	Truth is, your uncle here is afraid of heights.
 # NOTE callback: Mame is afraid of heights too (B03000:018:224)
 B24201:008:01	Uncle No. 2	But festivals are special.
 B24201:011:00	Uncle	Oh, I'm busy right now.
 B24201:011:01	Uncle	I said I'm busy, geez.
 B24201:012:00	Uncle	Lots of people this year. This is a big success!
-B24201:015:00	Taiyo	Honored Father's drumming is the best, after all!
+B24201:015:00	Taiyo	Honored Father's drumming really is the best!
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B24201:015:01	Taiyo	I'm gonna do my best too!
 B24201:016:00	Taiyo	Okay, your turn. Hit it.

@@ -23,7 +23,7 @@ A03000:027:08	Aunt	No way. Our family has built ships for generations. // So we 
 # JOKE a shipwright family hates ship rats, so no hamster names; "rodents" covers both
 A03006:006:00	Aunt	Big Sis says she's heading back over there starting today.
 A03006:006:01	Uncle	Bet she's just goofing off in Osaka instead of studying art.
-A03006:006:02	Aunt	She doesn't have that kind of money. // Since last month she's been helping with a friend's movie, apparently.
+A03006:006:02	Aunt	She doesn't have that kind of money. // She's been helping with a friend's movie since last month, apparently.
 A03006:006:03	Uncle	A movie?
 A03006:006:04	Aunt	Yeah. Pants... something.
 A03006:006:05	Taiyo	Revenge of the Pants Monster.
@@ -32,12 +32,12 @@ A03006:006:06	Uncle	Huh? And what's she doing in it?
 A03006:006:07	Taiyo	The monster.
 # NOTE callback: inside the suit (A15000:006:01)
 A03006:006:08	Grandma	I can't picture that.
-A03006:006:09	Taiyo	Since Big Sis went to Osaka and learned makeup, she's gotten pretty, huh.
+A03006:006:09	Taiyo	Big Sis has gotten pretty since she went to Osaka and learned makeup, huh.
 A03006:006:10	Uncle	Hmph. Fine feathers make fine birds, huh.
 # NOTE mago ni mo ishou (even a packhorse driver looks fine in good clothes): the English proverb with the same meaning
 A03006:006:11	Grandma	That's my line.
 # JOKE Grandma claims the proverb as hers to say (the old lady's job); kept literal
-A03107:007:00	Grandma	This year it's already been 40 years since the end of the war, hasn't it.
+A03107:007:00	Grandma	This year makes 40 years since the end of the war, doesn't it.
 A03107:007:01	Boku	The end of the war?
 A03107:007:02	Aunt	It means when the war ended. // Past Ogo, there's a great big city, // and a little before the war ended, // an atomic bomb fell there.
 # NOTE serious scene (bible tone notes): played straight. The city is Hiroshima (A07200:019:00)
@@ -89,7 +89,7 @@ B05200:021:12	Boku	Yeah, they give me a hard time every day.
 B05200:021:13	Mr. Yoshida	Heh, so you're already close enough to joke about it.
 # NOTE Boku's "lie vs joke" thread (B10000:023:04): adults note he can joke
 B05200:022:11	Mr. Yoshida	Say, have you tried night fishing yet? // You can catch all kinds of fish right on the beach in front of the shop.
-B05200:023:11	Mr. Yoshida	On the Inland Sea, the waves make a quiet sound. // Go down to the water's edge later and have a listen.
+B05200:023:11	Mr. Yoshida	The waves on the Inland Sea make a quiet sound. // Go down to the water's edge later and have a listen.
 B05200:023:12	Boku	Okay, got it, mister.
 B05200:048:00	Pettan	Ooh, here comes the guy who won the race!
 B05200:048:01	Junior	He cheated, they say.
@@ -180,7 +180,7 @@ C05000:023:02	Seventy-Five	Boy, talking to you makes my guts boil, // you brat.
 C05000:023:03	Seventy-Five	I've put a fishing rod out over there, // so hurry up and take it.
 # NOTE callback: rod promised at :06
 C05000:023:04	Seventy-Five	Oh, you still don't have a fishing rod?
-C05000:023:06	Seventy-Five	Then I've got a spare. // From tomorrow I'll leave it out around here for you.
+C05000:023:06	Seventy-Five	Then I've got a spare. // I'll leave it out around here for you, starting tomorrow.
 # NOTE "Then I've got a spare" as C05000:028:04
 C05000:023:07	Boku	Oh, th-thanks, old man.
 C05000:023:08	Boku	Hey, old man, where do you live?
@@ -205,7 +205,7 @@ C08000:080:00	Pettan	We're in special training right now.
 C08000:114:00	Pettan	As of today, we, the Yoshida brothers, during the daytime, // have entered training camp here at the Under-the-Bridge Base, Shiomachi Pier! // This is because on the 10th of this month there will be a bug sumo team contest preliminary, // or so the rumor that reached our ears says!
 # NOTE gasshuku, "training camp" (glossary); the diary's DIAC:184, 494
 C08000:114:01	Pettan	Is that true?
-C08000:114:02	Taiyo	Heh! Well, if you found out, can't be helped. // I'm thinking we'll run the team contest as a tournament.
+C08000:114:02	Taiyo	Heh! Well, guess the secret's out. // I'm thinking we'll run the team contest as a tournament.
 C08000:114:03	Junior	Then we'd better raise // as many bugs as we can.
 C08000:114:04	Mame	Exactly!
 C08000:114:05	Pettan	So we see how things go at the contest on the 10th, // and get ready for the main tournament on the 25th?

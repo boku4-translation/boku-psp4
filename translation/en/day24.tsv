@@ -1,5 +1,5 @@
 id	speaker	text
-A03000:037:02	Boku	In the sea on the back side of this island, // I met a great, great big turtle.
+A03000:037:02	Boku	I met a great, great big turtle // in the sea on the back side of this island.
 A03000:037:03	Aunt	Is that so? // Did Mr. Turtle say anything?
 # NOTE kame-chan, Aunt's cute name for the turtle; "Mr. Turtle" keeps the play-pretend
 A03000:037:04	Uncle	H-hey, that question's a bit of a stretch.
@@ -26,7 +26,7 @@ B05000:018:12	Boku	But I already got them all.
 B05000:018:13	Mr. Yoshida	What! // Well, you sure worked hard. // Guess I worried for nothing...
 # NOTE "Guess I worried for nothing" as B05000:019:13
 B05000:018:14	Boku	Aww, I don't understand what any of it means!
-B05000:018:15	Mr. Yoshida	Then, so you don't forget, // write it down in your info notes. // Look at it now and then and think it over. // It's important.
+B05000:018:15	Mr. Yoshida	Then write it down in your info notes // so you don't forget. // Look at it now and then and think it over. // It's important.
 # NOTE jouhou memo, "info notes" (glossary): the sub-screen notes
 B05000:019:11	Mr. Yoshida	You might have heard it from somebody already, // but when I was a kid, I looked into the suigun maps too.
 # NOTE callback: Mayumi's tip (D08001:012:00); Kimiko's gossip, he was in the parents' detective gang (B03000:019:00)
@@ -35,7 +35,7 @@ B05000:019:13	Mr. Yoshida	Heh, that's something... // Guess I worried for nothin
 B05000:019:14	Boku	Really? Then I'd like you to tell me all kinds of things... // Summer vacation's almost over, // and I'm stuck 'cause I can't find all the maps...
 B05000:019:15	Mr. Yoshida	So that's how it is. // Then come back here tomorrow around this time. Don't forget. // I'll give you a little hint.
 B05000:019:16	Boku	Okay, got it, mister.
-B05000:019:17	Mr. Yoshida	But if I'm too busy to keep you company, sorry.
+B05000:019:17	Mr. Yoshida	But sorry if I'm too busy to keep you company.
 C08000:112:00	Taiyo	The bug sumo team contest is finally tomorrow! // And the day after that, the singles contest is waiting too.
 # NOTE callback: the 25th and 26th (C08005:001:29, B05200:037:00)
 C08000:112:01	Junior	Listen, everybody, there's hardly any time left to get ready!

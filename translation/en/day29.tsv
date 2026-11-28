@@ -13,7 +13,7 @@ C05000:002:01	Boku	Nobody was counting on your skills, old man.
 C05000:002:02	Seventy-Five	Ugh, here it comes. There it is... // ...How infuriating!
 # NOTE hara tatsu, "infuriating", the stock word (glossary)
 A03000:015:02	Manga Big Sis	Well, I'd better get going.
-A03000:015:03	Taiyo	Big Sis, all summer vacation, // you never once ate a meal with us, huh.
+A03000:015:03	Taiyo	Big Sis, you never once ate a meal with us // all summer vacation, huh.
 # NOTE callback: "That one doesn't eat with us" (A03101:005:04, bible Callbacks)
 A03000:015:04	Manga Big Sis	Aw, come on. // You just weren't around when I was eating, pardner.
 A03000:015:05	Kimiko	Please take care of yourself over there.
@@ -40,10 +40,10 @@ C08000:031:01	Boku	...?
 C08000:035:00	Junior	Boku, you really let 'em have it just now. // When it counts, you come through!
 # NOTE yaru toki wa yaru, "when it counts, you come through", as Taiyo's B23100:001:00
 C08000:036:00	Junior	I love being in photos.
-C08000:059:00	Pettan	In the end, what kind of guy Boku really is... // I never figured it out, right to the end. // A real mystery, that one.
+C08000:059:00	Pettan	In the end, right up to the last, I never figured out // what kind of guy Boku really is. // A real mystery, that one.
 C08000:060:00	Pettan	It's been ages since I had my picture taken.
 C08000:083:00	Kimiko	Boku, that was quite a good speech.
-C08000:084:00	Kimiko	I'm a little bit confident about how I look in photos. // The trick is turning your face 45 degrees.
+C08000:084:00	Kimiko	I'm just a little confident that I look good in photos. // The trick is turning your face 45 degrees.
 C08000:086:00	Taiyo	It's kinda lonely, man!
 C08000:087:00	Taiyo	Even without taking photos, // I'll remember this summer perfectly. // ...Till next week or so.
 # NOTE callback: "This summer, I'll remember every bit of it, forever and ever!" (B08000:003:02)

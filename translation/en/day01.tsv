@@ -33,7 +33,7 @@ A03200:017:05	Boku	...
 A03200:017:06	Grandma	The tanuki chanted a spell and began to drum on its belly, pom-poko, pom-poko. // And before his very eyes, the water in the pond was sucked down into a great big hole, and in no time at all it was gone! // On the bottom of the pond, old Heisuke found the hammer he'd dropped, safe and sound, and he was overjoyed! // Then the tanuki said, "This great hole is the gateway to the other world, where our castle stands." // Led along by the tanuki, old Heisuke passed through the kingdom of the oni, the ogres, deep under the dark earth, and the Dragon Palace at the bottom of the sea... // until at last, so they say, he reached their castle...
 A03200:018:02	Boku	So, Grandma, tell me the rest of the folk tale!
 A03200:018:03	Grandma	Tsk, tsk. It's not a folk tale. It's the story of our family's ancestor.
-A03200:018:05	Grandma	Old Heisuke set off with the tanuki he'd rescued, toward their castle. // And one day, on the bank of a big pond, his precious hammer, the tool of his trade, // went plop! into the water.
+A03200:018:05	Grandma	Old Heisuke set off toward their castle with the tanuki he'd rescued. // And one day, on the bank of a big pond, his precious hammer, the tool of his trade, // went plop! into the water.
 A03200:018:06	Boku	A hammer?
 A03200:018:07	Grandma	That's right! Our family have been shipwrights since long, long ago, you see... // Poor old Heisuke didn't know what to do, so he called out to the spirit of the pond: // "Please give me back my precious golden hammer!"
 A03200:018:08	Boku	Whaaat? That's just like a folk tale!
@@ -95,7 +95,7 @@ A04200:020:03	Boku	What's that?
 A04200:020:04	Uncle	Gahaha. Ships, at the shipyard. // Oh, I know. If you're interested, come here every night. // I'll tell you about my work, a little at a time.
 A04200:020:05	Uncle	If you're interested, come here every night. // I'll tell you about my work, a little at a time.
 A06000:002:00	Aunt	Oh, Boku. Did you catch any fish?
-A06000:002:01	Aunt	Oh, right. On the 14th, I'll be out from morning to evening for the grave visit, // so that day only, even if you catch fish, I won't be able to cook them. // Remember, okay? The 14th.
+A06000:002:01	Aunt	Oh, right. On the 14th, I'll be out from morning to evening for the grave visit, // so just for that day, I won't be able to cook any fish you catch. // Remember, okay? The 14th.
 A06000:002:02	Boku	Okay, got it, Aunt.
 A06000:002:03		Ask Aunt to cook a fish you caught recently?
 A06000:002:04		But I didn't have a single fish I'd caught recently...
@@ -143,7 +143,7 @@ A06000:003:00	Aunt	Oh, Boku. I'm working hard on a yummy dinner, // so look forw
 A06000:003:01	Boku	Okay!
 A06000:003:02	Aunt	Oh, and if you ever catch any fish, // tell me and I'll cook them for you.
 A06000:003:03	Boku	Even little ones?
-A06000:003:04	Aunt	That's right. No matter how small they are, // if there are lots of them, they make a fine dish.
+A06000:003:04	Aunt	That's right. No matter how small they are, // they make a fine dish if there are lots of them.
 A06000:003:05	Boku	How long after I catch them will you still cook them?
 A06000:003:06	Aunt	Hmm, they're fresh food, so within 24 hours, I'd say.
 A06000:003:07	Boku	Okay, got it, Aunt. // 24 hours is about five days, right?
@@ -203,7 +203,7 @@ A16000:004:02	Taiyo	Th-there's no place where kids get together.
 A16000:005:00	Taiyo	Yo, hi.
 A16000:005:01	Boku	Hello. // Big Sis is a funny person. // Well, not funny. Weird.
 A16000:005:02	Taiyo	Right? She's always giving me trouble too.
-A16000:005:03	Taiyo	Well, can't be helped. Use the room however you want. // Just don't steal other people's stuff.
+A16000:005:03	Taiyo	Well, nothing I can do about it. Use the room however you want. // Just don't steal other people's stuff.
 B03000:018:00	Mame	Hey, want me to guess your future?
 B03000:018:02	Mame	Ehehe. Mame really knows everything!
 # NOTE stock line "Mame knows everything!" (glossary, D-009.8)
@@ -466,7 +466,7 @@ B05000:037:00	Mr. Yoshida	Yo, welcome! // Oh, a face I haven't seen before. Whos
 B05000:037:01		I'm visiting next door{n}I'm on a world cruise{n}I'm on a heartbreak journey
 # NOTE choice (preset 14): three options, order kept
 B05000:037:02	Boku	I came to visit the house next door for summer break.
-B05000:037:03	Mr. Yoshida	Heh, is that so. So you're one of the Shimanamis' relatives.
+B05000:037:03	Mr. Yoshida	Heh, that right? So you're one of the Shimanamis' relatives.
 B05000:037:04	Boku	I'm sailing around the world on a luxury cruise ship.
 B05000:037:05	Mr. Yoshida	Heh, ain't that fancy. // The sea around here's shallow, though, so any way you look at it, you'd run aground.
 B05000:037:06	Boku	I wandered all over Japan on a journey to mend my broken heart.
@@ -642,7 +642,7 @@ C10000:004:04	Mame	Mei Kawanuma. // I'm teeny, so everyone calls me Mame. It mea
 # NOTE one-time gloss of Mame, "bean" (glossary); -chan dropped (D-009.5)
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 C10000:006:00	Tomoko	I hear you went to Acchi Island? // That's where I live.
-C10000:007:00	Tomoko	There are so many fish here // that if I stare at them, I get kind of dizzy.
+C10000:007:00	Tomoko	There are so many fish here // that I get kind of dizzy if I stare at them.
 C10000:008:00	Tomoko	I was looking at the sea, and I thought someone was in the water, // but it was my own reflection.
 C10000:009:00	Tomoko	Mame's a mysterious girl, isn't she? // Be nice to her too, okay?
 C10000:010:00	Boku	Hello. // Hey, why are you standing in a place like this?
