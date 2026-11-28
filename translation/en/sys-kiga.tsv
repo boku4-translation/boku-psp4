@@ -1,0 +1,24 @@
+id	speaker	text
+# NOTE Changing clothes at home (A16): 000-003 the prompt (two rows) and yes/no; 004 the refusal; 005-013 the clothes screen (title, top, bottom, then the clothes); 014-019 the diary tutorial, one sentence over six rows.
+KIGA:002:000		Change out of your best clothes
+KIGA:002:001		into everyday clothes?
+KIGA:002:004		You can't change clothes today.
+KIGA:002:005		Change clothes
+KIGA:002:006		Top
+KIGA:002:007		Bottom
+KIGA:002:008		T-shirt
+KIGA:002:009		Plain white
+KIGA:002:010		Bare
+# NOTE hadaka: no shirt.
+KIGA:002:011		Shorts
+# NOTE zubon: Boku's everyday shorts.
+KIGA:002:012		Swim trunks
+KIGA:002:013		Underpants
+KIGA:002:014		Press the Square button for the sub-screen
+# NOTE the Square button written as a word, as in CTRL (our font has no button symbols).
+KIGA:002:015		and try writing in your picture diary.
+KIGA:002:016		When the red pencil mark appears,
+KIGA:002:017		it means something has happened
+KIGA:002:018		and there is something new
+KIGA:002:019		to write in your picture diary.
+# NOTE 016-019: "if the red pencil mark is out, an episode has happened and the diary is ready to be written"; English keeps one row per Japanese row.

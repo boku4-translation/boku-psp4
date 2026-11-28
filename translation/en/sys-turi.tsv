@@ -1,0 +1,8 @@
+id	speaker	text
+# NOTE Fishing (43 fishing-spot maps): 000-002 the quit prompt and yes/no (002 ends the first list), 003-007 the bait picker, 008-012 the catch counters (count, average, biggest, total). Shared rows: yes/no, the fish names, "/".
+TURI:002:000		Stop fishing?
+TURI:002:003		Choose your bait
+TURI:002:004		Ragworms
+# NOTE isome: the sea worms sold as bait.
+TURI:002:009		Average
+TURI:002:010		Biggest

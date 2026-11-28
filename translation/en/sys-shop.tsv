@@ -1,0 +1,33 @@
+id	speaker	text
+# NOTE The shop menu (Yoshida's, and the same list in B06 and C05). 000-002 and 034 are the vertical choice (prompt, two options, the goodbye option last); 003-006 the buy screen; 007-017 the bottle-return screen; 018-028 the goods; 029-033 the "you have" box. 000 shares "What will you do?" with the other choices.
+SHOP:001:001		Buy something
+SHOP:001:002		Return bottles
+# NOTE also the bottle screen's title (007 shares this row). The shop pays for empty bottles (glossary: akibin).
+SHOP:001:003		Shopping
+SHOP:001:004		 yen
+# NOTE drawn straight after each price's digits: the leading space keeps "40 yen" apart (seen in PPSSPP).
+SHOP:001:005		Buy
+SHOP:001:008		x
+# NOTE bottle row: name, "x", count, "=" (009), the yen amount.
+SHOP:001:009		=
+SHOP:001:010		{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}{G:00D}
+# NOTE the rule line over the total: the game's own 19 cells kept.
+SHOP:001:011		Total =
+SHOP:001:012		OK
+SHOP:001:013		Never mind
+SHOP:001:014		You get
+# NOTE nyuukin: the money the shop pays for the bottles.
+SHOP:001:015		+
+SHOP:001:017		Your money
+SHOP:001:019		Croquette
+SHOP:001:020		Jet Cider
+SHOP:001:021		Ferry Tickets (5)
+SHOP:001:022		Monster Chocolate
+SHOP:001:027		Nails (10)
+SHOP:001:029		You have
+SHOP:001:030		none
+SHOP:001:031		{empty}
+# NOTE 031-033 are the counter words drawn after the number ("N pieces / bottles / sheets I have"); English shows the number alone under "You have".
+SHOP:001:032		{empty}
+SHOP:001:033		{empty}
+SHOP:001:034		Goodbye!

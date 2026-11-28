@@ -43,6 +43,22 @@ def test_line_list_patch_keeps_item_count_and_untouched_bytes(monkeypatch):
             T.patch_file("t.bin", raw, {"TST:001:001": bad})
 
 
+def test_map_menu_list_is_written_to_every_mirror_map(monkeypatch):
+    # Catches (S11): a map menu list (child 10) translated only in its source map, so the shop in the
+    # other ten maps (or fishing in 42 of 43) stays Japanese; or a mirror's other children disturbed.
+    s = T._maplist("TST", "B90000", 1, ("B90001", "C90000"), "test")
+    monkeypatch.setitem(T.BY_CODE, "TST", s)
+    menu = _ofs3([b"layout" * 4, _w(5, 6, 0x8001, 7, 0x8001)])
+    raw = _ofs3([b"head" * 4] + [b""] * 9 + [menu])
+    out = {}
+    for rel in ("map_gz/M_B90000.bin.gz", "map_gz/M_B90001.bin.gz", "map_gz/M_C90000.bin.gz"):
+        out[rel] = T.patch_file(rel, raw, {"TST:001:001": [9, 9]})
+        assert [w for _, w in T.file_texts(s, rel, out[rel])] == [[5, 6], [9, 9]]
+        assert T.archive(out[rel], ()).child(0) == b"head" * 4
+        assert T.archive(out[rel], (10,)).child(0) == b"layout" * 4
+    assert T.patch_file("map_gz/M_B90002.bin.gz", raw, {"TST:001:001": [9, 9]}) == raw
+
+
 def test_aq_footer_size_and_padding_follow_the_block():
     # Catches: a longer quiz block that leaves the footer's size stale (or its 16-byte padding wrong),
     # moves the block start, or changes a file when nothing was replaced.

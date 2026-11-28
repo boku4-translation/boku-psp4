@@ -64,6 +64,14 @@ def _one(code: str, file: str, path: tuple[int, ...], children: tuple[int, ...],
     return Surface(code, file, (Part(path, children, "L"),), row, note, copies)
 
 
+def _maplist(code: str, src: str, child: int, mirrors: tuple[str, ...], note: str) -> Surface:
+    """A line list in a map's child 10 (an OFS3 of window layouts and one text child): the list is byte-identical
+    in every map of the place, so `src` is read and the mirrors get the same child (S11 part 3)."""
+    path = lambda m: f"map_gz/M_{m}.bin.gz"
+    return Surface(code, path(src), (Part((10,), (child,), "L"),), "map menu lists", note,
+                   tuple((path(m), ((child, child),)) for m in mirrors))
+
+
 SYSTEM, MUSI = "system/", "musi/"
 _SUMO = "insect sumo lists"
 SURFACES: tuple[Surface, ...] = (
@@ -112,6 +120,21 @@ SURFACES: tuple[Surface, ...] = (
     _one("NENT", SYSTEM + "nameentry.bin.gzx", (), (2,), "name entry",
          "prompts and tab labels (0-10), then the keys: class pickers (11, 12) and the keyboard lines (13-48, "
          "left and right block of each line, hiragana then katakana); list ends with 0x8001, no 0x8000"),
+    _maplist("SHOP", "B05000", 1, ("B05001", "B05100", "B05101", "B05200", "B05201", "B06000", "B06100", "B06200",
+                                   "C05000", "C05100"),
+             "the shop menu (Yoshida's and the other two): choice, buy screen, bottle return, goods, 'have none'"),
+    _maplist("TURI", "B01000", 2, ("B01100", "B01200", "B01201", "B02000", "B02100", "B02200", "B02201", "B03000",
+                                   "B03100", "B03200", "B13000", "B13001", "B13002", "B13100", "B13101", "B13102",
+                                   "B13200", "B13201", "B13202", "B13203", "C06000", "C06100", "C09000", "C09100",
+                                   "C10000", "C10100", "D01000", "D01100", "D03000", "D03001", "D03100", "D03101",
+                                   "D22000", "D22100", "E12000", "E12100", "E12200", "F02000", "F02100", "F03100",
+                                   "F04000", "F04100"),
+             "fishing: quit prompt and yes/no (one 0x8000 list), then the bait picker and catch counters"),
+    _maplist("KIGA", "A16000", 2, ("A16001", "A16100", "A16200"),
+             "changing clothes at home (prompt, yes/no, parts, clothes) and the diary tutorial"),
+    _maplist("TAIK", "B24001", 2, ("B24101", "B24201"), "the drum session with Taiyo: prompts"),
+    _maplist("HINT", "B09000", 1, ("B09100", "B09200", "B10000", "B10001", "B10100", "B10200"),
+             "the field hint to equip the bug net"),
     _one("QIXP", "subgame/qix.bin", (), (2,), "qix prompts"),
     _one("QIXM", "subgame/qix_manual.bin", (), (2,), "qix prompts"),
     Surface("AQ", "sound/aq/AQ{n:02d}.sgd", (Part((), None, "Q"),), "AQ quiz",

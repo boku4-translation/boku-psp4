@@ -72,6 +72,22 @@ Code: `src/boku4/systext.py` (registry, readers, patcher, gate). 33 surfaces, 3,
 - **Left out:** `submenu_diary.bin.gzx[9]` (150 children with a lone blank cell, no text), the sprite-rectangle children (BTL tables) in the same files, and the surfaces other work owns (the punctuation-form map, EBOOT, qix SJIS).
 - **Not proven:** all `build --lang` output has been boot-checked only to the first dialogue; no menu was opened in PPSSPP. Texts longer than the original may overflow their menu (`max_px` in `translation/layout.toml` is unset).
 
+## Map menu lists (S11 part 3)
+Missed by the S05 hunts, found when the owner met the untranslated shop in play. A map's **OFS3 child 10** (empty in most maps) is itself an OFS3: window-layout children (records like the name entry's) and one **line list** (0x8001 rows; TURI also has a 0x8000 in the middle). The list is byte-identical in every map of a place, so each surface reads one source map and patches the rest as byte copies (`systext._maplist`). Five lists, 76 texts:
+
+| Code | Child | Maps | What |
+|---|---|---|---|
+| SHOP | [10][1] | B05xxx (Yoshida's), B06xxx, C05xxx: 11 | the shop: "What will you do?" choice (items 0-2 and 34), buy screen, bottle return, the goods, the "you have" box |
+| TURI | [10][2] | 43 fishing-spot maps (B01-B03, B13, C06, C09, C10, D01, D03, D22, E12, F02-F04) | quit fishing yes/no, bait picker, catch counters |
+| KIGA | [10][2] | A16xxx: 4 | changing clothes (prompt, yes/no, parts, clothes) and the diary tutorial |
+| TAIK | [10][2] | B24xx1: 3 | the drum session prompts |
+| HINT | [10][1] | B09xxx, B10xxx: 7 | "equip the bug net with R" (glyph text, not a texture) |
+
+- **How the game reaches them:** the menu code reads list 0xD (the `a0` of the line wrappers below). The shop is system function **0x7B** (op 0x06 fn 0x7B arg 0, only in the shop maps; the table entry at `0x08ABFAD0` is a stub `jr ra`, so the work is in the shop object's update, not that function). Fishing maps all call fn 0x26.
+- **Line wrappers:** `0x089024D0` draws one list item horizontally, `0x08902620` vertically; both take a0 = list, a1 = the list's text pointer, a2 = item, a3 = x, t0 = y (and t2 a size word), and call `0x088E6904` with the vertical flag 0 or 1.
+- **Shop choice:** `0x0888C360`: box `0x08901CC8` (x1, y1, x2, y2), four vertical lines (items 0, 1, 2, 34), the hand (`0x088F9064`, a3 = x, t0 = y) at x 0xEC - 32 * option, y 25; option = shop object +0x94; keys at `0x0888D930` (left 0x80 = next, right 0x20 = previous; found with a change breakpoint on +0x94). **`asm/shopmenu.asm`** makes it horizontal (rows at x 196, hand left of the row, down/up step). The buy screen and the "you have" box were horizontal already. Seen in PPSSPP on a test ISO (`work/s11/probes/shop_iso.py`: H06000 event 0 <- B05000 event 59 with its choice replaced by the fn 0x7B call, and H06000's empty entry 10 <- B05000's child 10; `shop_keys.py` steps it under the interpreter). **Not seen:** the bottle-return screen (needs bottles in hand).
+- **Still vertical (S12):** the other callers of the vertical wrapper: `0x0888ADC0` (two prompt columns and two options from list 0xD: the clothes prompt, KIGA 000-003), `0x0889A7B0` and `0x08827600` (prompt and options from list 0xD: probably the fishing quit prompt), `0x08895700` (list 0xA). Each needs the shop's treatment and a look in PPSSPP. The shop's button guide (circle/cross) is a texture.
+
 ## Textures and movies (triage)
 - **Formats.** Every PIM2 is swizzled, 4 or 8 bpp, with 32-bit palettes, and UI atlases carry a `BUV` sprite-rectangle table. Diary `.tm2.arn` files are plain TIM2, 8 bpp, not swizzled. Some 8 bpp palettes (fish dishes, medals) do not decode yet, probably because they hold several palettes. No encoder exists yet (S12).
 - **Diaries are stored twice.** Each of the 502 diary images exists in `diary_img/` and again, byte for byte, as a gzip member of `diary_n.bin` (271) or `diary_dfi.bin` (231). Patch both copies unless S13 finds which one the game reads.

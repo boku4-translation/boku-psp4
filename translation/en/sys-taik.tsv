@@ -1,0 +1,9 @@
+id	speaker	text
+# NOTE The drum session at the Far Beach (B24, with Taiyo): announcer-style prompts.
+TAIK:002:000		Okay, everyone, let's drum with all we've got!
+TAIK:002:001		If it's the same color, any button is OK.
+TAIK:002:002		You won, so keep on playing!
+TAIK:002:003		You lost, so it's Taiyo's turn!
+TAIK:002:004		Your turn is booked. Please wait a little.
+TAIK:002:005		Your swap is booked. Keep drumming till then!
+TAIK:002:006		Waiting for Taiyo to finish playing
