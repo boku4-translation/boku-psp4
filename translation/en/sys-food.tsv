@@ -26,10 +26,10 @@ FOOD:003:007		Monster Chocolate
 FOOD:003:008		Jet Cider
 FOOD:005:000		{empty}
 # NOTE blank in the Japanese (one full-width space). The same blank is the closing item of several AQ files (AQ:018:007 and others).
-FOOD:005:001		— Some food is about to go bad —
+FOOD:005:001		Some food is about to go bad
 # NOTE "shomi kigen": best-before date; the Japanese frames these notices with long dashes.
-FOOD:005:002		— Best before: today only —
-FOOD:005:003		— Past its best-before date —
+FOOD:005:002		Best before: today only
+FOOD:005:003		Past its best-before date
 FOOD:005:004		sour. The sourness gives you back a little energy!
 FOOD:005:005		This is what you'd call a big hit, huh.
 FOOD:005:006		taste. Take the empty bottle to the store for 10 yen.

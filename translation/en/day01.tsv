@@ -1,5 +1,6 @@
 id	speaker	text
-A03101:005:00	Uncle	Mealtimes sure are lively with lots of people around, huh.
+A03101:005:00	Uncle	Mealtimes sure are lively and nice with lots of people around, huh.
+# NOTE callback: A04201:003:00 "Having lots of people around sure is lively and nice" echoes this (ii nee kept as "nice" on both)
 A03101:005:01	Grandma	This year I think I'll tell everyone to come home together // for obon, the summer holiday when the family's dead come home too.
 # NOTE first use of obon: in-line gloss (D-009.15, glossary)
 A03101:005:02	Taiyo	Won't that be a crazy big crowd?
@@ -20,7 +21,8 @@ A03200:015:07	Grandma	Mm-hm. // So old Heisuke landed safely on the island, and 
 # NOTE loop: worded like the start of instalment 1 (A03200:019:06), bible 4.1 and Callbacks
 A03200:015:08	Boku	What!
 A03200:015:09	Grandma	...And that's all for tonight. // Find out what happens next time!
-A03200:016:02	Grandma	Well now, on with the story. // At long last, old Heisuke reached the tanuki castle. And what a welcome the tanuki gave him! // In that great big castle, where sea bream and flounder danced about, he lived a life of elegant ease for a while.
+A03200:016:02	Grandma	Well now, on with the story. // At long last, old Heisuke reached the tanuki castle. And what a welcome the tanuki gave him! // In that great big castle, where sea bream and flounder danced about, he lived a life of elegant ease for a while, so the story goes.
+# NOTE kurashimashita to sa, the folk-tale closing, as "so the story goes"; Boku answers it next (A03200:016:03). to na is "so they say" (A03200:017:06, A03200:018:09)
 A03200:016:03	Boku	I still think that's a folk tale, you know.
 A03200:016:04	Grandma	Now, now, listen to the end! // But for a hardworking shipwright like old Heisuke, those elegant days slowly got boring. He wanted to go home and get back to work. // Thinking so, he slipped quietly out of the tanuki castle. // It seemed this was not the world he knew. How on earth could he get back to his own island? // Old Heisuke thought and thought. Then he went down to the shore... // He cut down trees, built a boat, and quietly rowed out to sea.
 A03200:016:05	Boku	Mm-hm, mm-hm.
@@ -36,21 +38,21 @@ A03200:018:06	Boku	A hammer?
 A03200:018:07	Grandma	That's right! Our family have been shipwrights since long, long ago, you see... // Poor old Heisuke didn't know what to do, so he called out to the spirit of the pond: // "Please give me back my precious golden hammer!"
 A03200:018:08	Boku	Whaaat? That's just like a folk tale!
 # NOTE stock line: "That's just like a folk tale!" (glossary, D-009.8), same in every instalment
-A03200:018:09	Grandma	Now, now, listen to the end! // Then the tanuki, who'd been watching beside him, said, "Well now, old Heisuke, old Heisuke, I'll find that hammer of yours for you, good as done!" // He said it sticking out his big belly, pom-poko, pom-poko, ever so sure of himself.
+A03200:018:09	Grandma	Now, now, listen to the end! // Then the tanuki, who'd been watching beside him, said, "Well now, old Heisuke, old Heisuke, I'll find that hammer of yours for you, good as done!" // He said it sticking out his big belly, pom-poko, pom-poko, ever so sure of himself, so they say.
 # NOTE stock line: "Now, now, listen to the end!" (glossary, D-009.8)
 A03200:019:02	Grandma	Well now, what was I going to tell you about?
 A03200:019:03	Boku	The story of our ancestor.
 A03200:019:04	Grandma	Ah, that's right, that's right... // Well then, listen good.
 A03200:019:05	Boku	Mm-hm!
-A03200:019:06	Grandma	Once upon a time, my grandpa's grandpa, old Heisuke, was walking along by the island's rice paddies, // when from far away he heard someone shouting, "Hey! Hey! Help me!" // So old Heisuke hurried toward the voice... and in a big well at the edge of the forest, // there was a tanuki, a raccoon dog, so big it would make you jump, stuck fast and unable to move!
+A03200:019:06	Grandma	Once upon a time, Grandpa's grandpa, old Heisuke, was walking along by the island's rice paddies, // when from far away he heard someone shouting, "Hey! Hey! Help me!" // So old Heisuke hurried toward the voice... and in a big well at the edge of the forest, // there was a tanuki, a raccoon dog, so big it would make you jump, stuck fast and unable to move!
 # NOTE first tanuki in play order (the instalments run backwards in event number): in-line gloss raccoon dog. The cry for help matches A03200:015:07 (the loop)
 A03200:019:07	Boku	Huh? A tanuki? That's just like a folk tale.
 A03200:019:08	Grandma	Now, now, listen to the end! // When our ancestor, old Heisuke, helped that tanuki out of the well, // why, the tanuki said he wanted to take old Heisuke to his own castle, to thank him!
 A03200:019:09	Boku	Whaaat? Then it really, truly is just like a folk tale!
 A03200:020:02	Grandma	Oh my, what a good boy. // You'll help me with the evening prayers?
 A03200:020:03	Boku	Yeah, I...
-A03200:020:04		Love the smell of incense{n}Love you, Grandma{n}Want to eat the offerings
-# NOTE choice (preset 14): three options, order kept; each finishes "Yeah, I..." (the third is the cheeky one: kuwasero, "let me eat")
+A03200:020:04		Love the smell of incense{n}Love you, Grandma{n}Wanna eat the offerings
+# NOTE choice (preset 14): three options, order kept; each finishes "Yeah, I...". The third is the cheeky one: kuwasero, a rude "feed me"; "Wanna" gives the rough register and still follows "I..."
 A03200:020:05	Grandma	Is that so, is that so. You really are a good boy. // I know! Starting today, Grandma will tell you the story of this family's ancestor, right here, // so come and help with the prayers every night.
 A03200:020:06	Grandma	I know. Starting today, Grandma will tell you the story of this family's ancestor, right here, // so come and help with the prayers every night.
 A03200:046:00	Uncle	Thanks for the meal!
@@ -59,7 +61,7 @@ A03200:046:02	Uncle	Long ago, around these parts, there were people called the s
 # NOTE first use of suigun: in-line gloss (glossary)
 A03200:046:03	Boku	Suigun?
 A03200:046:04	Taiyo	Basically, a navy, or pirates.
-A03200:046:05	Uncle	The suigun started out as gangs of sea ruffians, // but in the Edo period, when the feudal domains were set up, they were brought into that system. // So they took all the gold and art they'd piled up and hid it somewhere.
+A03200:046:05	Uncle	The suigun started out as gangs of sea ruffians, // but in the Edo period, when the feudal domains were set up, they were brought into that system. // So they took the huge hoard of gold and art they'd piled up and hid it somewhere.
 A03200:046:06	Boku	Where?
 A03200:046:07	Uncle	Dunno.
 A03200:046:08	Taiyo	Boy, Honored Father sure loves his pirate stories.
@@ -76,7 +78,7 @@ A03200:046:16	Taiyo	Aw, man.
 A03200:046:17	Boku	Hey, where are those old maps?
 A03200:046:18	Uncle	How about this: finding them all is your summer homework?
 # NOTE callback: "summer homework" again at C05000:026:00 and B05200:027:11
-A03200:046:19	Boku	And then I keep all the treasure to myself!
+A03200:046:19	Boku	And then I keep the treasure all to myself!
 # NOTE callback: "keep the treasure all to myself" (F24000:000:18, DIAC:627)
 A03200:046:20	Aunt	Hm? What is it?
 A03200:046:21	Boku	Oh... nothing.
@@ -85,7 +87,7 @@ A04000:011:00	Manga Big Sis	Manga Big Sis is reading manga, as you can see. // G
 A04000:012:00	Manga Big Sis	Fwaah, I slept and slept. I slept a crazy amount. // I slept so much that when I woke up, my eyes were stuck shut and wouldn't open.
 A04000:012:01	Boku	What does that even mean?
 A04000:012:02	Manga Big Sis	So I had no choice but to go back to sleep.
-A04200:020:00	Uncle	Aah, that was a good bath. Summer's gotta be like this.
+A04200:020:00	Uncle	Aah, that was a good bath. Yep, summer's gotta be like this.
 A04200:020:01	Boku	Uncle, what kind of work do you do?
 A04200:020:02	Uncle	Huh? Me? I build space battleships.
 # JOKE uchuu senkan, a nod to Space Battleship Yamato; the real answer (ships) follows. Literal English keeps it
@@ -149,8 +151,8 @@ A06000:003:08	Aunt	It's one day.
 A06000:003:45	Boku	But I still don't have a fishing rod.
 A06000:003:46	Aunt	Oh my, really? I wonder if we've got a spare one at home?
 A06200:008:00	Aunt	Now all that's left is getting tomorrow's breakfast ready. // What should I make...
-A06200:009:00	Boku	Aunt, you were eating something again, weren't you?
-# NOTE callback: the ice-cream accusation, same shape at A06200:005:00 and A06200:007:00
+A06200:009:00	Boku	Aunt, I knew it, you were eating something, weren't you?
+# NOTE callback: the ice-cream accusation. yappari here, as A06200:006:00 ("I knew it"); A06200:005:00 and A06200:007:00 have mata ("again")
 A06200:009:01	Aunt	Hmm, did I get caught?
 A06200:010:00	Aunt	Boku, if you catch any fish, bring them to me in the kitchen in the evening.
 A06200:011:00	Aunt	So? What do you think of this house?
@@ -470,8 +472,8 @@ B05000:037:05	Mr. Yoshida	Heh, ain't that fancy. // The sea around here's shallo
 B05000:037:06	Boku	I wandered all over Japan on a journey to mend my broken heart.
 B05000:037:07	Mr. Yoshida	Huh? You don't even know what that means, do you?
 B05000:037:08	Mr. Yoshida	Our croquettes and rice balls are packed with nutrition, perfect for beating the summer heat! // Hope you'll be a regular from now on.
-B05000:037:09	Mr. Yoshida	Thanks, come again! // Kiddo, you can come by and play every day.
-# NOTE Boku-chan as "kiddo" (D-009.4). Callback: B05200:001:11 ("it's been a long acquaintance")
+B05000:037:09	Mr. Yoshida	Thanks, come again! // Come by and play every day if you like.
+# NOTE Boku-chan dropped (D-009.4: no teasing here). Callback: B05200:001:11 ("it's been a long acquaintance")
 B05200:005:11	Mr. Yoshida	Looks like today was the bug sumo singles contest. // My brats got all worked up, and they won't pipe down.
 B05200:006:11	Mr. Yoshida	Looks like there was a contest today. // Everybody went off under the bridge, // so the island's population dropped during the daytime.
 B05200:013:11	Boku	Hey, is that lady doing okay?
@@ -486,7 +488,7 @@ B05200:052:00	Pettan	Have you heard the story about the Rubber-Monsters lying in
 B05200:052:01	Junior	Big brother, that's a secret.
 B05200:053:00	Pettan	Aah, I wish school would start so I could see my teacher...
 B05200:053:01	Junior	If your teacher was a man, // you'd never say that...
-B05200:054:00	Pettan	Our pop's still workin', y'know.
+B05200:054:00	Pettan	Our pop's still working, y'know.
 B05200:054:01	Junior	He's just sitting out front of the shop, though.
 B05200:055:00	Pettan	How do you get a high score on the 50-yen game?
 B05200:055:01	Junior	We just have to hog the game all to ourselves.
@@ -501,7 +503,7 @@ B05200:056:05	Junior	I'm Junior!
 B05200:056:06	Pettan	We're brothers. Don't you forget it!
 B05200:056:07	Pettan	You know I can't swim very well, // and you're saying that on purpose, aren't you?
 B06000:001:00		There are nails on the shelf. But I already have some, so I don't need any...
-B06000:001:01		There's a box of nails. Um, ten for 20 yen means... two yen each?
+B06000:001:01		There's a box of nails. Um, ten for 20 yen means... 2 yen each?
 B06000:001:02	Boku	Mister! Mister! // Misterrr, come on!
 B06000:001:03	Mr. Yoshida	Hm, what's the matter, shouting so loud?
 B06000:001:04	Boku	Hey, can I buy some of these nails?
@@ -560,7 +562,7 @@ B10001:001:11	Girl	And who might you be, pardner?
 B10001:001:12	Uncle	You can't just get up in the evening and go "Morning, who're you?"
 B10001:001:13	Girl	So, who?
 B10001:001:14	Boku	I'm Boku.
-B10001:001:15	Girl	Oh, from our uncle's family... // That was today, huh. // Hey, Honored Father, Honored Mother, are we having a welcome party or something?
+B10001:001:15	Girl	Oh, from our uncle's family... That was today, huh. // Hey, Honored Father, Honored Mother, are we having a welcome party or something?
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B10001:001:16	Aunt	We're not doing anything. He's here till the end of August.
 B10001:001:17	Boku	What's your name, Big Sis?
@@ -568,7 +570,7 @@ B10001:001:18	Girl	Me? I'm Manga Big Sis!
 B10001:001:19	Manga Big Sis	Okay, is this all your luggage? // Ooh, a Bug-Catching Kit!
 B10001:001:20	Boku	Yeah, I'm going to catch lots of bugs and put them in my picture diary.
 B10001:001:21	Manga Big Sis	I see, you're doing a picture diary for your free-research project. // Are you gonna write about me too?
-B10001:001:22	Boku	Yeah! // My teacher said I can write about anything, // and as many pages a day as I want.
+B10001:001:22	Boku	Yeah! // My teacher said I can write about anything, and as many pages a day as I want.
 B10001:001:23	Taiyo	What're you doing in my room?
 B10001:001:24	Manga Big Sis	Oh, Taiyo! Boku's already here.
 B10001:001:25	Taiyo	Seriously? You're really sleeping in my room?
@@ -588,7 +590,7 @@ B20000:015:00	Junior	But big brother, stealing stuff from our own shop // and se
 B20000:015:01	Pettan	Tch. Listen, collecting all 30 Rubber-Monsters // is super hard, okay? // Point is, ya need money.
 B20000:015:02	Junior	Sure, getting all 30 is tough, but...
 C05000:001:02	Seventy-Five	So, what do you want with yours truly?
-C05000:001:04	Seventy-Five	You only just got here today. // Crossing over there on your own is a bit much. // Wait till tomorrow.
+C05000:001:04	Seventy-Five	You only just got here today. Crossing over there on your own is a bit much. // Wait till tomorrow.
 C05000:001:05	Seventy-Five	Once you buy a boat ticket, we leave right away. That okay?
 C05000:001:06	Seventy-Five	Huh? You don't even have a boat ticket. // Boy, what an infuriating brat!
 # NOTE stock line "What an infuriating brat!" (glossary, D-009.8); kusogaki and gaki are both "brat"
@@ -597,16 +599,16 @@ C05000:001:09	Boku	Just kidding! Nyah-nyah!
 C05000:001:10	Seventy-Five	You're kidding me! Boy, what an infuriating brat!
 C05000:001:11	Seventy-Five	Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!
 # NOTE stock departure line (glossary): the same words every time, Acchi Island Port at D01000:001:07
-# UNSURE the reading of the ship's name Ogo (glossary)
+# UNSURE the reading Ogo of the place name in the ship's name: the script never gives kana for it (the same name is Ogo Station, D02000:000:04, and Ogo City, ITEM:023), so Ogo is the plain on-reading guess; a native reader or the owner to confirm (glossary). Stock line (D-015.3): change every use together
 C05000:001:12	Boku	Oh, a doggy!
-C05000:001:13	Boku	Hey, over a distance like to this island, // could even a doggy swim back?
+C05000:001:13	Boku	Hey, if it's about as far as this island, // could even a doggy swim back?
 C05000:001:14	Seventy-Five	Hmm, dunno. Well, a person could swim it, probably.
 C05000:001:15	Seventy-Five	So anyway, // when you want the boat back, stand at the end of this port and shout real loud. // Tickets are round-trip, so you don't need one for the way back. // See ya! Thanks for riding with us!
 C05000:005:00	Seventy-Five	The secret base is lively again today... // Something going on?
 C05000:005:01	Boku	That's a secret, old man!
 C05000:005:02	Seventy-Five	Tch! What a really infuriating brat!
 C05000:006:00	Seventy-Five	I hear the water in Acchi Pond is all gone... // Who on earth did that, I wonder?
-C05000:016:00	Seventy-Five	You know the lantern floating, lanterns for the dead set on the water? // Tonight, after the bon dance, go to the beach in front of Yoshida's and you can see it. // It's super pretty!
+C05000:016:00	Seventy-Five	You know the lantern floating, lanterns for the dead set out on the water? // Tonight, after the bon dance, go to the beach in front of Yoshida's and you can see it. // It's super pretty!
 # NOTE seirei-nagashi: in-line gloss (glossary); this hub line can come before the Day 15 scene
 C05000:017:00	Seventy-Five	Tonight there's a bon dance on the school field. // Bet you didn't know.
 C05000:017:01	Boku	Huh? Of course I knew, old man!
@@ -628,8 +630,8 @@ C08005:003:00		A small oil drum sits there all by itself.
 C08005:004:00		A big oil drum sits there, big as can be.
 C08005:005:00		There's a little sofa. What is this place for, anyway?
 C10000:000:00	Mame	Heh, you met Sayuri, didn't you... // Mame knows everything.
-C10000:001:00	Mame	Aww, for a girl, staying in a place like this... // I might get way too tanned. // I'd better be careful!
-C10000:002:00	Mame	Mame's fortune-telling is pretty sharp today too. // Oh wait, it's a prophecy, not fortune-telling. // My mistake, my mistake.
+C10000:001:00	Mame	Aww, I'm a girl, but if I stay in a place like this, I might get way too tanned. // I'd better be careful!
+C10000:002:00	Mame	Mame's fortune-telling is pretty sharp today too. // Oh wait, it's a prophecy, not fortune-telling. My mistake, my mistake.
 # NOTE stock line "It's a prophecy, not fortune-telling" (glossary, D-009.8)
 C10000:003:00	Mame	Don't you think Tomoko's a little bit of an odd girl? // But be nice to her, okay?
 C10000:004:00	Girl in a Swimsuit	Hello. You're Boku, right?
