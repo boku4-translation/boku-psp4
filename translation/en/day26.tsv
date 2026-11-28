@@ -13,3 +13,6 @@ C08003:014:06	Kimiko	Mame, win the championship again!
 C08003:014:07	Tomoko	Good luck!
 C08003:014:08	Taiyo	Ooh! Everybody's fired up, huh. // Then let's do it one more time! // Ready, set...
 # NOTE "Ready, set..." as C08005:001:09 (se-no); the cheer that follows is C08003:016:27
+A10200:008:00	Taiyo	Getting a good result in the singles contest, that's something. // But what's really something is the bugs, not you.
+# NOTE placement: the evening of the singles contest (Day 26), the A10200 scene; :00 and :01 are the good-result and bad-result lines (moved from any.tsv in S11)
+A10200:008:01	Taiyo	Boku, you really let me down at today's tournament. // You're not my rival anymore, or anything.

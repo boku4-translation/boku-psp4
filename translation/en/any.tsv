@@ -1,47 +1,47 @@
 id	speaker	text
 A01000:000:00		There's an old-fashioned lamp stand... // I really hate stuff like this...
 # NOTE placement: any day, room inspection in Uncle and Aunt's bedroom (the Couple's Bedroom, B03000:018:23)
-A01000:001:00		On the windowsill in my uncle's room // hung an old sepia photo... // A wide sky and thunderclouds, // and seven children gathered by the sea... // Who were these children, I wonder...
+A01000:001:00		On the windowsill in my uncle and aunt's room // stood an old sepia photo... // A wide sky and thunderclouds, // and seven children gathered by the sea... // Who were these children, I wonder...
 # NOTE placement: any day, the Couple's Bedroom; Mame's "check that windowsill" (B03000:018:161). Callback: the class photo with the uncle "in the middle" (A03201:011:02), the parents' gang of seven (C08000:011:09, G03000:014:00); keep the mystery (bible 4.2)
 A01000:002:00		There's Aunt's makeup stuff. // It smells kind of strange.
 # NOTE placement: any day, the Couple's Bedroom
-A01000:003:00		There's a really big wardrobe. // I bet my uncle's suits and clothes are in it...
+A01000:003:00		There's a really big wardrobe. // I wonder if my uncle's suits and clothes are in it...
 # NOTE placement: any day, the Couple's Bedroom
-A01000:004:00		There's clothing in the basket. // Is it laundry? // Put it away properly, geez...
+A01000:004:00		There's clothing in the basket. Is it laundry? // Put it away properly, geez...
 # NOTE placement: any day, the Couple's Bedroom
 A01000:005:00		On top of a big old tea chest, there's a tray and some newspaper. // What's inside the tea chest, I wonder?
 # NOTE placement: any day, the Couple's Bedroom
-A01000:006:00		There's a great big basket for keeping clothes and stuff. // What do you call these things again? // Argh, I can't remember...
+A01000:006:00		There's a great big basket for keeping clothes and stuff. // What do you call these things again? Argh, I can't remember...
 # NOTE placement: any day, the Couple's Bedroom (a wicker clothes hamper, kouri)
 A01200:000:00	Uncle	You solved every last mystery, perfectly. Nice work.
 # NOTE placement: the Couple's Bedroom at night, after the pond drains (Day 21 or later)
 A01200:000:01	Boku	Yeah, 'cause we worked hard. // We all put our strength together!
-A01200:000:02	Uncle	I see. That's what makes you true heirs // of the Kocchi Island Boy Detectives. // Good job!
+A01200:000:02	Uncle	I see. That's what makes you true heirs of the Kocchi Island Boy Detectives. // Good job!
 # NOTE callback: the 1959 message "Kocchi Island Boy and Girl Detectives, seven members" (G03000:014:00), bible Callbacks. The Japanese writes Kocchi with the fish name kochi (flathead) and gives the reading; no English trace (glossary Kocchi Island)
 A01200:001:00	Uncle	Oh, there's an article about the Strait Bridge. // Let's see... when it opens, they'll shut down the ferry route? // Now that's sad...
 # NOTE placement: any day, Uncle reading the paper in the Couple's Bedroom at night. Callback: the bridge is finished this month (A03000:029:04), bible Callbacks
-A01200:002:00	Uncle	Oh, late-night TV runs awfully late these days... // This channel goes on past two in the morning. // Imagine that.
+A01200:002:00	Uncle	Oh, late-night TV runs awfully late these days... // This channel goes on past two in the morning. Imagine that.
 # NOTE placement: any day, the evening paper
-A01200:003:00	Uncle	Oh, is a typhoon coming already this year? // ...Hah, look closer, that's an ad for naruto fishcake.
+A01200:003:00	Uncle	Oh, is a typhoon coming already this year? // ...Nah, look closer, that's an ad for naruto, that swirly fishcake.
 # NOTE placement: any day, the evening paper
-# JOKE the pink swirl on naruto-maki fishcake looks like a typhoon on the weather map; named in the line, the joke still reads
+# JOKE the pink swirl on naruto-maki fishcake looks like a typhoon on the weather map; named in the line with a short gloss (that swirly fishcake, D-001.3), so the joke reads
 A01200:004:00	Uncle	I hear you cheated to beat Kimiko? // Win by any means necessary, huh.
 # NOTE placement: after the race (Day 7 or later); "cheated" / "lost the race to Kimiko" as the race reactions (bible Callbacks)
 A01200:004:01	Uncle	Is it true you lost the race to Kimiko? // How pathetic.
 A01200:005:00	Uncle	This summer, trips overseas are all the rage? // I cross over the sea to work every day, // so every day's an overseas trip for me.
 # NOTE placement: any day, the evening paper
 # JOKE kaigai ryokou (a trip overseas, literally "across the sea"): he commutes by boat to Acchi Island. English "overseas" keeps it
-A01200:006:00	Uncle	Let's see... // stock prices surging? // ...What's a stock price?
+A01200:006:00	Uncle	Let's see... stock prices surging? // ...What's a stock price?
 # NOTE placement: any day, the evening paper (1985, the run-up to the bubble)
-A01200:007:00	Uncle	Hmm, so this summer makes forty years since the end of the war...
+A01200:007:00	Uncle	Hmm, so this summer makes 40 years since the end of the war...
 # NOTE placement: early August, as Grandma's A03107:007:00 (Day 6)
-A03000:045:00		There's a lumpy-shaped vase on display. // It's full of garbage inside. // Clean it up, geez...
+A03000:045:00		There's a lumpy-shaped vase on display. // It's full of garbage inside. Clean it up, geez...
 # NOTE placement: any day, room inspection in the living room
 A03000:046:00		I got three ohagi, sweet rice balls!
 # NOTE placement: obon (Days 13 to 16), offerings at the family altar; ohagi glossed here in case it comes before A10200:003:02 (FOOD:002:005)
 A03000:046:01		There's the family altar. The incense ash is piled up high...
 # NOTE butsudan, "the family altar" (glossary)
-A03000:047:00		It's a closet with a really old-looking door... // It's kind of scary, so I can't open it... // I don't like this part of this house...
+A03000:047:00		It's a closet with a really old-looking door... // It's kind of scary, so I can't open it... // I don't like this kind of thing about this house...
 # NOTE placement: any day, the living room
 A03000:048:00		Rice bowls and teacups are lined up...
 # NOTE placement: any day, the living room
@@ -61,16 +61,16 @@ A04000:014:00		There's a TV and the latest-model video deck. // In the rack, the
 # NOTE placement: any day, room inspection in the living room
 A04000:015:00		There are old travel magazines and books about anime.
 # NOTE placement: any day, the living room
-A04000:016:00		There's a phone and a beat-up old phone book, // worn to pieces... // Get a new one, geez...
+A04000:016:00		There's a phone and a beat-up old phone book, worn to pieces... // Get a new one, geez...
 # NOTE placement: any day, the living room
 A04200:012:00	Boku	Oh yeah, from the man at the post office, // I brought a letter for Mr. Shimanami.
 # NOTE placement: any day after Boku takes Uncle's letter at the post office (B17000:004:14-15, Day 9 in the file split), the living room at night. Item "Letter for Uncle's House" (ITEM:028:023)
 A04200:012:01		I gave Uncle the letter.
-A04200:012:02	Uncle	Huh, kiddo, you sure do all kinds of things.
+A04200:012:02	Uncle	Huh, Boku, you sure do all kinds of things.
 A04200:012:03	Boku	Sure do!
 A04200:013:00	Uncle	At night the sea breeze comes in nice and cool, // so it's a lot easier to live with than the city, right?
 # NOTE placement: any night, Uncle in the living room after his bath (A04200:020)
-A04200:014:00	Uncle	Aah, I got a little tipsy. // I feel like I might let slip that hint about the mystery, kiddo. // Gotta be careful.
+A04200:014:00	Uncle	Aah, I got a little tipsy. // I feel like I might let slip that hint about the mystery to you. // Gotta be careful.
 # NOTE placement: any night, while maps remain to be found
 A04200:015:00	Uncle	Seems the rest of the maps are somewhere with a really good view.
 # NOTE placement: any night, while maps remain; the hilltop and cape maps (A03200:056:02, A03200:058:02)
@@ -78,15 +78,15 @@ A04200:015:01	Boku	A place with a good view?
 A04200:015:02	Uncle	Go there and search the far corners, one after another.
 A04200:016:00	Boku	Hey, hey, Uncle, tell me about your work.
 # NOTE placement: one of Uncle's nightly work stories (A04200:020:04), any night after Day 1; bible Callbacks A04200:020:04/A04200:016:01
-A04200:016:01	Uncle	Sure. // Around the time I started working, the times changed, // and along came what they call the Izanagi boom. // So we started getting all sorts of jobs: // cargo ships that haul all kinds of things, // little tankers... // all sorts of work.
+A04200:016:01	Uncle	Sure. // Around the time I started working, the times changed, // and along came what they call the Izanagi boom. // So: cargo ships that haul all kinds of things, little tankers... // all sorts of work started coming our way.
 # NOTE Izanagi keiki, the late-1960s boom (glossary), said with "what they call" for the child
 A04200:016:03	Uncle	Then, when the oil shock came, // that boom shriveled up in no time.
 A04200:016:04	Boku	...Oil shock?
-A04200:016:05	Uncle	Well, anyway, // no job is all smooth sailing, // that's the point.
+A04200:016:05	Uncle	Well, anyway, any job you do... // it's never all smooth sailing, that's the point.
 A04200:017:00	Uncle	In shipbuilding, back in Grandpa's day, // we mostly built ships that carried coal.
 # NOTE placement: one of Uncle's nightly work stories, any night after Day 1
-A04200:017:02	Uncle	But from when I was in elementary school, the times changed, // and coal turned into oil. // Huge tankers to carry oil? // A middling shipyard like our company // can't build those, right? // So everybody was in a fix.
-A04200:017:03	Uncle	A middling shipyard like our company // can't build those, right? // So everybody was in a fix.
+A04200:017:02	Uncle	But from when I was in elementary school, the times changed, // and coal turned into oil. // Huge tankers to carry oil? // A middling shipyard like our company can't build those, right? // So everybody was in a fix.
+A04200:017:03	Uncle	A middling shipyard like our company can't build those, right? // So everybody was in a fix.
 # NOTE word-identical to the tail of A04200:017:02
 A04200:018:00	Boku	Hey, Uncle, tell me about your work.
 # NOTE placement: one of Uncle's nightly work stories, any night after Day 1. Callback: "I build space battleships" (A04200:020:02)
@@ -94,14 +94,14 @@ A04200:018:01	Uncle	Sure. // People who do our kind of work are called kankan-mu
 # NOTE kankan-mushi, "clang-clang bugs" (glossary); kankan kept so Boku's panda line reads
 A04200:018:02	Boku	Kankan? Like the panda?
 # JOKE Kan Kan, the famous giant panda at Ueno Zoo (1972); the word kankan is kept in English so the mix-up works
-A04200:018:03	Uncle	Yeah. When you knock the rust off old ships, // the hammer goes kankan, clang-clang, // so: clang-clang bugs.
+A04200:018:03	Uncle	Yeah. When you knock the rust off old ships, // the hammer goes kankan, clang-clang, so: clang-clang bugs.
 A04200:018:04	Boku	I get the clang-clang, but why bugs?
 A04200:018:05	Uncle	'Cause we cling tight to the ships and go clang-clang.
-A04200:019:00	Uncle	Listen, the suigun maps are scattered // across the islands around here. // So the info you need most is, first off, // how to spread out where you can go.
+A04200:019:00	Uncle	Listen, the suigun maps are scattered across the islands around here. // So the info you need most is, first off, how to spread out where you can go.
 # NOTE placement: any night early in the summer, before Boku has reached the other islands
-A04200:019:01	Boku	I see. Thanks for the hint, Uncle. // How to spread out where I can go // is what matters, huh.
+A04200:019:01	Boku	I see. Thanks for the hint, Uncle. // How to spread out where I can go is what matters, huh.
 A05200:008:00	Boku	Oh yeah, from Postal Beard, I brought a letter for you, Big Sis.
-# NOTE placement: any day after Boku takes Noa's letter (B17000:004:16-17), while Noa is home (before Day 6 or Days 13 to 29), the veranda at night. Item "Letter for Manga Big Sis" (ITEM:028:024)
+# NOTE placement: any day after Boku takes Noa's letter (B17000:004:16-17), while Noa is home: nights of Days 1 to 5 (she leaves for Osaka on Day 6, A03006:006:00, B08000:010:17) or Days 14 to 28 (still in Osaka at the Day 13 dinner, A03112:006:09-10; back on Day 14, A03013:014:18-19; leaves on Day 29, A03000:015). If the letter is taken on Day 9 (B17000:004), Day 14 or later. The veranda at night. Item "Letter for Manga Big Sis" (ITEM:028:024)
 A05200:008:01		I gave Manga Big Sis the letter.
 A05200:008:02	Manga Big Sis	Ugh! Of all the letters, it had to be this one?
 A05200:008:03	Boku	What is it?
@@ -109,62 +109,62 @@ A05200:008:04	Manga Big Sis	Heh. If you don't get it, never mind...
 A05200:008:05	Boku	Hey, what kind of letter is it?
 A05200:008:06	Manga Big Sis	You wouldn't get it if I told you.
 A05200:009:00	Manga Big Sis	When I was a kid, I used to sit here a lot and do my homework. // And everybody walking down the road out front would call out to me, // "You, studying? It's bound to rain."
-# NOTE placement: any night while Noa is home, the veranda. Callback: Grandma's "everyone who passes on the road calls out" (A05000:005:00)
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), the veranda. Callback: Grandma's "everyone who passes on the road calls out" (A05000:005:00)
 A05200:010:00	Manga Big Sis	I'm going to be super happy someday.
-# NOTE placement: any clear night while Noa is home, the veranda
+# NOTE placement: any clear night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), the veranda
 A05200:010:02	Manga Big Sis	'Cause the stars are amazing tonight. // You can tell a thing like that, easy.
-A05200:011:00	Manga Big Sis	Waaah! The relatives // all went home... // I'm so lonely...
-# NOTE placement: Day 16 or 17, the veranda at night, after the obon relatives leave (A03000:020)
-A05200:012:00	Manga Big Sis	Whew, now that all the relatives have gone home, // it's quiet at night too. // ...Or rather, was this place always this quiet?
-# NOTE placement: Day 18, after Kimiko's parents leave (A03006:005); first sentence as her A04000:007:00
+A05200:011:00	Manga Big Sis	Boo-hoo! The relatives all went home... // I'm so lonely...
+# NOTE placement: Day 18 or later, the veranda at night: all the relatives gone, Kayo-chan and Uncle No. 2 too (they are still there on Day 17, A03114:006:11, and leave on the first train of Day 18, A03006:005:02); as her quiet-house lines A04000:007-008 and A05200:012 (Day 18)
+A05200:012:00	Manga Big Sis	Whew, now that all the relatives have gone home, it's quiet at night too. // ...Or rather, was this place always this quiet?
+# NOTE placement: Day 18 or later, after Kimiko's parents leave (A03006:005:02); first sentence as her A04000:007:00
 A05200:013:00	Manga Big Sis	Kimiko's so polite, such a good kid. // Big Sis had a time like that once too, you know.
-# NOTE placement: any night with Kimiko and Noa both home (Days 13 to 29)
+# NOTE placement: any night with Kimiko and Noa both home: Day 5 (Kimiko arrives; Noa leaves on Day 6, A03006:006:00) or Days 14 to 28 (Noa back from Osaka on Day 14, A03013:014:18-19)
 A05200:013:01	Boku	...I don't think you did.
 A05200:014:00	Manga Big Sis	My goal: four more years of New Year money!
-# NOTE placement: any night while Noa is home. Callback: "But I still get New Year money!" (A08200:025:33)
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00). Callback: "But I still get New Year money!" (A08200:025:33)
 A06000:004:00		There's a black gas stove, a little bit dirty.
 # NOTE placement: any day, room inspection in the kitchen
 A06000:005:00		Water came gushing out. // It's a waste, so don't leave it running. // ...Or so I say, trying to sound like a good kid.
 # NOTE placement: any day, the kitchen tap
 A06000:006:00		There's a big refrigerator. // Check the fish you gave Aunt?
 # NOTE placement: any day, the kitchen fridge after Boku hands Aunt a catch (A06000:002). Fish names as the fishing log (DIAL:001)
-A06000:006:01		There are no fish I caught in here right now. // When you catch a fish, give it to Aunt // in the kitchen in the evening and ask her to cook it.
+A06000:006:01		There are no fish I caught in here right now. // When you catch a fish, give it to Aunt in the kitchen in the evening and ask her to cook it.
 A06000:006:02		The fresh horse mackerel I caught is in here. // I can't wait to taste Aunt's cooking.
 A06000:006:03		Lots of the sardinella I caught are in here. // They're so fresh they look all sparkly.
 A06000:006:04		The kisslip cuttlefish I caught is in here. // It's fresh, so the pattern on its skin is still clear.
 A06000:006:05		The spineless cuttlefish I caught is in here. // It's still so fresh that the rice-grain pattern on its body shows up clearly.
 A06000:006:06		The bigfin reef squid I caught is in here. // It's so fresh it's a pretty, see-through color.
 A06000:006:07		The fresh bobtail squid I caught is in here. // What a strange-shaped creature it is...
-A06000:006:08		The fresh octopus I caught is in here. // Its eyeballs are a bit scary, // but that just shows how lively it is...
+A06000:006:08		The fresh octopus I caught is in here. // Its eyeballs are a bit scary, but that just shows how lively it is...
 A06000:006:09		The webfoot octopus I caught is in here. // It's fresh, so it's a really pretty color.
-A06000:006:10		The fresh long-arm octopus I caught is in here. // Long arms mean lots to eat, // so I'm a little happy...
-A06000:006:11		The tongue sole I caught is in here. // Its name sounds like beef tongue, // but it's a fish, no doubt about it...
+A06000:006:10		The fresh long-arm octopus I caught is in here. // Long arms mean lots to eat, so I'm a little happy...
+A06000:006:11		The tongue sole I caught is in here. // Its name sounds like beef tongue, but it's a fish, no doubt about it...
 # JOKE ushinoshita, "cow's tongue", sounds like gyutan, beef tongue (glossary; DIAS:009). The English name keeps the tongue
 A06000:006:12		The marbled flounder I caught is in here. // I can't wait to see what dish it turns into.
-A06000:006:13		The stone flounder I caught is in here. // Flatfish take up so much room in the fridge // that it gets really cramped inside.
-A06000:006:14		The halibut I caught is in here. // But I still have no idea at all // what the difference is between halibut and flounder...
+A06000:006:13		The stone flounder I caught is in here. // Flatfish take up so much room in the fridge that it gets really cramped inside.
+A06000:006:14		The halibut I caught is in here. // But I still have no idea at all what the difference is between halibut and flounder...
 # NOTE hirame vs karei, the classic puzzle; the glossary's Halibut and flounder names
 A06000:006:15		The black sea bream I caught is in here. // It's thick and meaty, and it looks kind of tasty.
-A06000:006:16		The red sea bream I caught is in here. // Sea bream really are the king of fish. // Even in the fridge, it's got a big presence.
-A06000:006:17		The striped beakfish I caught is in here. // You can see its stripes clearly. // I guess that means it's still lively.
+A06000:006:16		The red sea bream I caught is in here. // Sea bream really are the king of fish. Even in the fridge, it's got a big presence.
+A06000:006:17		The striped beakfish I caught is in here. // You can see its stripes clearly. I guess that means it's still lively.
 A06000:006:18		The fresh mackerel I caught is in here. // It's so lively it looks sparkly, even in the fridge.
 A06000:006:19		The fresh sea bass I caught is in here. // It made me remember a little how hard it was to reel in.
-A06000:006:20		The cutlassfish I caught is in here. // It's so long it's coiled round and round in the fridge. // That's kind of sad...
-A06000:006:21		The mullet I caught is in here. // Bora, mullet, sounds a bit like Boku, // but I'm going to eat it without holding back.
+A06000:006:20		The cutlassfish I caught is in here. // It's so long it's coiled round and round in the fridge. That's kind of sad...
+A06000:006:21		The mullet I caught is in here. // Bora, mullet, sounds a bit like Boku, but I'm going to eat it without holding back.
 # JOKE bora (mullet) and Boku sound alike (glossary bora); the Japanese name is said once so the likeness reads
-A06000:006:22		The gunnel I caught is in here. // Its body is all wiggly-squiggly, // but I wonder if it tastes good?
-A06000:006:23		The rainbow wrasse I caught is in here. // Even looking at it like this, // it's just like a tropical fish...
-A06000:006:24		The scorpionfish I caught is in here. // Its sharp, painful-looking spines // have poked a little way out through the plastic bag.
-A06000:006:25		The snake eel I caught is in here. // I wonder how on earth Aunt // is going to cook it?
-A06000:006:26		The mahi-mahi I caught is sitting in there, big as can be. // I've heard that mahi-mahi is a feast // on the southern islands...
-A06000:006:27		The gurnard I caught is in here. // Gurnards may live all over the place, // but this one I caught right in the sea around here.
+A06000:006:22		The gunnel I caught is in here. // Its body is all wiggly-squiggly, but I wonder if it tastes good?
+A06000:006:23		The rainbow wrasse I caught is in here. // Even looking at it like this, it really does look like a tropical fish...
+A06000:006:24		The scorpionfish I caught is in here. // Its sharp, painful-looking spines have poked a little way out through the plastic bag.
+A06000:006:25		The snake eel I caught is in here. // I wonder how on earth Aunt is going to cook it?
+A06000:006:26		The mahi-mahi I caught is sitting in there, big as can be. // I've heard that mahi-mahi is a feast on the southern islands...
+A06000:006:27		The gurnard I caught is in here. // Gurnards may live all over the place, but this one I caught right in the sea around here.
 # JOKE houbou (gurnard) and houbou ("all over the place"): the Japanese says this one isn't from all over, it's local (glossary; DIAS:026)
-A06000:006:28		The pomfret I caught is in here. // It looks like the sunfish I saw at the aquarium. // How are they related, I wonder?
-A06000:006:29		The conger eel I caught is in here. // Conger and conga sound alike... // are they related, I wonder?
+A06000:006:28		The pomfret I caught is in here. // It looks like the sunfish I saw at the aquarium. How are they related, I wonder?
+A06000:006:29		The conger eel I caught is in here. // Conger and conga sound alike... are they related, I wonder?
 # JOKE anago (conger eel) and kibinago (a little sprat) sound alike: "are they related?" English: conger / conga, a sound-alike doing the same job (D-009.13)
-A06000:006:30		The horse-face filefish I caught is in here. // A horse's face in the fridge would give you a fright, // but a horse-face filefish is fine.
+A06000:006:30		The horse-face filefish I caught is in here. // A horse's face in the fridge would give you a fright, but a horse-face filefish is fine.
 # JOKE umazura ("horse face"), the locked Horse-face Filefish (D-010); the horse face in the fridge is the joke
-A06000:007:00		There's a washing machine. // It's just a little fancier than ours. // I'm jealous...
+A06000:007:00		There's a washing machine. It's just a little fancier than ours. // I'm jealous...
 # NOTE placement: any day, the washroom
 A06000:008:00		Whoa, close one... It was the time Kimiko takes her bath.
 # NOTE placement: any evening after Kimiko arrives (Day 5 or later), at the bath door
@@ -172,7 +172,7 @@ A06000:009:00		On the cupboard... // for some reason there's a photo of a male i
 # NOTE placement: any day, the kitchen (Aunt's idol photo)
 A07000:000:00		Through the window I can see the garden, and the August sea spreading out beyond it...
 # NOTE placement: any day, room inspection in Grandma's room
-A07000:001:00		There are clothes and towels in here, // folded neatly... // You can tell someone who really likes things tidy // uses this room...
+A07000:001:00		There are clothes and towels in here, folded neatly... // You can tell someone who really likes things tidy uses this room...
 # NOTE placement: any day, Grandma's room
 A07000:002:00		There's a clock here. Borrow it on the sly?
 # NOTE placement: any day, Grandma's room; item "Alarm Clock" (ITEM:028:008, ITEM:008:000 "put it back in Grandma's room")
@@ -181,7 +181,7 @@ A07000:002:02		Sneak the borrowed clock back?
 A07000:002:03		I snuck the borrowed clock back where it was.
 A07000:003:00		There's an old wooden folding screen. What on earth is it used for?
 # NOTE placement: any day, Grandma's room
-A07000:004:00		There's a big book that says: // The Definitive Edition of the Enchanting Late 1950s! // Western Carnival Rockabilly Stars Photo Book!
+A07000:004:00		The Definitive Edition of the Enchanting Late 1950s! Western Carnival Rockabilly Stars Photo Book! // ...is what it says on a big book sitting here.
 # NOTE placement: any day, Grandma's room. Showa sanjuu-nendai (the Showa 30s, 1955-64) as "the late 1950s", as F08000:000:07; the Western Carnival, the 1958 rockabilly concerts; lint may warn on 1950
 A07000:005:00		For some reason, there's one more little desk... // Who used it, I wonder? Grandpa?
 # NOTE placement: any day, Grandma's room
@@ -231,7 +231,7 @@ A08200:011:01	Boku	There are pools.
 A08200:011:02	Taiyo	Huh? I don't accept that.
 A08200:013:02	Uncle	Hey, hey, you can't go bringing stuff like this into the bath...
 # NOTE placement: any night, a bath with Uncle, when Boku brings something in (the bug cage?)
-A08200:014:00	Uncle	What should I drink once I'm out of the bath? // Grown-ups have it unfair, don't they. We've got beer.
+A08200:014:00	Uncle	What should I drink once I'm out of the bath? // Grown-ups get all the breaks, huh. We've got beer.
 # NOTE placement: any night, a bath with Uncle (A08200:018)
 A08200:015:00	Uncle	Stay in the bath too long and your fingers and toes go all wrinkly, right? // When I was a kid, I thought old folks got wrinkly from long baths.
 # NOTE placement: any night, a bath with Uncle
@@ -240,24 +240,24 @@ A08200:016:00	Uncle	Aah, my sunburn really stings. // Another good bath today...
 A08200:017:00	Uncle	I don't like long baths, you know. // In quick, out quick, that's the way. // Aah, another good bath today...
 # NOTE placement: any night, a bath with Uncle; "Another good bath today" as A08200:016:00
 A08200:020:00	Boku	Big Sis, you come in on purpose when I'm in the bath, don't you?
-# NOTE placement: any night while Noa is home, a bath with her (A08200:019, A08200:026)
-A08200:020:01	Manga Big Sis	Huh? You're the one who comes in after me, pardner, // so how could I aim for that? // Coincidence, coincidence!
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), a bath with her (A08200:019, A08200:026)
+A08200:020:01	Manga Big Sis	Huh? You're the one who comes in after me, pardner, so how could I aim for that? // Coincidence, coincidence!
 # NOTE callback: "You're the one who came in after me, pardner." (A08200:026:01)
 A08200:021:00	Boku	...We end up in the bath at the same time a lot, huh.
-# NOTE placement: any night while Noa is home, a bath with her
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), a bath with her
 A08200:021:01	Manga Big Sis	Now that you mention it, yeah. How come?
 A08200:022:00	Manga Big Sis	Want me to scrub your back?
-# NOTE placement: any night while Noa is home, a bath with her
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), a bath with her
 A08200:022:01	Boku	...It's embarrassing, so no thanks.
-A08200:022:02	Manga Big Sis	Huh? You came in after me, pardner, // and now you're embarrassed? // What's up with that?
+A08200:022:02	Manga Big Sis	Huh? You came in after me, pardner, // and now you're embarrassed? What's up with that?
 A08200:023:00	Boku	I like taking baths with women.
-# NOTE placement: any night while Noa is home, a bath with her
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), a bath with her
 A08200:023:01	Manga Big Sis	You mean with your mom?
 A08200:023:03	Manga Big Sis	Say it like that, or people'll get the wrong idea.
 A08200:024:00	Boku	...Hey, Big Sis, what changes when you grow up?
-# NOTE placement: any night while Noa is home, a bath with her. Callback: adult or child (A08200:025:27-33)
-A08200:024:01	Manga Big Sis	Hmm, I don't think anything changes... // Oh, I guess you stop getting scolded // for being picky at dinner.
-A08200:024:02	Boku	...I thought it'd turn into a dirty talk, but it didn't, huh.
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), a bath with her. Callback: adult or child (A08200:025:27-33)
+A08200:024:01	Manga Big Sis	Hmm, I don't think anything changes... // Oh, I guess you stop getting scolded for being picky at dinner.
+A08200:024:02	Boku	...I thought it'd turn into dirty talk, but it didn't, huh.
 A08200:024:03	Manga Big Sis	Of course not!
 A10000:013:00		There's a pickle barrel, kind of out of season for this time of year.
 # NOTE placement: any day, the earthen-floor room (doma); callback: Aunt's winter pickles (A10000:012:00)
@@ -266,33 +266,30 @@ A10000:014:00		There are all kinds of bottles here. Take them?
 A10000:014:01		I got lots of bottles.
 A10000:014:02		There's a beer crate. But there's nothing in it right now.
 A10200:006:00	Taiyo	Heh, I found another way // to win the bug sumo tournament for sure!
-# NOTE placement: after the singles contest (Day 26 or later), the boys' room
+# NOTE placement: after the singles contest (Day 26 or later), the A10200 scene (probably the earthen-floor room at night, Mame's B03000:018:34)
 A10200:006:01	Boku	...What way?
-A10200:006:02	Taiyo	You raise baby spiders // and get them to spin webs over the ring. // Then next year's tournament'll look like // the day after a typhoon!
+A10200:006:02	Taiyo	You raise baby spiders and get them to spin webs over the ring. // Then next year's tournament'll look like the day after a typhoon!
 A10200:007:00	Taiyo	Heh, I finally thought of a way // to win the bug sumo tournament, guaranteed!
-# NOTE placement: after the singles contest (Day 26 or later), the boys' room
-A10200:007:02	Taiyo	You raise stink bugs // and unleash a deadly gas attack! // Next year's tournament'll be a bloodbath, for real!
+# NOTE placement: after the singles contest (Day 26 or later), the A10200 scene
+A10200:007:02	Taiyo	You raise stink bugs and unleash a deadly gas attack! // Next year's tournament'll be a bloodbath, for real!
 # EFFECT {G:51F} is a raw glyph cell for the first kanji of kuridasu (to unleash); the English word needs no glyph, so the tag is dropped (as A03102:011:07)
-A10200:008:00	Taiyo	Getting a good result in the singles contest, that's something. // But what's really something is the bugs, not you.
-# NOTE placement: the evening of the singles contest (Day 26), the boys' room
-A10200:008:01	Taiyo	Kiddo, you really let me down at today's tournament. // You're not my rival anymore, or anything.
-A10200:009:00	Taiyo	Kiddo, you did pretty good today. // Well, maybe it's 'cause I let my guard down, // I guess.
-# NOTE placement: the evening of a contest day (Day 25 or 26), the boys' room
-A10200:009:01	Taiyo	If you don't get a good result, // no matter how hard you tried, it doesn't count. // Today you get what that means, right?
-A10200:011:00	Taiyo	Put everybody's strength together and you can solve anything! // This time I really got that! // Oh yeah, near the locked door in the old castle, // somebody left a message that bugged me... // Did you notice it too, kiddo?
-# NOTE placement: after the pond drains (Day 21 or later), the boys' room. Callback: the 1959 message by the door (G03000:014:00), bible Callbacks
-A10200:012:00	Taiyo	Hey, kiddo, show me your homework answers. // Oh, we go to different schools, // so the homework's different...
-# NOTE placement: any day late in August, the boys' room
-A10200:013:00	Taiyo	Aw, my homework's piling up... // Oh well. // Once September comes, if I go at it like my life depends on it, // it'll work out somehow!
-# NOTE placement: any day late in August, the boys' room
-A10200:014:00	Taiyo	Usually, once summer vacation's past the 20th, // the rest feels kinda like a game that doesn't count, // but this island's a little different! // Don't you forget the bug sumo contests // on the 25th and 26th!
-# NOTE placement: Days 20 to 24, the boys' room
+A10200:009:00	Taiyo	Boku, you did pretty good today. // Well, maybe it's 'cause I let my guard down, I guess.
+# NOTE placement: the evening of a contest day (Day 25 or 26), the A10200 scene
+A10200:009:01	Taiyo	If you don't get a good result, no matter how hard you tried, it doesn't count. // Today you get what that means, right?
+A10200:011:00	Taiyo	Put everybody's strength together and you can solve anything! // This time I really got that! // Oh yeah, near the locked door in the old castle, // somebody left a message that bugged me... // Did you notice it too, Boku?
+# NOTE placement: Day 20 or later (the seven get into the castle, F24000:000, and see the message by the locked door, G03000:014:00), the A10200 scene. Callback: the 1959 message by the door (G03000:014:00), bible Callbacks
+A10200:012:00	Taiyo	Hey, Boku, show me your homework answers. // Oh, we go to different schools, so the homework's different...
+# NOTE placement: Day 17 or later, late August (the A10200 scene follows Kimiko's decision to stay, A03114:006, which its rows A10200:004 and :015 need)
+A10200:013:00	Taiyo	Aw, my homework's piling up... // Oh well. Once September comes, if I go at it like my life depends on it, // it'll work out somehow!
+# NOTE placement: Day 17 or later, late August (the A10200 scene)
+A10200:014:00	Taiyo	Usually, once summer vacation's past the 20th, // the rest feels kinda like a game that doesn't count, // but this island's a little different! // Don't you forget the bug sumo contests on the 25th and 26th!
+# NOTE placement: Days 17 to 24, before the contests (the A10200 scene)
 A10200:017:00	Taiyo	Oh yeah, how's your bug sumo lately? // Training your bugs properly?
-# NOTE placement: any day after the base is found (Day 4), before the contests, the boys' room
+# NOTE placement: Days 17 to 24, before the contests (the A10200 scene)
 A10200:018:00	Taiyo	I wanna do the bon dance drum again next year...
-# NOTE placement: after the bon dance (Day 16 or later), the boys' room
+# NOTE placement: Day 17 or later, after the bon dance (the A10200 scene)
 A10200:019:00	Boku	Huh? How come you're here?
-# NOTE placement: any day, the boys' room, Taiyo there at an odd hour
+# NOTE placement: Day 17 or later, the A10200 scene, with Taiyo somewhere Boku doesn't expect him
 A10200:019:01	Taiyo	Huh? How come you think that's weird?
 A10200:019:02	Boku	Quit copying me!
 # NOTE callback: Boku says the same to Sayuri (D04000:005:05)
@@ -301,12 +298,12 @@ A11000:001:00		On a big shelf, there are old rags and termite-killer and things.
 A11000:003:00		There's a hammer here. Sneak it out with you?
 # NOTE placement: before the bridge repair (E01000:001), the red toolbox under the stairs. Callback: Aunt notices someone used the toolbox (A03200:030:00), bible Callbacks; item "Stolen Hammer" (ITEM:028:016)
 A11000:003:01		I secretly got the hammer!
-A11000:003:02		There's a screwdriver in the red toolbox. // I thought about borrowing it, but... // I'm already borrowing the hammer, // and I'd hate to get yelled at, so I won't...
+A11000:003:02		There's a screwdriver in the red toolbox. // I thought about borrowing it, but... // I'm already borrowing the hammer, and I'd hate to get yelled at, so I won't...
 # NOTE callback: Uncle's "In the toolbox. Same place as the hammer." (A03005:010:09)
-A11000:003:03		There's a screwdriver in the toolbox. // Leave the hammer here // and sneak the screwdriver out with you?
+A11000:003:03		There's a screwdriver in the toolbox. // Leave the hammer here and sneak the screwdriver out with you?
 # NOTE placement: after Day 17 (the door on Tonari Island, A03005:010); item "Stolen Screwdriver" (ITEM:028:007)
 A11000:003:04		I put back the hammer and got the screwdriver!
-A11000:003:05		There's a hammer here. // Leave the screwdriver here // and sneak the hammer out with you?
+A11000:003:05		There's a hammer here. // Leave the screwdriver here and sneak the hammer out with you?
 A11000:003:06		I put back the screwdriver and got the hammer!
 A14000:001:00		Whose desk is this one? There are two desks in this room...
 # NOTE placement: any day, room inspection in Taiyo's room (Boku uses the other desk, B10001:001:28)
@@ -319,13 +316,13 @@ A14000:005:00		There's a stack of anime magazines whose names are three letters 
 A14200:000:00	Boku	Oh yeah, from Postal Beard, I brought a letter for you, Kimiko.
 # NOTE placement: any day after Boku takes Kimiko's letter (B17000:004:18-19), the girls' room. Item "Letter for Kimiko" (ITEM:028:025)
 A14200:000:01		I gave Kimiko the letter.
-A14200:000:02	Kimiko	Oh, th-thank you very much. // Boku, you really do // all kinds of things, don't you...
+A14200:000:02	Kimiko	Oh, th-thank you very much. // Boku, you really do all kinds of things, don't you...
 A14200:000:03	Kimiko	Thank you very much for the letter.
-A14200:001:00	Kimiko	Boku... // if you sleep with your belly button showing every night, // you'll catch a summer cold.
+A14200:001:00	Kimiko	Boku... if you sleep with your belly button showing every night, // you'll catch a summer cold.
 # NOTE placement: after Day 5, the girls' room (Noa's, which Kimiko shares)
-A14200:001:01	Boku	Kimiko, do you really // use the closet // to come and peek into our room?
+A14200:001:01	Boku	Kimiko, do you really... // use the closet to come and peek into our room?
 # NOTE callback: the shared closet (A15000:017:00), bible Callbacks
-A14200:001:02	Kimiko	Heh heh heh... // As if I'd ever do such a thing... // Heh heh heh...
+A14200:001:02	Kimiko	Heh heh heh... As if I'd ever do such a thing... // Heh heh heh...
 # NOTE fufufu, "heh heh heh" (glossary)
 A14200:002:00	Kimiko	At night, if you use that closet to go into the next room... // you can look at you boys' sleeping faces as much as you like. Heh heh heh...
 # NOTE placement: after Day 5, the girls' room
@@ -341,9 +338,10 @@ A14200:003:04	Kimiko	At night, if you use that closet to go into the next room..
 A14200:004:00	Kimiko	Did you know this room has an outrageous secret?
 # NOTE placement: after Day 5, the girls' room, before A14200:003
 A14200:004:01	Boku	What's that?
-A14200:004:02	Kimiko	Oh, you don't know. // But sadly, I... // don't have the courage to tell you...
+A14200:004:02	Kimiko	Oh, you don't know. But sadly, I... // don't have the courage to tell you...
 A14200:004:03	Boku	...What's that supposed to mean.
-A14200:005:00	Kimiko	Aww, I wish we could make up... // Oh! I said what I was thinking // right at you, Boku...
+A14200:005:00	Kimiko	Aww, I wish we could make up... // Oh! I just talked to myself out loud, right at you, Boku...
+# JOKE hitorigoto (talking to oneself) said aimed at Boku: a soliloquy to his face; kept
 # NOTE placement: after the race (Day 7) while Kimiko is still angry, the girls' room
 A14200:005:01	Kimiko	Radios are mysterious, aren't they. // How does the broadcast fly all the way here? // Or is someone inside it?
 A14200:006:00	Kimiko	Why do you come into my room? // You're not even interested in me...
@@ -361,28 +359,28 @@ A14200:008:03	Kimiko	Hey, won't you sit next to me and listen to the radio toget
 A14200:008:04	Boku	I'm fine listening from here.
 A14200:008:05	Kimiko	Oh, I see...
 A14200:010:00	Manga Big Sis	Hey, why is Tokyo's Chuo Line orange, I wonder?
-# NOTE placement: any night while Noa is home, her room
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), her room
 A14200:010:01	Boku	Why are you asking me that?
 A14200:010:02	Manga Big Sis	'Cause I watched the last episode of Lupin III.
 # NOTE 1985 reference kept (bible tone notes)
 A14200:011:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Captain Tsubasa! // But soccer's never gonna be as big // as pro baseball, I bet.
-# NOTE placement: any night while Noa is home, her room. 1985: the J.League came in 1993 (the line's own irony)
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), her room. 1985: the J.League came in 1993 (the line's own irony)
 A14200:012:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Urusei Yatsura!
-# NOTE placement: any night while Noa is home, her room
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), her room
 A14200:012:01	Boku	Oh, I love it too. // That story doesn't feel like it's about somebody else at all.
-A14200:013:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Macross, I guess. // One of the characters has a voice just like Honored Mother's. // It's set in the far, far future, // the year 2009.
-# NOTE placement: any night while Noa is home, her room
+A14200:013:00	Manga Big Sis	What kind of manga or anime do you like? // Me, Macross, I guess. // One of the characters has a voice just like Honored Mother's. // It's set in the far, far future, the year 2009.
+# NOTE placement: any night while Noa is home (Days 1 to 5 or 14 to 28, as A05200:008:00), her room
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 A14201:000:00	Boku	Big Sis, do you keep a picture diary too?
-# NOTE placement: any day while Noa is home, her room
+# NOTE placement: any day while Noa is home (Days 1 to 5 or 14 to 29), her room
 A14201:000:01	Manga Big Sis	As if.
-A15000:016:00		There are books lined up with names like // How to Draw Manga, // Studies in Animation Technique, // The Art of Living on 250 Yen a Day...
+A15000:016:00		How to Draw Manga, Studies in Animation Technique, The Art of Living on 250 Yen a Day... // There are books lined up with names like that...
 # NOTE placement: any day, room inspection in Noa's room
 A16000:001:00	Taiyo	I gotta go to bed early for the radio exercises tomorrow. // You don't stay up too late either.
 # NOTE placement: any night, the boys' room
 A16000:002:00	Taiyo	This is my room, so don't you act like you own it.
 # NOTE placement: any day, the boys' room
-A16000:002:01	Taiyo	Oh yeah, did you know // that picture diary of yours // can be split into three books: // the diary, the bug log, and the fishing log?
+A16000:002:01	Taiyo	Oh yeah, that picture diary of yours... // did you know it can be split into three books: the diary, the bug log, and the fishing log?
 # NOTE the three books (glossary enikki); the Japanese names the in-game screens too
 A16000:002:02	Boku	Huh, really.
 A16000:002:03	Taiyo	You can change it on the settings screen. It's real handy if you know, so remember it good.
@@ -395,11 +393,11 @@ A16001:000:02	Taiyo	Overslept again? // You're unbelievable...
 A16001:000:03	Boku	...Sorry.
 A16001:000:04	Taiyo	If you wanna make the radio exercises, you gotta go to bed earlier.
 A16001:000:05		In the end, nobody would even wake me up anymore...
-A16200:002:00	Taiyo	You're pretty good at bug sumo, kiddo! // I see you in a new light!
+A16200:002:00	Taiyo	You're pretty good at bug sumo, Boku! // I see you in a new light!
 # NOTE placement: the evening after a bug sumo contest (Day 10, 25 or 26). "I see you in a new light" as B19000:000:02
-A16200:002:01	Taiyo	At bug sumo, kiddo, you've gotta try harder.
+A16200:002:01	Taiyo	At bug sumo, Boku, you've gotta try harder.
 A16200:002:02	Taiyo	How come you didn't enter? // What a disappointing rival!
-A17000:000:00	Taiyo	I've made up my mind: when it counts, I come through! // Starting tomorrow, I'm starting super-tough training // for the bug sumo contest! // ...So today I've decided // to rest up good and build my strength.
+A17000:000:00	Taiyo	I've made up my mind: when it counts, I come through! // Starting tomorrow, I'm starting super-tough training for the bug sumo contest! // ...So today I'm gonna rest up good, // 'cause I've decided it's my day to build my strength.
 # NOTE placement: before the training camp (Day 20, C08000:113:00), the boys' room. Callback: "When it counts, I come through!" (B23100:001:00)
 A17000:001:00		Which do you want to look at?{n}Bug-Catching Kit{n}Picture Diary
 # NOTE placement: any day, Boku's desk. Choice: prompt row plus two options, order kept (Bug-Catching Kit, MEMO:003:001)
@@ -408,7 +406,7 @@ A17000:003:00		On Taiyo's desk, there's a figure of Superman Zazabobo Gangan...
 A17000:004:00		There's a small bookshelf. In it there's a book called Sure Win! The Way a Man Lives...
 # NOTE placement: any day, room inspection in the boys' room
 A17000:004:01		There's a small bookshelf. In it there's a book called How to Polish Yourself into a Man Girls Like...
-A17200:000:00	Taiyo	Listen, the Boys' Alliance is a man's promise, // bound by an iron bond. // Don't you lose to the girls.
+A17200:000:00	Taiyo	Listen, the Boys' Alliance is a man's promise, bound by an iron bond. // Don't you lose to the girls.
 # NOTE placement: Days 5 to 7, between the alliance's birth (A17200:001:03) and its collapse (A16200:005:06). Callback: "the Boys' Alliance's iron bond" (A03000:026:17)
 B01000:000:00	Taiyo	Kiddo, you're probably getting pretty good at swimming by now. // Heh, you're no match for me, though.
 # NOTE placement: any day, Kocchi Island Beach in the daytime
@@ -416,26 +414,26 @@ B01000:001:00	Taiyo	Before I was born, they built the steelworks across the wate
 # NOTE placement: any day, Kocchi Island Beach. Callback: Grandma on the land reclamation (B10000:007:00)
 B01000:002:00	Taiyo	This pier turns into a great fishing spot at night. // Oops, I went and gave my rival // some valuable info!
 # NOTE placement: any day, the beach by the pier
-B01000:003:00	Taiyo	I thought a shimadai was an island sea bream, // 'cause shima means island... // but it's the one with the stripes, shima stripes? // I never knew!
+B01000:003:00	Taiyo	I thought a shimadai was an island sea bream, 'cause shima means island... // but it's the one with the stripes, shima stripes? I never knew!
 # NOTE placement: any day, Kocchi Island Beach
 # JOKE shima means both "island" and "stripes"; the shimadai (young striped beakfish) is the striped one, not the island one. The Japanese word is said in the line so the double meaning reads
 B01000:004:00	Kimiko	I don't want to talk to you.
 # NOTE placement: after the race (Day 7), Kocchi Island Beach; Kimiko still angry about the shortcut. The second line (:01) after they make up (after Day 9)
 B01000:004:01	Kimiko	Is a horseshoe crab shaped like a horseshoe, I wonder? // Or like a crab after all?
 # JOKE kabutogani, "helmet crab": is it shaped like a samurai helmet or like a crab? The English name holds the same question (glossary Horseshoe Crab)
-B01000:005:00	Kimiko	Oh, people who cheated, please don't talk to me. // I don't even know myself // why I'm still angry...
+B01000:005:00	Kimiko	Oh, people who cheated, please don't talk to me. // I don't even know myself why I'm still angry...
 # NOTE placement: after the race (Day 7), Kocchi Island Beach; :01 after they make up
 B01000:005:01	Kimiko	They say horseshoe crabs used to live on this beach long ago. // I'd like to see one too...
 # NOTE callback: Grandma, "lots of horseshoe crabs died" in the reclamation (B10000:006:00)
 B01000:006:00	Kimiko	The cheating was Taiyo's idea, // so you're thinking, why is she getting along with Taiyo now? // ...Actually, that's the part I find strange too.
 # NOTE placement: after the race (Day 7), Kocchi Island Beach. Callback: "you're the one who made him cheat!" (B19000:000:03), bible Callbacks
-B01000:006:01	Kimiko	Is it true there's lots of treasure // sunk at the bottom of the sea? // I'd like to see it just once...
+B01000:006:01	Kimiko	Is it true there's lots of treasure sunk at the bottom of the sea? // I'd like to see it just once...
 # NOTE the Rubber-Monsters in the sea (C08000:167:02)
 B01000:007:00	Kimiko	I'm busy right now, so don't talk to me much. // I'm still angry, you know.
 # NOTE placement: after the race (Day 7), Kocchi Island Beach; :01 after they make up
-B01000:007:01	Kimiko	This swimsuit is pretty cute, isn't it? // It's my favorite... // What do you think, Boku?
+B01000:007:01	Kimiko	This swimsuit is pretty cute, isn't it? It's my favorite... // What do you think, Boku?
 B01201:000:00	Kayo-chan	Today was fun, wasn't it.
-# NOTE placement: Days 13 to 16 (obon), the beach in the evening
+# NOTE placement: Days 13 to 17, the beach in the evening (Kayo-chan comes for the Day 13 dinner, A03112:006:08, is still there on Day 17, A03114:006:11, and leaves on the first train of Day 18, A03006:005:02)
 B02000:002:01		I caught a hermit crab!
 # NOTE placement: any day, catching crabs on the beach (FSHL names)
 B02000:002:02		I caught a shore crab!
@@ -451,29 +449,29 @@ B02100:002:00	Taiyo	The sea in the evening has a great mood, huh? Makes you wann
 B02100:003:00	Taiyo	Wonder what's for dinner tonight? // I'm starving.
 # NOTE placement: any evening, Kocchi Island Beach
 B02100:004:00	Taiyo	Pettan and his brother seem to be hiding some secret. // What could it be?
-# NOTE placement: before the team contest (Day 25), when the brothers keep the school-roof path secret (C08002:016:30, B34001:002)
+# NOTE placement: any day after the base is found (Day 4), the beach in the evening. The secret is the brothers' own one Pettan boasts of (B05100:007:00; Junior: "was there one?"), not the school-roof path, which Taiyo knows and shows himself (B34001:002:00-04, C08000:130:03)
 B02100:005:00	Taiyo	We were just talking about how, when we were little, we used to build castles on the beach.
 # NOTE placement: any evening after Kimiko arrives, Kocchi Island Beach with Kimiko (B02100:009:02)
 B02100:006:00	Kimiko	I'm still a little angry... // But almost not anymore.
 # NOTE placement: after the race (Day 7), the beach in the evening; :01 after they make up
-B02100:006:01	Kimiko	The tree behind us is called a windmill palm, isn't it? // It looks a lot like a coconut palm. // Is it a palm tree look-alike?
+B02100:006:01	Kimiko	The tree behind us is called a windmill palm, isn't it? // It looks a lot like a coconut palm. // Is it a coconut palm look-alike?
 # NOTE shuro, the windmill palm (B11000:028:00)
 B02100:007:00	Kimiko	Even if you ask me why I'm angry, // I don't want to answer.
 # NOTE placement: after the race (Day 7), the beach in the evening; :01 and :03 after they make up
 B02100:007:01	Kimiko	Hello! // Hey, Boku, want to talk here with us?
-B02100:007:03	Kimiko	Even if you ask me why... // Don't you ever feel like that?
+B02100:007:03	Kimiko	Even if you ask me why, it's hard to say, but... // Don't you ever feel like that?
 B02100:008:00	Kimiko	...Hello. // ...What do you want with me?
 # NOTE placement: after the race (Day 7), the beach by Yoshida's in the evening; :03 after they make up
-B02100:008:01	Boku	Huh, are you still mad?
+B02100:008:01	Boku	Huh, so you're still mad after all?
 B02100:008:02	Kimiko	Even if you ask me that, I don't want to answer.
 B02100:008:03	Kimiko	This place makes you kind of hungry, doesn't it. // Is it because the smell of croquettes comes from the shop?
 B02100:009:00	Boku	Huh, are you still mad?
 # NOTE placement: after the race (Day 7), the beach in the evening; :02 after they make up
 B02100:009:01	Kimiko	Of course I am!
-B02100:009:02	Kimiko	When I was little, I built castles on the sand. // Mine were foreign castles, // but Taiyo's were Japanese castles, he says.
+B02100:009:02	Kimiko	When I was little, I built castles on the sand. // Mine were foreign castles, but Taiyo's were Japanese castles, he says.
 # NOTE callback: Taiyo's side of the same talk (B02100:005:00)
 B03200:001:00	Kimiko	I heard it from Princess Tomoko's mother... // Princess Tomoko taking part in the old castle expedition // is being kept a secret from her father, who works at the post office.
-# NOTE placement: after the castle and the pond (Day 21 or later), Kocchi Island Beach at night (B03200 is the night beach; Mame's "the seaside at night is sort of romantic", B03000:018:180). Callback: Postal Beard is relieved Tomoko "was off doing something else" (B17000:005:00), her worrier father (B03000:009:00), bible Callbacks
+# NOTE placement: after the castle trip (Day 20 or later, F24000:000), Kocchi Island Beach at night (B03200 is the night beach; Mame's "the seaside at night is sort of romantic", B03000:018:180). Callback: Postal Beard is relieved Tomoko "was off doing something else" (B17000:005:00), her worrier father (B03000:009:00), bible Callbacks
 B03200:001:02	Kimiko	Her father is quite the worrier, // so if he heard about it, he might get such a shock that he'd faint, she says...
 B03200:002:00	Kimiko	The summer sea at night gives me a kind of restless feeling in my chest. // A feeling that makes my heart flutter... // Tonight I found out clearly that it's because of you, Boku...
 # NOTE placement: any night after Kimiko arrives (Day 5 or later), the beach at night. The three B03200:002-004 lines share the first sentence word for word, as the Japanese
@@ -501,7 +499,7 @@ B05200:033:00	Pettan	Congrats! // But if all the bugs on this island had given i
 # NOTE placement: the evening of the team contest (Day 25), Yoshida's; :00-01 after a good result, :02-03 after a poor one
 B05200:033:01	Junior	That's right, that's right! Don't you forget it!
 B05200:033:02	Pettan	Heh heh... look who's sneaking in, // the guy who didn't get a single good result.
-B05200:033:03	Junior	Totally. Kiddo, you really let us down.
+B05200:033:03	Junior	Totally. Boku, you really let us down.
 B05200:034:00	Pettan	Well, the kiddo doing well at the contest // just means he was what they call a garden hose.
 # NOTE placement: the evening of the team contest (Day 25), Yoshida's; :03 "Tomorrow's the singles contest"
 # JOKE Pettan says biniiru hoosu (a vinyl garden hose) for daaku hoosu (a dark horse), and Junior corrects him (:01); English hose / horse is the same slip
@@ -646,7 +644,7 @@ B12001:008:00	Kimiko	I like graves. There's lots of green, // and they're intere
 # NOTE placement: Day 14, the grave visit, or any day after Kimiko arrives
 B13002:000:00	Uncle	A little way offshore from here there are yellowtail fish-farm rafts. // Swim out and take a look. It's quite a sight.
 # NOTE placement: any day off, Uncle fishing on the breakwater (as B13002:002); hamachi youshoku ikada (glossary)
-B13002:001:00	Uncle	The hardest thing about fishing // is tricking a timid fish into getting hooked. // In that sense, the most fun of all is chinu, I'd say. // That's black sea bream.
+B13002:001:00	Uncle	The hardest thing about fishing // is tricking a timid fish into getting hooked. // In that sense, the most fun of all has to be chinu, I'd say. // That's black sea bream.
 # NOTE placement: as B13002:000:00. Callback: "Chinu means black sea bream. They're smart fellows" (B13002:002:01)
 B15000:000:00		I got the Rubber-Monster Small Carrier!
 # NOTE placement: any day, near the post office
@@ -654,7 +652,7 @@ B16000:000:00		There's a big red postbox.
 # NOTE placement: any day, in front of the post office
 B17000:021:00		A little stream is flowing...
 # NOTE placement: any day, by the post office
-B18000:003:00	Sis	I don't like this kind of thing. // For a grave visit, I'd rather go in cherry-blossom season and bring a packed lunch.
+B18000:003:00	Sis	I don't like this kind of thing. // For a grave visit, I'd really rather go in cherry-blossom season and bring a packed lunch.
 # NOTE placement: Day 14, on the way to the grave visit (A03013:014)
 B18000:003:01	Boku	Huh? You actually said something normal for once.
 B18000:003:02	Sis	But big brother, you won't get any of my lunch. // Ee-hee-hee-hee-hee.
@@ -709,7 +707,7 @@ B23201:010:00	Mame	Tonight I went round and round dancing again, // and I got di
 # NOTE placement: the bon dance, Day 15 (the second night: "again", "after all"); :011 is Day 14
 B23201:011:00	Mame	I went round and round dancing, and got dizzy... // so tonight, no prophecies, okay?
 # NOTE placement: the bon dance, Day 14
-B24201:000:00	Sayuri	Tonight, after this, we're going down to the sea to see the lantern floating too. // The lantern floating is prettiest on the beach // in front of your uncle's house.
+B24201:000:00	Sayuri	After this tonight, go down to the sea and see the lantern floating too. // The lantern floating is prettiest on the beach // in front of your uncle's house.
 # NOTE placement: the bon dance, Day 15; :01 after Boku wins the drum showdown. Callback: Kayo-chan at the lanterns on that beach (B02201:002:01)
 B24201:000:01	Sayuri	You won! Congratulations! // Next, don't forget to go down to the sea and see the lantern floating. // The lantern floating is prettiest on the beach // in front of your uncle's house.
 B24201:001:00	Sayuri	It's been ages since I went to a bon dance. // Mayumi and her husband should've come too...
@@ -729,7 +727,7 @@ B25000:005:00		~Chapter Three~ // Hey! Who's the rude so-and-so trying to listen
 # NOTE placement: the school backstop
 B25000:006:04		~Chapter Four~ // I'm the zelkova tree that has lived in this forest for 400 years. Got a problem with that? // I'm an old-timer, as you can see, but lately, around my knees, // I've been itchy, so itchy, I can't stand it. // Hey, boy, the hollow right in front of you: // stick both your hands in there and see what's inside, would you?
 # NOTE placement: the school backstop
-B25000:007:00		~Chapter Five~ // When Michio timidly reached into the hollow, // there was the baseball Michio had been looking for. // Oh, mister, that's my ball! // What? So you're the reason I've been so grumpy and itchy! // The angry zelkova opened its big hollow wide, // and in no time at all swallowed Michio up, gulp, whole...
+B25000:007:00		~Chapter Five~ // When Michio timidly reached into the hollow, // there was the baseball Michio had been looking for. // Oh, mister, that's my ball! // What? So you're the reason I've been so grumpy and irritable! // The angry zelkova opened its big hollow wide, // and in no time at all swallowed Michio up, gulp, whole...
 # NOTE placement: the school backstop; gaburi / pakkuri, "gulp" (glossary)
 B25000:008:00		~Final Chapter~ Some time after that, // the zelkova was cut down and turned into lumber. // It became the material for the backstop fence built on the school field. // Michio's friends all say the same thing: // The green of this fence is the color of the cap of Michio, who disappeared that day. // ~The End~
 # NOTE placement: the school backstop. Callback: Kimiko's "Could it be true?" (B25000:002:00)
@@ -882,7 +880,7 @@ C08000:122:06	Taiyo	Go ahead!
 C08000:122:07	Pettan	Bugs have all kinds of abilities. // Like we were just saying, // by training them with the training gear, // you can raise each one separately. // In other words, thinking about your bug's strong points // and weak points, and using the training gear well, // is one of the tricks to training bugs.
 C08000:124:00	Taiyo	Oh yeah, our bugs that lose get put up for bug swaps. // If you don't know how, anyway, // check the notebook on the desk here.
 # NOTE placement: any day after the base is found, the secret base; the Bug Swap Notebook (glossary, MSUM:004:011)
-C08000:125:00	Pettan	Oh, kiddo, remember this. // Win ten times, and you can give your bug a name.
+C08000:125:00	Pettan	Oh, Boku, remember this. // Win ten times, and you can give your bug a name.
 # NOTE placement: any day after the base is found, the secret base (NAME:001)
 C08000:125:01	Junior	Give your bug a cool name // and love it even more! // But on this island, you can't get as many sumo bugs as you want, // so be careful when you name them.
 C08000:126:00	Taiyo	My hermit crab... // my hermit crab, said to be the strongest of all the bugs...
@@ -932,10 +930,10 @@ C08000:135:00	Junior	Say the password.
 C08000:135:01	Junior	Listen, this really is your last chance.
 C08000:135:02	Junior	{n}{n}
 # NOTE the Japanese is three rows of blank full-width spaces: the box where the round's call (AQ:nnn:004) is shown. Kept as three empty rows, no cells
-# UNSURE whether the blank rows must keep their width for the AQ text drawn into the box; check in PPSSPP
+# NOTE the quiz (fn 0x7D) copies the AQ line into this text in place before it shows, and build pads every quiz buffer to the longest AQ item (extract.pad_quiz_buffers); the blank width need not be kept (research/surfaces.md, AQ)
 C08000:135:03		Choose today's password.{n}Answer 1{n}Answer 2{n}Answer 3
 # NOTE choice: prompt row plus three options, order kept. "Answer 1-3" are placeholders: the round's three answers (AQ:nnn:001-003) are shown there. The Japanese pads each row with full-width spaces; padding dropped
-# UNSURE whether the padding sets the box width for the AQ answers; check in PPSSPP
+# NOTE dead code: the op 0x03 before the choice always jumps over it, so it never shows; it is only the buffer for AQ item 0, which build pads (research/surfaces.md, AQ), so the dropped padding cannot set a box width
 C08000:135:05	Boku	{n}{n}
 # NOTE blank box for Boku's answer (AQ:nnn:005), as C08000:135:02
 C08000:135:06	Junior	Okay! Come on in!
@@ -949,7 +947,7 @@ C08000:143:00		Which will you do?{n}Bug sumo{n}Rubber-Monster sumo
 # NOTE placement: any day, the base's sumo ring. Choice: prompt row plus two options, order kept
 C08000:144:00	Taiyo	My Super Kabuton's strong! // If you're gonna do bug sumo, make it your goal.
 # NOTE placement: any day after the base is found, the secret base
-C08000:145:00	Taiyo	I'm running out of things to teach // in my open lectures for the kiddo.
+C08000:145:00	Taiyo	I'm running out of things to teach // in my open lectures for Boku.
 # NOTE placement: after the lessons (C08000:120-157), the secret base; the diary "I finished my bug sumo lessons" (DIAC:197)
 C08000:145:01	Boku	Yeah, thanks for teaching me all sorts of things till now.
 C08000:145:02	Mame	It helped Mame too.
@@ -1000,13 +998,13 @@ C08000:159:05	Pettan	Th-that's the... // the voucher for the legendary Station 2
 C08000:159:06	Boku	...It's a voucher, so give it to me...
 C08000:159:07	Pettan	Wh-what are you saying! The nerve! // Hmm, okay, I get it. // I'm a man too, so here's the deal... // If you want it that bad, take it from me with your own strength!
 C08000:159:08	Boku	Aww, come on...
-C08000:164:00	Taiyo	Kiddo, // just banging both sides of the ring without thinking won't cut it.
+C08000:164:00	Taiyo	Boku, // just banging both sides of the ring without thinking won't cut it.
 # NOTE placement: any day after the base is found, the secret base: the Rubber-Monster sumo lessons (C08000:164-168); Practice / For Keeps as KESI:003:034-035. The diary DIAC:212-215
 C08000:164:01	Pettan	When your Rubber-Monster's about to fall, // stop banging and let it settle.
 C08000:164:02	Taiyo	And when the other guy's about to fall, you bang hard, all at once, and knock it over.
 C08000:164:03	Mame	Rubber-Monsters move toward the side you bang.
 C08000:164:04	Pettan	Yeah, that's right. Sometimes banging only the left side // to make your Rubber-Monster back up might be one way to go.
-C08000:164:05	Taiyo	And on that note, // the kiddo's Rubber-Monster sumo // has gotten pretty good, // so our open lectures on Rubber-Monsters end here.
+C08000:164:05	Taiyo	And on that note, // Boku's Rubber-Monster sumo // has gotten pretty good, // so our open lectures on Rubber-Monsters end here.
 C08000:164:06	Pettan	If we teach him any more, we'll have one more rival!
 C08000:164:08	Boku	Thank you for everything!
 C08000:165:00	Taiyo	Listen, in For Keeps mode, if you lose twice, // the losing Rubber-Monster gets taken by your opponent, // so watch out for that!
@@ -1033,7 +1031,7 @@ C08000:168:06	Taiyo	Then, into the world of Rubber-Monster sumo...
 C08000:168:07	Everyone	Let's go!
 C08001:006:00	Tomoko	Looks fun. Maybe I'll start bug sumo too. // But I can't touch bugs, so you'll have to touch them for me, Boku.
 # NOTE placement: Day 10, the preliminary at the base (C08001:014). Callback: she can't touch bugs (C08000:027:00)
-C08001:010:00	Junior	The day we've been waiting for is finally here! // ...is what big brother keeps saying since this morning.
+C08001:010:00	Junior	The day we've been waiting for is finally here! // ...is what big brother's been saying since this morning, over and over.
 # NOTE placement: Day 10, the preliminary; :01 after it. Junior's "...big brother says" (bible 2), the same frame at C08002:010 and C08003:010
 C08001:010:01	Junior	Well, it was a contest that left lots of lessons for the future... // ...is what big brother keeps saying, over and over, all high and mighty.
 C08001:011:00	Pettan	The day we've been waiting for is finally here!
@@ -1074,7 +1072,7 @@ C08001:016:27	Everyone	Hip, hip, hooray!
 # NOTE ei ei oo closing the contest: "Hip, hip, hooray!" (D-015.2; the send-off cheer E01201:000:27 is "Let's go!")
 C08002:006:09	Tomoko	I wonder if the bugs understand it's a bug sumo contest? // They don't, do they.
 # NOTE placement: Day 25, the team contest at the base
-C08002:010:00	Junior	It's finally time! // ...is what big brother keeps saying since this morning, and he's so noisy.
+C08002:010:00	Junior	It's finally time! // ...is what big brother's been saying over and over since this morning, and he's so noisy.
 # NOTE placement: Day 25, the team contest; :01 after it. Frame as C08001:010
 C08002:010:01	Junior	And so, it's over! // ...is what big brother keeps saying, over and over, and he's so noisy. // It's a real pain.
 C08002:011:00	Pettan	It's finally time!
@@ -1086,18 +1084,18 @@ C08002:013:00	Taiyo	I'm so thrilled and jittery, I can't stand it!
 # NOTE placement: Day 25, the team contest
 C08002:016:26	Taiyo	And so, our summer vacation tradition! // I declare closed // the 7th Bug Sumo Team Contest Main Tournament, hosted by the Shiomachi Pier Under-the-Bridge Base!
 # NOTE placement: Day 25, the end of the team contest (C08002:014). Title formula mirroring the opening C08002:014:00, bible Callbacks
-C08002:016:28	Taiyo	Kiddo, you did great.
+C08002:016:28	Taiyo	You did great, Boku.
 C08002:016:30	Pettan	And so, we're gonna tell you our secret.
-# NOTE callback: "the secret passage... unless he wins the main tournament" (C08000:130:03); the school roof (B34001:002:00), and Taiyo's "Pettan and his brother seem to be hiding some secret" (B02100:004:00)
+# NOTE callback: "the secret passage... unless he wins the main tournament" (C08000:130:03); the school roof (B34001:002:00)
 C08002:016:31	Boku	A secret?
 C08002:016:32	Junior	Well, just come along quietly.
 C08003:006:09	Tomoko	In the singles contest, is it the bug that gets the prize for winning? // Then it shouldn't be the singles contest, // it should be the single-bugs contest.
 # NOTE placement: Day 26, the singles contest at the base
 # JOKE kojin (one person) turned into kochuu (one bug), since the bugs fight; English: "singles" / "single-bugs" does the same job (D-009.13). Kimiko's C08003:012:00 makes the same point plainly
-C08003:010:00	Junior	"Today for sure!" ...big brother keeps saying since this morning, over and over, and he's so noisy.
+C08003:010:00	Junior	Today for sure! ...is what big brother's been saying over and over since this morning, and he's so noisy.
 # NOTE placement: Day 26, the singles contest; :01 after it. Frame as C08001:010
 C08003:010:01	Junior	With this, this summer's contests are over... // ...is what big brother keeps saying, over and over, and he's so noisy. // Now even I'm getting kind of sad...
-C08003:011:00	Pettan	Today's the day I show what I'm really made of.
+C08003:011:00	Pettan	Today for sure, I'll show what I'm really made of.
 # NOTE placement: Day 26, the singles contest; :01 after it
 C08003:011:01	Pettan	With this, this summer's contests are over...
 C08003:012:00	Kimiko	They call it the singles contest, // but the ones fighting are the bugs, aren't they.
@@ -1246,7 +1244,7 @@ F03100:000:00		This seems to be the sea on the back side of the island. Unlike t
 F04000:004:00		This seems to be the sea on the back side of the island. Unlike the inner side, it's deep... kind of scary, maybe...
 # NOTE placement: any day, the back of Tonari Island; as F03100:000:00
 F05000:001:00		The door is locked.
-# NOTE placement: Day 17 or later, Tonari Island's door that won't open (Mame's card B03000:018:81). Callback: Uncle's "only way is to take the screws out with a screwdriver" (A03005:010:05), the red toolbox (A11000:003:03), bible Callbacks
+# NOTE placement: :00-01 any day once Boku reaches Tonari Island's locked door (Mame's card B03000:018:81), before he tells the family about it (A03005:010:00, Day 17); :02 and :04-11 after that talk, with the screwdriver. Callback: Uncle's "only way is to take the screws out with a screwdriver" (A03005:010:05), the red toolbox (A11000:003:03), bible Callbacks
 F05000:001:01		I thought about using the hammer, but I didn't. // It looks like opening this needs some other tool. // Was there anything else in the toolbox at Uncle's house?
 F05000:001:02		The wood screws were super tight, so I got tired. // I'll do the rest tomorrow.
 F05000:001:04		I thought I'd use the screwdriver to take the metal fittings off.
@@ -1286,7 +1284,7 @@ G01000:019:02		But I couldn't carry any more Jet Cider...
 G01000:019:03	Boku	Too bad...
 G03000:014:00		Someone left a message written on the wall. // August 25, Showa 34 (1959). Kocchi Island Boy and Girl Detectives, seven members, made it this far...
 # NOTE placement: Day 20 or later, by the locked door in the cave under the old castle (A10200:011:00). The Showa year with its Western year for the player; lint may warn on 1959. Callback: the parents' gang of seven (C08000:011:09), Uncle's "Kocchi Island Boy Detectives" (A01200:000:02), the sepia photo (A01000:001:00), bible Callbacks; keep the mystery (bible 4.2)
-G03000:016:00		A heavy lock is on the heavy door. // Unless I find the key, this will never open...
+G03000:016:00		A sturdy lock is on the sturdy door. // Unless I find the key, this will never open...
 # NOTE placement: Day 20, the locked door under the old castle (G03000:015:01). Callback: Mame's "an actual key" (B05000:049:00)
 G05000:001:00		What on earth is this? It looks just like a drain...
 # NOTE placement: any day, Acchi Pond (where the cave water comes out, G07000:000:20-29)

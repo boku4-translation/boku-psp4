@@ -479,7 +479,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | C08000:159:07 | C08000:133:00 | "take it from me with your own strength" / Pettan hands over Station 21 |
 | F03100:000:00 | F04000:004:00 | the back-side sea line on two islands: word-identical |
 | B03200:002:00 | B03200:004:00 | Kimiko's "The summer sea at night gives me a kind of restless feeling in my chest." opener, three times |
-| C08001:010:00 | C08003:010:01 | Junior's "...is what big brother keeps saying" frame at all three contests; Pettan's own lines (C08001:011, C08002:011, C08003:011) word-identical to what Junior quotes |
+| C08001:010:00 | C08003:010:01 | Junior's "...is what big brother's been saying (since this morning, over and over)" frame at all three contests; Pettan's own lines (C08001:011, C08002:011, C08003:011) word-identical to what Junior quotes |
 | C08001:016:26 | C08003:016:26 | the closing formulas mirror the openings (C08001:014:00, C08002:014:00, C08003:014:00) |
 | B11000:012:01 | A03200:039:01 | Kimiko is moved that Boku didn't cheat and "told everyone" |
 | B10001:001:00 | B12000:009:00 | Boku reads the Shimanami nameplate / doesn't recognise the name on the family grave |
@@ -698,7 +698,8 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 ### Map script, any day part 1 (S09 B8: A01000 to B02100), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
 |---|---|---|---|
-| A01200:003:00 | the swirl of naruto fishcake in an ad looks like a typhoon on the weather map | the fishcake named in the line | kept |
+| A01200:003:00 | the swirl of naruto fishcake in an ad looks like a typhoon on the weather map | "...Nah, look closer, that's an ad for naruto, that swirly fishcake." | kept |
+| A14200:005:00 | hitorigoto: talking to herself out loud, right at Boku's face | "I just talked to myself out loud, right at you" | kept |
 | A01200:005:00 | kaigai ryokou, "a trip overseas" (literally "across the sea"): Uncle commutes by boat | "overseas trip" | kept |
 | A04200:018:02 | kankan-mushi heard as Kan Kan, the famous Ueno Zoo panda | "Kankan? Like the panda?" (kankan kept in Uncle's line) | kept |
 | A06000:006:11 | ushinoshita ("cow's tongue") sounds like beef tongue | "Its name sounds like beef tongue" | kept |
