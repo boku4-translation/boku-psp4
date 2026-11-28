@@ -79,7 +79,7 @@ The heuristic placement is often off. Lines marked "any day" are hub chatter tha
 - **Day 29:** Noa leaves; the uncle's gruff goodbye; three possible futures for her (A03000:015). Photo by the skipper, "for everyone's summer memories" (C08004:000). Farewell at the base, Boku gives the order and a speech (C08000:110).
 - **Day 30:** last prayers; Grandma: grandpa sat with you every night (A03200:014). Medal reviews (diary, insects, bottles, mon-keshi: A03200:021, A04200:009, A07200:000, B05200:029). Taiyou: "I tried hard to beat you" (A16200:001). Kimiko's tan confession (B10200:011). Farewells (B05200:000, B05200:001, B10000:004, B11000:013, D08001:006).
 - **Day 31:** last morning; Boku talks to the zashiki-warashi (A03000:014); breakfast scramble, Kimiko's "UFO!" (A03009:005).
-- **Day 32 (endings):** 25 years later. One epilogue, chosen from what Boku put his effort into (the A16200:001 choice and medals): illustrator still keeping a diary (I40000), insect doctor in Indonesia (I40001), toy-shop owner (I40002), game planner (I40003), struggling novelist (I40004), natural-food researcher who still picks up bottles (I40005), shipyard worker who fishes (I40006), Shonan businessman (I40007), shopkeeper with the same 50-yen game (I40008), ordinary salaryman (I40009), the coast reclaimed 25 km out (I40010), a city worker under a small sky (I40011). UNSURE which choice maps to I40004, I40009, I40010 and I40011.
+- **Day 32 (endings):** 25 years later. One epilogue, picked by the game from the medal levels, not from a choice ([research/endings.md](../../research/endings.md); Boku's A16200:001 line comes from his best medal separately, so the two can disagree): illustrator still keeping a diary (I40000), insect doctor in Indonesia (I40001), toy-shop owner (I40002), game planner (I40003), struggling novelist (I40004), natural-food researcher who still picks up bottles (I40005), shipyard worker who fishes (I40006), Shonan businessman (I40007), shopkeeper with the same 50-yen game (I40008), ordinary salaryman (I40009), the coast reclaimed 25 km out (I40010), a city worker under a small sky (I40011). Categories: I40000 diary, I40001 insects, I40002 Rubber-Monsters, I40003 bug sumo, I40004 passwords, I40005 bottles, I40006 fishing, I40007 suntan, I40008 50-yen game; I40009-I40011 are the fallbacks with no gold or diamond medal.
 - **Any day:** room inspections (A01000, A04000:014-016, A14000, A17000), fish cooking and the fridge (A06000:002, A06000:006), bath chat (A08200), toothbrushing, the toolbox (A11000:003), bottles and bottle sales, mon-keshi pick-ups, bug-sumo and mon-keshi lectures (C08000:120-168), passwords (C08000:135), heatstroke and food poisoning (SYS14:003-005), the uncle fetching Boku for dinner (SYS14:000).
 
 ## 4. Recurring threads and running jokes
@@ -342,7 +342,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A03013:015:10 | A03112:006:00 | "the great family gathering" |
 | A08200:019:04 | B11000:013:00 | "if you come next year" (Noa / Aunt) |
 | B10000:004:00 | B10000:004:02 | "come back next year" / "I live here" |
-| A16200:001:01 | I40000:000:00 | the effort choice decides the Day 32 epilogue |
+| A16200:001:01 | I40000:000:00 | Boku's "what I put my all into" line and the Day 32 epilogue both follow the medals (not a choice; they can disagree) |
 | A16200:001:10 | I40008:000:02 | 50-yen game / same 50-yen game in his shop |
 | A16200:001:08 | I40005:000:01 | bottles |
 | A16200:001:09 | I40007:000:00 | tan / "that deep-tanned summer" |
