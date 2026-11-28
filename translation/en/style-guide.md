@@ -10,6 +10,10 @@ Read with: the charter in [CLAUDE.md](../../CLAUDE.md) ("Translation charter"), 
 - **Adult narrator Boku** (narration boxes): past tense, soft and a little melancholy, longer sentences. Keep his "I didn't know then" foreshadowing.
 - **Each character keeps a voice** (bible, section 2): Grandma's sly old-lady rhythm, Kimiko's politeness, the skipper's grumbling, Mame's third-person "Mame knows". Show dialect by word choice and rhythm, not by spelling it out phonetically.
 - **English word order (D-016.2):** don't keep the Japanese clause order when it reads backwards. Japanese puts the reason or condition first ("So he can save me if I drown, he practices diving"); English usually leads with the main clause ("He practices diving in the bathtub, so he can save me if I'm ever drowning"). Move a page break with the clause if needed (the page count stays). Plain pronouns for plain pronouns: *oresama* is "me", not "yours truly".
+  **Model fix (B03000:009:00, owner-approved):**
+  - Before: "My father is a terrible worrier. // So he can save me right away if I ever drown in the sea, // he sometimes practices diving in the bath. // Hard to believe, isn't it."
+  - After: "My father worries way too much. // He sometimes practices diving in the bathtub, // so he can save me right away if I'm ever drowning in the sea. // Hard to believe, isn't it."
+  - What changed: the main clause leads and the purpose follows; a stiff noun phrase ("a terrible worrier") became how a kid would say it ("worries way too much"), same meaning (*shinpaishou*, a worrier by nature); "bath" became the everyday "bathtub"; "if I ever drown" became "if I'm ever drowning" (he'd save her while it happens); the four pages stay four, each still matching a Japanese page's content.
 - **Comedy timing:** keep the straight line, the twist and the deadpan reply in the same order. A punchline is short.
 - **Serious scenes** (bible, tone notes) are played straight. Never add a joke.
 

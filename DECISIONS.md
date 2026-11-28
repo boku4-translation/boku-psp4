@@ -125,7 +125,8 @@ The owner played days 1, 4, 6, 9, 14, 20, 25 and 30 of the English build from th
 | # | Topic | Ruling |
 |---|---|---|
 | D-016.1 | M2 text | Approved: "generally pretty good". The owner's line fixes are applied (C05000:001:02, B05200:056:00, B03000:009:00; A03012:005:03 with the first, same *oresama*). |
-| D-016.2 | Word order | Some lines read "backwards": they keep the Japanese clause order (reason or condition first, then the main clause). English puts the main clause first where that reads more naturally. The owner's example: "He sometimes practices diving in the bathtub, so he can save me right away if I'm ever drowning in the sea." Also avoid stiff stock phrases for plain pronouns ("yours truly" for *oresama*). |
+| D-016.2 | Word order | Some lines read "backwards": they keep the Japanese clause order (reason or condition first, then the main clause). English puts the main clause first where that reads more naturally. The owner's model fix is B03000:009:00 (worked through in the style guide, "English word order"). Also avoid stiff stock phrases for plain pronouns ("yours truly" for *oresama*). |
 | D-016.3 | "kiddo" | Kept only where someone teases Boku (the 9 rows with a `# NOTE`); elsewhere Boku-chan is "Boku" (as D-009.4). |
 | D-016.4 | Ending check | The PPSSPP check of a category ending and the fallback moves to S17 (research/endings.md "Reaching an ending in PPSSPP"). |
 | D-016.5 | Untranslated text found | Day 1: the bug-net button hint (a field-prompt texture, S12) and the Yoshida shop's menus (the "what will you do?" choice, still vertical, and the buy screen: items, prices, header, buttons), which the S05 inventory missed. The shop is a new text surface. |
+| D-016.6 | `m2-text` | Held until the shop surface (D-016.5) and the word-order pass (D-016.2) are done (S11 part 3). |
