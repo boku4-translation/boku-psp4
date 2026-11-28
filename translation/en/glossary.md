@@ -37,7 +37,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Heisuke-don | story character | old Heisuke | A03200:019:06 | ancestor in Grandma's tale; "-don" is an old folk-tale honorific. D-009.5 |
 | Mame / Kawanuma Mei | name, nickname | Mame | C10000:004:04 | "mame" = bean, "small, so everyone calls me Mame-chan". Gloss once: "Mame, 'Bean', because I'm small". Refers to herself as Mame |
 | Shiroya Tomoko / Tomoko-hime | name, nickname | label Tomoko; "Princess Tomoko" in speech | C10000:010:03 | "hime" = princess; would be "tono" (lord) if a boy (D-009.5) |
-| Pettan | nickname | Pettan | B05200:056:04 | introduced as "Pettan the pettan-pettan", "guardian god of Yoshida's shop" (C08005:001:12). Meaning of the nickname unclear (UNSURE: pettan is a flat-slap sound) |
+| Pettan | nickname | Pettan | B05200:056:04 | introduced as "Pettan the pettan-pettan", "guardian god of Yoshida's shop" (C08005:001:12). pettan is a flat-slap sound; the game never explains the nickname |
 | Junior | nickname | Junior | B05200:056:05 | in katakana in the original, English already |
 | Yoshida Shouten (owner) | label | Mr. Yoshida | B05000:032:00 | label is the shop's name. Sayuri calls him "Yoshida-kun" (B05000:058:06) |
 | Hashimoto Sayuri | name | Sayuri | D04000:001:00 | the kids secretly call her "Bijin-chan" |
@@ -50,8 +50,8 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | kuso-oyaji | insult | you old fart | C05000:023:12 | Boku to the skipper, the pair to kusogaki |
 | Ultra | dog name | Ultra | B10000:024:01 | written on the kennel (B10000:026:02) |
 | Tora-chan | dog name | Tora | B10000:026:10 | Boku's dead childhood dog, black |
-| Vivian | dog name | Vivian | D08000:011:00 | Shiroya's white dog, named by the bearded grandpa |
-| Hige no ojiichan | person | "my bearded grandpa" | D06000:000:09 | Sayuri's (or Mayumi's family's) bearded old man, dead 20 years. UNSURE whose grandfather exactly: Sayuri says "my", and Mayumi says the Shiroyas' bearded old man named the dog (D08000:011:00) |
+| Vivian | dog name | Vivian | D08000:011:00 | Shiroya's white dog, named by Mayumi's husband Postal Beard (hige no ojichan, D08000:011:00) |
+| Hige no ojiichan | person | "my bearded grandpa" | D06000:000:09 | Sayuri's bearded grandpa, dead 20 years (D04000:004:01, D06000:000:09, D09000:000:05); not Vivian's namer (that is hige no ojichan, Postal Beard, D08000:011:00) |
 | Akkun | name | Akkun | B05200:056:00 | offstage boy whose mother threw his mon-keshi into the sea |
 | Michio | story character | Michio | B25000:003:00 | boy in the Green Baseball Cap serial |
 | zashiki-warashi | folklore | zashiki-warashi, a house spirit that appears as a child | A03000:025:08 | gloss on first use. Keep the word: it is the game's mystery |

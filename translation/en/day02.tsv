@@ -106,7 +106,7 @@ A15000:011:00		Manga Big Sis was sleeping... // ...Hm? She's awfully quiet. // I
 A15000:012:00		Manga Big Sis was sleeping. // Maybe she'd been sweating, because the tip of her nose was all shiny and glistening. // Mmm, I wanted to play some kind of trick on her, anything at all! // ...I thought, but I was scared of what she'd do to get me back, // so I didn't, after all...
 # NOTE "scared she'd get me back": same idea at A15000:013:00
 A15000:013:00		Manga Big Sis was breathing softly in her sleep. // I hadn't noticed while she was awake, but her eyelashes were kind of long... // And every now and then they twitched, slowly and quietly. // I'll try pulling one! // ...I thought, but I was scared of her getting me back, so I didn't.
-A15000:014:00		Manga Big Sis was sleeping peacefully, breathing like it felt really nice... // It was the first time I'd been this close to the sleeping face of a woman who wasn't family, // so for now I decided to just stare at her. // Unlike when she's awake, she had a pretty cute face... // But when I looked closely, // the old pimple mark on her forehead // was bleeding...
+A15000:014:00		Manga Big Sis was sleeping peacefully, breathing like it felt really nice... // It was the first time I'd been this close to the sleeping face of a woman who wasn't family, // so for now I decided to just stare at her. // Unlike when she's awake, she had a pretty cute face... // But when I looked closely, the old pimple mark on her forehead // was bleeding...
 B08000:009:00	Taiyo	Yo, you made it.
 B08000:009:01	Boku	Yeah, I made it.
 B08000:009:02	Taiyo	Then let's get started. // This, believe it or not, is our shed! // There's nothing interesting in it at all.
@@ -146,9 +146,10 @@ B17000:002:00	Taiyo	You're slow!
 B17000:002:01	Boku	Am I?
 B17000:002:02	Taiyo	That thing behind me is the only post office on this island! // My friend Tomoko's dad runs it, nice and small.
 B17000:002:03	Boku	Who's Tomoko again?
-B17000:002:04	Taiyo	Eh, you'll get to know her sooner or later. // And next up is today's main event: // Yoshida's!
+B17000:002:04	Taiyo	Eh, you'll get to know her sooner or later, kiddo. // And next up is today's main event: Yoshida's!
+# NOTE kiddo for Boku-chan: Taiyo lording it over Boku on the tour, his first Boku-chan (D-009.4)
 B17000:002:05	Boku	Hey, why are we watching from so far away?
-B17000:002:06	Taiyo	Shh, you're too loud! // Listen, when you don't have any business here, // try not to come near this place much.
+B17000:002:06	Taiyo	Shh, you're too loud! // Listen, when you don't have any business here, try not to come near this place much.
 B17000:002:08	Taiyo	Uh, um, well... // once in a while, Yoshida's gets in a really rare Rubber-Monster, // but listen, don't you dare find one or buy one before I do! // So you can't come near it.
 B17000:002:09	Boku	...That sounds like you'd be in trouble // if I bought a Rubber-Monster.
 # NOTE pattern as B08000:009:13
@@ -162,14 +163,13 @@ B17000:002:14	Boku	No way.
 B17000:002:15	Taiyo	Can too!
 B17000:002:16	Boku	No waaay!
 B17000:002:17		Our rivalry grew and grew...
-B17000:002:18	Taiyo	Fine, whatever! // Listen, you, mess with me too much // and you'll be sailing into the Age of Great Regrets!
+B17000:002:18	Taiyo	Fine, whatever! // Listen, you, mess with me too much and you'll be sailing into the Age of Great Regrets!
 # JOKE daikoukai jidai, "the Age of Great Voyages" (the Age of Discovery), with koukai (voyage) swapped for its homophone koukai (regret). English keeps the sailing frame so "the Age of Great Regrets" echoes the history-book name
 B17000:002:19	Boku	You're the scaredy-cat, scaredy-caterpillar! A crybaby stung by a...
 # JOKE yowamushi kemushi, the rhyming kids' taunt (weakling, caterpillar), kept as scaredy-cat / scaredy-caterpillar; then the proverb nakittsura ni hachi (a bee on a crying face: one trouble on top of another), finished by the choice B17000:002:20
 B17000:002:20		A!{n}Bee!{n}Bee Gees!
 # NOTE choice (preset 14): three options, order kept; the replies are :21 (What's that?), :22 (not scared of a bee), :23 (impressed)
 # JOKE the Japanese options are nana (seven), hachi (eight, also "bee", the proverb's answer) and Ukkari Hachibei (a bumbling sidekick in the period drama Mito Komon, a silly stretch of hachi). English keeps the run-up (A before B), the real answer (Bee) and a silly stretch of it (the Bee Gees, period-right for 1985)
-# UNSURE whether the three replies :21-:23 follow the option order (read so here)
 B17000:002:21	Taiyo	What's that supposed to be?
 B17000:002:22	Taiyo	Heh, I'm not scared!
 B17000:002:23	Taiyo	Oh, not bad!
@@ -178,7 +178,7 @@ B17000:016:00	Postal Beard	Ahh, busy, busy again today. // It's not "raining cat
 # JOKE he reaches for neko no te mo karitai (so busy you'd borrow a cat's paws) and lands on other animal sayings, neko ni koban (gold coins to a cat) and buta ni shinju (pearls before swine). English: wrong animal sayings, the right one (busy as a bee) never comes. Callback: his proverb mix-ups (B17000:014:00)
 B17000:017:00	Boku	Is post office work hard?
 B17000:017:01	Postal Beard	Yes, I can't even take New Year's off.
-B17000:018:00	Postal Beard	I hear you're looking for the suigun maps? // Then there might be a hint inside our storehouse. // Oh, keep what I just said a secret from Mr. Shimanami, okay?
+B17000:018:00	Postal Beard	I hear you're looking for the suigun maps? // Then there might be a hint inside our storehouse. // Oh, keep what I just said a secret from your uncle, okay?
 B17000:019:00	Boku	Mister, that's a really fancy beard.
 B17000:019:01	Postal Beard	This is the mark of a man who lives on Acchi Island. // On Acchi Island, there's a rule that the men grow beards.
 # NOTE callback: Uncle's beard custom (A03102:011:08)
@@ -200,12 +200,12 @@ D02000:000:01	Boku	S, A, F, E, T, Y... F, I, R, S, T... // ...what does that say
 D02000:000:02	Boku	What's this?
 D02000:000:03	Boku	Once you're in the sea, there doesn't seem to be anywhere to climb back out.
 D02000:000:04		From that field, past the tin roof of the old shipyard, // I could see all the way to around Ogo Station across the sea, // and a pleasant summer wind rustled through the sunlight.
-# UNSURE the reading of Ogo (glossary)
+# UNSURE the reading of Ogo (glossary): the pack never gives a reading for the town's two kanji, so the whole-game read cannot settle it; Ogo stands until a source does
 D02000:001:00	Uncle	Oh, what're you doing here?
 D02000:001:01	Boku	I came!
 D02000:001:02	Uncle	Don't "I came" me. It's dangerous.
 D02000:001:03	Boku	Is this your company, Uncle?
-D02000:001:04	Uncle	That's right. A shipyard is a factory that builds ships. // It's dangerous to come in here, // see, it says Safety First right there.
+D02000:001:04	Uncle	That's right. A shipyard is a factory that builds ships. It's dangerous to come in here. // See, it says Safety First right there.
 D02000:001:05	Boku	So that's how it is.
 D02000:001:06	Uncle	Yeah. Anyway, it's dangerous, // so don't come in here.
 D02000:001:07	Boku	Okay, I finally know the right answer.
@@ -219,22 +219,22 @@ D04000:001:02	Sayuri	That's just how grown-up women are.
 D04000:002:00	Sayuri	Are your uncle and aunt at the Shimanamis' doing well?
 D04000:002:01	Boku	Yeah, they're fine!
 D04000:003:00	Boku	Why did your family move away, big sister?
-D04000:003:01	Sayuri	My father's company let a lot of people go.
+D04000:003:01	Sayuri	My father's company carried out a workforce reduction.
 D04000:003:02	Boku	...?
 D04000:004:00	Boku	Hey, is your bearded grandpa doing okay?
-D04000:004:01	Sayuri	My bearded grandpa died twenty years ago now.
+D04000:004:01	Sayuri	My bearded grandpa died 20 years ago now.
 # NOTE callback: she still quotes him (D06000:000:09, D09000:000:05)
 D04000:005:00	Sayuri	Hello. We really did meet again.
 # NOTE callback: her promise at the first meeting (D09002:001:19)
 D04000:005:02	Sayuri	I said I'd show you around, didn't I? // Then, introductions first.
-D04000:005:03	Boku	Okay. // I'm Boku. Everyone calls me Boku. // I'm an elementary-school kid at a city school, // and just for summer vacation I'm staying at my uncle's.
-D04000:005:04	Sayuri	I'm Sayuri Hashimoto. Everyone calls me Sayuri. // I'm an editor at a publisher in the city, // and just for summer vacation I'm freeloading at the Shiroyas' up the hill.
+D04000:005:03	Boku	Okay. // I'm Boku. Everyone calls me Boku. I'm an elementary-school kid at a city school, // and just for summer vacation I'm staying at my uncle's.
+D04000:005:04	Sayuri	I'm Sayuri Hashimoto. Everyone calls me Sayuri. // I'm an editor at a publisher in the city, and just for summer vacation I'm freeloading at the Shiroyas' up the hill.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
 # NOTE she copies Boku's introduction line for line; :05 calls it out
 D04000:005:05	Boku	Quit copying me!
 D04000:005:06	Sayuri	Hee hee, sorry.
 D04000:005:07	Boku	Hey, that roof I can see over there, is that the shipyard?
-D04000:005:08	Sayuri	That's right. // My father used to work there, long ago. // I love this field.
+D04000:005:08	Sayuri	That's right. My father used to work there, long ago. // I love this field.
 D04000:005:10	Sayuri	Because I always played here when I was little. // Oh, and liking a field doesn't need a reason.
 # NOTE callback: "liking a field doesn't need a reason" again at A03000:016:25; same words
 D04000:005:11	Sayuri	Past that forest we came through, there's also a little shrine and a cape.
@@ -242,23 +242,23 @@ D04000:005:11	Sayuri	Past that forest we came through, there's also a little shr
 D06000:000:00	Sayuri	Okay, time for a social studies lesson. // Did you know it doesn't rain much around here?
 D06000:000:01	Boku	I didn't. Huh, really?
 D06000:000:02	Sayuri	That's why we make ponds like this one and store up the rainwater.
-D06000:000:03	Boku	Uh-huh. // So what do you do with the water? // Swim in it?
+D06000:000:03	Boku	Uh-huh. So what do you do with the water? // Swim in it?
 D06000:000:04	Sayuri	Bzzt! It's for when there's a fire.
 D06000:000:05	Boku	Oh, I get it. If you're in the pond, you won't get burned.
 D06000:000:06	Sayuri	Hmm, that's not quite it, but... close enough.
-D06000:000:07	Sayuri	This pond has a long, proud history. // They say it was made back in the Warring States period, // when the suigun built their castle on the next island.
+D06000:000:07	Sayuri	This pond has a long, proud history. // They say it was made back in the Warring States period, when the suigun built their castle on the next island.
 D06000:000:08	Boku	Why does a castle on the next island have anything to do with this pond?
 D06000:000:09	Sayuri	Right, it's a mystery, isn't it. // But that's what my bearded grandpa said.
 # NOTE "my bearded grandpa said so" tag, same at D09000:000:05 (glossary)
 D08000:010:00	Mayumi	I sweep, every single day. // The garden at this house is so big, it's a lot of work.
-D08000:011:00	Mayumi	Our dog's name is Vivian. // The bearded old fellow of this house gave her that name.
-# UNSURE whose bearded old man this is (glossary, Hige no ojiichan)
+D08000:011:00	Mayumi	Our dog's name is Vivian. // The bearded man of this house gave her that name.
+# NOTE hige no ojichan (not ojiichan): her husband, Postal Beard, as at D08000:013:00 and :014:00; Sayuri's dead bearded grandpa (D04000:004:01) is someone else
 D08000:012:00	Mayumi	Sometimes a black dog comes into our garden. // I wonder whose dog that is?
 # NOTE callback: Ultra is the puppies' father (A03000:016:19)
 D08000:013:00	Mayumi	Have you met the bearded man at the post office? // That's my husband.
 D08000:014:00	Mayumi	My family were the lords who ruled this island, long ago. // My husband's family were our retainers, // but we got married and ended up together.
 # NOTE callback: Postal Beard's "yes, Princess" (D08000:003:00)
-D08000:015:00	Woman in Kimono	Oh, you're a kid I don't see on these islands. // But from the look of you... // the son of the third son of the Shimanamis, // the house by the swimming beach on Kocchi Island?
+D08000:015:00	Woman in Kimono	Oh, you're a kid I don't see on these islands. // But from the look of you... from the house by the swimming beach on Kocchi Island, // the son of the third son of the Shimanamis?
 # NOTE callback: Boku's family is the youngest brother's (A03104:005:03)
 D08000:015:01	Boku	Is that right or wrong?
 D08000:015:02	Woman in Kimono	Probably right. Your face is the spitting image.
@@ -279,12 +279,12 @@ D09000:000:00	Boku	Hey, can I pick these mikan tangerines and eat them?
 D09000:000:01	Sayuri	Huh? A few would be okay, but let's not right now.
 D09000:000:03	Sayuri	Because these are mikan you eat in winter. // What month is it now?
 D09000:000:04	Boku	Um... August. // If you eat them now, do they still not have any vitamins?
-D09000:000:05	Sayuri	They might have a little, // but they're not tasty yet. // Anyway, that's what my bearded grandpa said.
+D09000:000:05	Sayuri	They might have a little, but they're not tasty yet. // Anyway, that's what my bearded grandpa said.
 D09000:000:07	Sayuri	Hey, you said you're staying at your uncle's. Whereabouts?
 D09000:000:08	Boku	On Kocchi Island over there, by the swimming beach. // ...Can you see it from here?
 D09000:000:09	Sayuri	The Shimanamis'?
 D09000:000:10	Boku	Oh, bingo!
-D09000:000:11	Sayuri	Well! If it's that house, // I know your uncle and your aunt too. // Until I changed schools in junior high, we played together every day.
+D09000:000:11	Sayuri	Well! If it's that house, I know your uncle and your aunt too. // Until I changed schools in junior high, we played together every day.
 D09000:000:13	Sayuri	Well then, that's the end of our Almost-All-Around-the-Island Tour.
 D09000:000:14	Sayuri	Past that forest we came through, there's also a little shrine and a cape. // Today was fun, wasn't it.
 D09000:000:15	Boku	Yeah, for me too. Thank you, big sister.
@@ -312,7 +312,7 @@ D09002:001:19	Sayuri	If we meet again, I'll show you around this island then. //
 D09002:001:20	Sayuri	Today big sister has some errands, so I can't, though.
 D13000:000:00	Boku	Ah, what's that gi-normous bridge over there?
 D13000:000:01	Sayuri	I don't know the names of the bridges one by one, // but all the bridges here link up, and all together they're called the Strait Bridge. // This side is Honshu, and that side is Shikoku...
-D13000:000:02	Boku	Uh-huh, but it goes over this island, // and if it's waaay up in the sky like that, // the people on this island can't use it.
+D13000:000:02	Boku	Uh-huh, but it goes over this island, // and if it's waaay up in the sky like that, the people on this island can't use it.
 D13000:000:03	Sayuri	Yes, that's true.
 D13000:000:04	Sayuri	That flower blooming past the bushes, // it's pretty, isn't it?
 D13000:000:05	Boku	Is it?

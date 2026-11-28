@@ -40,7 +40,7 @@ Speaker label = the Japanese speaker cell, romanized. English labels follow the 
 | **Postal Beard** (Tomoko's father) | Yuubin Hige (first Yuubinkyoku no ojisan, B17000:020) | Postal Beard | postmaster, Mayumi's husband | worrier (practises diving in the bath to rescue Tomoko, B03000:009), forgetful with proverbs | polite and warm; Boku secretly nicknames him (B17000:020:06), and the label changes at that moment |
 | **Nanajuugo** (No. 75) | Nanajuugo (first nazo no ossan, H06000:000) | Seventy-Five | ferry skipper of the No. 75 boat, lives alone behind the house | grumpy-funny sparring partner; lost family in the war's last August; blows the ship's whistle at the lantern floating | calls Boku *kusogaki* ("brat"), catchphrase *hara no tatsu gaki da na* ("what an infuriating brat"); "sailors get up early" |
 | **Ultra** | Ultra (also inu) | Ultra | the uncle's black dog | reminds Boku of Tora-chan; fathers Vivian's puppies | barks |
-| **Vivian** | shiroi inu | Vivian (white dog) | Shiroya family's white dog | "clever" dog who fails arithmetic (D08000:016-018) | barks |
+| **Vivian** | shiroi inu | Vivian (white dog) | Shiroya family's white dog, named by Postal Beard (D08000:011:00) | "clever" dog who fails arithmetic (D08000:016-018) | barks |
 | **The unseen voice** | (blank) | (blank) | answers Boku on the last morning (A03000:014:03, :05) | the zashiki-warashi, or the house itself (UNSURE) | short, kind questions |
 | **In stories / memory** | none | none | Heisuke-don (Grandma's ancestor tale), Michio (the Green Baseball Cap serial), Tora-chan (Boku's dead childhood dog), Akkun (boy whose mon-keshi were thrown into the sea), Yoshida's absent wife (C01000:001, C01000:005; UNSURE whether dead or separated) | | |
 
@@ -505,7 +505,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAL:001:029, DIAC:046, DIAC:356, DIAC:666, DIAS:029; map A06000:006 | The filefish's Japanese name, umazura, literally means "horse face"; the diary and Aunt's cooking joke about it, and it sounds like umai ("tasty") | Keep "Horse-face Filefish" everywhere (locked); the tasty pun becomes "mare-velous" | adapted (locked) |
 | DIAC:089, DIAC:399; map D09002:001:13-14 | Boku hears "publisher" as a bakery for goats | "pudding for goats" (Boku hears "publishing" as "pudding") | adapted |
 | DIAC:181, DIAC:182, DIAC:455 | Boku writes sayonara as sayo-onara (a fart) by mistake | "Fartwell"; the farewells around it say "Farewell" so the slip reads | adapted |
-| DIAC:419 | Boku mixes up keiki (economy) and keeki (cake) | recession / recess | adapted |
+| DIAC:419 | Boku mixes up keiki (economy) and keeki (cake); setup A03003:009:05-06 (recession / "It never came out of one") | recession / recess | adapted |
 
 ### Map script, Day 1 (S09 B1), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

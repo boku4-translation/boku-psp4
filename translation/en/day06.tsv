@@ -37,11 +37,11 @@ A03006:006:10	Uncle	Hmph. Fine feathers make fine birds, huh.
 # NOTE mago ni mo ishou (even a packhorse driver looks fine in good clothes): the English proverb with the same meaning
 A03006:006:11	Grandma	That's my line.
 # JOKE Grandma claims the proverb as hers to say (the old lady's job); kept literal
-A03107:007:00	Grandma	This year it's been forty years since the end of the war, hasn't it.
+A03107:007:00	Grandma	This year it's already been 40 years since the end of the war, hasn't it.
 A03107:007:01	Boku	The end of the war?
 A03107:007:02	Aunt	It means when the war ended. // Past Ogo, there's a great big city, // and a little before the war ended, // an atomic bomb fell there.
 # NOTE serious scene (bible tone notes): played straight. The city is Hiroshima (A07200:019:00)
-# UNSURE the reading of Ogo (glossary)
+# UNSURE the reading of Ogo (glossary): the pack never gives a reading for the town's two kanji, so the whole-game read cannot settle it; Ogo stands until a source does
 A03107:007:03	Kimiko	An awful lot of people died.
 A03107:007:04	Aunt	That's right, it's where your mother's from, isn't it, Kimiko.
 A03107:007:05	Uncle	The shipyard on Acchi Island was targeted by planes again and again, // and lots of people died, even the students working there. // From the end of that year, instead of the 108 temple bells on New Year's Eve, // the ships started sounding their whistles 108 times.
@@ -52,7 +52,7 @@ A03200:035:00	Aunt	What should I make tomorrow? // Oh, if you catch any fish, do
 # NOTE same instruction as A06200:010:00
 A03200:036:00	Aunt	At our house, we listen to the radio at night instead of watching TV.
 A03200:037:00	Aunt	Aah, I really should keep the household accounts properly. // I just can never keep it up...
-A05000:007:00	Grandma	No matter how much you want to win a race, // cheating is no good. // Understand?
+A05000:007:00	Grandma	No matter how much you want to win a race, cheating is no good. // Understand?
 A05000:007:01	Grandma	Losing a race to a girl? How feeble.
 A05000:008:00	Grandma	Lots of ships coming and going on the Inland Sea again today.
 A05000:009:00	Boku	Hey, what's that net-looking thing stretched over the garden?
@@ -63,8 +63,8 @@ A05000:010:01	Boku	Huh, really.
 A07200:016:00	Grandma	Even if you win a race by cheating, // nothing good comes of it at all.
 A07200:016:01	Grandma	Losing the race to Kimiko // means you need to toughen up your body a bit more.
 A07200:017:00	Grandma	When you get old, you get sleepy early, // but then you wake up awfully early in the morning. // Funny, isn't it.
-A07200:018:00	Grandma	When I write or read a book, it's hard without my glasses. // Or so I've been saying // for twenty years now.
-A07200:019:00	Grandma	The 6th was Hiroshima, // the 9th, Nagasaki... // Forty years have passed since then...
+A07200:018:00	Grandma	When I'm writing something or reading a book, it's hard without my glasses. // Or so I've been saying for 20 years now.
+A07200:019:00	Grandma	The 6th was Hiroshima, the 9th, Nagasaki... // It's been 40 whole years since then...
 # NOTE serious (bible tone notes); dates as digits (style guide)
 B05000:040:00	Tomoko	I hear you won the race. // Impressive. // Most people wouldn't go as far as cheating to win, though.
 B05000:040:01	Tomoko	I hear you raced Kimiko and lost. // Maybe even I could beat you, Boku?
@@ -89,7 +89,7 @@ B05200:021:12	Boku	Yeah, they give me a hard time every day.
 B05200:021:13	Mr. Yoshida	Heh, so you're already close enough to joke about it.
 # NOTE Boku's "lie vs joke" thread (B10000:023:04): adults note he can joke
 B05200:022:11	Mr. Yoshida	Say, have you tried night fishing yet? // You can catch all kinds of fish right on the beach in front of the shop.
-B05200:023:11	Mr. Yoshida	On the Inland Sea, the waves are quiet. // Go down to the water's edge later and have a listen.
+B05200:023:11	Mr. Yoshida	On the Inland Sea, the waves make a quiet sound. // Go down to the water's edge later and have a listen.
 B05200:023:12	Boku	Okay, got it, mister.
 B05200:048:00	Pettan	Ooh, here comes the guy who won the race!
 B05200:048:01	Junior	He cheated, they say.
@@ -97,7 +97,7 @@ B05200:048:02	Pettan	Ooh, here comes the guy who lost a race to a girl.
 B05200:048:03	Junior	Is Kimiko really that fast?
 B05200:049:00	Pettan	Our shop sure gets hardly any customers at night...
 B05200:049:01	Junior	I think it gets hardly any in the daytime too.
-B05200:050:00	Pettan	Listen. // While Pop's not looking, // let's change the game's high score!
+B05200:050:00	Pettan	Listen, while Pop's not looking, // let's change the game's high score!
 B05200:050:01	Junior	Whether Pop's looking or not, // getting a high score is just as hard...
 B05200:051:00	Pettan	It's been pretty hot lately, even at night.
 B05200:051:01	Junior	Why not go for a swim in the sea?
@@ -106,7 +106,7 @@ B05200:051:02	Pettan	I keep telling you, your big brother can't swim!
 B08000:010:04	Taiyo	You're slow.
 # NOTE as B17000:002:00, the Day 2 tour
 B08000:010:05	Kimiko	Please show me around!
-B08000:010:06	Taiyo	Then let's start the tour. // This is our shed! // There's nothing interesting in it at all, nothing whatsoever.
+B08000:010:06	Taiyo	Then let's start the tour. This is our shed! // There's nothing interesting in it at all, nothing whatsoever.
 # NOTE same tour patter as Day 2 (B08000:009:02)
 B08000:010:07	Kimiko	Uh-huh, uh-huh.
 B08000:010:08	Taiyo	If you walk straight down this road, // you get to Shiomachi Pier, where you got off the bus yesterday. // For various reasons, you can't look under the bridge, // and I don't really recommend going there either.
@@ -136,7 +136,7 @@ B11000:023:00	Aunt	Oh, before obon I have to get out the yukata, the summer kimo
 # NOTE first yukata in play order: in-line gloss (glossary); bare at A03000:024:02
 B21200:012:00	Boku	Come out, Seventy-Five!
 B21200:012:01	Boku	Hey, is the mikan orchard out back yours, old man?
-B21200:012:02	Seventy-Five	That's right. // Listen, don't you steal any. // Those are mikan we ship in winter. // Eat 'em in summer and they still taste awful.
+B21200:012:02	Seventy-Five	That's right. Listen, don't you steal any. // Those are mikan we ship in winter. // Eat 'em in summer and they still taste awful.
 # NOTE callback: Sayuri's "these are mikan you eat in winter" (D09000:000:03); the mikan thief thread (B21200:005, B21200:006)
 B21200:013:01	Seventy-Five	I was napping in the yard just now and got bitten by mosquitoes. // See, my face is all swollen, right?
 B21200:013:02	Boku	Huh? It looks the same as always.
@@ -144,7 +144,7 @@ B21200:013:03	Seventy-Five	Why, you... What an infuriating brat!
 # NOTE stock line "What an infuriating brat!" (glossary, D-009.8)
 B21200:014:01	Seventy-Five	Your house has been kind of lively lately.
 B21200:014:02	Boku	'Cause Kimiko's here.
-B21200:014:03	Seventy-Five	Huh. // Lively's nice. // Well, good night!
+B21200:014:03	Seventy-Five	Huh. Lively's nice. // Well, good night!
 B21200:014:04	Boku	Good night!
 B21200:015:01	Seventy-Five	Hey, hey. I'm going to bed now, so keep it down.
 B21200:015:02	Boku	Huh? A grown-up goes to bed this early?
@@ -157,7 +157,7 @@ B21200:016:02	Boku	Thought I couldn't figure it out?
 B21200:016:03	Seventy-Five	Yeah. Not someone like you.
 B21200:016:04	Seventy-Five	Anyway, it's nice, your house having so many relatives and family.
 B21200:016:05	Boku	What do you mean?
-B21200:016:06	Seventy-Five	My place is about as big as yours, // but I'm always alone. All by myself. // Even when I fart, alone. // I stare at my hand... the fart I caught.
+B21200:016:06	Seventy-Five	My place is about as big as yours, // but I'm always alone. All by myself. // Even when I fart, alone. I stare at my hand... the fart I caught.
 # JOKE parodies two famous verses, Ozaki Hosai's "even when I cough, alone" and Ishikawa Takuboku's "I stare at my hands", ending on nigirippe (a fart caught in the hand). English keeps the poem shape with the fart in it; the loneliness underneath is played straight (bible tone notes)
 B21200:016:07	Boku	Why are you alone?
 B21200:016:08	Seventy-Five	'Cause I haven't got a soul in the world, that's why.
@@ -189,7 +189,7 @@ C05000:023:11	Seventy-Five	Come visit my place at night. // 'Course, I won't be 
 C05000:023:12	Boku	Okay, got it, you old fart.
 # NOTE kuso-oyaji, the pair to his kusogaki ("brat"); "old fart" keeps it rude but fond, and fits his fart poem (B21200:016:06)
 C05000:023:13	Seventy-Five	Honestly, talking to you makes my guts boil, you little brat.
-C05000:023:14		At that time, I forgot to ask Seventy-Five where his house was... // But oh well. // At night I'd just peek into the houses one by one. // That's what I thought.
+C05000:023:14		At that time, I forgot to ask Seventy-Five where his house was... // But oh well. At night I'd just peek into the houses one by one. // That's what I thought.
 # NOTE callback: Boku finds the house (B21200:016:00)
 C08000:053:00	Junior	We're in special training right now. // Huh? Did my brother say the same thing?
 # NOTE pair: Pettan's C08000:080:00, same first sentence
@@ -202,7 +202,7 @@ C08000:077:00	Pettan	"Team contest preliminary" is a half-baked name, // but in 
 C08000:078:00	Pettan	"Team contest preliminary" sure is a half-baked name. // We're now taking suggestions for a cool name!
 C08000:079:00	Pettan	I'm raising a secret weapon. // Huh? It was a secret, and I went and said it.
 C08000:080:00	Pettan	We're in special training right now.
-C08000:114:00	Pettan	As of today, we, the Yoshida brothers, // have entered training camp in the daytime, // here at the Under-the-Bridge Base, Shiomachi Pier! // This is because we heard a rumor // that a bug sumo team contest preliminary will be held on the 10th of this month!
+C08000:114:00	Pettan	As of today, we, the Yoshida brothers, during the daytime, // have entered training camp here at the Under-the-Bridge Base, Shiomachi Pier! // This is because on the 10th of this month there will be a bug sumo team contest preliminary, // or so the rumor that reached our ears says!
 # NOTE gasshuku, "training camp" (glossary); the diary's DIAC:184, 494
 C08000:114:01	Pettan	Is that true?
 C08000:114:02	Taiyo	Heh! Well, if you found out, can't be helped. // I'm thinking we'll run the team contest as a tournament.

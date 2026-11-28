@@ -4,9 +4,10 @@ A03003:009:01	Taiyo	Tch, dumb luck, dumb luck.
 A03003:009:02	Aunt	When your uncle and the rest of us were kids, we were interested too, // and we all went treasure hunting together. // But no matter who tries, partway through they just can't figure it out.
 A03003:009:03	Taiyo	Then wouldn't it be faster if the grown-ups looked?
 A03003:009:04	Uncle	I don't have that kind of energy anymore.
-A03003:009:05	Aunt	Is business at the shipyard bad again?
+A03003:009:05	Aunt	Is the shipyard in a recession again?
+# NOTE callback: keiki (business conditions) set up as "recession" so the diary slip recession / recess lands (DIAC:419, bible 7)
 # NOTE koujou (factory) means the shipyard here (D02000:001:04)
-A03003:009:06	Uncle	It's always bad.
+A03003:009:06	Uncle	It never came out of one.
 A03105:006:00	Boku	I flipped up a board over the creek and caught a bug in the water!
 A03105:006:01	Taiyo	Ooh, nice one.
 A03105:006:02	Boku	But I didn't have anything to put it in, so I let it go right away...
