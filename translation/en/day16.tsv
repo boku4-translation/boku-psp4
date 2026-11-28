@@ -47,23 +47,9 @@ A03012:005:11	Uncle	The fellow at Shiomachi Pier.
 # NOTE shiomachi sanbashi sa: Uncle names the skipper by his pier, as at A03007:005:00 (glossary, Shiomachi Pier)
 A03012:005:12	Boku	Seventy-Five?
 A03012:005:13	Uncle	Yeah, that's right.
-A03200:010:00	Kayo-chan	Auntie's going home tomorrow. // Next time we meet, call me Kayo-chan, okay?
-# NOTE placement: Kimiko's family leaves on the first train of Day 18 (A03006:005), so "tomorrow" is Day 17 evening; move to day17 requested in S11 (also A03200:012, A03200:013, A04200:007)
-# NOTE callback: "Call me Kayo-chan, the way my friends do" (A04201:001:02)
-# JOKE she calls herself obachan (auntie) and in the same breath asks to be called the cute Kayo-chan; "Auntie's" keeps the contrast
-A03200:010:01	Boku	Okay, got it, Kayo-chan!
-A03200:011:00	Kayo-chan	I hear you're trying to solve the mystery of the old pirates?
-A03200:011:01	Boku	They're not pirates, they're suigun. That's what Uncle says.
-# NOTE callback: Uncle's "they're not pirates! Call them suigun!" (A03200:046:09)
-A03200:011:02	Kayo-chan	Oh, that's just what my husband says.
-A03200:012:00	Uncle No. 2	Your uncle's going home tomorrow. // You must remember my name by now, surely?
-# NOTE running gag: nobody remembers his name (bible 2); A03200:013:00 asks the same question
-A03200:012:01	Boku	...What was it again?
-A03200:013:00	Uncle No. 2	Do you remember my name?
 A03200:027:00	Aunt	When I was a kid, relatives all getting together like this // was so much fun.
 A03200:028:00	Aunt	Boku, your dad and mom went home ahead of you, // but aren't you lonely?
 # NOTE Aunt says otousan, okaasan, "your dad and mom", as A03106:006:04
-A04200:007:00	Grandma	Tomorrow, Kayo-chan and the others go home... // It'll be lonely, won't it.
 A04200:008:00	Grandma	Maybe I ate a bit too much dinner...
 A04200:010:00	Boku	Hey, how many suigun maps were there altogether?
 A04200:010:01	Uncle	Five. // This is important, so don't you forget it.
@@ -79,11 +65,7 @@ A10200:003:01	Boku	...What are you talking about?
 A10200:003:02	Kimiko	The leftover ohagi, the sweet rice balls.
 # NOTE ohagi: first use in dialogue, in-line gloss (glossary)
 # JOKE Noa's grand "inheritance" talk is about leftover sweets; kept
-A10200:004:00	Boku	Hey, Kimiko... // didn't you really want to go home with your mom?
-A10200:004:01	Kimiko	Yes, but... I've already decided, so it's all right.
-# NOTE placement: she decides to stay at A03114:006 (Day 17 dinner), so this row is Day 17 night or later; move to day17 requested in S11 (also A10200:015:00)
 A10200:005:00	Kimiko	This year's obon was quite fun, wasn't it.
-A10200:015:00	Taiyo	Kimiko... // good thing you didn't end up going home.
 A10200:016:00	Taiyo	Boku, if you slack off too much, // you won't do well at the bug sumo contest on the 25th.
 B03000:002:00	Tomoko	The other night was so sudden, it startled me... // Running into you in a place like that... // I thought you were a suigun ghost, Boku...
 # NOTE callback: the night in the bamboo grove (B16200:001)

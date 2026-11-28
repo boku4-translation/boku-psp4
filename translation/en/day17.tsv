@@ -42,3 +42,21 @@ A03114:006:09		In the end, Kimiko ended up staying here with me // until the ver
 A03114:006:10	Aunt	When it's time for you to go home, I'll take you all the way to the bullet-train station.
 A03114:006:11	Kayo-chan	Thank you so much.
 A03114:006:12	Aunt	Sure, it's no trouble. Leave it to me.
+A03200:010:00	Kayo-chan	Auntie's going home tomorrow. // Next time we meet, call me Kayo-chan, okay?
+# NOTE placement: Kimiko's family leaves on the first train of Day 18 (A03006:005), so "tomorrow" is Day 17 evening (moved from day16 in S11, with A03200:011-013 and A04200:007)
+# NOTE callback: "Call me Kayo-chan, the way my friends do" (A04201:001:02)
+# JOKE she calls herself obachan (auntie) and in the same breath asks to be called the cute Kayo-chan; "Auntie's" keeps the contrast
+A03200:010:01	Boku	Okay, got it, Kayo-chan!
+A03200:011:00	Kayo-chan	I hear you're trying to solve the mystery of the old pirates?
+A03200:011:01	Boku	They're not pirates, they're suigun. That's what Uncle says.
+# NOTE callback: Uncle's "they're not pirates! Call them suigun!" (A03200:046:09)
+A03200:011:02	Kayo-chan	Oh, that's just what my husband says.
+A03200:012:00	Uncle No. 2	Your uncle's going home tomorrow. // You must remember my name by now, surely?
+# NOTE running gag: nobody remembers his name (bible 2); A03200:013:00 asks the same question
+A03200:012:01	Boku	...What was it again?
+A03200:013:00	Uncle No. 2	Do you remember my name?
+A04200:007:00	Grandma	Tomorrow, Kayo-chan and the others go home... // It'll be lonely, won't it.
+A10200:004:00	Boku	Hey, Kimiko... // didn't you really want to go home with your mom?
+A10200:004:01	Kimiko	Yes, but... I've already decided, so it's all right.
+# NOTE placement: she decides to stay at A03114:006 (Day 17 dinner), so this row is Day 17 night or later (moved from day16 in S11, with A10200:015:00)
+A10200:015:00	Taiyo	Kimiko... // good thing you didn't end up going home.
