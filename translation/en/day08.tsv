@@ -3,8 +3,8 @@ A03200:057:02	Boku	I found a really, really old map deep in this island's forest
 # NOTE map-dinner opener as A03200:056:02-A03200:062:02 ("I found a really, really old map..."); the Star Field, Mr. Yoshida's hint "the bank of the Milky Way" (B05000:017:12)
 A03200:057:03	Taiyo	Huh? What field do you mean?
 A03200:057:04	Aunt	For a kid who grew up on this island like Taiyo, // a wide sky is just normal, // so he probably can't tell which place you mean.
-A03000:025:02	Taiyo	Right now, counting Kimiko, us kids // should be seven, // but the captain at the pier says we're six.
-# NOTE senchou, "the captain" (glossary): the skipper's recounts (C05000:010-015)
+A03000:025:02	Taiyo	Right now, our kids' army, // counting Kimiko, should be seven of us, // but the captain at the pier says there's six.
+# NOTE senchou, "the captain" (glossary): the skipper's recounts (C05000:010-015). kodomo gundan, "our kids' army", Taiyo's pair to the "girls' army" (A17200:001:02)
 A03000:025:04	Taiyo	The Seven Samurai, Wild 7, Ultra Seven, they're all seven, right? // And he says six?
 # NOTE 1985 references kept (bible tone notes). Callback: "Exactly seven!" (F24000:000:12)
 A03000:025:05	Aunt	Kimiko and Tomoko, // plus Taiyo and Boku, and the two brothers next door... // Huh? Isn't that six?
@@ -15,7 +15,7 @@ A03000:025:08	Grandma	Sounds like you've got a zashiki-warashi, a house spirit.
 A03000:025:09	Taiyo	Wh-what's that?
 A03005:005:00	Aunt	Oh right, Taiyo. When you're done eating, go buy some detergent.
 A03005:005:01	Taiyo	Mm, okay.
-A03005:005:02	Grandma	Listen. // The man next door is always out at the front of the shop, // so when you buy something from the back door, // you call him real loud.
+A03005:005:02	Grandma	Listen. The man next door is always out at the front of the shop, // so when you buy something from the back door, you call him real loud.
 A03005:005:03	Boku	Hey, when I want to buy nails, // will he come if I shout real loud at the back door too?
 # NOTE callback: Boku shouts for Mr. Yoshida at the nail shelf (B06000:001:02)
 A03005:005:04	Taiyo	Huh? Why would you buy nails?
@@ -27,17 +27,17 @@ A03005:005:09	Boku	Is that a storeroom back there?
 A03005:005:10	Aunt	That's right. Detergent and things, // and nails and screws and such are kept back there too.
 A03105:005:00	Boku	I fixed the bridge and went all the way to the forest on the other side of the island!
 A03105:005:01	Uncle	Kocchi Forest, huh. It's nice and green there, a good spot.
-A03105:005:02	Grandma	Back in the Meiji days, they say a fire nobody could explain // burned that hill bare once, // but then they planted trees, and now it's grown into a great big forest.
-# NOTE the Japanese spells out the reading of fushinbi (a fire of unknown cause) in brackets; the English says it plainly
+A03105:005:02	Grandma	Back in the Meiji days, they say a suspicious fire burned that hill bare once, // but then they planted trees, and now it's grown into a great big forest.
+# NOTE fushinbi, a fire of suspicious origin (suspected arson); the Japanese gives the reading in brackets, the English says it plainly
 A03105:005:03	Aunt	There are a few hidden side paths in there, so be careful when you go.
-A03105:005:04	Uncle	Keep going and you get to the swimming beach at the Far Beach. // What you see from there is Tonari Island. // It's shallow, so you can swim across to the other shore.
+A03105:005:04	Uncle	Keep going and you get to the swimming beach at the Far Beach. // What you see from there is Tonari Island. It's shallow, so you can swim across to the other shore.
 A03105:005:05	Aunt	Hey, don't go teaching him dangerous stuff.
 # NOTE as A03102:011:05
 A03105:005:06	Uncle	It's fine. Nothing to it.
 B12001:006:00	Aunt	We live right nearby, but we hardly ever come to the graves. // Honestly, we deserve a scolding from above.
 # NOTE bachi-atari (deserving the gods' punishment)
 B13002:002:00	Boku	Uncle, what are you fishing for?
-B13002:002:01	Uncle	Hm? Today it's chinu. // Chinu means black sea bream. // They're smart fellows, // so this is pretty tough fishing.
+B13002:002:01	Uncle	Hm? Today it's chinu. // Chinu means black sea bream. // They're smart fellows, so this is pretty tough fishing.
 # NOTE chinu, the local name (glossary, DIAC:651)
 B13002:002:02	Uncle	They're smart fellows, so this is pretty tough fishing.
 D08000:005:00	Postal Beard	In the end, I suppose we'll have to donate the things in the storehouse // to a city or prefectural museum. // Keeping them as they are costs too much every year, // and so much of it is valuable that we can't sell it either.

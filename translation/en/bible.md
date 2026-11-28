@@ -163,7 +163,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | F08000:000:07 | A03106:005:03 | the 1950s toys; Aunt calls them filthy, Uncle is offended (they were his) |
 | G03000:014:00 | A10200:011:00 | the 1959 detective-team message by the door |
 | G03000:014:00 | A01200:000:02 | Uncle: "heirs of the Kocchi-jima Boy Detectives" |
-| A03201:012:06 | F08000:000:18 | Father drew a treasure map as a boy / map annotated by "someone later" (UNSURE link) |
+| A03201:012:06 | F08000:000:18 | Father's kid treasure map / the real map annotated by "someone later": thematic only; the later hand points to the parents' gang (F08000:000:07, G03000:014:00) |
 | A03201:012:06 | A03106:012:00 | Father's cave / the cave's last key |
 | A03005:011:05 | D25000:006:00 | the big old key in the Shiroya storehouse |
 | A03005:011:05 | D06000:001:12 | the key "to drain the reservoir pond" |
@@ -410,7 +410,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B17000:002:13 | C05000:001:06 | Taiyo's hara tatsu "infuriating" / the skipper's stock "infuriating brat" (also C05000:002:02) |
 | A03000:025:08 | A07200:014:00 | zashiki-warashi glossed short at its first mention; Grandma explains it in full later |
 | B13203:000:03 | B13203:001:07 | Uncle's "whenever you want to go home, just go on home. I told Taiyo the same": tail word-identical; Taiyo relays it (B13203:002:01) |
-| A03200:044:02 | A03200:042:02 | the two night-fishing invitations (Day 11, Day 28): Taiyo "of course", Kimiko "may I pass?", "so, kiddo, are you coming": keep the same shape |
+| A03200:044:02 | A03200:042:02 | the two night-fishing invitations (Day 11, Day 28): Taiyo "of course", Kimiko "may I pass?", "so, Boku, are you coming": keep the same shape |
 | A03107:006:06 | A03200:062:05 | Grandma's "Don't go saying dummy in front of the kids": word-identical first sentence |
 | C08000:040:00 | C08000:075:00 | okite rendered "bylaws" throughout C08000:040-076 and 103 so the bye-laws / buy laws puns work; Pettan finds "bylaws" too hard to spell (the Japanese: too hard to write in kanji) |
 | A10000:011:00 | A10000:005:00 | Aunt explains oshinko twice: "oshinko, quick pickles" both times |
@@ -553,7 +553,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | A03106:014:00 | Boku's tangled "the island past the sea past the hill" | kept tangled | kept |
 | D08001:014:01-02 | kaze o ireru (let air in) / dorobou mo hairu (burglars get in too) | "letting some air in" / "Burglars will get in too" | kept |
 | E11200:000:09 | tonari no Tonari-jima, "the next-door Next-door Island" | "Tonari Island, the next-door island, is right next door" | adapted |
-| E06200:000:10 | Kimiko half-remembers the English name of the Milky Way, "like a sweet candy" | "Milky something... like the name of a sweet candy" (Milky Way is a candy in English too) | adapted |
+| E06200:000:10 | Kimiko half-remembers the English name of the Milky Way, "like a sweet candy" | "That river of stars... they call it Milky something. // It's a name like a sweet candy..." (Milky Way is a candy in English too) | adapted |
 
 ### Map script, Days 10 to 14 (S09 B4), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |

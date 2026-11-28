@@ -37,7 +37,8 @@ A03200:032:00	Aunt	Boku, have you written lots in your picture diary? // Come to
 A03200:033:00	Aunt	Boku, have you been brushing your teeth properly lately? // If you get a cavity while you're staying at my house, // I'm the one who'll get in trouble.
 A07200:011:00	Grandma	Huh? This book... // I've lost track of how far I read. // Oh, dear me...
 A07200:012:00	Grandma	These days, compared with the old days, // we don't run short of water in summer so often. // Back then, every summer, never mind the fields, // we didn't even have enough water for the kitchen. It was a real trial...
-A07200:013:00	Grandma	Compared with the old days, there are a lot fewer mosquitoes now, aren't there. // I wonder if it's because they use pesticides in the rice paddies and fields...
+A07200:013:00	Grandma	Compared with the old days, there are a lot fewer mosquitoes now, aren't there. // I wonder if it's the pesticides they use in the rice paddies and fields that are to blame, after all...
+# NOTE yappari ... ikenai n darou ka: Grandma's quiet worry, as her water-shortage line A07200:012:00
 A07200:014:00	Grandma	Do you know what a zashiki-warashi is? // In a tatami room that should have been empty, // there's a child standing there before you know it.
 # NOTE Grandma's full explanation; the short gloss came first (A03000:025:08). Keep the mystery (bible 4.2)
 A07200:014:01	Boku	You mean like me just now?
@@ -55,8 +56,8 @@ B10000:016:00	Grandma	Every so often, Grandma checks like this // to make sure n
 # JOKE warui mushi ga tsuku, "a bad bug clings to it": said of garden pests and of a no-good boyfriend hanging around a girl, hence the young-girls line. English "good-for-nothing ... hanging around" carries both
 B10000:017:00	Grandma	This one's a hibiscus. // Feels like we're in Hawaii, doesn't it?
 B10000:018:00	Grandma	Well now, the plants have had their drink, // so maybe I'll have some tea myself.
-C08001:014:00	Taiyo	And now, I declare open // the 1st Bug Sumo Team Contest Preliminary, // hosted by the Shiomachi Pier Under-the-Bridge Base! // Everybody ready?
-# NOTE tournament title formula (bible Callbacks): the closing C08001:016:26 and the main tournaments C08002:014:00 ("7th annual") and C08003:014:00 use the same shape
+C08001:014:00	Taiyo	And now, I declare open the 1st Bug Sumo Team Contest Preliminary, hosted by the Shiomachi Pier Under-the-Bridge Base! // Everybody ready?
+# NOTE tournament title formula (bible Callbacks): the closing C08001:016:26 and the main tournaments C08002:014:00 ("7th annual") and C08003:014:00 use the same shape. The Japanese turns a page after the host's name; the English keeps the title in one sentence and only the break before "Everybody ready?"
 C08001:014:01	Kimiko	Um, what should we be doing?
 C08001:014:02	Tomoko	Spectators over here.
 C08001:014:03	Junior	Hey, if I need to pee partway through, // can I go home?

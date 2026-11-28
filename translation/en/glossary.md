@@ -357,6 +357,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | nanmaida (Grandma's version) | chant | "Namu Amida... namu Amida... Namu a-thousand-yen-da... namu a-hundred-yen-da... Gimme-more-da... you-get-none-da..." | A03200:015:00 | money-counting pun on -mai (bills); the obon version (A03013:014:07) starts the same |
 | danshi doumei | nickname | the Boys' Alliance | A17200:001:03 | "iron bond" (A03000:026:17) |
 | joshi gundan | nickname | the girls' army | A17200:001:02 | |
+| kodomo gundan | nickname | our kids' army | A03000:025:02 | pair to joshi gundan |
 | Kocchi-jima shounen (shoujo) tanteidan | nickname | the Kocchi Island Boy (and Girl) Detectives | A01200:000:02 | the parents' 1959 gang |
 | chibikko tantei | nickname | little detective | C05000:026:00 | the skipper |
 | hiyoko-chan, piyopiyo | taunt | "a baby chick, cheep cheep" | B24001:012:01 | Taiyou |

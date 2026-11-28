@@ -29,17 +29,18 @@ A03201:011:02	Uncle No. 2	Come to think of it, back when I was in elementary sch
 # NOTE callback: the sepia photo of seven children with the uncle "in the middle" (A01000:001:00); Hashimoto is Sayuri (bible Callbacks)
 A03201:011:03	Father	Oh, speaking of which, whatever happened between Yoshida from the shop and her?
 A03201:011:04	Uncle	Huh? Who was that again?
-A03201:011:05	Uncle No. 2	Come on, you remember. // They were going out right after we started junior high.
+A03201:011:05	Uncle No. 2	Come on, she was around. // They were going out right after we started junior high.
 # NOTE callback: Sayuri's "we were friends" (B05000:058:08)
-A03201:011:06	Uncle	Huh? Were they?
+A03201:011:06	Uncle	Huh? Was she?
+# JOKE itakke, "was she (around)?": Uncle, smack in the middle of her farewell photo (:02), can't remember Hashimoto at all
 B05000:038:00	Tomoko	Why do they call obon "obon", I wonder? // A bon is the thing you carry food on, a tray... // Is it because lots of relatives come, so you need trays to carry the food?
 # JOKE o-bon (the festival) and o-bon (a serving tray) are the same word; English names the tray meaning so her guess reads
 B05000:039:00	Tomoko	I'm looking forward to the bon dance tonight. // Every year, I look forward to Taiyo's drumming too.
 B05000:046:00	Mame	Princess Tomoko asked Mame a weird question. // Why obon is called obon... // As if Mame would know a thing like that!
 # JOKE the girl who "knows everything" (D-009.8) doesn't know this one; pair to B05000:038:00
-B05000:047:00	Mame	Mame's looking forward to tonight's bon dance! // According to the prophecy, you'll play the drum too, Boku... // or maybe you won't...
-B20000:001:00	Pettan	It's obon again today, it's obon!
-B20000:001:01	Junior	Bon dance again today!
+B05000:047:00	Mame	Mame's looking forward to tonight's bon dance! // According to the prophecy, you'll play the drum too, Boku... or maybe you won't...
+B20000:001:00	Pettan	Sure enough, it's obon again today, it's obon!
+B20000:001:01	Junior	Sure enough, bon dance again today!
 B20000:002:00	Pettan	It's obon, it's obon!
 B20000:002:01	Junior	Bon dance, bon dance!
 B23201:004:00	Sis	Why don't you go dance? I'll watch and see if you're any good.
@@ -53,7 +54,7 @@ B24201:004:00		Start{n}Dance?{n}Yes{n}No{n}Stop dancing?{n}Yes{n}No{n}Press the 
 B24201:004:01	Father	Want to get in line behind me? // Dancing together, father and son, is nice once in a while, right?
 B24201:004:02	Father	Aw, and here I went to the trouble of asking. Too bad...
 B24201:007:00	Uncle No. 2	My big brother's drumming is the best, after all!
-B24201:007:01	Uncle No. 2	I'd better do my best too.
+B24201:007:01	Uncle No. 2	I'd better do my best too, after all.
 B24201:008:00	Uncle No. 2	Truth is, your uncle here is afraid of heights.
 # NOTE callback: Mame is afraid of heights too (B03000:018:224)
 B24201:008:01	Uncle No. 2	But festivals are special.
@@ -66,3 +67,4 @@ B24201:015:01	Taiyo	I'm gonna do my best too!
 B24201:016:00	Taiyo	Okay, your turn. Hit it.
 B24201:016:01	Taiyo	Hmm, you gotta try harder... // Alright, now watch my drumming.
 B24201:016:02	Taiyo	Not bad, kiddo! You're good!
+# NOTE kiddo kept: the rival's grudging, talking-down praise (D-009.4)

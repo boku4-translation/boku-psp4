@@ -1,24 +1,24 @@
 id	speaker	text
 A03000:024:02	Aunt	Kimiko, about the bon dance on the 14th and 15th: // if you don't mind a hand-me-down from Big Sis here, // there's a yukata. Want to wear it?
 # NOTE yukata glossed at B11000:023:00 (Day 6); bare here
-A03000:024:03	Kimiko	Yes, I'll wear it! Thank you so much.
+A03000:024:03	Kimiko	Yes, yes, I'll wear it! Thank you so much.
 A03000:024:04	Aunt	Want to wear one too, Boku? // If you don't mind another of Big Sis's hand-me-downs, // there's one more. A super cute one.
 # NOTE callback: Aunt's "I was kind of looking forward to it" (:08)
 A03000:024:05	Boku	A girl's one?
 A03000:024:06	Aunt	Yep! I think it'd look good on you, Boku.
-A03000:024:07	Uncle	Heh, don't worry. // We've got a happi coat for the festival, // so I'll put you in that, kiddo.
-# NOTE happi, the short festival coat (glossary)
+A03000:024:07	Uncle	Heh, don't worry. We've got a happi coat for the festival, // so I'll put you in that one instead.
+# NOTE happi, the short festival coat (glossary). acchi, "that one instead": Uncle rescues Boku from the tease, so no "kiddo" (D-009.4)
 A03000:024:08	Aunt	Aww, and I was kind of looking forward to it.
 A03000:024:09	Kimiko	Me too.
 A03000:024:10	Taiyo	What's with these people?
 # NOTE callback: Boku says the same when the gang turns up at the castle (F24000:000:21)
-A03106:014:00	Boku	I finally landed on the island on the far side of the sea // on the far side of the hill out back!
+A03106:014:00	Boku	I finally landed on the island on the far side of the sea // on the far side of the hill out back.
 # JOKE Boku's tangled directions; Uncle calls it confusing (:01). Kept as tangled
-A03106:014:01	Uncle	That's a mouthful, // but basically you went ashore on Tonari Island. // There was a big quarry, right? How was it?
+A03106:014:01	Uncle	That's a mouthful, but basically you went ashore on Tonari Island. // There was a big quarry, right? How was it?
 A03106:014:02	Boku	Hmm, I still don't really know.
 A03106:014:03	Taiyo	We go to Tonari Island a lot for swimming at school.
 A03106:014:04	Kimiko	Swimming?
-A03106:014:05	Taiyo	Yeah, our school's got no pool, // so we do swimming in the sea. // If you can't swim 200 meters, you can't move up to sixth grade.
+A03106:014:05	Taiyo	Yeah, our school's got no pool, so we do swimming in the sea. // If you can't swim 200 meters, you can't move up to sixth grade.
 A03106:014:06	Kimiko	Eeek...
 A03106:014:07	Taiyo	Once you're in junior high, you do the long-distance swim: five whole kilometers.
 A03106:014:08	Kimiko	W-wouldn't you die?
@@ -35,7 +35,7 @@ A03200:053:06	Taiyo	Wanna go now? We can make it a test of courage, too.
 A03200:053:07	Kimiko	All right. It doesn't seem far.
 A03200:053:08	Taiyo	Then after this, everybody meet at the fixed bridge! // Kiddo, don't you run away.
 A03200:053:09	Boku	Hmph, look who's talking!
-A03200:053:10	Uncle	You know, until not long ago, // there was no bridge, no expressway, nothing at all up there. // Just a narrow mountain path. // It was handy for getting to the Far Beach.
+A03200:053:10	Uncle	You know, until not long ago, there was no bridge, no expressway, nothing at all up there. // Just a narrow mountain path. // It was handy for getting to the Far Beach.
 A03200:053:11	Aunt	Come to think of it, we went on a test of courage up there at night too.
 A03200:053:12	Grandma	That's when you two had your first kiss, wasn't it?
 # NOTE callback: Mayumi remembers Uncle confessing to her in junior high (D08000:001:00)
@@ -51,8 +51,8 @@ B16200:001:03	Boku	Hah, hah, hah... hah...
 B16200:001:04		In the middle of running away, I caught a glimpse of the girl's pale profile.
 B16200:001:05	Boku	I-it's Princess Tomoko. Why is she in a place like that...
 # NOTE callback: Boku tells no one it was her (A03000:021:05); Mame knows (B05000:048:00)
-B17000:004:00	Postal Beard	It seems Mr. Shimanami is over at our house on Acchi Island today... // I wonder what on earth his business is?
-# NOTE hub line; belongs to Uncle's visit to settle "the baby" (A03000:016, Day 27)
+B17000:004:00	Postal Beard	Today, over at our place on Acchi Island, // it seems Mr. Shimanami has come to visit... // I wonder what on earth his business is?
+# NOTE hub line; belongs to Uncle's visit to settle "the baby" (A03000:016, Day 27). Three pages as the Japanese: he muses in pieces
 B17000:004:01	Postal Beard	Boku, please take good care of the letter.
 B17000:004:02	Boku	Okay, leave it to me!
 B17000:004:03	Postal Beard	You took a letter addressed to your friend. // Did you hand it to them properly?
@@ -72,7 +72,7 @@ B17000:004:16	Postal Beard	Right now there's something for Ms. Noa Shimanami, th
 B17000:004:17	Boku	If it's for Big Sis, // I live in the same house, so I'll take it to her.
 B17000:004:18	Postal Beard	Right now there's something for Ms. Kimiko Shimanami, though.
 # NOTE ruled D-015.5 (Q21) full names in given-name-first order
-B17000:004:19	Boku	If it's for Kimiko, // I'm her cousin and I'm staying in the same house, // so I'll take it to her.
+B17000:004:19	Boku	If it's for Kimiko, // I'm her cousin and I'm staying in the same house, so I'll take it to her.
 B17000:004:20	Postal Beard	Oh, then maybe I'll ask you. // Now, don't you lose it.
 B17000:004:21	Boku	Okay, got it.
 B17000:004:22		I was given a letter to deliver.
@@ -86,8 +86,8 @@ B17000:004:28	Boku	Oh, so that's how it works.
 B17000:010:00	Postal Beard	Have you seen my Tomoko lately? // It seems she has something on her mind...
 # NOTE callback: Tomoko's family money worries (B16200:000:06)
 B17000:011:00	Postal Beard	Hmm, maybe I drank a bit too much last night. // But I'll put my back into work again today.
-B17000:012:00	Postal Beard	Lately, when an address is written small, it's hard to read... // Maybe my eyes are getting old. // I'll have to get new glasses.
-B17000:013:00	Postal Beard	Hello. // Another perfect day for delivering the mail. // Now, let's get to work!
+B17000:012:00	Postal Beard	Lately, when an address is written small, it's hard to read, and that's a bother... // Maybe my eyes are getting old. I'll have to get new glasses.
+B17000:013:00	Postal Beard	Hello. // Another perfect day for delivering the mail. Now, let's get to work!
 B17000:014:00	Postal Beard	Ahh, busy, busy. // This is a small town, // but with the shipyard and the factories, lots of letters come.
 # NOTE "Ahh, busy, busy" as B17000:016:00
 B29200:000:00	Boku	Oh, you came by yourself. ...What's wrong? Are you okay?
@@ -115,7 +115,8 @@ D08001:016:01	Mayumi	Oh, they're at it again.
 # NOTE the parents' generation hunted the maps too (A03003:009:02, C08000:012:09)
 D08001:016:02	Boku	Again?
 D08001:016:03	Mayumi	Oh, nothing, nothing...
-D08001:017:00	Mayumi	Oh, hello. // If you want to look inside the storehouse, help yourself! // Right now it's open to the public, free of charge.
+D08001:017:00	Mayumi	Oh, hello. // If you want to look inside the storehouse, help yourself! // Right now we're having a big special: open to the public, free of charge!
+# NOTE dai-saabisu, shop-sale patter ("a big special") from the lady of the house
 E01201:000:00	Boku	Huh, why is Princess Tomoko here?
 E01201:000:01	Tomoko	Good evening.
 E01201:000:02	Taiyo	I ran into Tomoko below the school. // She says she came over on some errand.
@@ -142,12 +143,12 @@ E01201:000:21	Tomoko	Then I'll go with Taiyo!
 E01201:000:22	Taiyo	Whaaat! Why?
 E01201:000:23	Boku	Don't I get any say in this?
 E01201:000:24	The Girls	Nope!
-E01201:000:26	Taiyo	Okay, we'll go first! // Once you get to the field at the very back of the forest, // head down toward the sea. // At the end, we all meet up around here again. // But first, the cheer!
+E01201:000:26	Taiyo	Okay, we'll go first! // Once you get to the field at the very back of the forest, head down toward the sea. // At the end, we all meet up around here again. // But first, the cheer!
 E01201:000:27	Everyone	Let's go!
 # NOTE ei ei oo before setting off = "Let's go!" (D-015.2); the closing cheers after the bug sumo contests (C08001:016:27, C08003:016:27) stay "Hip, hip, hooray!"
 E01201:000:28	Boku	Should we get going too?
-E01201:000:30	Boku	I kinda don't feel like it anymore... // I worked hard on that bridge, too...
-E01201:000:31	Kimiko	I see... // But let's do our best and go! // I know, why don't we run and pass the two ahead of us?
+E01201:000:30	Boku	I kinda feel all down now... // I worked so hard on that bridge, too...
+E01201:000:31	Kimiko	I see... But let's do our best and go! // I know, why don't we run and pass the two ahead of us?
 E01201:000:32	Boku	Huh?
 E01201:000:33	Kimiko	Okay, here I go. Ready, set, go!
 E01201:000:34	Boku	Aww... you'll just get scared again if you go alone...
@@ -165,8 +166,8 @@ E06200:000:07	Kimiko	...Hey, when you can see this many stars in the sky, // doe
 E06200:000:08	Boku	Yeah, maybe a little...
 E06200:000:09		Whether what we saw in the night sky that day // was the Milky Way, or just wisps of torn cloud, // I can no longer tell.
 # NOTE callback: Mr. Yoshida's hint "the bank of the Milky Way" (B05000:017:12)
-E06200:000:10	Kimiko	The Milky Way... it has another name, Milky something. // It sounds like the name of a sweet candy...
-# NOTE amanogawa ("river of heaven") vs the English "Milky Way", which she half-remembers; "Milky Way" is also a candy in English, so the candy remark still works
+E06200:000:10	Kimiko	That river of stars... they call it Milky something. // It's a name like a sweet candy...
+# JOKE amanogawa (the river of heaven) is the Milky Way; Kimiko half-remembers its English name, "Milky something... like a sweet candy". The English names it "river of stars" so she can fumble the name; Milky Way is a candy in English too
 E06200:000:11	Boku	Ah...
 E06200:000:12	Boku	Your hand's cold, Kimiko.
 E06200:000:13	Kimiko	Yours is warm, Boku.
@@ -174,7 +175,8 @@ E06200:000:13	Kimiko	Yours is warm, Boku.
 E06200:000:14	Boku	Are you cold?
 E06200:000:15	Kimiko	No, I'm not. It's summer.
 E06200:000:16	Boku	Okay then.
-E06200:000:17	Kimiko	Shall we run a little again? // It looks a bit brighter from here on, // so this time, why don't we try to pass Taiyo and the others?
+E06200:000:17	Kimiko	Shall we run a little again? // It looks a bit brighter from here on, // so this time for sure, why don't we try to pass Taiyo and the others?
+# NOTE kondo koso, "this time for sure": answers the failed first dash (E01201:000:31-33); they still lose (E11200:000:04)
 E06200:000:18	Boku	Yeah, let's try!
 E06200:000:19	Kimiko	Then let's go. Ready, set...
 E06200:000:20	Boku	Go!

@@ -7,7 +7,7 @@ A03013:015:03	Aunt	Thanks for all your hard work. // You're off work from today,
 A03013:015:04	Uncle	Yep. I can help with the children's drum practice from the morning.
 A03013:015:05	Taiyo	Whoa, it's finally here, huh.
 A03013:015:06	Kimiko	What's drum practice?
-A03013:015:07	Taiyo	I told the kiddo before, // but at this island's bon dance, the kids play the drum until about nine at night. // And playing that very last round is the highest honor. // No matter who challenges me, I'm never gonna lose!
+A03013:015:07	Taiyo	I told Boku before, // but at this island's bon dance, the kids play the drum until about nine at night. // And playing that very last round is the highest honor. // No matter who challenges me, I'm never gonna lose!
 # NOTE callback: "playing that very last round is the highest honor" as A03004:005:04 (bible Callbacks)
 A03013:015:08	Uncle	Tomorrow night, the 14th, is practice that counts as the real thing too. // The night after, the 15th, is the showdown.
 A03013:015:09	Grandma	Come to think of it, what time is everyone coming?
@@ -47,7 +47,7 @@ A03201:003:04	Father	Don't be ridiculous.
 A03201:004:00	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
 A03201:004:01	Kayo-chan	Be nice to her, okay?
 A03201:004:02	Uncle No. 2	Hello, Boku. // Please be good friends with our Kimiko.
-A03201:005:00	Aunt	With this many people, the kitchen sure is a lot of work. // It's just like obon or New Year.
+A03201:005:00	Aunt	Sure enough, with this many people, the kitchen's a lot of work. // It's just like obon or New Year.
 # JOKE it is obon; Aunt's set phrase for a busy house misses that. Literal keeps it
 A03201:005:01	Mother	Mm-hm, exactly.
 A03201:005:02	Aunt	It's just like obon or New Year.
@@ -55,7 +55,7 @@ A03201:012:02	Father	So you're collecting the suigun maps.
 A03201:012:04	Father	Come to think of it, I wonder what happened to the map I drew back then?
 A03201:012:05	Aunt	What map?
 A03201:012:06	Father	You know, when we were kids we played pirates, // and I made a pretty fine treasure map. // Oh, and we went to a cave too.
-# NOTE callback: the real map annotated by "someone later" (F08000:000:18, UNSURE link); the cave's last key (A03106:012:00)
+# NOTE callback: the cave's last key (A03106:012:00). The real map annotated by "someone later" (F08000:000:18) is not this map: the later hand points to the parents' gang (F08000:000:07, G03000:014:00, A03106:005:03-04), so the link is thematic only
 A03201:012:07	Aunt	Hey, if you talk like that, the kids will get interested!
 A03201:012:08	Uncle	Huh? What's wrong with that?
 A03201:012:09	Aunt	Because it's dangerous, that's what.
@@ -71,12 +71,12 @@ A04201:001:03	Boku	Kayo-chan! // Kayo-chan! Kayo-chan! Kayo-chan!
 A04201:001:04	Kayo-chan	Aha, only when you need me, okay?
 A04201:001:05	Kayo-chan	Only call me Kayo-chan when you need me, okay?
 # NOTE same "only when you need me" as :04 (bible Callbacks)
-A04201:002:00	Grandma	With this many people around, // for a second I can't tell who's who.
+A04201:002:00	Grandma	Sure enough, with this many people around, // for a second I can't tell who's who.
 A04201:002:01	Grandma	Oh, once I see their faces, I can tell, of course.
-A04201:003:00	Uncle	Having lots of people around sure is lively and nice. // It's just like when we were kids.
+A04201:003:00	Uncle	Having lots of people around is lively and nice, after all. // It's just like when we were kids.
 # NOTE echoes his first-dinner line (A03101:005:00)
 A04201:003:01	Father	Yeah, you said it.
-A04201:003:02	Uncle	Having lots of people around sure is lively and nice.
+A04201:003:02	Uncle	Having lots of people around is lively and nice, after all.
 A05001:003:00	Boku	You two got so chummy. // What are you talking about?
 A05001:003:01	Kimiko	She was telling me about all the mean things // you've done to your little sister, Boku.
 A05001:003:02	Boku	Huh? That's all lies, obviously.
@@ -96,7 +96,7 @@ A05001:004:05	Sis	Hmph, fine, fine. // You just wait! // When we get home, I'll 
 A05001:004:06	Sis	When we get home, I'll throw out all your toys for you. // Ee-hee-hee!
 B24001:001:00	Uncle	Also, with the drum, how you feel when you hit it matters. // If your heart isn't straight, the sound won't come out straight. // Stand up straight and keep the rhythm steady with both hands.
 B24001:001:01	Uncle	Stand up straight and keep the rhythm steady with both hands.
-B24001:002:00	Uncle	Listen, kiddo. With the drum, you don't keep the rhythm going don, don, don. // In your head, you go don-to, don-to, don-to, // and you hit it while keeping that rhythm.
+B24001:002:00	Uncle	Listen, Boku. With the drum, you don't keep the rhythm going don, don, don. // In your head, you go don-to, don-to, don-to, // and you hit it while keeping that rhythm.
 # NOTE rhythm words as the glossary: "don, don, don" / "don-to, don-to" (bible Callbacks, :01 the same)
 B24001:002:01	Uncle	Don-to, don-to, don-to, got it?
 B24001:003:00	Kimiko	Come on, let's hurry and do it, Boku.

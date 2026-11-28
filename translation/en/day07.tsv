@@ -1,6 +1,6 @@
 id	speaker	text
-A03000:026:02	Aunt	Kimiko, did you sleep well? // Big Sis is a night owl, // so it's not good to keep her hours with her.
-A03000:026:03	Kimiko	Yes, I understand. // But I'm healthy, // so I can sleep soundly anytime, anywhere. // I'm just full of energy.
+A03000:026:02	Aunt	Kimiko, did you sleep well? // Big Sis is a night owl, so it's not good to keep her hours with her.
+A03000:026:03	Kimiko	Yes, I understand. But I'm healthy, // so I can sleep soundly anytime, anywhere. // I'm just full of energy.
 A03000:026:04	Taiyo	Full of energy, like, you're great at gym class too?
 A03000:026:05	Kimiko	Yes!
 A03000:026:06	Boku	Are you fast?
@@ -17,8 +17,8 @@ A03000:026:16	Boku	That's why I don't want to run, 'cause I'd hate to lose!
 A03000:026:17	Taiyo	What happened to the Boys' Alliance's iron bond?
 # NOTE callback: the alliance (A17200:001:02, A17200:000:00 "iron bond")
 A03000:026:18	Boku	...Huh?
-A03000:026:19	Taiyo	Kiddo, take the shortcut. // Go between these two houses. // That way's the fastest!
-# NOTE callback: Kimiko "it was Taiyo's idea" (B19000:000:03, B01000:006:00)
+A03000:026:19	Taiyo	Boku, take the shortcut. // Go between these two houses. That way's the fastest!
+# NOTE callback: Kimiko "it was Taiyo's idea" (B19000:000:03, B01000:006:00). Boku-chan as plain "Boku": a whispered tip to his ally, no tease (D-009.4)
 A03000:026:20	Taiyo	Okay, let's start! The finish is on top of the platform in the middle of the playground.
 A03000:026:21	Taiyo	Ready... set... go!
 A03000:026:22	Taiyo	Whoa, fast!
