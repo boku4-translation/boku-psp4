@@ -9,6 +9,7 @@ Read with: the charter in [CLAUDE.md](../../CLAUDE.md) ("Translation charter"), 
 - **Child Boku:** short, simple words, blunt and literal, a little run-on when excited. No adult vocabulary.
 - **Adult narrator Boku** (narration boxes): past tense, soft and a little melancholy, longer sentences. Keep his "I didn't know then" foreshadowing.
 - **Each character keeps a voice** (bible, section 2): Grandma's sly old-lady rhythm, Kimiko's politeness, the skipper's grumbling, Mame's third-person "Mame knows". Show dialect by word choice and rhythm, not by spelling it out phonetically.
+- **English word order (D-016.2):** don't keep the Japanese clause order when it reads backwards. Japanese puts the reason or condition first ("So he can save me if I drown, he practices diving"); English usually leads with the main clause ("He practices diving in the bathtub, so he can save me if I'm ever drowning"). Move a page break with the clause if needed (the page count stays). Plain pronouns for plain pronouns: *oresama* is "me", not "yours truly".
 - **Comedy timing:** keep the straight line, the twist and the deadpan reply in the same order. A punchline is short.
 - **Serious scenes** (bible, tone notes) are played straight. Never add a joke.
 
