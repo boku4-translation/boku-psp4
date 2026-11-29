@@ -121,8 +121,9 @@ C08000:017:10	Boku	Maybe somebody who really loves trains and expressways starte
 C08000:018:09	Tomoko	Why are there grave visits in the middle of August, I wonder?
 C08000:018:10	Boku	Isn't it 'cause it'd be cold if you did it in January?
 C08000:019:09	Tomoko	Why are there so many scary-story shows on TV in the middle of August, I wonder?
-C08000:019:10	Boku	'Cause they're stories, like the floors of a building, right?
-# JOKE kaidan (ghost story) heard as kaidan (stairs); Tomoko answers that he has badly missed a step (fumihazushite iru). English: ghost "stories" heard as the stories of a building, and her "missed a step" keeps the stairs
+C08000:019:10	Boku	Ghost stories? Like the stories of a building? Upstairs, downstairs?
+# JOKE kaidan (ghost story) heard as kaidan (stairs); Tomoko answers that he has badly missed a step (fumihazushite iru). English: Boku hears ghost "stories" as the stories of a building ("Upstairs, downstairs?"), and her "missed a step" keeps the stairs (J1, D-017)
+# NOTE longer than the Japanese: "Upstairs, downstairs?" is the substitute pun's own setup for Tomoko's "missed a step" (D-009.13), not added content
 C08000:019:11	Tomoko	You've missed quite a few steps there, though.
 C08000:020:09	Tomoko	Where you live, Boku, is there a big park nearby or anything?
 C08000:020:10	Boku	There is! There are people who play baseball and people who play soccer!

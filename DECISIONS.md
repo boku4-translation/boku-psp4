@@ -130,3 +130,16 @@ The owner played days 1, 4, 6, 9, 14, 20, 25 and 30 of the English build from th
 | D-016.4 | Ending check | The PPSSPP check of a category ending and the fallback moves to S17 (research/endings.md "Reaching an ending in PPSSPP"). |
 | D-016.5 | Untranslated text found | Day 1: the bug-net button hint (a field-prompt texture, S12) and the Yoshida shop's menus (the "what will you do?" choice, still vertical, and the buy screen: items, prices, header, buttons), which the S05 inventory missed. The shop is a new text surface. |
 | D-016.6 | `m2-text` | Held until the shop surface (D-016.5) and the word-order pass (D-016.2) are done (S11 part 3). |
+
+Correction (2026-11-29, D-017.5): the bug-net button hint in D-016.5 is glyph text (the HINT list in map child 10), not a texture. It was translated in S11 ("Press R to ready the bug net").
+
+## D-017: J1 joke review and QUESTIONS.md batch 5 (locked, 2026-11-29)
+The owner read the J1 humour review (`boku4 joke-review`; review files `translation/en/review/j1-r1..r3.tsv`: 386 items, 15 flattened, none lost) and took every recommendation.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-017.1 | Flattened jokes | Option 1 of each review card is applied: B24000:000:06 "Elementary, my dear biscuit", C08000:019:10 (stories / upstairs), B05200:038:01 (ogre... I mean, big brother), A10000:006:01 (doormat), AQ:032:006, AQ:035:006, AQ:036:006 (Pettan), DIAC:653, 657, 658, 663, 901, DIAS:020, MONK:000. Each is a D-009.13 substitute pun or in-line gloss. |
+| D-017.2 | Joke-name locks | All 30 proposed terms are locked by name in `translation/en/joke-names.tsv` (lint fails if a term leaves one of its rows); the rows keep their other wording free. |
+| D-017.3 | Q26, Q27 (locked rows) | A03200:016:04 "With that in mind, he slipped quietly out..."; C05000:005:02 and B05200:000:02 "What a truly infuriating brat!" (keeps the stock line's shape for B21200:002:02). The three rows are relocked with the new wording. |
+| D-017.4 | Q28 | Grandma's "Is that so" stays as her voice. |
+| D-017.5 | Q29 | The D-016.5 correction above. |

@@ -15,11 +15,11 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Noa | name | Noa | A06200:011:02 | the elder daughter |
 | Manga-neechan / Manga-ane | nickname, label | Manga Big Sis | A04000:011:00 | "big sister who reads manga"; named by her mother because she always read manga (A14201:001:01). D-009.3 |
 | Kimiko | name | Kimiko | A03104:005:00 | written with the character that splits into "ha" + "mu", so "ham child" |
-| Ham-chan | nickname | Ham-chan | A03000:027:04 | Grandma's pun on Kimiko's name; Aunt: that's a hamster, and a shipwright family hates rats (A03000:027:08). Needs the "ham" joke kept |
+| Ham-chan | nickname, joke | Ham-chan | A03000:027:04 | Grandma's pun on Kimiko's name; Aunt: that's a hamster, and a shipwright family hates rats (A03000:027:08). Needs the "ham" joke kept |
 | oji nigou | label | Uncle No. 2 | A03112:006:07 | Kimiko's father; his name is never given (A03200:012) |
-| Kayo-chan / Kayoko | name | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
+| Kayo-chan / Kayoko | name, joke | Kayo-chan | A07200:024:02 | keep "-chan": the joke is that she asks to be called Kayo-chan (A04201:001). See Q5 |
 | chichi / haha | label, address | Father / Mother | A03106:006:05 | Boku's stiff, bookish words for his parents; Aunt finds them formal (D-009.2) |
-| chichiue / hahaue | address | "Honored Father" / "Honored Mother" (D-015.4) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09; drafted "Most Honored Granny" for the extra -sama) |
+| chichiue / hahaue | address, joke | "Honored Father" / "Honored Mother" (D-015.4) | A03200:046:08 | Taiyou's and Noa's mock-samurai address for their parents; "Baba-ue-sama" = "Honored Granny" (A03106:006:09; drafted "Most Honored Granny" for the extra -sama) |
 | onna no ko | label | Girl | B10001:001:09 | Noa's label before she names herself (B10001:001:18) |
 | mizugi no onna no ko | label | Girl in a Swimsuit | C10000:004:00 | Mame's and Tomoko's label before they give their names |
 | nazo no ossan | label | Mystery Old Guy | H06000:000:02 | the skipper's label before Boku names him Seventy-Five (H06000:000:07) |
@@ -41,9 +41,9 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | Junior | nickname | Junior | B05200:056:05 | in katakana in the original, English already |
 | Yoshida Shouten (owner) | label | Mr. Yoshida | B05000:032:00 | label is the shop's name. Sayuri calls him "Yoshida-kun" (B05000:058:06) |
 | Hashimoto Sayuri | name | Sayuri | D04000:001:00 | the kids secretly call her "Bijin-chan" |
-| Bijin-chan | nickname | "Pretty Lady" (D-015.1) | A03000:038:03 | the kids' name for Sayuri ("beauty"); also C03000:004:06, C01000:005:00 |
+| Bijin-chan | nickname, joke | "Pretty Lady" (D-015.1) | A03000:038:03 | the kids' name for Sayuri ("beauty"); also C03000:004:06, C01000:005:00 |
 | Shiroya Mayumi (born Aoike) | name | Mayumi | D08000:010:00 | first labelled "woman in kimono" (wasou no josei) |
-| Yuubin Hige | nickname, label | Postal Beard (D-009.6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
+| Yuubin Hige | nickname, label, joke | Postal Beard (D-009.6) | B17000:015:00 | Boku's secret nickname for the postmaster (B17000:020:06) |
 | Nanajuugo / Nanajuugo-gou | nickname, label | Seventy-Five (D-009.6) | H06000:000:07 | the skipper, named after his boat; first labelled "mystery old guy" |
 | kusogaki | insult | brat (UNSURE: "little brat" / "punk") | C05000:001:00 | the skipper's name for Boku; rude but fond |
 | ossan | insult | old man | C05000:001:01 | Boku to the skipper |
@@ -60,7 +60,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | oneechan (in the diary) | person | Big Sis | DIAC:102:000 | Noa, who calls herself oneechan; "Manga Big Sis" where the diary says manga-neechan (DIAC:071). Plain "Sis" stays Boku's little sister (D-009.2) |
 | Pajama-neechan | nickname | Pajama Big Sis | DIAC:691:000 | Boku's secret name for Noa (poem caption) |
 | Nanajuugo-san | address | Mr. Seventy-Five | DIAC:181:000 | the diary's farewell adds -san |
-| kyoufu no daiou | nickname | the King of Terror | DIAC:137:000 | Boku's name for Sis |
+| kyoufu no daiou | nickname, joke | the King of Terror | DIAC:137:000 | Boku's name for Sis |
 | musimusi hakase | nickname | Professor Bug-Bug | DIAC:792:000 | what Boku calls himself after the insect medal |
 | mon-keshi hakase | nickname | Professor Rubber-Monster | DIAC:800:000 |  |
 | konchuu hakase | title | insect professor | A04200:009:08 | Uncle's praise for the top insect medal; the same words in the insect ending (I40001:000:00) (S09 B8) |
@@ -154,7 +154,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | mon-keshi names | items | keep the English-ish names, spelled in English: The Kaisoku, Small Carrier, Bus the Local, Space Express, Super Wanwan Nine, Cessna the Oldie, Miss Propeller, Bull the Daughter, Autobai Joe, Fire Fighter, Brightman, Mokumoku-jii, Cable Master, High Speed Linear, Patrol Kid, Tall Girl, Super Great, Man of the Food Stall, Killer Shovel, Busy Worker, Tug Boy, Fat Boy XL, Sea Worker, Screw Submarine, Big Haul Fisher, Adventure Antarctica, Ocean Holiday, The Sunflower, Mister Swan, Jumbo Flighter, Station 21 | B10000:032:00 | puns: "Bull the Daughter" = bulldozer, "Autobai Joe" = motorbike. The four half-Japanese names are translated for meaning (yatai = food stall, tairyou = big haul, nankyoku = Antarctic, himawari = sunflower; MONK:031, S08); confirmed by the owner (D-011.1). Order and numbers: MONK:031:000-030; "Rubber-Monster Collection (Rare) NN" in the diary |
 | bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Deadly Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; hissatsu no shitomeya = "the deadly finisher" (a nod to the Hissatsu hitman TV dramas), kept as the name with "Deadly" (BASE:022:037, DIAC:199); UNSURE settled in the S08 review |
 | hanmyou | insect | tiger beetle | A03000:023:08 | |
-| water bugs | insects | water strider, giant water strider, diving beetle (gengorou), striped diving beetle, water scavenger beetle, whirligig beetle, backswimmer, water scorpion, water mantis, giant water bug | B29000:001:02 | "gengorou" holds the boy's name Gorou: pun at B29000:000:03-06 |
+| water bugs | insects, joke | water strider, giant water strider, diving beetle (gengorou), striped diving beetle, water scavenger beetle, whirligig beetle, backswimmer, water scorpion, water mantis, giant water bug | B29000:001:02 | "gengorou" holds the boy's name Gorou: pun at B29000:000:03-06 |
 | ichigo no keesu | item | strawberry case | A03105:006:05 | serves as a water-bug tank |
 | suisou | item | tank (water tank) | A03105:006:03 | |
 | jougi setto | item | ruler set | B16200:000:09 | Tomoko's |
@@ -165,10 +165,10 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | kugi | item | nails | B06000:001:00 | |
 | doraibaa | item | screwdriver | A03005:010:05 | |
 | kougu-bako | item | the red toolbox | B03000:018:35 | |
-| ike no mizu o nuku kagi | item | the key that drains the reservoir pond | D06000:001:12 | must stay literal (G07000:000:29-31) |
+| ike no mizu o nuku kagi | item, joke | the key that drains the reservoir pond | D06000:001:12 | must stay literal (G07000:000:29-31) |
 | akibin / biirubin / juusubin | item | empty bottles, beer bottles, juice bottles | B02000:006:00 | traded for money at the shop |
 | gojuu-en geemu | item | the 50-yen game | B05000:032:03 | at Yoshida's |
-| kanpyou-maki | food | kanpyo rolls (gourd-strip sushi) | B29000:000:21 | gloss once; Noa's second most unforgivable thing (B29000:000:27) |
+| kanpyou-maki | food, joke | kanpyo rolls (gourd-strip sushi) | B29000:000:21 | gloss once; Noa's second most unforgivable thing (B29000:000:27) |
 | anzen daiichi | sign | Safety First | D02000:000:01 | the shipyard sign Boku can't read (D02000:001:04, :09, D04000:007:00) |
 | mon-keshi shoubu | game | Rubber-Monster matches | C08005:001:23 | |
 | korokke | food | croquettes | B05000:032:01 | Yoshida's pride |
@@ -184,7 +184,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | hamigaki karendaa | item | toothbrushing calendar | A08000:002:00 | |
 | medaru (dou?, gin, kin, daiya) | item | medals: silver, gold, diamond | A03200:021:03 | UNSURE: lowest tier name not shown |
 | aikotoba | game | password | C08000:135:00 | base entry; one of the effort choices |
-| okite | game | the base bylaws, joke | C08000:040:00 | puns: okite! (wake up), okitegami (farewell note). "Bylaws" (S09 B4) so the English puns work: "bye-laws, like a goodbye note" (Junior), "buy laws, like at a shop" (Pettan C08000:064:00); used in C08000:040-076 and C08000:103 |
+| okite | game, joke | the base bylaws, joke | C08000:040:00 | puns: okite! (wake up), okitegami (farewell note). "Bylaws" (S09 B4) so the English puns work: "bye-laws, like a goodbye note" (Junior), "buy laws, like at a shop" (Pettan C08000:064:00); used in C08000:040-076 and C08000:103 |
 | kimodameshi | activity | a test of courage (a night dare walk) | A03200:053:06 | gloss once |
 | kakekko / tokyousou | event | the race | A03000:026:10 | Day 7 race with Kimiko; reactions say "cheated in the race" or "lost the race to Kimiko" / "lost a race to a girl" (DIAC:115, 116) |
 | hashi no shita kichi | place | the Under-the-Bridge Base | C08000:114:00 | the secret base's formal name in Pettan's speech and the tournament titles ("Shiomachi Pier Under-the-Bridge Base") |
@@ -203,7 +203,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | fish dishes (30) | food | one dish per catch, fish names as the fish rows below: fried horse mackerel; sardinella nanban pickle; grilled kisslip cuttlefish; spineless cuttlefish with liver sauce; bigfin reef squid sashimi; bobtail squid tsukudani; octopus sashimi; simmered webfoot octopus; fried long-arm octopus; fried tongue sole; fried marbled flounder; simmered stone flounder; halibut sashimi; black sea bream with sudachi; whole red sea bream; striped beakfish with gravy; mackerel in miso; sea bass soup; butter-grilled cutlassfish; curry-grilled mullet; gunnel tempura; rainbow wrasse in tomato; fried scorpionfish; snake eel kabayaki; whole roast mahi-mahi; gurnard sashimi with liver; seared pomfret; jumbo conger eel tempura; horse-face filefish stew | A06000:002:08 | umihebi is the snake eel (a fish), never "sea snake" (S08 review). umazurahagi keeps "horse face" everywhere (owner, S08). Diary pattern: "Aunt made me <dish>." (DIAC:018-046), "Aunt made the <fish> I caught into <dish>." (DIAC:328-356); use English fish names; puns: bora/Boku, houbou ("all over"), ushinoshita = "cow's tongue", umazura = "horse face" (A06000:006). A06000:002:24 is a leftover "dummy" placeholder in the original |
 | natsubate | condition | heat exhaustion | SYS14:003:02 | |
 | nagai / sukoshi nagai / sukoshi mijikai / mijikai ita | item | Long Board / Longish Board / Shortish Board / Short Board | ITEM:028:012 |  |
-| nusunde kita doraibaa / tonkachi | item | Stolen Screwdriver / Stolen Hammer | ITEM:028:007 | "'Stolen' is such a nasty word" (ITEM:007, 016) |
+| nusunde kita doraibaa / tonkachi | item, joke | Stolen Screwdriver / Stolen Hammer | ITEM:028:007 | "'Stolen' is such a nasty word" (ITEM:007, 016) |
 | rajio taisou kaado | item | Radio Exercise Card | ITEM:028:000 |  |
 | purasuchikku suisou | item | Plastic Tank | ITEM:028:010 |  |
 | mezamashi dokei | item | Alarm Clock | ITEM:028:008 | Grandma's |
@@ -223,15 +223,15 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | fushiguro sennou | flower | fushiguro sennou | DIAC:401:000 | Lychnis miqueliana, no common English name; must match Sayuri's D13000:000:08 |
 | maaji | fish | Horse Mackerel | DIAL:001:000 | the fish names DIAL:001:000-029 are one row each, shared with the fishing log (FSHL) and the fish screen (FISH) |
 | sappa / mamakari | fish | Sardinella | DIAL:001:001 | mamakari is the local name (DIAC:639, FISH:001) |
-| kaminari-ika / mongou-ika | squid | Kisslip Cuttlefish | DIAL:001:002 | Sepia lycidas, literal "thunder squid"; also called mongo squid (FISH:002). The name fits the kiss-mark joke (DIAS:002, DIAC:640) |
-| shiriyake-ika | squid | Spineless Cuttlefish | DIAL:001:003 | Sepiella japonica, literal "burnt-bottom squid" (FISH:003). Never "Spineless Squid" (S08 review); FSHL widened |
-| aori-ika | squid | Bigfin Reef Squid | DIAL:001:004 | aori holds ao (blue): pun DIAS:004, DIAC:642 |
+| kaminari-ika / mongou-ika | squid, joke | Kisslip Cuttlefish | DIAL:001:002 | Sepia lycidas, literal "thunder squid"; also called mongo squid (FISH:002). The name fits the kiss-mark joke (DIAS:002, DIAC:640) |
+| shiriyake-ika | squid, joke | Spineless Cuttlefish | DIAL:001:003 | Sepiella japonica, literal "burnt-bottom squid" (FISH:003). Never "Spineless Squid" (S08 review); FSHL widened |
+| aori-ika | squid, joke | Bigfin Reef Squid | DIAL:001:004 | aori holds ao (blue): pun DIAS:004, DIAC:642 |
 | mimi-ika | squid | Bobtail Squid | DIAL:001:005 | mimi = ear (FISH:005) |
 | madako | octopus | Octopus | DIAL:001:006 |  |
 | iidako | octopus | Webfoot Octopus | DIAL:001:007 | ii = rice, its eggs (FISH:007, DIAC:645) |
 | tenagadako | octopus | Long-arm Octopus | DIAL:001:008 |  |
-| ushinoshita | fish | Tongue Sole | DIAL:001:009 | "cow's tongue"; pun at A06000:006, DIAS:009, DIAC:647 |
-| makogarei | fish | Marbled Flounder | DIAL:001:010 |  |
+| ushinoshita | fish, joke | Tongue Sole | DIAL:001:009 | "cow's tongue"; pun at A06000:006, DIAS:009, DIAC:647 |
+| makogarei | fish, joke | Marbled Flounder | DIAL:001:010 |  |
 | ishigarei | fish | Stone Flounder | DIAL:001:011 |  |
 | hirame | fish | Halibut | DIAL:001:012 |  |
 | kurodai / chinu | fish | Black Sea Bream | DIAL:001:013 | chinu is the local name (DIAC:651) |
@@ -279,7 +279,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | harusame | food | harusame noodles | DIAC:477:000 | glass noodles holding same (shark): A03000:040:03, DIAC:167, 477, 787 |
 | ayashii onigiri | food | Dodgy Rice Ball | FOOD:003:001 |  |
 | abunai korokke | food | Risky Croquette | FOOD:003:003 |  |
-| amaai / yabaai ohagi | food | Sweeet Ohagi / Baaad Ohagi | FOOD:003:005 | stretched vowels as in the Japanese |
+| amaai / yabaai ohagi | food, joke | Sweeet Ohagi / Baaad Ohagi | FOOD:003:005 | stretched vowels as in the Japanese |
 | tabemono souko | menu | Food Pantry | FOOD:006:000 | food screen title; also MEMO:003:027 |
 | butterflies | insects | standard English common names (Asian Swallowtail, Spangle, Red Helen, Great Mormon, Chinese Peacock, Common Bluebottle, Cabbage White, Great Purple Emperor, Chestnut Tiger, Small Copper, Pale Grass Blue, Straight Swift ...) | DIAL:000:000 | descriptive names with a `# NOTE` where English has none |
 | kamemushi | insects | Red-striped Jewel Bug, Giant Jewel Bug, Brocade Jewel Bug, Green Stink Bug, Heart Shield Bug, Leaf-footed Bug | DIAL:000:064 |  |
@@ -355,14 +355,14 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | shuppatsu (ferry) | stock | "Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!" | C05000:001:11 | identical each time; "...departing Acchi Island Port!" from Acchi (D01000:001:07); Ogo reading UNSURE |
 | kyou no yogen / ashita no yogen | stock | "Today's prophecy:{n}<place>" / "Tomorrow's prophecy:{n}<place>" | B03000:018:23 | Mame's prophecy cards (B03000:018:23-160); place names follow this glossary and DIAL:004 |
 | nanmaida (Grandma's version) | chant | "Namu Amida... namu Amida... Namu a-thousand-yen-da... namu a-hundred-yen-da... Gimme-more-da... you-get-none-da..." | A03200:015:00 | money-counting pun on -mai (bills); the obon version (A03013:014:07) starts the same |
-| danshi doumei | nickname | the Boys' Alliance | A17200:001:03 | "iron bond" (A03000:026:17) |
+| danshi doumei | nickname, joke | the Boys' Alliance | A17200:001:03 | "iron bond" (A03000:026:17) |
 | joshi gundan | nickname | the girls' army | A17200:001:02 | |
 | kodomo gundan | nickname | our kids' army | A03000:025:02 | pair to joshi gundan |
 | Kocchi-jima shounen (shoujo) tanteidan | nickname | the Kocchi Island Boy (and Girl) Detectives | A01200:000:02 | the parents' 1959 gang |
 | chibikko tantei | nickname | little detective | C05000:026:00 | the skipper |
 | hiyoko-chan, piyopiyo | taunt | "a baby chick, cheep cheep" | B24001:012:01 | Taiyou |
 | Burazaa Taiyou | nickname | "Brother Taiyo" | B24201:014:02 | Noa's ring intro, in English |
-| otaku | address | "pardner" (D-009.7) | B10001:001:11 | Noa's word for "you", her attempt to start a trend. Must not read as "nerd" |
+| otaku | address, joke | "pardner" (D-009.7) | B10001:001:11 | Noa's word for "you", her attempt to start a trend. Must not read as "nerd" |
 | -hime / -kun / -chan / -sama | honorifics | drop except: Kayo-chan (one-time gloss), Ham-chan where its joke needs it; Mame without -chan; Princess Tomoko (D-009.5) | | charter: drop most; keep with a `# NOTE` |
 | oneesan vs obachan | address | "big sister" vs "auntie" (UNSURE: "miss" vs "ma'am") | D08000:015:04 | the Mayumi joke needs the contrast |
 | kerai | word | minion | DIAC:694:000 | the poem caption's running joke: everyone becomes Boku's minion |
@@ -371,12 +371,12 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | hitorijime | word | keep it all to myself | DIAC:627:000 | the treasure |
 | akachan jiken | event | the baby case | DIAC:152:000 | the baby misunderstanding (bible 4.3) |
 | rea mon-keshi > remon | pun | Rare-Mon ("sounds like ramen") | DIAC:834:000 | Japanese: shortened to remon, "lemon" |
-| sayo-onara | pun | Fartwell (for Farewell) | DIAC:765:000 | onara = fart; DIAC:182 owns up to it; DIAC:181, 455 say "Farewell" |
+| sayo-onara | pun, joke | Fartwell (for Farewell) | DIAC:765:000 | onara = fart; DIAC:182 owns up to it; DIAC:181, 455 say "Farewell" |
 | keeki (for keiki) | pun | recess (for recession) | DIAC:419:000 | Boku's child slip, cake for the economy; English: recess for recession (S08 review) |
 | shirokuro terebi | pun | Fishy Crow TV | DIAC:091:000 | Boku's garble of fushiguro sennou ("black-and-white TV") |
 | inoshishi bakusou-chuu | pun | Wild Boar Stampede | DIAC:711:000 | the poem caption's garbled flower name |
-| yagi no pan-ya | pun | pudding for goats | DIAC:089:000 | Boku hears "publisher" as "bakery" (D09002:001:11-14); English: "publishing" heard as "pudding"; the map scene must match (bible, Callbacks) |
-| Goro (gengorou) | pun | Goro | DIAC:106:000 | from gengorou, the diving beetle (B29000:000:03-06) |
+| yagi no pan-ya | pun, joke | pudding for goats | DIAC:089:000 | Boku hears "publisher" as "bakery" (D09002:001:11-14); English: "publishing" heard as "pudding"; the map scene must match (bible, Callbacks) |
+| Goro (gengorou) | pun, joke | Goro | DIAC:106:000 | from gengorou, the diving beetle (B29000:000:03-06) |
 
 ## Onomatopoeia and sound words
 

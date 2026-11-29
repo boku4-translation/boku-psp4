@@ -76,8 +76,8 @@ A16200:001:15	Taiyo	From tomorrow on... sniff... it's gonna be lonely.
 B05200:000:00	Seventy-Five	So today's the day I say goodbye to that brat, huh. // That's sad...
 # NOTE farewell, played straight under the insults (bible tone notes)
 B05200:000:01	Boku	Huh? I'm right in front of you.
-B05200:000:02	Seventy-Five	What a really infuriating brat! // You gave me a scare.
-# NOTE stock line "What an infuriating brat!" (glossary, D-009.8), with "really" and no "Boy," as C05000:005:02 (hontou ni, no sore ni shite mo); callback: his first "Yo, brat!" (C05000:001:00)
+B05200:000:02	Seventy-Five	What a truly infuriating brat! // You gave me a scare.
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8), with "truly" (D-017, Q27) and no "Boy," as C05000:005:02 (hontou ni, no sore ni shite mo); callback: his first "Yo, brat!" (C05000:001:00)
 B05200:000:03	Seventy-Five	Still... how infuriating.
 B05200:001:09	Sayuri	Are you going home tomorrow, maybe?
 B05200:001:11	Mr. Yoshida	Aww, you're going home? // We've known each other a long time, so that's sad. // Take care of yourself, and study hard.

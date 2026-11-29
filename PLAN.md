@@ -17,7 +17,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S09 | M2 | Translation draft: the whole game in one session, in parts if needed (D-007.2) | done |
 | S10 | M2 | Independent review pass over the whole draft (D-007.2) | done |
 | S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | done; spot-check ruled (D-016), the missed shop and map menu text added, word-order pass; tag m2-text |
-| J1 | M2 | Joke and wordplay review of the whole English (D-010) | todo |
+| J1 | M2 | Joke and wordplay review of the whole English (D-010) | done; 386 items reviewed, 15 weak jokes fixed and 43 joke names locked (D-017); tag j1-done |
 | T2 | M2 | Test trim | todo |
 | S12 | M3 Textures | Texture pipeline, menus, title | todo |
 | S13 | M3 | Diaries, map textures, photos | todo |

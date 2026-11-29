@@ -579,16 +579,16 @@ DIAC:650:000		Halibut on the left, flounder on the right. Do you know what that 
 DIAC:651:000		Around here, black sea bream is called chinu. Did you know that?
 DIAC:652:000		"Head and all." So red sea bream have a head boss too. What a discovery!
 # JOKE okashira-tsuki, 'with the head on'; okashira also means 'the boss'
-DIAC:653:000		Aunt put on her apron and made striped beakfish with gravy.
-# JOKE ankake (gravy) and maekake (apron); no English pun found, meaning kept
+DIAC:653:000		Aunt covered herself in an apron and covered the striped beakfish in gravy.
+# JOKE ankake (gravy) and maekake (apron), two -kake words; English: "covered" twice (J1, D-017)
 DIAC:654:000		Mackerel simmered in miso comes in cans too. I've eaten that, haven't you?
 DIAC:655:000		Clear sea bass soup. Did a Mr. Clear invent it?
 # JOKE ushio-jiru (clear salted soup): 'did a Mr. Ushio invent it?'
 DIAC:656:000		Cutlassfish has a name like a sword. It even looks like one.
-DIAC:657:000		Are mullets big fibbers? I wouldn't want one for a friend.
-# JOKE bora (mullet) and oobora-fuki (a big fibber)
-DIAC:658:000		Knock, knock! It's a gunnel! ...No wait, that's a telegram.
-# JOKE ginpo (gunnel) and denpo (telegram), with a knock at the door
+DIAC:657:000		Mullets must tell a lot of fish stories. I wouldn't want one for a friend.
+# JOKE bora (mullet) and oobora-fuki (a big fibber); English: "fish stories" (tall tales), matched in DIAS:020 (J1, D-017)
+DIAC:658:000		Knock, knock! Telegunnel for you! ...No wait, that's a telegram.
+# JOKE ginpo (gunnel) and denpo (telegram), with a knock at the door; English blends the two: "Telegunnel" (J1, D-017)
 DIAC:659:000		I want to catch a whole rainbow of rainbow wrasse!
 # JOKE kyuusen (wrasse) and kyuusen (9,000): 'I want to catch nine thousand of them'
 DIAC:660:000		Scorpionfish have lots of spikes. Does it hurt to eat them?
@@ -596,8 +596,8 @@ DIAC:661:000		It isn't a regular eel, but it's still kabayaki. Kaba means hippo,
 # NOTE kaba = hippo; the Japanese: 'what's a kaba?'
 DIAC:662:000		Whole roasted mahi-mahi. Not a mummy-mummy, a mahi-mahi!
 # JOKE shiira (mahi-mahi) and miira (mummy)
-DIAC:663:000		I looked all over for a gurnard and finally caught one. It's a rare fish.
-# JOKE houbou (gurnard) and houbou ('everywhere'); English keeps the meaning
+DIAC:663:000		I looked all over for a gurnard and finally caught one. Rare fish are well gurnarded.
+# JOKE houbou (gurnard) and houbou ('everywhere'); English keeps "all over" and adds guarded / gurnarded for the rarity (J1, D-017)
 DIAC:664:000		The pomfret became tataki. Tataki means pounded, but nobody pounded it.
 # NOTE tataki, lightly seared fish; the word means 'pounded'
 DIAC:665:000		It was a huge conger eel, so it made a huge tempura.
@@ -814,8 +814,8 @@ DIAC:898:000		Picture diary 278: poem caption
 DIAC:899:000		Picture diary 279: poem caption
 DIAC:900:000		Slower than the express, but still fast: 03 The Kaisoku.
 # NOTE kaisoku = 'rapid', the train class below the express
-DIAC:901:000		It's not a dog! 08 Super Wanwan Nine.
-# NOTE wanwan = woof woof
+DIAC:901:000		It's not a dog, even if wanwan means woof-woof! 08 Super Wanwan Nine.
+# JOKE wanwan = woof-woof, so Boku insists it isn't a dog; the meaning is said in the line (D-011.1 keeps the name; J1, D-017)
 DIAC:902:000		Its fangs are scary: 12 Bus the Local.
 DIAC:903:000		It's got a heavy back: 13 Small Carrier.
 DIAC:904:000		A little bit chubby: 19 Fat Boy XL.

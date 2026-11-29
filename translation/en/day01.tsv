@@ -24,7 +24,7 @@ A03200:015:09	Grandma	...And that's all for tonight. // Find out what happens ne
 A03200:016:02	Grandma	Well now, on with the story. // At long last, old Heisuke reached the tanuki castle. And what a welcome the tanuki gave him! // In that great big castle, where sea bream and flounder danced about, he lived a life of elegant ease for a while, so the story goes.
 # NOTE kurashimashita to sa, the folk-tale closing, as "so the story goes"; Boku answers it next (A03200:016:03). to na is "so they say" (A03200:017:06, A03200:018:09)
 A03200:016:03	Boku	I still think that's a folk tale, you know.
-A03200:016:04	Grandma	Now, now, listen to the end! // But for a hardworking shipwright like old Heisuke, those elegant days slowly got boring. He wanted to go home and get back to work. // Thinking so, he slipped quietly out of the tanuki castle. // It seemed this was not the world he knew. How on earth could he get back to his own island? // Old Heisuke thought and thought. Then he went down to the shore... // He cut down trees, built a boat, and quietly rowed out to sea.
+A03200:016:04	Grandma	Now, now, listen to the end! // But for a hardworking shipwright like old Heisuke, those elegant days slowly got boring. He wanted to go home and get back to work. // With that in mind, he slipped quietly out of the tanuki castle. // It seemed this was not the world he knew. How on earth could he get back to his own island? // Old Heisuke thought and thought. Then he went down to the shore... // He cut down trees, built a boat, and quietly rowed out to sea.
 A03200:016:05	Boku	Mm-hm, mm-hm.
 A03200:017:02	Grandma	Well now, on with the folk tale.
 A03200:017:03	Boku	Huh? You just called it a folk tale yourself!
@@ -606,7 +606,7 @@ C05000:001:14	Seventy-Five	Hmm, dunno. Well, a person could swim it, probably.
 C05000:001:15	Seventy-Five	So anyway, // when you want the boat back, stand at the end of this port and shout real loud. // Tickets are round-trip, so you don't need one for the way back. // See ya! Thanks for riding with us!
 C05000:005:00	Seventy-Five	The secret base is lively again today... // Something going on?
 C05000:005:01	Boku	That's a secret, old man!
-C05000:005:02	Seventy-Five	Tch! What a really infuriating brat!
+C05000:005:02	Seventy-Five	Tch! What a truly infuriating brat!
 C05000:006:00	Seventy-Five	I hear the water in Acchi Pond is all gone... // Who on earth did that, I wonder?
 C05000:016:00	Seventy-Five	You know the lantern floating, lanterns for the dead set out on the water? // Tonight, after the bon dance, go to the beach in front of Yoshida's and you can see it. // It's super pretty!
 # NOTE seirei-nagashi: in-line gloss (glossary); this hub line can come before the Day 15 scene
