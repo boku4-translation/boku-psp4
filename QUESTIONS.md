@@ -219,3 +219,30 @@ The skipper's call each time the ferry leaves is now drafted as "Right then! Kaz
 - **B.** Drop the ship's name: "Right then! Kazenoura Shipping, departing Shiomachi Pier!"
 
 Why it matters: it is heard on every ferry ride, so it is worth fixing once.
+
+## Batch 5 (S11 word-order pass, asked in J1, 2026-11-29)
+
+### Q26. Grandma's tale, page 3 (locked row A03200:016:04)
+The word-order pass found one stiff page in a locked row: "Thinking so, he slipped quietly out of the tanuki castle." The row is locked for its catchphrase "Now, now, listen to the end!" (D-009.8), which does not change.
+- **A.** "With that in mind, he slipped quietly out of the tanuki castle." (relock the row with the new wording)
+- **B.** Keep it as it is.
+
+Why it matters: one page of the first night's story, which the player hears on Day 1.
+
+### Q27. The skipper's "really infuriating brat" (locked rows C05000:005:02, B05200:000:02)
+Both rows read "What a really infuriating brat!" (the Japanese adds hontou ni, "really"). "What a really ..." is clumsy English. They belong to the skipper's stock line "What an infuriating brat!" (D-009.8), and Boku turns that line back on him on Day 22 ("Boy, what an infuriating old man...", B21200:002:02), so the shape of the line is part of a running gag.
+- **A.** "What a truly infuriating brat!" in both rows: smoother, and the stock line's shape stays, so the gag still reads.
+- **B.** "You really are an infuriating brat!" in both rows (the word-order pass's proposal): natural, but it no longer sounds like the stock line.
+- **C.** Keep both as they are.
+
+Why it matters: two lines (the first ferry ride and the last day), and the catchphrase's echo.
+
+### Q28. Grandma's "Is that so"
+Grandma answers Boku with "Is that so, is that so." (A03200:020:05) and "Is that so." (A07200:024:02), from her sou kai, sou kai. It was kept as her slow, warm rhythm.
+- **A.** Keep it as her voice.
+- **B.** Plainer: "Oh, I see, I see." / "I see."
+
+Why it matters: two lines, but it is part of how Grandma sounds.
+
+### Q29. A correction to D-016.5 (no choice needed)
+D-016.5 says the bug-net button hint is a texture. It is glyph text (the HINT list in map child 10), and it was translated in S11 as "Press R to ready the bug net". The note will be corrected when the J1 rulings are recorded, unless you object.

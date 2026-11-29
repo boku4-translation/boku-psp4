@@ -200,8 +200,22 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
     for i in locked:
         if i not in seen:
             rep.err(f"locked.tsv: {i} has no row")
+    check_joke_names(lang, rows, rep)
     stats["groups"] = len(ja.members)
     return stats
+
+
+def check_joke_names(lang: str, rows: list[translation.Row], rep: Report) -> None:
+    """Name-level locks (joke-names.tsv): every listed row's English must still contain the joke name."""
+    by_id = {r.id: r for r in rows}
+    for term, items, ruling in translation.load_joke_names(lang):
+        for item in items:
+            ids = translation.expand_ids(item, list(by_id))
+            if not ids:
+                rep.err(f"joke-names.tsv: {item} has no row (term {term!r})")
+            for i in ids:
+                if term.lower() not in by_id[i].text.replace(translation.PAGE_SEP, " ").lower():
+                    rep.err(f"{_where(by_id[i])}: joke name {term!r} missing ({ruling or 'no ruling named'})")
 
 
 def _check_system(r: translation.Row, w: str, jtext: str, ja: translation.Japanese,
@@ -313,9 +327,12 @@ def stats_lines(lang: str) -> list[str]:
     dashed = [r for r in rows if DASHES.search(r.speaker + r.text)]
     undashed = [r for r in dashed if "DASH" not in {k for k, _ in r.comments}]
     kinds = Counter(k for r in rows for k in {k for k, _ in r.comments})
+    jn = translation.load_joke_names(lang)
+    jrows = {i for _, items, _ in jn for it in items for i in translation.expand_ids(it, [r.id for r in rows])}
     return ["status: " + ", ".join(f"{s} {by_status[s]}" for s in translation.STATUSES),
             f"dash rows: {len(dashed)} with an em or en dash, {len(undashed)} without `# DASH`",
-            "comments (rows): " + ", ".join(f"{k} {kinds[k]}" for k in ("UNSURE", "JOKE", "DASH", "NOTE"))]
+            "comments (rows): " + ", ".join(f"{k} {kinds[k]}" for k in ("UNSURE", "JOKE", "DASH", "NOTE")),
+            f"joke-name locks: {len(jn)} terms, {len(jrows)} rows"]
 
 
 def run(lang: str, verbose: bool = False, show_stats: bool = False) -> int:

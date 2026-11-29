@@ -309,6 +309,12 @@ def build_parser() -> argparse.ArgumentParser:
     rd.add_argument("--no-images", action="store_true", help="skip the rendered pages")
     rd.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_reader(a.lang, not a.no_images))
 
+    jr = sub.add_parser("joke-review", help="write work/joke-review.html: owner page to rule on joke findings (local only)")
+    jr.add_argument("--lang", default="en")
+    jr.add_argument("--reviews", help="glob of review TSVs (default: translation/<lang>/review/j1-r*.tsv)")
+    jr.add_argument("--extra", help="markdown file shown raw at the top as 'Other questions'")
+    jr.set_defaults(func=lambda a: __import__("boku4.jokereview").jokereview.run(a.lang, a.reviews, a.extra))
+
     x = sub.add_parser("extract", help="write the map text table work/text/ja.tsv (game text: never commit)")
     x.add_argument("--out", help="TSV to write (default: work/text/ja.tsv)")
     x.add_argument("--check", action="store_true",

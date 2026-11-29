@@ -309,3 +309,20 @@ def test_page_break_lint_flags_extra_breaks_only_when_the_english_fits_without_t
     assert lint.page_break_problems(row("ab // ab"), "x", layout)          # fits one page without the break
     assert not lint.page_break_problems(row("ab // ab"), "x{p:120}y", layout)
     assert not lint.page_break_problems(row("aaaa // bbbb"), "x", layout)  # 2 pages anyway: break kept
+
+
+def test_lint_fails_a_joke_name_row_that_lost_the_term_and_a_range_with_no_rows(tmp_path, monkeypatch):
+    # Catches: a re-translation quietly flattening a locked joke name (D-010 Horse-face Filefish) or a
+    # joke-names.tsv entry that points at ids that no longer exist.
+    from boku4 import lint
+
+    monkeypatch.setattr(translation, "ROOT", tmp_path)
+    (tmp_path / "en").mkdir()
+    (tmp_path / "en" / "day01.tsv").write_text(
+        "id\tspeaker\ttext\nA:000:00\t\tA Horse-face // Filefish!\nA:000:01\t\tJust a filefish.\n", encoding="utf-8")
+    (tmp_path / "en" / "joke-names.tsv").write_text(
+        "term\tids\truling\nhorse-face filefish\tA:000:00-01\tD-010\nx\tZ:000-002\tD-010\n", encoding="utf-8")
+    rep = lint.Report()
+    lint.check_joke_names("en", translation.load("en"), rep)
+    assert len(rep.errors) == 2
+    assert "A:000:01" in rep.errors[0] and "Z:000-002 has no row" in rep.errors[1]

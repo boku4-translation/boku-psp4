@@ -4,6 +4,7 @@ translation/<lang>/
   dayNN.tsv, any.tsv   id <TAB> speaker <TAB> text, one row per distinct Japanese line (our English only)
   status.tsv           id <TAB> status  (undrafted -> drafted -> reviewed -> checked -> rendered -> finalized)
   locked.tsv           id <TAB> digest <TAB> ruling  (owner-locked wording: the digest of speaker+text)
+  joke-names.tsv       term <TAB> ids <TAB> ruling   (optional; lint requires the term in each listed row)
 
 A row's id names a text; the row translates every text with the same Japanese (the same hash in
 the local work/text/ja.tsv). A later row whose id is in the same group overrides only its own id.
@@ -48,7 +49,7 @@ def lang_dir(lang: str) -> Path:
 
 
 def text_files(lang: str) -> list[Path]:
-    return sorted(p for p in lang_dir(lang).glob("*.tsv") if p.stem not in ("status", "locked"))
+    return sorted(p for p in lang_dir(lang).glob("*.tsv") if p.stem not in ("status", "locked", "joke-names"))
 
 
 def parse(path: Path) -> list[Row]:
@@ -151,6 +152,40 @@ def load_locked(lang: str) -> dict[str, tuple[str, str]]:
             i, d, r = (line.split("\t") + ["", ""])[:3]
             out[i] = (d, r)
     return out
+
+
+def load_joke_names(lang: str) -> list[tuple[str, list[str], str]]:
+    """joke-names.tsv (optional): (term, id items, ruling). An item is an id (or id prefix), or an id whose
+    last field is a range such as `A03200:015:00-05`."""
+    p = lang_dir(lang) / "joke-names.tsv"
+    if not p.is_file():
+        return []
+    out = []
+    for line in p.read_text(encoding="utf-8").splitlines()[1:]:
+        if line.strip() and not line.startswith("#"):
+            t, ids, r = (line.split("\t") + ["", ""])[:3]
+            out.append((t, [x.strip() for x in ids.split(",") if x.strip()], r))
+    return out
+
+
+_RANGE = re.compile(r"^(.*?:)(\d+)-(\d+)$")
+
+
+def expand_ids(item: str, all_ids: list[str]) -> list[str]:
+    """Row ids an item of joke-names.tsv names: the id itself and its sub-rows, or for a range
+    (`A03200:015:00-05`, `B12000:000-009`) every id whose field at the range position is inside it."""
+    m = _RANGE.match(item)
+    if m:
+        head, lo, hi = m.group(1), int(m.group(2)), int(m.group(3))
+        pre = head[:-1].split(":")
+        k = len(pre)                          # the range sits in the field after the prefix
+        out = []
+        for i in all_ids:
+            f = i.split(":")
+            if len(f) > k and f[:k] == pre and f[k].isdigit() and lo <= int(f[k]) <= hi:
+                out.append(i)
+        return out
+    return [i for i in all_ids if i == item or i.startswith(item + ":")]
 
 
 def lock(lang: str, ids: list[str], ruling: str) -> tuple[int, int]:
