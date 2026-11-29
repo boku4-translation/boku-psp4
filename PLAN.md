@@ -10,7 +10,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S03 | M1 | Glyph table and PPSSPP harness, `smoke` | done |
 | S04 | M1 | Event bytecode, `extract`, reinserter | done |
 | S05 | M1 | Text inventory, layout metrics, GO/NO-GO memo | done; GO (D-007) |
-| T1 | M1 | Test trim (mutation testing) | todo |
+| T1 | M1 | Test trim (mutation testing) | folded into T2 (WSL2 deferred, D-003; never ran on its own) |
 | S06 | M2 Text | Latin font and VWF | done |
 | S07 | M2 | Translation pipeline: TSVs, `build --lang`, `lint`, `reader`, `states` | done |
 | S08 | M2 | Story bible, glossary, system text, Latin name-entry keyboard (D-007.3) | done |
@@ -18,7 +18,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S10 | M2 | Independent review pass over the whole draft (D-007.2) | done |
 | S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | done; spot-check ruled (D-016), the missed shop and map menu text added, word-order pass; tag m2-text |
 | J1 | M2 | Joke and wordplay review of the whole English (D-010) | done; 386 items reviewed, 15 weak jokes fixed and 43 joke names locked (D-017); tag j1-done |
-| T2 | M2 | Test trim | todo |
+| T2 | M2 | Test trim | done; cosmic-ray per-test kills (tools/mutation_kills.py): 5,593 of 7,856 covered mutants killed, 0 of 42 tests redundant, none deleted |
 | S12 | M3 Textures | Texture pipeline, menus, title | todo |
 | S13 | M3 | Diaries, map textures, photos | todo |
 | T3 | M3 | Test trim | todo |
