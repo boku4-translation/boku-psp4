@@ -16,7 +16,8 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S08 | M2 | Story bible, glossary, system text, Latin name-entry keyboard (D-007.3) | done |
 | S09 | M2 | Translation draft: the whole game in one session, in parts if needed (D-007.2) | done |
 | S10 | M2 | Independent review pass over the whole draft (D-007.2) | done |
-| S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | in progress: text done and rendered, locks in; waiting for the owner spot-check |
+| S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | done; spot-check ruled (D-016), the missed shop and map menu text added, word-order pass; tag m2-text |
+| J1 | M2 | Joke and wordplay review of the whole English (D-010) | todo |
 | T2 | M2 | Test trim | todo |
 | S12 | M3 Textures | Texture pipeline, menus, title | todo |
 | S13 | M3 | Diaries, map textures, photos | todo |
