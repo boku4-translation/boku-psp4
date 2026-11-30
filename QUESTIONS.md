@@ -252,4 +252,4 @@ D-016.5 says the bug-net button hint is a texture. It is glyph text (the HINT li
 - **Q30. Fishing log labels.** "Biggest:", "Average:" and "cm" sit on opaque white plates that hide the Japanese labels, because the digits are drawn between them and nothing is free (D-018.2 allows plates on small labels). Recommended: keep. Alternative: leave them in Japanese.
 - **Q31. Radio exercise card and toothbrush calendar.** Skipped: they are pictures with no free room, and the menu next to them names and explains them in English. Recommended: keep skipped. Alternative: small plates over the titles.
 - **Q32. Settings, Passwords: "Hardcore Passwords".** Literally "maniac(-level) passwords". Recommended: "Hardcore". Alternatives: "Geeky", "Expert".
-- **Q33. Title screen.** The menu rows overlapped the approved subtitle, so the subtitle moved up 11 px (and is slightly smaller) and the rows down 12 px. Recommended: keep.
+- **Q33. Title screen.** The menu rows overlapped the approved subtitle, so the subtitle moved up 15-17 px (and is slightly smaller) and the rows down 12 px. The owner asked for the move up (2026-11-30). Recommended: keep.
