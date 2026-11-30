@@ -1,0 +1,68 @@
+# Pause menu and sub-menus.
+
+[style.bubble]        # labels in the desk's speech bubbles: the game tints the white ink black
+font = "Dosis"
+size = 9
+weight = 700
+color = "ffffff"
+align = "center"
+
+[style.guide]         # button guides: the Japanese, then the English to its right
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+shadow = [0.7, 0.7]
+outline = 0.4
+outline_color = "00000090"
+
+[[texture]]
+file = "system/submenu_root.bin.gzx"
+child = [0]
+
+  [[texture.asset]]
+  id = "desk-fishing"
+  sprite = 4
+  move = [2, 104]
+  size = [52, 24]
+  style = "bubble"
+  note = "Pilot: pause-menu label."
+  text = [{ text = "Fishing Gear", at = [26, 21.5], stretch = 0.96 }]
+
+  [[texture.asset]]
+  id = "desk-diary"
+  sprite = 2
+  move = [58, 104]
+  size = [42, 24]
+  style = "bubble"
+  note = "Pilot: pause-menu label (wider text than the Japanese)."
+  text = [{ text = "Diary", at = [21, 21.5] }]
+
+[[texture]]
+file = "system/submenu_fish.bin.gzx"
+child = [0]
+
+  [[texture.asset]]
+  id = "fish-back"
+  sprite = 0
+  move = [2, 64]
+  size = [84, 16]
+  style = "guide"
+  note = "Pilot: tight small button."
+  text = [{ text = "Back", at = [54, 12] }]
+
+  [[texture.asset]]
+  id = "fish-ok"
+  sprite = 1
+  move = [2, 82]
+  size = [66, 16]
+  style = "guide"
+  text = [{ text = "OK", at = [45, 12] }]
+
+  [[texture.asset]]
+  id = "fish-change"
+  sprite = 2
+  move = [2, 100]
+  size = [88, 16]
+  style = "guide"
+  text = [{ text = "Change", at = [45, 12] }]

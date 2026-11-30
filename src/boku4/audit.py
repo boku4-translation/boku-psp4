@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import fnmatch
 import re
+import hashlib
 import subprocess
 import sys
 from dataclasses import dataclass
@@ -53,6 +54,23 @@ def load_patterns(path: Path) -> list[str]:
 
 def _matches(path: str, patterns: list[str]) -> bool:
     return any(fnmatch.fnmatchcase(path, p) for p in patterns)
+
+
+def load_disc_exempt(path: Path) -> set[tuple[str, str]]:
+    """audit-disc-allow.txt: {(repo path, SHA-256)} of files the disc-match check skips (D-019)."""
+    if not path.is_file():
+        return set()
+    out = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            digest, name = line.split()
+            out.add((name, digest))
+    return out
+
+
+def disc_exempt(path: str, data: bytes, exempt: set[tuple[str, str]]) -> bool:
+    """Only the exact listed bytes at the listed path: any change is checked again."""
+    return (path, hashlib.sha256(data).hexdigest()) in exempt
 
 
 def is_binary(data: bytes) -> bool:
@@ -179,6 +197,7 @@ def _git(repo: Path, *args: str) -> bytes:
 def audit_staged(repo: Path) -> list[Finding]:
     bin_allow = load_patterns(repo / "audit-allow.txt")
     cjk_allow = load_patterns(repo / "audit-cjk-allow.txt")
+    exempt = load_disc_exempt(repo / "audit-disc-allow.txt")
     names = _git(repo, "diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR").split(b"\x00")
     fp_path = repo / "disc" / "fingerprints.npy"
     index = load_fingerprints(fp_path) if fp_path.is_file() else None
@@ -191,7 +210,7 @@ def audit_staged(repo: Path) -> list[Finding]:
         path = raw.decode("utf-8")
         data = _git(repo, "show", f":{path}")
         findings.extend(check_blob(path, data, bin_allow, cjk_allow))
-        if index is not None:
+        if index is not None and not disc_exempt(path, data, exempt):
             hit = first_disc_match(data, index)
             if hit is not None:
                 findings.append(Finding(path, "REJECT",

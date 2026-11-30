@@ -143,3 +143,19 @@ The owner read the J1 humour review (`boku4 joke-review`; review files `translat
 | D-017.3 | Q26, Q27 (locked rows) | A03200:016:04 "With that in mind, he slipped quietly out..."; C05000:005:02 and B05200:000:02 "What a truly infuriating brat!" (keeps the stock line's shape for B21200:002:02). The three rows are relocked with the new wording. |
 | D-017.4 | Q28 | Grandma's "Is that so" stays as her voice. |
 | D-017.5 | Q29 | The D-016.5 correction above. |
+
+## D-018: Texture translation: fansub-style overlays (locked, 2026-11-30)
+The owner's ruling before S12. It covers S12 and S13, "for now": the format must let a later version replace an asset fully.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-018.1 | No paint-outs | Japanese text in textures is **not painted out**. The English is added on top of it or next to it, the way good anime fansubs typeset signs, with outlines, glow or plates where needed and fonts that match the original. |
+| D-018.2 | Placement | In this order: empty space next to, under or between the Japanese; space made by enlarging the sprite's rectangle; on top of the Japanese. A plate may cover Japanese text on small labels with no room, as background shading; the pixels underneath are never reconstructed. |
+| D-018.3 | Modes | `overlay` is the default. `replace` only for textures that work as glyph or key sheets: the diary-cover name texture (D-007.3) and the name-entry keyboard texture if it is still needed. Any other `replace` needs a new ruling. `skip` needs a reason. |
+| D-018.4 | What is committed | Strings, positions, styles, openly licensed fonts with their licences, and our own transparent PNG layers. Composites, crops and PSDs hold original pixels and stay in `work/`. |
+| D-018.5 | Safety | Pixels outside an overlay must decode exactly as before (checked by the build). Output is deterministic. |
+| D-018.6 | Pilot first | S12 makes a pilot of about six varied textures, and the owner reviews it before any batch work. |
+| D-018.7 | Manual rework | The owner may rework a tricky texture by hand from a layered PSD (kept in `work/`): the English layer only, exported as a transparent PNG of the same size. |
+
+## D-019: Overlay fonts in the repo, audit exemption by hash (locked, 2026-11-30)
+The owner approved downloading Nunito, Dosis, Knewave and Patrick Hand (SIL OFL 1.1, google/fonts) and committing them with their licences. The audit's disc-match check flagged them: every match is a 32-byte stretch of zeros with at most 2 non-zero bytes, and the disc import holds no TrueType font. Ruling: the check skips **only these four exact files**, listed by path and SHA-256 in `audit-disc-allow.txt`. Any changed byte is checked again, and all other files are checked as before. A new entry needs a new ruling.

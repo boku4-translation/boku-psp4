@@ -24,3 +24,16 @@ def test_counts_only_added_test_functions_for_the_over_three_warning():
     # Catches: test-count warning firing on removed/context lines, or missing async tests.
     diff = "+def test_a():\n+    async def test_b():\n-def test_old():\n def test_ctx():\n+def helper():\n"
     assert count_added_tests(diff) == 2
+
+
+def test_disc_exemption_needs_the_exact_bytes_and_path():
+    # Catches: an exemption (D-019) that also lets a changed file, or the same bytes elsewhere, skip the check.
+    import hashlib
+
+    from boku4 import audit
+
+    data = b"font bytes"
+    exempt = {("font/overlay/A.ttf", hashlib.sha256(data).hexdigest())}
+    assert audit.disc_exempt("font/overlay/A.ttf", data, exempt)
+    assert not audit.disc_exempt("font/overlay/A.ttf", data + b"x", exempt)
+    assert not audit.disc_exempt("font/overlay/B.ttf", data, exempt)

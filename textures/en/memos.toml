@@ -1,0 +1,32 @@
+# The diary's info memos (handwritten notes the player acts on). Both copies get the same overlay.
+
+[style.memo]
+font = "PatrickHand"
+size = 12
+color = "202020"
+align = "center"
+rotate = -2
+
+[[texture]]
+file = "system/diary_img/nik_076.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-076"
+  style = "memo"
+  note = "Pilot: handwritten hint memo with room."
+  text = [
+    { text = "~ Info Memo ~", at = [80, 30], size = 11 },
+    { text = "30 kinds of Rubber-Monsters\nin all. Don't forget!", at = [80, 130], size = 10.5, lead = 9.5 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_120.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-120"
+  style = "memo"
+  note = "Pilot: dense hint memo with no free space. A translucent paper-white plate dims the Japanese body; the English sits on it."
+  text = [
+    { text = "~ Info Memo ~", at = [80, 23], size = 9 },
+    { text = "We landed on a new\nisland, but the door's\nshut and won't open.\nWe can't go on until\nwe get it open!", at = [75, 64], size = 14, lead = 15, plate = [9, 47, 144, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]

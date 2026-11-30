@@ -80,7 +80,8 @@ def patched_eboot(image: iso.IsoImage, log=print) -> bytes:
 
 
 def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
-          texts: dict[str, str] | None = None, with_font: bool = False, log=print) -> str:
+          texts: dict[str, str] | None = None, with_font: bool = False, textures_lang: str | None = None,
+          log=print) -> str:
     """Build `out_iso` from `src_iso`; returns its SHA-256."""
     t0 = time.monotonic()
     out_iso.parent.mkdir(parents=True, exist_ok=True)
@@ -142,6 +143,15 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                     f = next(f for f in index.files if f.path == rel)
                     replaced[rel] = systext.patch_file(rel, replaced.get(rel) or original(f), reps, level)
                 log(f"system text: {len(sys_texts)} texts in {len(files)} files")
+
+        if textures_lang:   # last: the same archives hold text children
+            from boku4 import textures
+
+            by_path = {f.path: f for f in index.files}
+            new = textures.replacements(textures_lang, lambda p: original(by_path[p]),
+                                        lambda p: replaced.get(p) or original(by_path[p]), level)
+            replaced.update(new)
+            log(f"textures: {len(new)} files with overlays")
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))

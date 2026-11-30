@@ -1,0 +1,600 @@
+"""`boku4 textures`: English overlays on the game's textures (D-018; format: docs/texture-format.md).
+
+The Japanese stays. Each spec in `textures/<lang>/*.toml` names a texture and adds text on or next to the
+drawing, fansub-style. Overlays are drawn onto the user's own texture at build time, so the repo holds only
+strings, positions, fonts and (optionally) our own transparent PNG layers.
+
+Two rules are checked on every build:
+- an overlay stays inside its sprite's rectangle (which a spec may enlarge or move: `size`, `move`, `keep`);
+- every pixel outside the overlay decodes exactly as before, for every sprite with its own palette.
+Output is deterministic: no random numbers, stable orders, the pinned Pillow draws the glyphs.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import tomllib
+from dataclasses import dataclass, replace
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+
+from boku4 import config, tim2
+from boku4 import containers as C
+
+ROOT = config.REPO / "textures"
+FONTS = config.REPO / "font" / "overlay"
+OUT = config.WORK / "textures"
+SS = 8                    # supersampling of the text layer
+MODES = ("overlay", "replace", "skip")
+TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline", "outline_color", "glow",
+             "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
+             "rotate", "skew", "stretch", "spacing", "lead"}
+ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note"}
+DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
+
+
+class SpecError(ValueError):
+    pass
+
+
+@dataclass
+class Asset:
+    id: str
+    mode: str
+    sprite: int | None
+    palette: int
+    move: tuple[int, int] | None      # new atlas position of the sprite
+    size: tuple[int, int] | None      # new size of the sprite
+    keep: tuple[int, int]             # where the original drawing sits in the new rectangle
+    texts: list[dict]
+    layer: Path | None
+    note: str
+    reason: str
+
+
+@dataclass
+class Texture:
+    file: str                         # cdimg path
+    child: list[int]                  # OFS3 child path inside the file
+    height: int | None                # new picture height (grows downward)
+    assets: list[Asset]
+    spec: Path
+
+    @property
+    def name(self) -> str:
+        return self.file + "".join(f"[{c}]" for c in self.child)
+
+
+# ---------------------------------------------------------------- specs
+
+def load(lang: str) -> list[Texture]:
+    out: list[Texture] = []
+    seen: set[str] = set()
+    for path in sorted((ROOT / lang).glob("*.toml")):
+        data = tomllib.loads(path.read_text(encoding="utf-8"))
+        styles = data.get("style", {})
+        for t in data.get("texture", []):
+            assets = [_asset(a, styles, path) for a in t.get("asset", [])]
+            for a in assets:
+                if a.id in seen:
+                    raise SpecError(f"{path.name}: asset id {a.id} used twice")
+                seen.add(a.id)
+            out.append(Texture(t["file"], list(t.get("child", [])), t.get("height"), assets, path))
+    names = [t.name for t in out]
+    for n in names:
+        if names.count(n) > 1:
+            raise SpecError(f"{n}: listed in two [[texture]] tables")
+    return out
+
+
+def _asset(a: dict, styles: dict, path: Path) -> Asset:
+    where = f"{path.name}: {a.get('id', '?')}"
+    if bad := set(a) - ASSET_KEYS:
+        raise SpecError(f"{where}: unknown keys {sorted(bad)}")
+    mode = a.get("mode", "overlay")
+    if mode not in MODES:
+        raise SpecError(f"{where}: mode {mode!r}")
+    if mode != "overlay" and not a.get("reason"):
+        raise SpecError(f"{where}: mode {mode} needs a reason")
+    texts = []
+    for t in a.get("text", []):
+        merged = {**styles.get(t.get("style", a.get("style", "")), {}), **{k: v for k, v in t.items() if k != "style"}}
+        if bad := set(merged) - TEXT_KEYS:
+            raise SpecError(f"{where}: unknown text keys {sorted(bad)}")
+        texts.append(merged)
+    layer_path = path.parent / a["layer"] if a.get("layer") else None
+    return Asset(a["id"], mode, a.get("sprite"), a.get("palette", 0), tuple(a["move"]) if "move" in a else None,
+                 tuple(a["size"]) if "size" in a else None, tuple(a.get("keep", (0, 0))), texts, layer_path,
+                 a.get("note", ""), a.get("reason", ""))
+
+
+# ---------------------------------------------------------------- the text layer
+
+def rgba(v: str | list | None, default=(255, 255, 255, 255)) -> tuple[int, int, int, int]:
+    if v is None:
+        return default
+    if isinstance(v, str):
+        h = v.lstrip("#")
+        v = [int(h[i:i + 2], 16) for i in range(0, len(h), 2)]
+    v = list(v)
+    return tuple(v + [255] * (4 - len(v)))      # type: ignore[return-value]
+
+
+def _font(name: str, px: float, weight: int | None) -> ImageFont.FreeTypeFont:
+    f = ImageFont.truetype(str(FONTS / f"{name}.ttf"), round(px * SS), layout_engine=ImageFont.Layout.BASIC)
+    if weight is not None:
+        f.set_variation_by_axes([weight])
+    return f
+
+
+def _line(d: ImageDraw.ImageDraw, xy: tuple[float, float], s: str, font, spacing: float, stroke: int) -> None:
+    x, y = xy
+    if not spacing:
+        d.text((x, y), s, fill=255, font=font, anchor="ls", stroke_width=stroke)
+        return
+    for ch in s:
+        d.text((x, y), ch, fill=255, font=font, anchor="ls", stroke_width=stroke)
+        x += font.getlength(ch) + spacing * SS
+
+
+def _width(s: str, font, spacing: float) -> float:
+    if not spacing:
+        return font.getlength(s)
+    return sum(font.getlength(c) for c in s) + spacing * SS * max(0, len(s) - 1)
+
+
+def _over(dst: np.ndarray, color: tuple[int, int, int, int], mask: Image.Image) -> None:
+    """Draw `color` through `mask` over the premultiplied float layer `dst`."""
+    a = np.asarray(mask, np.float32)[..., None] / 255 * (color[3] / 255)
+    src = np.array([*color[:3], 255], np.float32) / 255
+    dst[...] = src * a + dst * (1 - a)
+
+
+def draw_text(t: dict, w: int, h: int) -> np.ndarray:
+    """One text element as a premultiplied (h, w, 4) float layer at 1x; raises if it leaves the rectangle."""
+    px = float(t.get("size", 10))
+    font = _font(t["font"], px, t.get("weight"))
+    spacing, lead = float(t.get("spacing", 0)), float(t.get("lead", px * 1.05))
+    align, stretch = t.get("align", "left"), float(t.get("stretch", 1))
+    lines = t["text"].split("\n")
+    # Ink that leaves the sprite must be seen, so there is a margin. A turned text gets one that holds the whole
+    # unrotated line: ink cut at the canvas edge before the rotation would vanish silently.
+    m = 24
+    if abs(float(t.get("rotate", 0))) > 10:
+        m += int(max(max(_width(x, font, spacing) for x in lines) / SS, lead * len(lines)) + px)
+    W, H = (w + 2 * m) * SS, (h + 2 * m) * SS
+    ax, ay = ((v + m) * SS for v in t["at"])        # anchor: x of the alignment edge, baseline of line 1
+
+    def mask(grow: float) -> Image.Image:
+        im = Image.new("L", (W, H))
+        d = ImageDraw.Draw(im)
+        for i, s in enumerate(lines):
+            lw = _width(s, font, spacing)
+            x = ax - {"left": 0, "center": lw / 2, "right": lw}[align]
+            _line(d, (x, ay + i * lead * SS), s, font, spacing, round(grow * SS))
+        return im
+
+    def place(im: Image.Image) -> Image.Image:
+        if stretch != 1 or t.get("skew"):
+            k = float(t.get("skew", 0))             # x shift per unit of height, to the right going up
+            im = im.transform((W, H), Image.Transform.AFFINE,       # output (x, y) -> input, around the anchor
+                              (1 / stretch, k / stretch, ax - ax / stretch - k * ay / stretch, 0, 1, 0),
+                              Image.Resampling.BICUBIC)
+        if t.get("rotate"):
+            im = im.rotate(float(t["rotate"]), Image.Resampling.BICUBIC, center=(ax, ay))
+        return im
+
+    dst = np.zeros((H, W, 4), np.float32)
+    if t.get("plate") is not None:
+        x0, y0, x1, y1 = (v * SS for v in t["plate"])       # left, top, right, bottom in sprite pixels
+        p = Image.new("L", (W, H))
+        ImageDraw.Draw(p).rounded_rectangle((x0 + m * SS, y0 + m * SS, x1 + m * SS - 1, y1 + m * SS - 1),
+                                            float(t.get("plate_radius", 2)) * SS, fill=255)
+        if t.get("plate_feather"):
+            p = p.filter(ImageFilter.GaussianBlur(float(t["plate_feather"]) * SS))
+        _over(dst, rgba(t.get("plate_color"), (0, 0, 0, 160)), p)
+    if t.get("glow"):
+        g = place(mask(float(t["glow"]))).filter(ImageFilter.GaussianBlur(float(t["glow"]) * SS * 0.6))
+        _over(dst, rgba(t.get("glow_color"), (0, 0, 0, 255)), g)
+    if t.get("shadow"):
+        sx, sy = t["shadow"]
+        s = ImageChops.offset(place(mask(float(t.get("outline", 0)))), round(sx * SS), round(sy * SS))
+        _over(dst, rgba(t.get("shadow_color"), (0, 0, 0, 200)), s)
+    if t.get("outline"):
+        _over(dst, rgba(t.get("outline_color"), (0, 0, 0, 255)), place(mask(float(t["outline"]))))
+    _over(dst, rgba(t.get("color")), place(mask(0)))
+    small = dst.reshape(h + 2 * m, SS, w + 2 * m, SS, 4).mean(axis=(1, 3))
+    outside = small[..., 3].copy()
+    outside[m:m + h, m:m + w] = 0
+    if outside.max() > 0.12:
+        ys, xs = np.nonzero(outside > 0.12)
+        raise SpecError(f"{t['text']!r} leaves its {w}x{h} rectangle (ink x {xs.min() - m}..{xs.max() - m}, "
+                        f"y {ys.min() - m}..{ys.max() - m})")
+    if small[0].any() or small[-1].any() or small[:, 0].any() or small[:, -1].any():
+        raise SpecError(f"{t['text']!r} is cut off far outside its {w}x{h} rectangle")
+    out = small[m:m + h, m:m + w].copy()
+    out[out[..., 3] < 0.02] = 0
+    return out
+
+
+def layer(a: Asset, w: int, h: int) -> np.ndarray:
+    """The asset's overlay, premultiplied float (h, w, 4)."""
+    out = np.zeros((h, w, 4), np.float32)
+    if a.layer:
+        im = np.asarray(Image.open(a.layer).convert("RGBA"), np.float32) / 255
+        if im.shape[:2] != (h, w):
+            raise SpecError(f"{a.id}: layer {a.layer.name} is {im.shape[1]}x{im.shape[0]}, not {w}x{h}")
+        out = im.copy()
+        out[..., :3] *= im[..., 3:]
+    for t in a.texts:
+        try:
+            s = draw_text(t, w, h)
+        except SpecError as e:
+            raise SpecError(f"{a.id}: {e}") from None
+        out = s + out * (1 - s[..., 3:])
+    return out
+
+
+# ---------------------------------------------------------------- palette-safe encoding
+
+def _premul(c: np.ndarray) -> np.ndarray:
+    """(n, 4) RGBA8 -> the colour seen over black and over white (n, 6): equal rows look equal everywhere."""
+    f = c.astype(np.float32) / 255
+    k = f[:, :3] * f[:, 3:]
+    return np.concatenate([k, k + (1 - f[:, 3:])], 1)
+
+
+def _reduce(colours: np.ndarray, counts: np.ndarray, n: int) -> np.ndarray:
+    """At most n representative RGBA8 colours: farthest-point seeds, then weighted k-means. Deterministic."""
+    if len(colours) <= n:
+        return colours
+    pts = _premul(colours)
+    seeds = [int(np.argmax(counts))]
+    d = ((pts - pts[seeds[0]]) ** 2).sum(1)
+    while len(seeds) < n:
+        seeds.append(int(np.argmax(d * np.sqrt(counts))))
+        d = np.minimum(d, ((pts - pts[seeds[-1]]) ** 2).sum(1))
+    cen = pts[seeds].copy()
+    for _ in range(12):
+        lab = ((pts[:, None] - cen[None]) ** 2).sum(2).argmin(1)
+        for k in range(n):
+            sel = lab == k
+            if sel.any():
+                cen[k] = np.average(pts[sel], axis=0, weights=counts[sel])
+    best = ((pts[:, None] - cen[None]) ** 2).sum(2).argmin(0)      # back to real colours: nearest to each centre
+    return np.unique(colours[best], axis=0)
+
+
+class Editor:
+    """Applies a texture spec to one picture."""
+
+    def __init__(self, pic: tim2.Picture, tex: Texture):
+        self.pic, self.tex = pic, tex
+        self.sprites = list(pic.sprites)
+        h = tex.height or pic.h
+        self.index = np.zeros((h, pic.w), np.uint8)
+        self.index[:pic.h] = pic.index
+        self.clut = pic.clut.copy()
+        self.changed = np.zeros((h, pic.w), bool)       # overlay pixels, in the new atlas
+        self.kept: dict[int, tuple[int, int]] = {}      # sprite -> keep offset
+        self.report: list[str] = []
+
+    # -- layout
+
+    def transparent(self, p: int) -> int:
+        zero = np.nonzero(self.pic.palette(p)[:, 3] == 0)[0]
+        if not len(zero):
+            raise SpecError(f"{self.tex.name}: palette {p} has no transparent colour; the sprite cannot grow")
+        return int(zero[0])
+
+    def relayout(self) -> None:
+        old = self.pic.sprites
+        moved = [a for a in self.tex.assets if a.mode != "skip" and (a.move or a.size)]
+        for a in moved:
+            if a.sprite is None:
+                raise SpecError(f"{a.id}: only a BUV sprite can move or grow")
+            s = old[a.sprite]
+            x, y = a.move or (s.x, s.y)
+            w, h = a.size or (s.w, s.h)
+            if x < 0 or y < 0 or x + w > self.pic.w or y + h > len(self.index):
+                raise SpecError(f"{a.id}: {x},{y} {w}x{h} is outside the {self.pic.w}x{len(self.index)} picture")
+            if a.keep[0] < 0 or a.keep[1] < 0 or a.keep[0] + s.w > w or a.keep[1] + s.h > h:
+                raise SpecError(f"{a.id}: the original {s.w}x{s.h} does not fit in {w}x{h} at {a.keep}")
+            self.sprites[a.sprite] = replace(s, x=x, y=y, w=w, h=h)
+            self.kept[a.sprite] = a.keep
+        for a in moved:  # nothing else may live where a sprite now is
+            n = self.sprites[a.sprite]
+            for j, o in enumerate(self.sprites):
+                if j != a.sprite and n.x < o.x + o.w and o.x < n.x + n.w and n.y < o.y + o.h and o.y < n.y + n.h:
+                    raise SpecError(f"{a.id}: its rectangle overlaps sprite {j} ({o.x},{o.y} {o.w}x{o.h})")
+        for a in moved:
+            s = old[a.sprite]
+            self.index[s.y:s.y + s.h, s.x:s.x + s.w] = self.transparent(self.pic.sprite_palette(s))
+        for a in moved:
+            s, n = old[a.sprite], self.sprites[a.sprite]
+            self.index[n.y:n.y + n.h, n.x:n.x + n.w] = self.transparent(self.pic.sprite_palette(s))
+            kx, ky = n.x + a.keep[0], n.y + a.keep[1]
+            self.index[ky:ky + s.h, kx:kx + s.w] = self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w]
+
+    def target(self, a: Asset) -> tuple[int, int, int, int, int]:
+        """(x, y, w, h, palette) the asset's overlay is drawn in."""
+        if a.sprite is None:
+            return 0, 0, self.pic.w, len(self.index), a.palette
+        s = self.sprites[a.sprite]
+        return s.x, s.y, s.w, s.h, self.pic.sprite_palette(s)
+
+    # -- colours
+
+    def used(self, p: int, skip: np.ndarray) -> np.ndarray:
+        """Indices of palette p that pixels outside `skip` may still show."""
+        rects = [s for s in self.sprites if self.pic.sprite_palette(s) == p]
+        use = np.zeros(256, bool)
+        if rects:
+            for s in rects:
+                r = (slice(s.y, s.y + s.h), slice(s.x, s.x + s.w))
+                use[np.unique(self.index[r][~skip[r]])] = True
+        else:
+            use[np.unique(self.index[~skip])] = True
+        return use
+
+    def paint(self) -> None:
+        by_pal: dict[int, list] = {}
+        for a in self.tex.assets:
+            if a.mode == "skip":
+                continue
+            x, y, w, h, p = self.target(a)
+            ov = layer(a, w, h)
+            base = self.pic.rgba(p, self.index[y:y + h, x:x + w]).astype(np.float32) / 255
+            if a.mode == "replace":
+                base[:] = 0
+            pb = base.copy()
+            pb[..., :3] *= base[..., 3:]
+            comp = ov + pb * (1 - ov[..., 3:])
+            al = comp[..., 3:]
+            rgb = np.where(al > 0, comp[..., :3] / np.maximum(al, 1e-6), 0)
+            want = np.rint(np.clip(np.concatenate([rgb, al], 2), 0, 1) * 255).astype(np.uint8)
+            ch = ov[..., 3] > 0
+            if a.mode == "replace":
+                ch[:] = True
+            by_pal.setdefault(p, []).append((x, y, w, h, want, ch))
+        for p, items in sorted(by_pal.items()):
+            skip = np.zeros_like(self.changed)
+            for x, y, w, h, _, ch in items:
+                skip[y:y + h, x:x + w] |= ch
+            self.changed |= skip
+            n = min(self.pic.palette_size, self.pic.colours)
+            pal = self.pic.palette(p).copy()
+            use = self.used(p, skip)
+            spare = [i for i in range(n) if not use[i]]
+            live = [i for i in range(n) if use[i]]
+            px = np.concatenate([it[4][it[5]] for it in items])
+            if not len(px):
+                continue
+            cols, inv, cnt = np.unique(px, axis=0, return_inverse=True, return_counts=True)
+            if spare:
+                # colours the remaining palette already shows well need no slot
+                dist = (((_premul(cols)[:, None] - _premul(pal[live])[None]) ** 2).sum(2).min(1)
+                        if live else np.full(len(cols), 9.0))
+                need = dist > 2e-4
+                new = _reduce(cols[need], cnt[need] * (cols[need][:, 3] + 16.0), len(spare)) if need.any() else cols[:0]
+                for slot, c in zip(spare, new):
+                    pal[slot] = c
+                live = live + spare[:len(new)]
+            self.clut[self.pic.clut_order(p)] = pal
+            lut = np.array(live)
+            near = ((_premul(cols)[:, None] - _premul(pal[lut])[None]) ** 2).sum(2)
+            flat = lut[near.argmin(1)][inv.reshape(-1)]
+            at = 0
+            for x, y, w, h, _, ch in items:
+                k = int(ch.sum())
+                self.index[y:y + h, x:x + w][ch] = flat[at:at + k]
+                at += k
+            self.report.append(f"palette {p}: {len(spare)} spare, worst colour error "
+                               f"{float(np.sqrt(near.min(1).max())):.2f}")
+
+    def verify(self, new: tim2.Picture) -> None:
+        """Exact match outside the overlays: every sprite with its palette (or the whole picture)."""
+        old = self.pic
+        if not old.sprites:
+            for p in range(old.palettes):
+                diff = (old.rgba(p) != new.rgba(p)[:old.h]).any(2) & ~self.changed[:old.h]
+                if diff.any():
+                    raise SpecError(f"{self.tex.name}: {int(diff.sum())} pixels changed outside the overlays")
+            return
+        for i, (s, n) in enumerate(zip(old.sprites, new.sprites)):
+            p = old.sprite_palette(s)
+            if p >= old.palettes:
+                continue
+            kx, ky = self.kept.get(i, (0, 0))
+            a = old.rgba(p, old.index[s.y:s.y + s.h, s.x:s.x + s.w])
+            r = (slice(n.y + ky, n.y + ky + s.h), slice(n.x + kx, n.x + kx + s.w))
+            diff = (a != new.rgba(p, new.index[r])).any(2) & ~self.changed[r]
+            if diff.any():
+                raise SpecError(f"{self.tex.name}: sprite {i}: {int(diff.sum())} pixels changed outside the overlays")
+            full = (slice(n.y, n.y + n.h), slice(n.x, n.x + n.w))     # what the sprite gained must be empty
+            extra = new.rgba(p, new.index[full])[..., 3].astype(bool) & ~self.changed[full]
+            extra[ky:ky + s.h, kx:kx + s.w] = False
+            if extra.any():
+                raise SpecError(f"{self.tex.name}: sprite {i}: its enlarged part is not empty")
+
+    def run(self) -> bytes:
+        self.relayout()
+        self.paint()
+        out = self.pic.encode(self.index, self.clut, self.sprites)
+        self.verify(tim2.Picture(out))
+        return out
+
+
+def apply(raw: bytes, tex: Texture) -> bytes:
+    return Editor(tim2.Picture(raw), tex).run()
+
+
+# ---------------------------------------------------------------- files
+
+def _descend(b: bytes, path: list[int], fn, level: int) -> bytes:
+    """`b` with the picture at the OFS3 child path rewritten by fn; compressed layers are opened on the way."""
+    k = C.kind(b)
+    if k in ("gzx", "gzip"):
+        m = (C.parse_gzx if k == "gzx" else C.parse_gzip)(b)
+        new = _descend(m.data, path, fn, level)
+        if new == m.data:
+            return b
+        m.data = new
+        return (C.build_gzx if k == "gzx" else C.build_gzip)(m, level)
+    if not path:
+        return fn(b)
+    a = C.Ofs3(b)
+    return a.rewrite({path[0]: _descend(a.child(path[0]), path[1:], fn, level)})
+
+
+def read(tex: Texture, disc: Path | None = None) -> bytes:
+    got: list[bytes] = []
+    _descend(((disc or config.DISC) / "cdimg" / tex.file).read_bytes(), tex.child, lambda b: got.append(b) or b, 9)
+    return got[0]
+
+
+def replacements(lang: str, original, current, level: int = 9) -> dict[str, bytes]:
+    """{cdimg path: new bytes}. `original(path)` reads a disc file, `current(path)` the file as built so far."""
+    out: dict[str, bytes] = {}
+    diary: dict[bytes, bytes] = {}                # original image -> new image, for the second copies
+    for t in load(lang):
+        if all(a.mode == "skip" for a in t.assets):
+            continue
+        b = out.get(t.file) or current(t.file)
+        out[t.file] = _descend(b, t.child, lambda raw, t=t: apply(raw, t), level)
+        if "/diary_img/" in t.file:
+            diary[hashlib.sha256(original(t.file)).digest()] = out[t.file]
+    if diary:
+        found: set[bytes] = set()
+        for path in DIARY_ARCHIVES:
+            a = C.Ofs3(current(path))
+            reps = {}
+            for i, e in enumerate(a.entries):
+                if not e.size or C.kind(a.child(i)) != "gzip":
+                    continue
+                m = C.parse_gzip(a.child(i))
+                key = hashlib.sha256(m.data).digest()
+                if key in diary:
+                    found.add(key)
+                    m.data = diary[key]
+                    reps[i] = C.build_gzip(m, level)
+            if reps:
+                out[path] = a.rewrite(reps)
+        if missing := set(diary) - found:
+            raise SpecError(f"{len(missing)} diary images have no second copy in {DIARY_ARCHIVES}")
+    return out
+
+
+# ---------------------------------------------------------------- check and gallery
+
+def _view(img: np.ndarray, scale: int, bg=(96, 112, 128)) -> Image.Image:
+    a = img[..., 3:].astype(np.float32) / 255
+    im = Image.fromarray((img[..., :3] * a + np.array(bg) * (1 - a)).astype(np.uint8))
+    return im.resize((im.width * scale, im.height * scale), Image.Resampling.NEAREST)
+
+
+def check(lang: str, log=print) -> tuple[int, int]:
+    """Apply every spec to the local disc import. Returns (textures, problems)."""
+    n = bad = 0
+    for t in load(lang):
+        n += 1
+        try:
+            ed = Editor(tim2.Picture(read(t)), t)
+            ed.run()
+            log(f"ok    {t.name}: {len(t.assets)} assets; {'; '.join(ed.report)}")
+        except (SpecError, ValueError) as e:
+            bad += 1
+            log(f"ERROR {t.name}: {e}")
+    return n, bad
+
+
+def gallery(lang: str, out: Path | None = None, log=print) -> Path:
+    """before/after crops and work/textures/<lang>/gallery.html (game pixels: local only).
+    An `<id>-game.png` capture put in the same folder is shown next to them."""
+    out = out or OUT / lang
+    out.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for t in load(lang):
+        pic = tim2.Picture(read(t))
+        ed = Editor(pic, t)
+        new = tim2.Picture(ed.run())
+        for a in t.assets:
+            if a.mode == "skip":
+                rows.append(f"<tr><td><b>{html.escape(a.id)}</b><br>skip: {html.escape(a.reason)}</td></tr>")
+                continue
+            x, y, w, h, p = ed.target(a)
+            if a.sprite is not None:
+                s = pic.sprites[a.sprite]
+                before = pic.rgba(p, pic.index[s.y:s.y + s.h, s.x:s.x + s.w])
+            else:
+                before = pic.rgba(p)
+            after = new.rgba(p, new.index[y:y + h, x:x + w])
+            scale = 1 if w > 300 else 2 if w > 150 else 4
+            cells = []
+            for tag, im in (("before", before), ("after", after)):
+                name = f"{a.id}-{tag}.png"
+                _view(im, scale).save(out / name)
+                cells.append(f'<td><img src="{name}"><br>{tag} (x{scale})</td>')
+            shot = out / f"{a.id}-game.png"
+            game = f'<td><img src="{shot.name}" width="480"><br>in game</td>' if shot.is_file() else "<td></td>"
+            eng = " / ".join(html.escape(x["text"]).replace("\n", " ") for x in a.texts)
+            rows.append(f"<tr><td><b>{html.escape(a.id)}</b><br>{html.escape(t.name)}<br>&ldquo;{eng}&rdquo;"
+                        f"<br><i>{html.escape(a.note)}</i></td>{''.join(cells)}{game}</tr>")
+    page = out / "gallery.html"
+    page.write_text("<!doctype html><meta charset='utf-8'><title>Texture gallery (local only)</title>"
+                    "<style>body{font:14px sans-serif;background:#222;color:#eee}td{padding:8px;vertical-align:top;"
+                    "border-bottom:1px solid #444}img{image-rendering:pixelated;max-width:640px}</style>"
+                    "<h1>Textures: before / after</h1><p>Holds game pixels: local only, never committed.</p>"
+                    "<table>" + "".join(rows) + "</table>", encoding="utf-8", newline="\n")
+    log(f"textures: {page}")
+    return page
+
+
+def walk(b: bytes, name: str):
+    """(name, picture bytes) of every PIM2/TIM2 inside a file."""
+    k = C.kind(b)
+    if k in ("gzx", "gzip"):
+        yield from walk((C.parse_gzx if k == "gzx" else C.parse_gzip)(b).data, name)
+    elif k == "ofs3":
+        a = C.Ofs3(b)
+        for i, e in enumerate(a.entries):
+            if e.size:
+                yield from walk(a.child(i), f"{name}[{i}]")
+    elif b[:4] in (b"PIM2", b"TIM2"):
+        yield name, b
+
+
+def dump(prefix: str, out: Path | None = None, log=print) -> int:
+    """Decode the textures of every cdimg file under `prefix`, sprites drawn with their own palettes."""
+    out = out or OUT / "dump"
+    out.mkdir(parents=True, exist_ok=True)
+    root = config.DISC / "cdimg"
+    for f in sorted(p for p in root.rglob("*") if p.is_file() and p.relative_to(root).as_posix().startswith(prefix)):
+        for name, b in walk(f.read_bytes(), f.relative_to(root).as_posix()):
+            try:
+                pic = tim2.Picture(b)
+            except ValueError as e:
+                log(f"{name}: {e}")
+                continue
+            img = pic.rgba(0)
+            log(f"{name}: {pic.w}x{pic.h} {pic.bpp}bpp, {pic.palettes} palettes")
+            for i, s in enumerate(pic.sprites):
+                p = pic.sprite_palette(s)
+                log(f"  sprite {i}: {s.x},{s.y} {s.w}x{s.h} palette {p}")
+                if p < pic.palettes:
+                    img[s.y:s.y + s.h, s.x:s.x + s.w] = pic.rgba(p, pic.index[s.y:s.y + s.h, s.x:s.x + s.w])
+            _view(img, 1).save(out / (name.replace("/", "-") + ".png"))
+    return 0
+
+
+def run(lang: str, do_gallery: bool, log=print) -> int:
+    n, bad = check(lang, log)
+    log(f"textures: {n} textures, {bad} with problems")
+    if bad:
+        return 1
+    if do_gallery:
+        gallery(lang, log=log)
+    return 0

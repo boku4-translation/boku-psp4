@@ -89,7 +89,7 @@ Missed by the S05 hunts, found when the owner met the untranslated shop in play.
 - **Still vertical (S12):** the other callers of the vertical wrapper: `0x0888ADC0` (two prompt columns and two options from list 0xD: the clothes prompt, KIGA 000-003), `0x0889A7B0` and `0x08827600` (prompt and options from list 0xD: probably the fishing quit prompt), `0x08895700` (list 0xA). Each needs the shop's treatment and a look in PPSSPP. The shop's button guide (circle/cross) is a texture.
 
 ## Textures and movies (triage)
-- **Formats.** Every PIM2 is swizzled, 4 or 8 bpp, with 32-bit palettes, and UI atlases carry a `BUV` sprite-rectangle table. Diary `.tm2.arn` files are plain TIM2, 8 bpp, not swizzled. Some 8 bpp palettes (fish dishes, medals) do not decode yet, probably because they hold several palettes. No encoder exists yet (S12).
+- **Formats.** See [textures.md](textures.md) (codec, sprite table, draw calls).
 - **Diaries are stored twice.** Each of the 502 diary images exists in `diary_img/` and again, byte for byte, as a gzip member of `diary_n.bin` (271) or `diary_dfi.bin` (231). Patch both copies unless S13 finds which one the game reads.
 - **Map backgrounds** (slot 6) are texture atlases with time-of-day variants. Sizes are fixed, and each variant needs the same edit.
 

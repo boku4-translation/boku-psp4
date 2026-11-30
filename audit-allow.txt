@@ -1,2 +1,4 @@
 # Binary files allowed past `boku4 audit --staged` (fnmatch globs on repo paths).
-# Only files we made ourselves. Each entry needs a reason.
+# Only files we made ourselves, or openly licensed ones with their licence kept. Each entry needs a reason.
+# SIL OFL 1.1 overlay fonts, unmodified, each with its <name>-OFL.txt (D-018.4)
+font/overlay/*.ttf

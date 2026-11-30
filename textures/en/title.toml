@@ -1,0 +1,27 @@
+# Title screen (D-001.5, D-012.1): the Japanese logo stays; the subtitle line sits under it, drawn into the
+# logo's shadow sprite (screen y 24), which has free palette entries.
+
+[style.subtitle]
+font = "Nunito"
+size = 11
+weight = 800
+color = "ffffff"
+align = "center"
+glow = 2.2
+glow_color = "102030c0"
+outline = 0.6
+outline_color = "1a2c3ce0"
+
+[[texture]]
+file = "title/title.bin.gzx"
+child = [1]
+
+  [[texture.asset]]
+  id = "title-subtitle"
+  sprite = 1
+  style = "subtitle"
+  note = "Pilot: title subtitle (owner's wording, D-012.1), in two rows."
+  text = [
+    { text = "My Summer Vacation 4: The Seto Inland Sea Boy Detectives -", at = [186, 133] },
+    { text = "'Me and the Secret Map'", at = [186, 147] },
+  ]

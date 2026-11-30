@@ -1,0 +1,7 @@
+# Files the disc-match check of `boku4 audit --staged` skips (D-019): SHA-256 and repo path, exact bytes only.
+# Each entry needs an owner ruling.
+# D-019: SIL OFL fonts; every match is a 32-byte stretch of zeros with at most 2 non-zero bytes (padding).
+b2238eef0b3464904fed097ef274c704bc63d21407369b7d7a5be7b0821a0e82 font/overlay/Dosis.ttf
+ed3bac761d755b89ab3082c844d4a623d63c7d6eef85d22ba1fb6c680e6a4436 font/overlay/Knewave.ttf
+bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207 font/overlay/Nunito.ttf
+0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc font/overlay/PatrickHand.ttf

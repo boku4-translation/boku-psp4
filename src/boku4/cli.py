@@ -8,7 +8,6 @@ from pathlib import Path
 
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
-    "textures": ("S12", "decode, typeset and encode textures"),
     "release": ("S16", "package a release zip"),
     "patch": ("S15", "player-facing patcher: ISO in, patched ISO/CSO/CHD out"),
 }
@@ -91,7 +90,7 @@ def _build(args: argparse.Namespace) -> int:
         translation.NAME_SLOTS.unlink(missing_ok=True)      # a build without a language keeps the game's table
         ebtext.ASM.unlink(missing_ok=True)                  # and the game's EBOOT strings
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
-                         with_font=args.font)
+                         with_font=args.font, textures_lang=args.lang)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
@@ -214,6 +213,14 @@ def _dis(args: argparse.Namespace) -> int:
     from boku4 import dis
 
     return dis.run(int(args.addr, 16), args.count, args.xref)
+
+
+def _textures(args: argparse.Namespace) -> int:
+    from boku4 import textures
+
+    if args.dump:
+        return textures.dump(args.dump)
+    return textures.run(args.lang, args.gallery)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -376,6 +383,13 @@ def build_parser() -> argparse.ArgumentParser:
     a.add_argument("target", nargs="?", choices=["payload"], help="payload audit (S15)")
     a.add_argument("--staged", action="store_true", help="audit the git index")
     a.set_defaults(func=_audit)
+
+    tx = sub.add_parser("textures", help="check the texture overlays of textures/<lang>/ against the disc import")
+    tx.add_argument("--lang", default="en")
+    tx.add_argument("--gallery", action="store_true", help="also write work/textures/<lang>/gallery.html (before/after)")
+    tx.add_argument("--dump", metavar="PREFIX", help="instead: decode every texture under a cdimg path prefix to "
+                    "work/textures/dump/, with its sprite list")
+    tx.set_defaults(func=_textures)
 
     for verb, (sprint, helptext) in STUBS.items():
         s = sub.add_parser(verb, help=f"{helptext} [{sprint}]")

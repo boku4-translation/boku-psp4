@@ -17,13 +17,15 @@ boku-psp4/
                     latinfont.py (`font`: our Latin font, charmap, widths, atlas injection), vwf.py (layout
                     mirror: wrap, pages, render) - research/renderer.md
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
+                    tim2.py (PIM2/TIM2 codec), textures.py (`textures`: overlays) - research/textures.md, docs/texture-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates), sweep.py (`sweep`) - research/harness.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm, menus.asm, qixmenu.asm, shopmenu.asm, prompts.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
                     bible.md, glossary.md, style-guide.md, checklist.md (translator guides)
   textures/en/    texture specs and our own PNGs (S12+)
-  font/           our Latin font: latin.txt (glyphs + widths), compose.tsv (accents), charmap.tsv (char -> cell)
+  font/           our Latin font: latin.txt (glyphs + widths), compose.tsv (accents), charmap.tsv (char -> cell);
+                    overlay/ the texture fonts (SIL OFL 1.1, licences next to them)
   research/       reverse-engineering notes
   tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
@@ -31,6 +33,7 @@ boku-psp4/
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
+  audit-disc-allow.txt exact files (path and SHA-256) the disc-match check skips (D-019)
   audit-cjk-allow.txt  CJK allowlist (only translation/glyphs.tsv, D-006)
 ```
 Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.tsv` hashes, `fingerprints.npy` audit index), `work/` (scratch and caches), `build/`, `release/`, `local.toml`, `CLAUDE.local.md`, `.claude/settings.local.json`, disc images, ELF/PRX/BIN files.
@@ -87,6 +90,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Word-order pass (S11 part 3, D-016.2): six Opus-TL batches over all English, 158 rows reordered or made plainer (`translation/en/review/s11-wordorder-w*.tsv`); the 56 map-menu rows reviewed | done; all 6,640 rows `rendered`; lint 0 errors, 3 explained warnings; tag `m2-text` | S11 |
 | Joke review (J1, D-017): three Opus-REV humour reviewers with the full pack (`translation/en/review/j1-r1..r3.tsv`, 386 items, 15 flattened jokes fixed, 168 new jokes added to bible section 7); `boku4 joke-review [--reviews glob] [--extra md]` writes `work/joke-review.html` (local); joke-name locks `translation/<lang>/joke-names.tsv` (`term ids ruling`, id ranges allowed): `lint` errors when a term leaves one of its rows, `--stats` counts them | done; 43 terms over 157 rows; all 6,640 rows `rendered`; lint 0 errors, 3 explained warnings; 42 tests | J1 |
 | Mutation testing (T2, D-003 fallback): `uv run --with cosmic-ray --with pytest-cov python tools/mutation_kills.py OUT [--jobs N] [modules]` takes the mutant list from cosmic-ray, applies each mutant in its own repo copy and runs only the tests that cover it (pytest-cov contexts, `COVERAGE_CORE=ctrace`), recording which tests kill it | done; 17,626 mutants over the 20 tested modules (16 workers); results in docs/testing-learnings.md | T2 |
+| Texture pipeline (S12 part 1, D-018): codec for every 32-bit PIM2/TIM2 (byte-identical round trip), overlay typesetter (`textures/en/*.toml`, OFL fonts in `font/overlay/`), palette-safe encoder, checks (ink inside its rectangle, exact pixels outside the overlay), `textures [--gallery] [--dump]`, applied by `build --lang`, diary second copies included; the game reads sprite sizes live, so sprites can be widened without code; `asm/prompts.asm` lifts the field prompts 12 px for an English row | pilot done: title subtitle, 10 field prompts, 2 desk labels, 3 fishing button guides, 2 hint memos, 1 sumo brush strip. Seen in PPSSPP: title, the Close prompt, the desk labels, the guides, both memos (shown through diary slot 0 on a test ISO). Not seen in game: the sumo strip and the other 9 prompts. Owner's pilot review pending, no batch work yet | S12 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
@@ -139,7 +143,9 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
 | vgmstream-cli | r2168 | ISC-style | decoding SGXD voice (S14) |
 | 7-Zip | 26.01 | LGPL | archive handling |
 | capstone (Python, dev only) | 5.0 | BSD-3 | disassembling the EBOOT for RE |
-| Pillow (Python, dev only) | 13.0.0 | MIT-CMU (HPND) | contact sheets in `boku4 sweep` |
+| Pillow (Python, dev only) | 13.0.0 | MIT-CMU (HPND) | contact sheets in `boku4 sweep`; draws the texture overlays, so a patcher that applies them needs it and numpy too (S15) |
+
+Fonts (committed, `font/overlay/`, from the google/fonts repository): Nunito, Dosis, Knewave, Patrick Hand, all SIL OFL 1.1.
 
 ### PPSSPP configuration (portable)
 - Portable mode means **no** `installed.txt` next to the exe. With that file present, PPSSPP uses Documents instead. The memstick is `<exe dir>/memstick/`.
@@ -164,6 +170,7 @@ uv run boku4 tl-init --lang en           # stub rows for lines not covered yet
 uv run boku4 build --lang en [--fill id]  # build/boku4-en.iso (runs `font --inject` itself)
 uv run boku4 lint; uv run boku4 render; uv run boku4 reader   # checks; work/render/en/, work/reader/en.html (local)
 uv run boku4 states [iso] [--check]     # work/states/<iso-stem>/dayNN.ppst (one per day; made from, and only valid for, that ISO; --check is the gate)
+uv run boku4 textures [--gallery] [--dump PREFIX]   # check the overlays; work/textures/en/gallery.html (local)
 uv run boku4 sweep [--iso build/boku4-en.iso] [--days 1-31]   # first dialogue per day state -> work/sweep/sheet.png
 ```
 
