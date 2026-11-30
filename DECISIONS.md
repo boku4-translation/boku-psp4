@@ -159,3 +159,11 @@ The owner's ruling before S12. It covers S12 and S13, "for now": the format must
 
 ## D-019: Overlay fonts in the repo, audit exemption by hash (locked, 2026-11-30)
 The owner approved downloading Nunito, Dosis, Knewave and Patrick Hand (SIL OFL 1.1, google/fonts) and committing them with their licences. The audit's disc-match check flagged them: every match is a 32-byte stretch of zeros with at most 2 non-zero bytes, and the disc import holds no TrueType font. Ruling: the check skips **only these four exact files**, listed by path and SHA-256 in `audit-disc-allow.txt`. Any changed byte is checked again, and all other files are checked as before. A new entry needs a new ruling.
+
+## D-020: Texture pilot review (open, 2026-11-30)
+The owner's answers on the S12 pilot gallery so far. Open: the desk bubbles with two Japanese lines; the owner's view of the stacked strip; the other pilot pieces (the owner's first reaction was positive).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-020.1 | Dense hint memos | The translucent paper-white plate over the Japanese body, with the English on it (as memo-120). |
+| D-020.2 | Vertical brush strips | Try upright English letters stacked one under the other, instead of text turned sideways. |

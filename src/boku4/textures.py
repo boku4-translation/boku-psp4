@@ -31,7 +31,7 @@ SS = 8                    # supersampling of the text layer
 MODES = ("overlay", "replace", "skip")
 TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline", "outline_color", "glow",
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
-             "rotate", "skew", "stretch", "spacing", "lead"}
+             "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note"}
 DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
 
@@ -146,6 +146,19 @@ def _width(s: str, font, spacing: float) -> float:
     return sum(font.getlength(c) for c in s) + spacing * SS * max(0, len(s) - 1)
 
 
+def _stack(d: ImageDraw.ImageDraw, xy: tuple[float, float], s: str, font, spacing: float, stroke: int) -> None:
+    """Upright letters one under the other, each centred on x and packed by its own ink height; y is the top.
+    A space leaves 0.4 of the font size."""
+    x, y = xy
+    for ch in s:
+        if ch == " ":
+            y += font.size * 0.4
+            continue
+        x0, y0, x1, y1 = font.getbbox(ch, anchor="ls")
+        d.text((x - (x0 + x1) / 2, y - y0), ch, fill=255, font=font, anchor="ls", stroke_width=stroke)
+        y += y1 - y0 + spacing * SS
+
+
 def _over(dst: np.ndarray, color: tuple[int, int, int, int], mask: Image.Image) -> None:
     """Draw `color` through `mask` over the premultiplied float layer `dst`."""
     a = np.asarray(mask, np.float32)[..., None] / 255 * (color[3] / 255)
@@ -171,6 +184,9 @@ def draw_text(t: dict, w: int, h: int) -> np.ndarray:
     def mask(grow: float) -> Image.Image:
         im = Image.new("L", (W, H))
         d = ImageDraw.Draw(im)
+        if t.get("stack"):
+            _stack(d, (ax, ay), t["text"], font, spacing, round(grow * SS))
+            return im
         for i, s in enumerate(lines):
             lw = _width(s, font, spacing)
             x = ax - {"left": 0, "center": lw / 2, "right": lw}[align]

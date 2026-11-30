@@ -33,6 +33,7 @@ Text settings (pixels of the original texture; colours `rrggbb` or `rrggbbaa`):
 | `font`, `size`, `weight` | a font of `font/overlay/` (`weight` only for variable fonts) |
 | `color`, `align`, `spacing`, `lead` | ink, `left`/`center`/`right`, extra letter space, row distance |
 | `stretch`, `skew`, `rotate` | horizontal factor, slant, degrees anticlockwise around the anchor (-90 runs downward) |
+| `stack` | `true`: upright letters one under the other, for vertical strips; `at` is then the column's centre x and top y, `spacing` the gap |
 | `outline`, `outline_color` | outline width |
 | `glow`, `glow_color`, `shadow`, `shadow_color` | soft halo; shadow offset `[x, y]` |
 | `plate`, `plate_color`, `plate_radius`, `plate_feather` | background rectangle `[left, top, right, bottom]` |

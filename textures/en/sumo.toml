@@ -1,11 +1,13 @@
 # Bug sumo: the brush-lettered result strips. They are drawn in one tint over white ink, so the English is
-# plain white brush lettering running down beside the Japanese.
+# plain white brush lettering, upright letters stacked beside the Japanese.
 
 [style.brush]
 font = "Knewave"
-size = 19
+size = 15
+stretch = 1.15
 color = "ffffff"
-rotate = -90
+stack = true
+spacing = 1.2
 
 [[texture]]
 file = "musi/msumo2tx_sys.bin.gzx"
@@ -18,5 +20,5 @@ height = 472
   move = [0, 328]
   size = [54, 140]
   style = "brush"
-  note = "Pilot: brush strip; the sprite is 22 px wider, with the English to the right of the Japanese."
-  text = [{ text = "Boku wins!", at = [36, 22] }]
+  note = "Pilot: brush strip; the sprite is 22 px wider, with the English letters stacked to the right of the Japanese (owner's idea)."
+  text = [{ text = "BOKU WINS!", at = [43, 2] }]
