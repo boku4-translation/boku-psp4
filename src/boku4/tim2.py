@@ -122,8 +122,8 @@ class Picture:
         h, w = index.shape
         if w != self.w or h < self.h:
             raise ValueError(f"cannot change the picture from {self.w}x{self.h} to {w}x{h}")
-        if h > 1 << (self.h - 1).bit_length():
-            raise ValueError(f"height {h} passes the next power of two after {self.h}")
+        if h > 512:                         # the GE's largest texture
+            raise ValueError(f"height {h} is past 512")
         idx = index.astype(np.uint8)
         lin = (idx[:, 0::2] | idx[:, 1::2] << 4) if self.bpp == 4 else idx
         data = swizzle(lin) if self.swizzled else lin.tobytes()

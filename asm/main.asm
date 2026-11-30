@@ -26,6 +26,7 @@
 .include "asm/qixmenu.asm"
 .include "asm/shopmenu.asm"
 .include "asm/prompts.asm"
+.include "asm/bubbles.asm"
 
 .if org() > FREE_END
   .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"

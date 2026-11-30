@@ -1,0 +1,329 @@
+# Speech bubbles of the desk, the insect set and the diary (D-020.3): our own bigger bubble, the Japanese label in
+# it and the English under the Japanese. The game draws a sprite at its top-left corner; asm/bubbles.asm moves the
+# ones that must grow up or left.
+
+[style.label]         # desk and insect set: the game tints the white ink black
+font = "Dosis"
+size = 11
+weight = 700
+color = "ffffff"
+lead = 10
+stretch = 0.94
+
+[style.label2]        # under a two-row Japanese label
+font = "Dosis"
+size = 10
+weight = 700
+color = "ffffff"
+lead = 9
+stretch = 0.87
+
+[style.bubbletext]    # diary: the label is part of the bubble
+font = "Dosis"
+size = 10.5
+weight = 700
+color = "000000"
+align = "center"
+lead = 9.5
+stretch = 0.94
+
+[style.guide]         # button guides, as in menus.toml
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+shadow = [0.7, 0.7]
+outline = 0.4
+outline_color = "00000090"
+
+[[texture]]
+file = "system/submenu_root.bin.gzx"
+child = [0]
+height = 256
+
+  [[texture.asset]]
+  id = "desk-bubble"
+  sprite = 0
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+
+  [[texture.asset]]
+  id = "desk-diary"
+  sprite = 2
+  style = "label"
+  gap = 0
+  below = "Diary"
+
+  [[texture.asset]]
+  id = "desk-insect"
+  sprite = 3
+  style = "label2"
+  gap = 0
+  below = "Bug-Catching Kit"
+
+  [[texture.asset]]
+  id = "desk-fishing"
+  sprite = 4
+  style = "label"
+  gap = 0
+  below = "Fishing Gear"
+
+  [[texture.asset]]
+  id = "desk-items"
+  sprite = 5
+  style = "label2"
+  gap = 0
+  below = "My Stuff Guide"
+
+  [[texture.asset]]
+  id = "desk-food"
+  sprite = 6
+  style = "label2"
+  gap = 0
+  below = "Food Pantry"
+
+  [[texture.asset]]
+  id = "desk-erasers"
+  sprite = 7
+  style = "label2"
+  gap = 0
+  below = "Rubber-Monsters"
+
+  [[texture.asset]]
+  id = "desk-net"
+  sprite = 8
+  style = "label"
+  gap = 0
+  below = "Bug Net"
+
+  [[texture.asset]]
+  id = "desk-medals"
+  sprite = 9
+  style = "label"
+  gap = 0
+  below = "Medals"
+
+  [[texture.asset]]
+  id = "desk-config"
+  sprite = 10
+  style = "label"
+  gap = 0
+  below = "Settings"
+
+  [[texture.asset]]
+  id = "desk-back"
+  sprite = 11
+  style = "label"
+  gap = 0
+  below = "Back"
+
+[[texture]]
+file = "system/submenu_insect.bin.gzx"
+child = [0]
+height = 256
+
+  [[texture.asset]]
+  id = "insect-bubble-l"
+  sprite = 8
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+
+  [[texture.asset]]
+  id = "insect-bubble-r"
+  sprite = 9
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[81, 63], [58, 54], [68, 46]], line = 1.3 }
+
+  [[texture.asset]]
+  id = "insect-cage"
+  sprite = 0
+  style = "label"
+  gap = 0
+  below = "Bug Cage"
+
+  [[texture.asset]]
+  id = "insect-jumbo"
+  sprite = 1
+  style = "label2"
+  gap = 0
+  below = "Jumbo"
+
+  [[texture.asset]]
+  id = "insect-box"
+  sprite = 2
+  style = "label"
+  gap = 0
+  below = "Observation Box"
+
+  [[texture.asset]]
+  id = "insect-tank"
+  sprite = 3
+  style = "label"
+  gap = 0
+  below = "Tank"
+
+  [[texture.asset]]
+  id = "insect-release"
+  sprite = 4
+  style = "label2"
+  gap = 0
+  below = "Let Bug Go"
+
+  [[texture.asset]]
+  id = "insect-glass"
+  sprite = 5
+  style = "label"
+  gap = 0
+  below = "Magnifying Glass"
+
+  [[texture.asset]]
+  id = "insect-drawing"
+  sprite = 6
+  style = "label2"
+  gap = 0
+  below = "See Its Drawing"
+
+  [[texture.asset]]
+  id = "insect-collecting"
+  sprite = 7
+  style = "label"
+  gap = 0
+  below = "Bug Collecting"
+
+  [[texture.asset]]
+  id = "insect-state"
+  sprite = 10
+  style = "guide"
+  beside = "Check Bug"
+
+[[texture]]
+file = "system/submenu_diary.bin.gzx"
+child = [0]
+
+  [[texture.asset]]
+  id = "diarybub-writesleep"
+  sprite = 0
+  size = [84, 64]
+  keep = [10, 0]
+  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Write Diary\nand Sleep", at = [42, 46], size = 9.5, lead = 8 }]
+
+  [[texture.asset]]
+  id = "diarybub-write"
+  sprite = 1
+  size = [84, 64]
+  keep = [10, 0]
+  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Write Diary", at = [42, 46.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-diary"
+  sprite = 2
+  size = [84, 64]
+  keep = [10, 1]
+  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Diary", at = [42, 43.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-bugs"
+  sprite = 3
+  size = [84, 64]
+  keep = [10, 1]
+  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Bug Collecting", at = [42, 43.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-fish"
+  sprite = 4
+  size = [84, 64]
+  keep = [10, 1]
+  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Fishing Log", at = [42, 43.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-bydate"
+  sprite = 5
+  size = [84, 64]
+  keep = [10, 5]
+  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "By Date", at = [42, 47.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-bytype"
+  sprite = 6
+  size = [84, 64]
+  keep = [10, 5]
+  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "By Type", at = [42, 47.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-next"
+  sprite = 7
+  size = [84, 64]
+  keep = [10, 1]
+  clip = { oval = [5, 4, 59, 44] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Next", at = [42, 43.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-prev"
+  sprite = 8
+  size = [84, 64]
+  keep = [10, 1]
+  clip = { oval = [5, 4, 59, 44] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Previous", at = [42, 43.5] }]
+
+  [[texture.asset]]
+  id = "diarybub-lights"
+  sprite = 9
+  size = [84, 64]
+  keep = [10, 0]
+  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  style = "bubbletext"
+  text = [{ text = "Lights Out.\nGood Night!", at = [42, 46], size = 9.5, lead = 8 }]
+
+  [[texture.asset]]
+  id = "diary-back"
+  sprite = 10
+  style = "guide"
+  beside = "Back"
+
+  [[texture.asset]]
+  id = "diary-ok"
+  sprite = 11
+  style = "guide"
+  beside = "OK"
+
+  [[texture.asset]]
+  id = "diary-prev"
+  sprite = 12
+  style = "guide"
+  beside = "Prev"
+
+  [[texture.asset]]
+  id = "diary-next"
+  sprite = 13
+  style = "guide"
+  beside = "Next"

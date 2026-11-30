@@ -32,7 +32,9 @@ MODES = ("overlay", "replace", "skip")
 TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline", "outline_color", "glow",
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
-ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note"}
+ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
+              "beside", "below", "gap", "clip", "bubble"}
+BUBBLE_KEYS = {"rect", "tail", "line", "fill", "ink"}
 DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
 
 
@@ -53,6 +55,9 @@ class Asset:
     layer: Path | None
     note: str
     reason: str
+    grow: tuple[str, dict, float] | None = None       # ("beside" | "below", text element, gap)
+    clip: dict | None = None          # how to tell the original outline (it goes) from the label (it stays)
+    bubble: dict | None = None        # our own speech bubble, drawn under the original's kept part
 
 
 @dataclass
@@ -106,9 +111,17 @@ def _asset(a: dict, styles: dict, path: Path) -> Asset:
             raise SpecError(f"{where}: unknown text keys {sorted(bad)}")
         texts.append(merged)
     layer_path = path.parent / a["layer"] if a.get("layer") else None
+    grow = None
+    for side in ("beside", "below"):
+        if side in a:
+            if grow or "size" in a:
+                raise SpecError(f"{where}: one of beside, below and size")
+            grow = side, {**styles.get(a.get("style", ""), {}), "text": a[side]}, float(a.get("gap", 1))
+    if bad := set(a.get("bubble", {})) - BUBBLE_KEYS:
+        raise SpecError(f"{where}: unknown bubble keys {sorted(bad)}")
     return Asset(a["id"], mode, a.get("sprite"), a.get("palette", 0), tuple(a["move"]) if "move" in a else None,
                  tuple(a["size"]) if "size" in a else None, tuple(a.get("keep", (0, 0))), texts, layer_path,
-                 a.get("note", ""), a.get("reason", ""))
+                 a.get("note", ""), a.get("reason", ""), grow, a.get("clip"), a.get("bubble"))
 
 
 # ---------------------------------------------------------------- the text layer
@@ -236,15 +249,65 @@ def draw_text(t: dict, w: int, h: int) -> np.ndarray:
     return out
 
 
+def text_width(t: dict) -> float:
+    """Widest row of a text element in pixels, stretched, outline included."""
+    font = _font(t["font"], float(t.get("size", 10)), t.get("weight"))
+    w = max(_width(x, font, float(t.get("spacing", 0))) for x in t["text"].split("\n")) / SS
+    return w * float(t.get("stretch", 1)) + 2 * float(t.get("outline", 0)) + max(0.0, *t.get("shadow", (0, 0)))
+
+
+def grown(a: Asset, w: int, h: int) -> Asset:
+    """The asset with the size and the text its `beside`/`below` asks for, from its w x h original sprite."""
+    if not a.grow:
+        return a
+    side, t, gap = a.grow
+    px, edge = float(t.get("size", 10)), float(t.get("outline", 0))
+    tw = text_width(t)
+    lead = float(t.get("lead", px * 1.05))
+    if side == "beside":
+        t = {**t, "align": "left", "at": t.get("at", [w + gap + edge, h / 2 + px * 0.33])}
+        size = w + int(np.ceil(gap + tw)) + 1, h
+        keep = a.keep
+    else:
+        n = t["text"].count("\n") + 1
+        nw = max(w, int(np.ceil(tw)) + 2)
+        t = {**t, "align": "center", "at": [nw / 2, h + gap + px * 0.75]}
+        size = nw, h + int(np.ceil(gap + lead * (n - 1) + px * 1.05))
+        keep = (nw - w) // 2, 0
+    return replace(a, size=size, keep=keep, texts=[*a.texts, t], grow=None)
+
+
+def draw_bubble(b: dict, w: int, h: int) -> np.ndarray:
+    """A speech bubble: an ellipse in `rect` joined with the polygon `tail`, outlined `line` px inside."""
+    x0, y0, x1, y1 = b["rect"]
+    line = float(b.get("line", 1.5))
+    out = np.zeros((h * SS, w * SS, 4), np.float32)
+    full = Image.new("L", (w * SS, h * SS))
+    d = ImageDraw.Draw(full)
+    d.ellipse((x0 * SS, y0 * SS, x1 * SS - 1, y1 * SS - 1), fill=255)
+    if b.get("tail"):
+        d.polygon([(x * SS, y * SS) for x, y in b["tail"]], fill=255)
+    inner = full
+    for _ in range(round(line * SS)):          # 1 px of the supersampled mask per step
+        inner = ImageChops.darker(ImageChops.offset(inner, 1, 0), ImageChops.darker(
+            ImageChops.offset(inner, -1, 0), ImageChops.darker(
+                ImageChops.offset(inner, 0, 1), ImageChops.darker(ImageChops.offset(inner, 0, -1), inner))))
+    _over(out, rgba(b.get("ink"), (0, 0, 0, 255)), full)
+    _over(out, rgba(b.get("fill"), (255, 255, 255, 255)), inner)
+    return out.reshape(h, SS, w, SS, 4).mean(axis=(1, 3))
+
+
 def layer(a: Asset, w: int, h: int) -> np.ndarray:
     """The asset's overlay, premultiplied float (h, w, 4)."""
     out = np.zeros((h, w, 4), np.float32)
+    if a.bubble:
+        out = draw_bubble(a.bubble, w, h)
     if a.layer:
         im = np.asarray(Image.open(a.layer).convert("RGBA"), np.float32) / 255
         if im.shape[:2] != (h, w):
             raise SpecError(f"{a.id}: layer {a.layer.name} is {im.shape[1]}x{im.shape[0]}, not {w}x{h}")
-        out = im.copy()
-        out[..., :3] *= im[..., 3:]
+        im[..., :3] *= im[..., 3:]
+        out = im + out * (1 - im[..., 3:])
     for t in a.texts:
         try:
             s = draw_text(t, w, h)
@@ -284,6 +347,19 @@ def _reduce(colours: np.ndarray, counts: np.ndarray, n: int) -> np.ndarray:
     return np.unique(colours[best], axis=0)
 
 
+def _outline(img: np.ndarray, clip: dict, others: list[np.ndarray]) -> np.ndarray:
+    """Pixels of a speech bubble that its redrawn copy replaces: the white fill, the outline and the tail. The
+    label inside is left whole. The outline lies outside the ellipse in the box `oval` and, where a label
+    reaches past that ellipse, is what `others` (bubbles of the same shape, other labels) all but one show too."""
+    x0, y0, x1, y1 = clip["oval"]
+    ys, xs = np.mgrid[:img.shape[0], :img.shape[1]] + 0.5
+    out = ((xs - (x0 + x1) / 2) / ((x1 - x0) / 2)) ** 2 + ((ys - (y0 + y1) / 2) / ((y1 - y0) / 2)) ** 2 > 1
+    if others:
+        same = sum((np.abs(o.astype(int) - img).max(2) < 100).astype(int) for o in others)
+        out &= same >= len(others) - 1
+    return out | (img[..., :3].min(2) > 250) & (img[..., 3] > 250)
+
+
 class Editor:
     """Applies a texture spec to one picture."""
 
@@ -306,7 +382,60 @@ class Editor:
             raise SpecError(f"{self.tex.name}: palette {p} has no transparent colour; the sprite cannot grow")
         return int(zero[0])
 
+    def pack(self) -> None:
+        """Atlas places for grown sprites without `move`: where they are if there is room, else the first free
+        spot; when there is none, every sprite of the picture may move."""
+        old = self.pic.sprites
+        assets = self.tex.assets
+        for k, a in enumerate(assets):
+            if a.grow:
+                if a.sprite is None:
+                    raise SpecError(f"{a.id}: only a BUV sprite can grow")
+                assets[k] = grown(a, old[a.sprite].w, old[a.sprite].h)
+        auto = [a for a in assets if a.mode != "skip" and a.size and not a.move]
+        if not auto:
+            return
+        fixed = {a.sprite for a in assets if a.mode != "skip" and a.move}
+
+        def attempt(free: dict[int, tuple[int, int]], stay: bool) -> dict[int, tuple[int, int]] | None:
+            occ = np.zeros(self.index.shape, bool)
+            for i, o in enumerate(old):
+                if i in free:
+                    continue
+                a = next((a for a in assets if a.sprite == i and i in fixed), None)
+                x, y = a.move if a else (o.x, o.y)
+                w, h = (a.size or (o.w, o.h)) if a else (o.w, o.h)
+                occ[y:y + h, x:x + w] = True
+            got: dict[int, tuple[int, int]] = {}
+            H, W = occ.shape
+            for i, (w, h) in sorted(free.items(), key=lambda f: (-f[1][1], -f[1][0], f[0])):
+                spots = [(old[i].x, old[i].y)] if stay else []
+                spots += [(x, y) for y in range(0, H - h + 1, 2) for x in range(0, W - w + 1, 2)]
+                for x, y in spots:         # one empty pixel around: the game may filter
+                    if x + w <= W and y + h <= H and not occ[max(0, y - 1):y + h + 1, max(0, x - 1):x + w + 1].any():
+                        break
+                else:
+                    return None
+                got[i] = (x, y)
+                occ[y:y + h, x:x + w] = True
+            return got
+
+        free = {a.sprite: a.size for a in auto}
+        got = attempt(free, True)
+        if got is None:
+            rest = {i: (s.w, s.h) for i, s in enumerate(old) if i not in free and i not in fixed}
+            got = attempt({**free, **rest}, False)
+            if got is None:
+                raise SpecError(f"{self.tex.name}: no room in the {self.pic.w}x{len(self.index)} picture for "
+                                + ", ".join(a.id for a in auto))
+            self.shifted = {i: got[i] for i in rest}
+        for k, a in enumerate(assets):
+            if a in auto:
+                assets[k] = replace(a, move=got[a.sprite])
+
     def relayout(self) -> None:
+        self.shifted: dict[int, tuple[int, int]] = {}
+        self.pack()
         old = self.pic.sprites
         moved = [a for a in self.tex.assets if a.mode != "skip" and (a.move or a.size)]
         for a in moved:
@@ -321,19 +450,36 @@ class Editor:
                 raise SpecError(f"{a.id}: the original {s.w}x{s.h} does not fit in {w}x{h} at {a.keep}")
             self.sprites[a.sprite] = replace(s, x=x, y=y, w=w, h=h)
             self.kept[a.sprite] = a.keep
+        for i, (x, y) in self.shifted.items():
+            self.sprites[i] = replace(old[i], x=x, y=y)
         for a in moved:  # nothing else may live where a sprite now is
             n = self.sprites[a.sprite]
             for j, o in enumerate(self.sprites):
                 if j != a.sprite and n.x < o.x + o.w and o.x < n.x + n.w and n.y < o.y + o.h and o.y < n.y + n.h:
                     raise SpecError(f"{a.id}: its rectangle overlaps sprite {j} ({o.x},{o.y} {o.w}x{o.h})")
-        for a in moved:
-            s = old[a.sprite]
+        for i in [a.sprite for a in moved] + list(self.shifted):
+            s = old[i]
             self.index[s.y:s.y + s.h, s.x:s.x + s.w] = self.transparent(self.pic.sprite_palette(s))
+        for i in self.shifted:
+            s, n = old[i], self.sprites[i]
+            self.index[n.y:n.y + n.h, n.x:n.x + n.w] = self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w]
         for a in moved:
             s, n = old[a.sprite], self.sprites[a.sprite]
             self.index[n.y:n.y + n.h, n.x:n.x + n.w] = self.transparent(self.pic.sprite_palette(s))
             kx, ky = n.x + a.keep[0], n.y + a.keep[1]
             self.index[ky:ky + s.h, kx:kx + s.w] = self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w]
+        for a in self.tex.assets:          # the original's outline goes where our own bubble replaces it
+            if a.clip:
+                if a.mode == "skip" or not a.bubble or a.sprite is None:
+                    raise SpecError(f"{a.id}: clip is only for a sprite whose bubble is redrawn")
+                n, s = self.sprites[a.sprite], old[a.sprite]
+                kx, ky = n.x + a.keep[0], n.y + a.keep[1]
+                def img(q):
+                    return self.pic.rgba(self.pic.sprite_palette(q), self.pic.index[q.y:q.y + q.h, q.x:q.x + q.w])
+                cut = _outline(img(s), a.clip, [img(old[j]) for j in a.clip.get("same", [])])
+                at = (slice(ky, ky + s.h), slice(kx, kx + s.w))
+                self.index[at][cut] = self.transparent(self.pic.sprite_palette(s))
+                self.changed[at] |= cut
 
     def target(self, a: Asset) -> tuple[int, int, int, int, int]:
         """(x, y, w, h, palette) the asset's overlay is drawn in."""
@@ -368,11 +514,18 @@ class Editor:
                 base[:] = 0
             pb = base.copy()
             pb[..., :3] *= base[..., 3:]
-            comp = ov + pb * (1 - ov[..., 3:])
+            if a.bubble:                   # our bubble lies under the Japanese, the text over it
+                under, over = draw_bubble(a.bubble, w, h), layer(replace(a, bubble=None), w, h)
+                comp = pb + under * (1 - pb[..., 3:])
+                comp = over + comp * (1 - over[..., 3:])
+                changed = (over[..., 3] > 0) | ((under[..., 3] > 0) & (pb[..., 3] < 1))
+            else:
+                comp = ov + pb * (1 - ov[..., 3:])
+                changed = ov[..., 3] > 0
             al = comp[..., 3:]
             rgb = np.where(al > 0, comp[..., :3] / np.maximum(al, 1e-6), 0)
             want = np.rint(np.clip(np.concatenate([rgb, al], 2), 0, 1) * 255).astype(np.uint8)
-            ch = ov[..., 3] > 0
+            ch = changed
             if a.mode == "replace":
                 ch[:] = True
             by_pal.setdefault(p, []).append((x, y, w, h, want, ch))
@@ -603,7 +756,30 @@ def dump(prefix: str, out: Path | None = None, log=print) -> int:
                 if p < pic.palettes:
                     img[s.y:s.y + s.h, s.x:s.x + s.w] = pic.rgba(p, pic.index[s.y:s.y + s.h, s.x:s.x + s.w])
             _view(img, 1).save(out / (name.replace("/", "-") + ".png"))
+            if pic.sprites:
+                _sprite_sheet(pic).save(out / (name.replace("/", "-") + "-sprites.png"))
     return 0
+
+
+def _sprite_sheet(pic: tim2.Picture, width: int = 1200) -> Image.Image:
+    """Every sprite on its own, numbered with its size, scaled up when small."""
+    cells, x, y, row = [], 4, 4, 0
+    for i, s in enumerate(pic.sprites):
+        p = pic.sprite_palette(s)
+        if p >= pic.palettes or not s.w or not s.h:
+            continue
+        im = _view(pic.rgba(p, pic.index[s.y:s.y + s.h, s.x:s.x + s.w]), 2 if s.w <= 260 and s.h <= 130 else 1)
+        w = max(im.width, 110)
+        if x + w > width:
+            x, y, row = 4, y + row + 18, 0
+        cells.append((i, s, im, x, y))
+        x, row = x + w + 10, max(row, im.height)
+    out = Image.new("RGB", (width, y + row + 18), (24, 24, 24))
+    d = ImageDraw.Draw(out)
+    for i, s, im, cx, cy in cells:
+        d.text((cx, cy), f"{i}: {s.w}x{s.h} p{pic.sprite_palette(s)}", fill=(255, 230, 0))
+        out.paste(im, (cx, cy + 13))
+    return out
 
 
 def run(lang: str, do_gallery: bool, log=print) -> int:
