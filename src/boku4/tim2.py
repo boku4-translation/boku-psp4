@@ -117,13 +117,13 @@ class Picture:
 
     def encode(self, index: np.ndarray, clut: np.ndarray | None = None,
                sprites: list[Sprite] | None = None) -> bytes:
-        """The file with new indices, palettes and sprite table. A taller index array grows the picture
-        (only downward, and only within the power of two the texture already occupies)."""
+        """The file with new indices, palettes and sprite table. A taller or wider index array grows the picture;
+        a new width is a power of two. The game takes the size from the header (seen in PPSSPP, S12)."""
         h, w = index.shape
-        if w != self.w or h < self.h:
+        if w < self.w or h < self.h or w != self.w and w & (w - 1):
             raise ValueError(f"cannot change the picture from {self.w}x{self.h} to {w}x{h}")
-        if h > 512:                         # the GE's largest texture
-            raise ValueError(f"height {h} is past 512")
+        if (w, h) != (self.w, self.h) and max(w, h) > 512:      # the GE's largest texture
+            raise ValueError(f"{w}x{h} is past 512")
         idx = index.astype(np.uint8)
         lin = (idx[:, 0::2] | idx[:, 1::2] << 4) if self.bpp == 4 else idx
         data = swizzle(lin) if self.swizzled else lin.tobytes()
@@ -133,7 +133,7 @@ class Picture:
         if grow:
             struct.pack_into("<I", head, PIC, self.total + grow)
             struct.pack_into("<I", head, PIC + 8, len(data))
-            struct.pack_into("<H", head, PIC + 0x16, h)
+            struct.pack_into("<HH", head, PIC + 0x14, w, h)
         for i, s in enumerate(sprites or []):
             struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + 12 * i, s.x, s.y, s.w, s.h, s.csa, s.psm, s.cpsm)
         return bytes(head) + data + clut_raw + self.raw[self.clut_at + len(clut_raw):]

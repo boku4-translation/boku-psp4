@@ -30,3 +30,135 @@ file = "system/diary_img/nik_120.tm2.arn"
     { text = "~ Info Memo ~", at = [80, 23], size = 9 },
     { text = "We landed on a new\nisland, but the door's\nshut and won't open.\nWe can't go on until\nwe get it open!", at = [75, 64], size = 14, lead = 15, plate = [9, 47, 144, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
   ]
+
+[[texture]]
+file = "system/diary_img/nik_072.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-072"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "The road behind the school\nhas a broken bridge, so\nwe can't get through.\nWe can't go on\nunless we fix it!", at = [78, 66.3], size = 13.5, lead = 15, plate = [9, 47, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_090.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-090"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "Info from Sayuri:\nthis pond seems to have\nsomething to do with the\ncastle on Tonari Island.\nThe suigun's treasure...?", at = [78, 66.3], size = 13.5, lead = 15, plate = [9, 47, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_110.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-110"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "To keep bugs that live in\nwater, you need a tank.\nDo I buy a tank at the\nshop, or find one\nsomewhere?", at = [78, 66.3], size = 13.5, lead = 15, plate = [9, 47, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_118.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-118"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 31], size = 9 },
+    { text = "When you buy nails,\nshout in a loud voice\nat the back door\nof the shop.", at = [78, 71.9], size = 14, lead = 17, plate = [9, 55, 148, 132], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_128.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-128"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 31], size = 9 },
+    { text = "The next full moon is from\nthe 20th till just after.\nDon't forget: go to the\nbamboo grove at night.", at = [78, 71.9], size = 13.5, lead = 17, plate = [9, 55, 148, 132], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_146.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-146"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "Princess Tomoko's father\nand mother had a\nmysterious talk.\nWhat's this about\na baby?", at = [78, 66.3], size = 13.5, lead = 15, plate = [9, 47, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_148.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-148"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "When hitting it with a\nhammer won't open the\ndoor, try taking out the\nwood screws with\na screwdriver.", at = [78, 66.3], size = 13.5, lead = 15, plate = [9, 47, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_149.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-149"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "The big sis at Yoshida's\nshop (Sayuri) is the same\nage as Aunt, and Uncle\nknew her too.", at = [78, 69.4], size = 14, lead = 17, plate = [9, 44, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_219.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-219"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "The suigun maps are in all\nkinds of places, so the\nthing I need to know most\nis how to get to go\nto more places.", at = [78, 64.8], size = 13.5, lead = 15, plate = [9, 44, 148, 138], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_220.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-220"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "The rest of the maps are\nin places with a good view.\nLet's search the back of\nthose places carefully!", at = [78, 71.9], size = 13, lead = 17, plate = [9, 47, 148, 140], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_221.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-221"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [82, 23], size = 9 },
+    { text = "A small grave with a view\nof the Spirit Tree\nSomething floating on the sea\nAn old poem on a stone\nThe bank of the Milky Way\nThe rocky peak at the very\nedge of the world", at = [78, 56.1], size = 11, lead = 13, plate = [9, 42, 148, 142], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_108.tm2.arn"
+
+  [[texture.asset]]
+  id = "memo-108"
+  style = "memo"
+  text = [
+    { text = "~ Info Memo ~", at = [80, 35], size = 11 },
+    { text = "Who was Kimiko again?", at = [82, 133], size = 12 },
+  ]

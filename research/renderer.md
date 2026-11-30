@@ -30,6 +30,8 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
 - The engine draws a drop shadow under each glyph: the same sprite at (+1, +1), black, alpha 0xC0 x the texel alpha (measured to the pixel by `boku4 vwf-check`).
 - **The horizontal path works for dialogue as is.** Clearing +0x34 on the dialogue item gives left-to-right rows, newlines become line breaks, and the brackets switch to their horizontal forms.
 
+- **Pool limit:** 256 sprites per font page in one screen. The controls help drew 278 cells of page 0 (letters, the rule's dash cells, the arrow), so 22 letters were missing; its rule is now hyphens, which are on page 1 (S12 part 2).
+
 ## Dialogue message
 - `0x088E72B0` opens a message's text: obj+0x34 (s16) is a mode. Mode 1 (map dialogue) puts the pen at (454, 14), mode 2 at (64, 14), others at (0, 0). It then creates the item through `0x088E6314` with cell 16x16, extra advance 4 (so a 20 px column pitch), extra line pitch 0, and the vertical flag 1. The item handle is kept at obj+0x30.
 - The global `0x08ADC584` points to the message object (research/harness.md), but most game code uses it too, so it is not a renderer-only pointer.

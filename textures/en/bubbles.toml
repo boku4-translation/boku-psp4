@@ -27,6 +27,13 @@ align = "center"
 lead = 9.5
 stretch = 0.94
 
+[style.key]           # the typed name on the diary cover
+font = "PatrickHand"
+size = 15
+color = "ffffff"
+outline = 0.25
+outline_color = "ffffff"
+
 [style.guide]         # button guides, as in menus.toml
 font = "Dosis"
 size = 12
@@ -327,3 +334,12 @@ child = [0]
   sprite = 13
   style = "guide"
   beside = "Next"
+
+  [[texture.asset]]
+  id = "keys-diary"
+  sprite = 37
+  mode = "replace"
+  reason = "A key sheet: the name on the diary cover is drawn from these cells (D-007.3)."
+  style = "key"
+  keys = true
+  copy = [[107, 105], [108, 106], [109, 107]]

@@ -246,3 +246,10 @@ Why it matters: two lines, but it is part of how Grandma sounds.
 
 ### Q29. A correction to D-016.5 (no choice needed)
 D-016.5 says the bug-net button hint is a texture. It is glyph text (the HINT list in map child 10), and it was translated in S11 as "Press R to ready the bug net". The note will be corrected when the J1 rulings are recorded, unless you object.
+
+## Batch 6 (S12 part 2, textures)
+
+- **Q30. Fishing log labels.** "Biggest:", "Average:" and "cm" sit on opaque white plates that hide the Japanese labels, because the digits are drawn between them and nothing is free (D-018.2 allows plates on small labels). Recommended: keep. Alternative: leave them in Japanese.
+- **Q31. Radio exercise card and toothbrush calendar.** Skipped: they are pictures with no free room, and the menu next to them names and explains them in English. Recommended: keep skipped. Alternative: small plates over the titles.
+- **Q32. Settings, Passwords: "Hardcore Passwords".** Literally "maniac(-level) passwords". Recommended: "Hardcore". Alternatives: "Geeky", "Expert".
+- **Q33. Title screen.** The menu rows overlapped the approved subtitle, so the subtitle moved up 11 px (and is slightly smaller) and the rows down 12 px. Recommended: keep.

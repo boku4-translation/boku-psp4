@@ -17,5 +17,13 @@ Code: `src/boku4/tim2.py` (codec), `src/boku4/textures.py` (overlays). Triage an
 ## Field prompts
 `0x08829BC4` draws one sprite of `sysdata.bin[18]` per flag at y 250/251; `asm/prompts.asm` lists the calls and lifts them 12 px. A flag at object +0 forces a prompt.
 
+- **The picture's size comes from its header too:** a 256x128 atlas grown to 256x256, or a 64x64 one to 256x64, draws correctly (PPSSPP, S12 part 2).
+
+## Window layouts
+Where a menu's sprites are drawn. Three kinds; the first two are data children next to the texture, edited by `[[layout]]`.
+- **Sumo files** (`musi/*.bin` child 0, `musikago_data.bin` child 1): 16-byte records: s16 kind, u8 sprite, u8 texture, s16 x, y, w, h (-1 = BUV size), colour. A button guide has a black twin of the same sprite at (+1, +1).
+- **Sized records** (`title` child 2, `nameentry` 4-7, `saveload` 5-8, `medal` 4, `memories` 4-5, `make_favorite` 4, `lupe` 3): s16 id (100 + sprite for texture 0, the sprite for texture 1), 0, x, y, **w, h**, flags. The size is not read from the BUV table, so a grown sprite is squeezed until its record grows too.
+- **EBOOT tables** (s16 sprite, x, y; ended by -1): food `0x08AA1154`, erasers `0x08AA0D00`, config `0x08AA0A34`, name entry and fishing `0x08AA1B78`; the bubbles in `asm/bubbles.asm`. Others are constants in code (`0x088F2C44` calls): win rate `0x08866808`, title hand `0x088AA120`.
+
 ## Diary images
 Each `diary_img/*.tm2.arn` is also a gzip member of `diary_n.bin` or `diary_dfi.bin`; the build finds the copy by its hash and replaces it too.

@@ -10,13 +10,14 @@ size = 12
 [[texture]]
 file = "system/submenu_fish.bin.gzx"   # path inside cdimg
 child = [0]                            # OFS3 children down to the picture (leave out for a plain file)
-height = 256                           # optional: a taller picture, up to the next power of two
+height = 256                           # optional: a taller picture (at most 512)
+width = 256                            # optional: a wider picture, a power of two
 
   [[texture.asset]]
   id = "fish-back"            # unique; names the gallery files
   mode = "overlay"            # default; "replace" and "skip" need a `reason` (D-018.3)
   sprite = 0                  # BUV sprite; leave out to draw on the whole picture
-  move = [2, 64]              # optional: new place of the sprite in the atlas
+  move = [2, 64]              # optional: new place in the atlas; a grown sprite without it is packed into free room
   size = [84, 16]             # optional: new size of the sprite
   keep = [0, 0]               # optional: where the original drawing sits in the new rectangle
   style = "guide"
@@ -37,6 +38,34 @@ Text settings (pixels of the original texture; colours `rrggbb` or `rrggbbaa`):
 | `outline`, `outline_color` | outline width |
 | `glow`, `glow_color`, `shadow`, `shadow_color` | soft halo; shadow offset `[x, y]` |
 | `plate`, `plate_color`, `plate_radius`, `plate_feather` | background rectangle `[left, top, right, bottom]` |
+
+Shorter forms for an asset:
+
+| Key | Meaning |
+|---|---|
+| `beside = "Back"` | the sprite grows to the right and the text stands there (`gap`: distance, default 1) |
+| `below = "Diary"` | the sprite grows downward (and wider if needed), the text centred under the drawing |
+| `bubble = { rect, tail, line }` | our own speech bubble, drawn under the original (an ellipse in `rect` and the polygon `tail`) |
+| `clip = { oval, same }` | with `bubble`: the original's white and outline go and only the label stays. The outline lies outside the ellipse in the box `oval`; with `same` it is also what (all but one of) these sprites share, for labels that reach past the ellipse |
+| `keys = true`, `copy` | mode `replace` only: a name key sheet, drawn from the NENT key rows; `copy` takes cells from other cells of the original |
+
+A `[[layout]]` entry moves a sprite on the screen, in a window-layout child next to the texture (research/textures.md "Window layouts"):
+
+```toml
+[[layout]]
+file = "musi/favorite_data.bin"
+child = [0]
+sprite = [0, 1]            # texture number and sprite; its shadow twin moves along
+at = [310, 251]            # where the game draws it
+to = [270, 251]
+
+[[layout]]
+file = "system/medal.bin.gzx"
+child = [4]
+sprite = 100               # a sized record: its id; `size` gives the grown sprite's size
+at = [212, 251]
+size = [81, 16]
+```
 
 The build stops when ink leaves its rectangle, when an enlarged sprite overlaps another one, or when any pixel outside the overlay would decode differently. Colours go into palette entries no other pixel uses, then to the nearest existing colours.
 

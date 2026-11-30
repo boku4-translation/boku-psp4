@@ -3,7 +3,7 @@
 
 [style.subtitle]
 font = "Nunito"
-size = 11
+size = 10.5
 weight = 800
 color = "ffffff"
 align = "center"
@@ -22,6 +22,6 @@ child = [1]
   style = "subtitle"
   note = "Pilot: title subtitle (owner's wording, D-012.1), in two rows."
   text = [
-    { text = "My Summer Vacation 4: The Seto Inland Sea Boy Detectives -", at = [186, 133] },
-    { text = "'Me and the Secret Map'", at = [186, 147] },
+    { text = "My Summer Vacation 4: The Seto Inland Sea Boy Detectives -", at = [186, 124] },
+    { text = "'Me and the Secret Map'", at = [186, 136] },
   ]

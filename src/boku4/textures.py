@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import struct
 import tomllib
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -33,7 +34,7 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy"}
 BUBBLE_KEYS = {"rect", "tail", "line", "fill", "ink"}
 DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
 
@@ -58,6 +59,9 @@ class Asset:
     grow: tuple[str, dict, float] | None = None       # ("beside" | "below", text element, gap)
     clip: dict | None = None          # how to tell the original outline (it goes) from the label (it stays)
     bubble: dict | None = None        # our own speech bubble, drawn under the original's kept part
+    keys: list[str] | None = None     # a name key sheet: the character of each 16x16 cell, 10 per row
+    key_style: dict | None = None
+    copy: tuple = ()                  # key sheet cells taken from another cell of the original: (from, to)
 
 
 @dataclass
@@ -67,10 +71,22 @@ class Texture:
     height: int | None                # new picture height (grows downward)
     assets: list[Asset]
     spec: Path
+    width: int | None = None          # new picture width, a power of two
 
     @property
     def name(self) -> str:
         return self.file + "".join(f"[{c}]" for c in self.child)
+
+
+@dataclass
+class Move:
+    """A sprite of a window layout drawn somewhere else (research/textures.md "Window layouts")."""
+    file: str
+    child: list[int]
+    sprite: tuple[int, int] | int     # (texture number, sprite), or the id of a sized record
+    at: tuple[int, int]
+    to: tuple[int, int]
+    size: tuple[int, int] | None      # sized records: the new size (the old one is the sprite's)
 
 
 # ---------------------------------------------------------------- specs
@@ -83,16 +99,94 @@ def load(lang: str) -> list[Texture]:
         styles = data.get("style", {})
         for t in data.get("texture", []):
             assets = [_asset(a, styles, path) for a in t.get("asset", [])]
+            for k, a in enumerate(t.get("asset", [])):
+                if a.get("keys"):
+                    if assets[k].mode != "replace":
+                        raise SpecError(f"{path.name}: {a['id']}: keys is only for mode replace")
+                    assets[k] = replace(assets[k], keys=_key_chars(lang), key_style=styles.get(a.get("style", ""), {}),
+                                        copy=tuple(map(tuple, a.get("copy", []))))
             for a in assets:
                 if a.id in seen:
                     raise SpecError(f"{path.name}: asset id {a.id} used twice")
                 seen.add(a.id)
-            out.append(Texture(t["file"], list(t.get("child", [])), t.get("height"), assets, path))
+            out.append(Texture(t["file"], list(t.get("child", [])), t.get("height"), assets, path, t.get("width")))
     names = [t.name for t in out]
     for n in names:
         if names.count(n) > 1:
             raise SpecError(f"{n}: listed in two [[texture]] tables")
     return out
+
+
+def _key_chars(lang: str) -> list[str]:
+    """The character of each name key index, from the NENT key rows (the table the save title uses too)."""
+    from boku4 import latinfont, translation
+    slots = translation.name_slots(lang, latinfont.load_charmap())
+    if slots is None:
+        raise SpecError("the NENT key rows are not all translated")
+    return [b.decode("utf-8") for b in slots]
+
+
+def key_layer(a: Asset, orig: np.ndarray) -> np.ndarray:
+    """The whole key sheet, premultiplied: our characters, and the original's cells where they do not change
+    (the class digits and letters, indices 0-19) or where `copy` moves them."""
+    h, w = orig.shape[:2]
+    src = orig.astype(np.float32) / 255
+    src[..., :3] *= src[..., 3:]
+    out = np.zeros_like(src)
+    moved = {to: frm for frm, to in a.copy}
+
+    def cell(i):
+        y, x = i // 10 * 16, i % 10 * 16
+        return slice(y, y + 16), slice(x, x + 16)
+
+    for i, ch in enumerate(a.keys):
+        if i < 20 or i in moved:
+            out[cell(i)] = src[cell(moved.get(i, i))]
+        elif ch.strip():
+            t = {"align": "center", "at": [8, 11.8], **a.key_style, "text": ch}
+            for size in (t["size"], t["size"] - 2, t["size"] - 4, t["size"] - 5):     # accented capitals are taller
+                try:
+                    out[cell(i)] = draw_text({**t, "size": size}, 16, 16)
+                    break
+                except SpecError as e:
+                    err = e
+            else:
+                raise SpecError(f"{a.id}: key {i}: {err}")
+    return out
+
+
+def load_moves(lang: str) -> list[Move]:
+    return [Move(m["file"], list(m["child"]), tuple(m["sprite"]) if isinstance(m["sprite"], list) else m["sprite"],
+                 tuple(m["at"]), tuple(m.get("to", m["at"])), tuple(m["size"]) if "size" in m else None)
+            for path in sorted((ROOT / lang).glob("*.toml"))
+            for m in tomllib.loads(path.read_text(encoding="utf-8")).get("layout", [])]
+
+
+def move_records(b: bytes, moves: list[Move]) -> bytes:
+    """A window layout (16-byte records: s16 kind, u8 sprite, u8 texture, s16 x, y, ...) with the records moved.
+    A button guide has a black twin one pixel right and down; it moves along. Sized records (s16 id, 0, x, y, w, h,
+    ...) do not read the size from the BUV table, so a grown sprite needs its size here."""
+    out = bytearray(b)
+    for m in moves:
+        n = 0
+        if isinstance(m.sprite, int):
+            for o in range(0, len(b) - 15, 4):
+                if struct.unpack_from("<4h", b, o) == (m.sprite, 0, *m.at):
+                    struct.pack_into("<2h", out, o + 4, *m.to)
+                    if m.size:
+                        struct.pack_into("<2h", out, o + 8, *m.size)
+                    n += 1
+        for o in range(0, len(b) - 7, 16) if not n else ():
+            spr, tex, x, y = struct.unpack_from("<BBhh", b, o + 2)
+            if isinstance(m.sprite, int):
+                break
+            main = (tex, spr) == m.sprite and (x, y) == m.at
+            if main or (spr == m.sprite[1] and (x, y) == (m.at[0] + 1, m.at[1] + 1)):
+                struct.pack_into("<hh", out, o + 4, x + m.to[0] - m.at[0], y + m.to[1] - m.at[1])
+                n += main
+        if not n:
+            raise SpecError(f"{m.file}{m.child}: no layout record of sprite {m.sprite} at {m.at}")
+    return bytes(out)
 
 
 def _asset(a: dict, styles: dict, path: Path) -> Asset:
@@ -367,10 +461,11 @@ class Editor:
         self.pic, self.tex = pic, tex
         self.sprites = list(pic.sprites)
         h = tex.height or pic.h
-        self.index = np.zeros((h, pic.w), np.uint8)
-        self.index[:pic.h] = pic.index
+        self.w = tex.width or pic.w
+        self.index = np.zeros((h, self.w), np.uint8)
+        self.index[:pic.h, :pic.w] = pic.index
         self.clut = pic.clut.copy()
-        self.changed = np.zeros((h, pic.w), bool)       # overlay pixels, in the new atlas
+        self.changed = np.zeros((h, self.w), bool)       # overlay pixels, in the new atlas
         self.kept: dict[int, tuple[int, int]] = {}      # sprite -> keep offset
         self.report: list[str] = []
 
@@ -426,7 +521,7 @@ class Editor:
             rest = {i: (s.w, s.h) for i, s in enumerate(old) if i not in free and i not in fixed}
             got = attempt({**free, **rest}, False)
             if got is None:
-                raise SpecError(f"{self.tex.name}: no room in the {self.pic.w}x{len(self.index)} picture for "
+                raise SpecError(f"{self.tex.name}: no room in the {self.w}x{len(self.index)} picture for "
                                 + ", ".join(a.id for a in auto))
             self.shifted = {i: got[i] for i in rest}
         for k, a in enumerate(assets):
@@ -444,8 +539,8 @@ class Editor:
             s = old[a.sprite]
             x, y = a.move or (s.x, s.y)
             w, h = a.size or (s.w, s.h)
-            if x < 0 or y < 0 or x + w > self.pic.w or y + h > len(self.index):
-                raise SpecError(f"{a.id}: {x},{y} {w}x{h} is outside the {self.pic.w}x{len(self.index)} picture")
+            if x < 0 or y < 0 or x + w > self.w or y + h > len(self.index):
+                raise SpecError(f"{a.id}: {x},{y} {w}x{h} is outside the {self.w}x{len(self.index)} picture")
             if a.keep[0] < 0 or a.keep[1] < 0 or a.keep[0] + s.w > w or a.keep[1] + s.h > h:
                 raise SpecError(f"{a.id}: the original {s.w}x{s.h} does not fit in {w}x{h} at {a.keep}")
             self.sprites[a.sprite] = replace(s, x=x, y=y, w=w, h=h)
@@ -484,7 +579,7 @@ class Editor:
     def target(self, a: Asset) -> tuple[int, int, int, int, int]:
         """(x, y, w, h, palette) the asset's overlay is drawn in."""
         if a.sprite is None:
-            return 0, 0, self.pic.w, len(self.index), a.palette
+            return 0, 0, self.w, len(self.index), a.palette
         s = self.sprites[a.sprite]
         return s.x, s.y, s.w, s.h, self.pic.sprite_palette(s)
 
@@ -510,6 +605,8 @@ class Editor:
             x, y, w, h, p = self.target(a)
             ov = layer(a, w, h)
             base = self.pic.rgba(p, self.index[y:y + h, x:x + w]).astype(np.float32) / 255
+            if a.keys:
+                ov = key_layer(a, self.pic.rgba(p, self.index[y:y + h, x:x + w]))
             if a.mode == "replace":
                 base[:] = 0
             pb = base.copy()
@@ -569,7 +666,7 @@ class Editor:
         old = self.pic
         if not old.sprites:
             for p in range(old.palettes):
-                diff = (old.rgba(p) != new.rgba(p)[:old.h]).any(2) & ~self.changed[:old.h]
+                diff = (old.rgba(p) != new.rgba(p)[:old.h, :old.w]).any(2) & ~self.changed[:old.h, :old.w]
                 if diff.any():
                     raise SpecError(f"{self.tex.name}: {int(diff.sum())} pixels changed outside the overlays")
             return
@@ -636,6 +733,11 @@ def replacements(lang: str, original, current, level: int = 9) -> dict[str, byte
         out[t.file] = _descend(b, t.child, lambda raw, t=t: apply(raw, t), level)
         if "/diary_img/" in t.file:
             diary[hashlib.sha256(original(t.file)).digest()] = out[t.file]
+    places: dict[tuple, list[Move]] = {}
+    for m in load_moves(lang):
+        places.setdefault((m.file, *m.child), []).append(m)
+    for (path, *child), moves in places.items():
+        out[path] = _descend(out.get(path) or current(path), child, lambda raw, v=moves: move_records(raw, v), level)
     if diary:
         found: set[bytes] = set()
         for path in DIARY_ARCHIVES:

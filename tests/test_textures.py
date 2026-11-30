@@ -61,3 +61,27 @@ def test_overlay_keeps_every_pixel_outside_it():
         textures.draw_text(long, 16, 60)
     with pytest.raises(textures.SpecError, match="overlaps sprite 1"):
         textures.apply(raw, spec(move=[0, 0], size=[40, 32]))
+
+
+def test_grown_sprites_are_packed_without_touching_the_others():
+    # Catches: auto-packing that lands a grown sprite on another drawing, or a wider picture that shifts pixels.
+    raw, _ = picture(sprites=((0, 0, 32, 16), (32, 0, 32, 16), (0, 16, 32, 16)))
+    a = textures._asset({"id": "a", "sprite": 0, "style": "g", "beside": "Back"},
+                        {"g": {"font": "Dosis", "size": 10, "weight": 800, "color": "ff2000"}}, Path("t"))
+    out = textures.apply(raw, textures.Texture("t.bin", [], 64, [a], Path("t"), 128))
+    old, new = tim2.Picture(raw), tim2.Picture(out)
+    assert (new.w, new.h) == (128, 64) and new.sprites[0].w > 40
+    for s, n in zip(old.sprites, new.sprites):
+        assert (new.rgba(0)[n.y:n.y + s.h, n.x:n.x + s.w] == old.rgba(0)[s.y:s.y + s.h, s.x:s.x + s.w]).all()
+
+
+def test_layout_moves_take_the_shadow_along_and_refuse_a_missing_record():
+    # Catches: a moved guide that leaves its black twin behind, and a typo in a spec passing silently.
+    rec = struct.pack("<hBBhh4h", 0, 1, 2, 310, 251, -1, -1, 0, 0) + struct.pack("<hBBhh4h", 0, 1, 1, 311, 252, -1, -1, 0, 0)
+    sized = struct.pack("<8h", 100, 0, 212, 251, 54, 16, 1, 0)
+    out = textures.move_records(rec + sized, [textures.Move("f", [0], (2, 1), (310, 251), (270, 251), None),
+                                              textures.Move("f", [0], 100, (212, 251), (200, 251), (81, 16))])
+    assert struct.unpack_from("<hh", out, 4) == (270, 251) and struct.unpack_from("<hh", out, 20) == (271, 252)
+    assert struct.unpack_from("<4h", out, 36) == (200, 251, 81, 16)
+    with pytest.raises(textures.SpecError, match="no layout record"):
+        textures.move_records(rec, [textures.Move("f", [0], (2, 1), (5, 5), (6, 6), None)])
