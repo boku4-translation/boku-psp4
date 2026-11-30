@@ -160,10 +160,12 @@ The owner's ruling before S12. It covers S12 and S13, "for now": the format must
 ## D-019: Overlay fonts in the repo, audit exemption by hash (locked, 2026-11-30)
 The owner approved downloading Nunito, Dosis, Knewave and Patrick Hand (SIL OFL 1.1, google/fonts) and committing them with their licences. The audit's disc-match check flagged them: every match is a 32-byte stretch of zeros with at most 2 non-zero bytes, and the disc import holds no TrueType font. Ruling: the check skips **only these four exact files**, listed by path and SHA-256 in `audit-disc-allow.txt`. Any changed byte is checked again, and all other files are checked as before. A new entry needs a new ruling.
 
-## D-020: Texture pilot review (open, 2026-11-30)
-The owner's answers on the S12 pilot gallery so far. Open: the desk bubbles with two Japanese lines; the other pilot pieces (the owner's first reaction was positive).
+## D-020: Texture pilot review (locked, 2026-11-30)
+The owner reviewed the S12 pilot gallery and approved it for batch work.
 
 | # | Topic | Ruling |
 |---|---|---|
 | D-020.1 | Dense hint memos | The translucent paper-white plate over the Japanese body, with the English on it (as memo-120). |
 | D-020.2 | Vertical brush strips | Upright English letters in capitals, stacked one under the other, instead of text turned sideways (approved as "BOKU WINS!"). |
+| D-020.3 | Desk bubbles with two Japanese lines | A bigger bubble, drawn by us in the same style, with the English under the Japanese (needs position work in code). |
+| D-020.4 | Other pilot styles | Approved as shown: title subtitle, field prompts with an English row, button guides with the English to the right, one-line desk bubbles. |
