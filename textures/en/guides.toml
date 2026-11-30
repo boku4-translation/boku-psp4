@@ -1,4 +1,4 @@
-# Button guides of the menus and the bug-sumo screens: the Japanese, then the English to its right (D-020.4).
+# Button guides of the menus and the bug-sumo screens: the game's button icon and our words (D-021.2).
 
 [style.guide]
 font = "Dosis"
@@ -8,6 +8,14 @@ color = "ffffff"
 shadow = [0.7, 0.7]
 outline = 0.4
 outline_color = "00000090"
+
+[style.guide2]        # over a picture: a full outline, as the original
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+outline = 1.1
+outline_color = "000000"
 
 [style.key]           # the typed name on the diary cover
 font = "PatrickHand"
@@ -25,25 +33,33 @@ height = 128
   id = "guide-food-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-food-camera"
   sprite = 1
   style = "guide"
-  beside = "Camera"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Camera", icon = [0, 32] }
 
   [[texture.asset]]
   id = "guide-food-eat"
   sprite = 2
   style = "guide"
-  beside = "Eat"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Eat" }
 
   [[texture.asset]]
   id = "guide-food-drink"
   sprite = 3
   style = "guide"
-  beside = "Drink"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Drink" }
 
 [[texture]]
 file = "system/submenu_item.bin.gzx"
@@ -54,31 +70,41 @@ height = 128
   id = "guide-item-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-item-camera"
   sprite = 1
   style = "guide"
-  beside = "Camera"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Camera", icon = [0, 32] }
 
   [[texture.asset]]
   id = "guide-item-back2"
   sprite = 2
-  style = "guide"
-  beside = "Back"
+  style = "guide2"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back", icon = [0, 18] }
 
   [[texture.asset]]
   id = "guide-item-map"
   sprite = 3
   style = "guide"
-  beside = "View Map"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Map" }
 
   [[texture.asset]]
   id = "guide-item-photo"
   sprite = 4
   style = "guide"
-  beside = "View Photo"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Photo" }
 
 [[texture]]
 file = "system/submenu_monkeshi.bin.gzx"
@@ -89,25 +115,33 @@ height = 256
   id = "guide-monkeshi-back"
   sprite = 2
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-monkeshi-camera"
   sprite = 3
   style = "guide"
-  beside = "Camera"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Camera", icon = [0, 32] }
 
   [[texture.asset]]
   id = "guide-monkeshi-colors"
   sprite = 4
   style = "guide"
-  beside = "Colors"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Color Variants", icon = [0, 41] }
 
   [[texture.asset]]
   id = "guide-monkeshi-poster"
   sprite = 5
   style = "guide"
-  beside = "Poster"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Poster" }
 
   [[texture.asset]]
   id = "eraser-winrate"
@@ -119,12 +153,17 @@ height = 256
   [[texture.asset]]
   id = "eraser-win"
   sprite = 24
-  text = [{ text = "W", at = [13.5, 18.6], font = "Dosis", size = 9, weight = 800, color = "ffffff", outline = 1.2, outline_color = "000000", align = "center" }]
+  mode = "replace"
+  reason = "English only (D-021.3)."
+  text = [{ text = "WIN", at = [8.5, 15], font = "Dosis", size = 11, weight = 800, stretch = 0.72, color = "ffffff", outline = 1.3, outline_color = "000000", align = "center" }]
 
   [[texture.asset]]
   id = "eraser-loss"
   sprite = 25
-  text = [{ text = "L", at = [15, 18.6], font = "Dosis", size = 9, weight = 800, color = "ffffff", outline = 1.2, outline_color = "000000", align = "center" }]
+  size = [26, 20]
+  mode = "replace"
+  reason = "English only (D-021.3)."
+  text = [{ text = "LOSS", at = [12, 15], font = "Dosis", size = 11, weight = 800, stretch = 0.76, color = "ffffff", outline = 1.3, outline_color = "000000", align = "center" }]
 
 [[texture]]
 file = "system/submenu_config.bin.gzx"
@@ -135,13 +174,17 @@ width = 256
   id = "guide-config-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-config-change"
   sprite = 1
   style = "guide"
-  beside = "Change"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change" }
 
 [[texture]]
 file = "system/medal.bin.gzx"
@@ -152,7 +195,9 @@ width = 256
   id = "guide-medal-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
 [[texture]]
 file = "system/memories.bin.gzx"
@@ -163,13 +208,17 @@ width = 256
   id = "guide-memories-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-memories-ok"
   sprite = 1
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
 [[texture]]
 file = "system/make_favorite.bin.gzx"
@@ -180,19 +229,25 @@ height = 128
   id = "guide-make_favorite-check"
   sprite = 0
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
   [[texture.asset]]
   id = "guide-make_favorite-select"
   sprite = 1
   style = "guide"
-  beside = "Select"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Select" }
 
   [[texture.asset]]
   id = "guide-make_favorite-done"
   sprite = 2
   style = "guide"
-  beside = "Done"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Finish" }
 
 [[texture]]
 file = "system/nameentry.bin.gzx"
@@ -202,25 +257,33 @@ child = [0]
   id = "guide-nameentry-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-nameentry-ok"
   sprite = 1
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-nameentry-change"
   sprite = 2
   style = "guide"
-  beside = "Change"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change" }
 
   [[texture.asset]]
   id = "guide-nameentry-cancel"
   sprite = 3
   style = "guide"
-  beside = "Cancel"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel" }
 
   [[texture.asset]]
   id = "keys-nameentry"
@@ -239,19 +302,25 @@ child = [0]
   id = "guide-saveload-back"
   sprite = 1
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-saveload-ok"
   sprite = 2
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-saveload-change"
   sprite = 3
   style = "guide"
-  beside = "Change"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change" }
 
   [[texture.asset]]
   id = "keys-saveload"
@@ -272,19 +341,25 @@ height = 128
   id = "guide-carrymusi-ok"
   sprite = 0
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-carrymusi-cancel"
   sprite = 1
   style = "guide"
-  beside = "Cancel"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel" }
 
   [[texture.asset]]
   id = "guide-carrymusi-check"
   sprite = 13
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
 [[texture]]
 file = "musi/favorite_data.bin"
@@ -296,19 +371,25 @@ height = 128
   id = "guide-favorite-check"
   sprite = 0
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
   [[texture.asset]]
   id = "guide-favorite-select"
   sprite = 1
   style = "guide"
-  beside = "Select"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Select" }
 
   [[texture.asset]]
   id = "guide-favorite-done"
   sprite = 2
   style = "guide"
-  beside = "Done"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Finish" }
 
 [[texture]]
 file = "musi/matchrecode.bin"
@@ -319,31 +400,41 @@ height = 128
   id = "guide-matchrecode-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-matchrecode-species"
   sprite = 1
   style = "guide"
-  beside = "By Species"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Wins by Species" }
 
   [[texture.asset]]
   id = "guide-matchrecode-otherrec"
   sprite = 2
   style = "guide"
-  beside = "Other Bugs"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Other Bugs", icon = [0, 27] }
 
   [[texture.asset]]
   id = "guide-matchrecode-last15"
   sprite = 3
   style = "guide"
-  beside = "Last 15"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Last 15 Matches" }
 
   [[texture.asset]]
   id = "guide-matchrecode-otherrate"
   sprite = 4
   style = "guide"
-  beside = "Other Bugs"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Other Bugs", icon = [0, 27] }
 
 [[texture]]
 file = "musi/musikeikoteam.bin"
@@ -355,19 +446,25 @@ height = 128
   id = "guide-musikeikoteam-ok"
   sprite = 0
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-musikeikoteam-cancel"
   sprite = 1
   style = "guide"
-  beside = "Cancel"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel" }
 
   [[texture.asset]]
   id = "guide-musikeikoteam-names"
   sprite = 13
   style = "guide"
-  beside = "Swap Names"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Switch Names" }
 
 [[texture]]
 file = "musi/musinameentry.bin"
@@ -378,13 +475,17 @@ height = 128
   id = "guide-musinameentry-ok"
   sprite = 0
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-musinameentry-cancel"
   sprite = 1
   style = "guide"
-  beside = "Cancel"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel" }
 
 [[texture]]
 file = "musi/musiteamedit.bin"
@@ -396,25 +497,33 @@ height = 128
   id = "guide-musiteamedit-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-musiteamedit-ok"
   sprite = 1
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-musiteamedit-cancel"
   sprite = 2
   style = "guide"
-  beside = "Cancel"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel" }
 
   [[texture.asset]]
   id = "guide-musiteamedit-check"
   sprite = 24
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
 [[texture]]
 file = "musi/musitournament.bin"
@@ -426,37 +535,49 @@ height = 256
   id = "guide-musitournament-back"
   sprite = 1
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back", icon = [4, 21], plate = true }
 
   [[texture.asset]]
   id = "guide-musitournament-ok"
   sprite = 2
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "guide-musitournament-info"
   sprite = 3
   style = "guide"
-  beside = "Info"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Info", icon = [5, 22], plate = true }
 
   [[texture.asset]]
   id = "guide-musitournament-team"
   sprite = 4
   style = "guide"
-  beside = "Choose Team"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Choose Bug Team", icon = [5, 22], plate = true }
 
   [[texture.asset]]
   id = "guide-musitournament-bug"
   sprite = 5
   style = "guide"
-  beside = "Choose Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Choose Bug", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "guide-musitournament-names"
   sprite = 31
   style = "guide"
-  beside = "Swap Names"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Switch Names", icon = [4, 21], plate = true }
 
 [[texture]]
 file = "musi/musikago_data.bin"
@@ -468,25 +589,33 @@ height = 128
   id = "guide-musikago-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-musikago-ok"
   sprite = 1
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "guide-musikago-all"
   sprite = 2
   style = "guide"
-  beside = "View All"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View All" }
 
   [[texture.asset]]
   id = "guide-musikago-check"
   sprite = 3
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
 [[texture]]
 file = "musi/viewstate_data.bin"
@@ -497,262 +626,37 @@ height = 128
   id = "guide-viewstate-back"
   sprite = 0
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "guide-viewstate-moves"
   sprite = 1
   style = "guide"
-  beside = "Moves"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Learned Moves" }
 
   [[texture.asset]]
   id = "guide-viewstate-state"
   sprite = 2
   style = "guide"
-  beside = "Bug Info"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back to Bug Status" }
 
-# Guides that would run into their right-hand neighbour or off the screen move.
-
+# "Change" and "Select" are wider than the Japanese; these menus give the size with the place.
 [[layout]]
-file = "musi/favorite_data.bin"
-child = [0]
-sprite = [0, 1]
-at = [310, 251]
-to = [270, 251]
-
-[[layout]]
-file = "musi/favorite_data.bin"
-child = [0]
-sprite = [0, 2]
-at = [395, 251]
-to = [370, 251]
-
-[[layout]]
-file = "musi/matchrecode.bin"
-child = [0]
-sprite = [2, 1]
-at = [41, 251]
-to = [24, 251]
-
-[[layout]]
-file = "musi/matchrecode.bin"
-child = [0]
-sprite = [2, 2]
-at = [197, 251]
-to = [208, 251]
-
-[[layout]]
-file = "musi/matchrecode.bin"
-child = [0]
-sprite = [2, 3]
-at = [41, 251]
-to = [24, 251]
-
-[[layout]]
-file = "musi/matchrecode.bin"
-child = [0]
-sprite = [2, 4]
-at = [197, 251]
-to = [208, 251]
-
-[[layout]]
-file = "musi/musikago_data.bin"
-child = [1]
-sprite = [0, 2]
-at = [64, 251]
-to = [56, 251]
-
-[[layout]]
-file = "musi/musikago_data.bin"
-child = [1]
-sprite = [0, 0]
-at = [333, 251]
-to = [350, 251]
-
-[[layout]]
-file = "musi/musikeikoteam.bin"
-child = [0]
-sprite = [2, 13]
-at = [66, 251]
-to = [20, 251]
-
-# These menus give the size with the place, so it grows with the sprite.
-
-[[layout]]
-file = "system/medal.bin.gzx"
-child = [4]
-sprite = 100
-at = [212, 251]
-to = [200, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/memories.bin.gzx"
-child = [4]
-sprite = 100
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/memories.bin.gzx"
-child = [4]
-sprite = 101
+file = "system/saveload.bin.gzx"
+child = [6]
+sprite = 103
 at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/memories.bin.gzx"
-child = [5]
-sprite = 100
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/memories.bin.gzx"
-child = [5]
-sprite = 101
-at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/make_favorite.bin.gzx"
-child = [4]
-sprite = 102
-at = [297, 251]
-size = [101, 16]
+size = [56, 16]
 
 [[layout]]
 file = "system/make_favorite.bin.gzx"
 child = [4]
 sprite = 101
 at = [212, 251]
-size = [82, 16]
-
-[[layout]]
-file = "system/make_favorite.bin.gzx"
-child = [4]
-sprite = 100
-at = [64, 251]
-to = [48, 251]
-size = [159, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [5]
-sprite = 101
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [5]
-sprite = 102
-at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [6]
-sprite = 101
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [6]
-sprite = 102
-at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [6]
-sprite = 103
-at = [173, 251]
-size = [84, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [7]
-sprite = 101
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [7]
-sprite = 102
-at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [8]
-sprite = 101
-at = [262, 251]
-size = [81, 16]
-
-[[layout]]
-file = "system/saveload.bin.gzx"
-child = [8]
-sprite = 102
-at = [173, 251]
-size = [61, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [4]
-sprite = 101
-at = [61, 241]
-to = [50, 241]
-size = [61, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [4]
-sprite = 103
-at = [130, 241]
-size = [117, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [5]
-sprite = 101
-at = [61, 241]
-to = [50, 241]
-size = [61, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [5]
-sprite = 103
-at = [130, 241]
-size = [117, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [6]
-sprite = 101
-at = [172, 241]
-size = [61, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [6]
-sprite = 100
-at = [261, 241]
-size = [81, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [7]
-sprite = 101
-at = [172, 241]
-size = [61, 16]
-
-[[layout]]
-file = "system/nameentry.bin.gzx"
-child = [7]
-sprite = 100
-at = [261, 241]
-size = [81, 16]
+size = [50, 16]

@@ -34,7 +34,8 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide"}
+GUIDE_KEYS = {"text", "icon", "plate", "right"}
 BUBBLE_KEYS = {"rect", "tail", "line", "fill", "ink"}
 DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
 
@@ -59,6 +60,8 @@ class Asset:
     grow: tuple[str, dict, float] | None = None       # ("beside" | "below", text element, gap)
     clip: dict | None = None          # how to tell the original outline (it goes) from the label (it stays)
     bubble: dict | None = None        # our own speech bubble, drawn under the original's kept part
+    guide: dict | None = None         # a button guide redrawn: the original's button icon and our words
+    guide_style: dict | None = None
     keys: list[str] | None = None     # a name key sheet: the character of each 16x16 cell, 10 per row
     key_style: dict | None = None
     copy: tuple = ()                  # key sheet cells taken from another cell of the original: (from, to)
@@ -100,6 +103,12 @@ def load(lang: str) -> list[Texture]:
         for t in data.get("texture", []):
             assets = [_asset(a, styles, path) for a in t.get("asset", [])]
             for k, a in enumerate(t.get("asset", [])):
+                if a.get("guide"):
+                    if bad := set(a["guide"]) - GUIDE_KEYS:
+                        raise SpecError(f"{path.name}: {a['id']}: unknown guide keys {sorted(bad)}")
+                    if assets[k].mode != "replace":
+                        raise SpecError(f"{path.name}: {a['id']}: guide is only for mode replace")
+                    assets[k] = replace(assets[k], guide=a["guide"], guide_style=styles.get(a.get("style", ""), {}))
                 if a.get("keys"):
                     if assets[k].mode != "replace":
                         raise SpecError(f"{path.name}: {a['id']}: keys is only for mode replace")
@@ -153,6 +162,59 @@ def key_layer(a: Asset, orig: np.ndarray) -> np.ndarray:
             else:
                 raise SpecError(f"{a.id}: key {i}: {err}")
     return out
+
+
+def _guide_text(a: Asset, room: float | None) -> tuple[dict, float]:
+    """The words' text element and width; on a plate (`room`) they are narrowed, to 80% at most."""
+    t = {**a.guide_style, "text": a.guide["text"], "align": "left"}
+    w = text_width(t)
+    if room is not None and w > room:
+        if w * 0.8 > room:
+            raise SpecError(f"{a.id}: {t['text']!r} is {w:.0f} px, the plate has {room:.0f}")
+        t["stretch"] = float(t.get("stretch", 1)) * room / w
+        w = room
+    return t, w
+
+
+def guide_size(a: Asset, w: int, h: int) -> tuple[int, int]:
+    """A guide without a plate may need more width than the Japanese."""
+    if a.guide.get("plate"):
+        return w, h
+    x0, x1 = a.guide.get("icon", (0, 17))
+    tw = _guide_text(a, None)[1]
+    return max(w, int(np.ceil((0 if a.guide.get("right") else x1) + tw + (x1 - x0 + 3 if a.guide.get("right") else 1)))), h
+
+
+def guide_layer(a: Asset, orig: np.ndarray, w: int, h: int) -> np.ndarray:
+    """The whole guide, premultiplied: the original's button icon (columns `icon`), our words, and the original's
+    plate rebuilt from one of its clean columns. The group is centred on a plate; without one the icon stays."""
+    src = orig.astype(np.float32) / 255
+    src[..., :3] *= src[..., 3:]
+    out = np.zeros((h, w, 4), np.float32)
+    x0, x1 = a.guide.get("icon", (0, 17))
+    iw = x1 - x0
+    left, right = 0, w
+    if a.guide.get("plate"):
+        flat = np.nonzero(orig[h // 2, :, 3] >= 110)[0]          # the plate fades out at both ends
+        left, right = int(flat[0]), int(flat[-1])
+        out[:, :orig.shape[1]] = src
+        col = int(flat[np.argmin(orig[:, flat, 3].astype(int).sum(0))])      # no ink, no shadow: the least opaque
+        out[:, left:right + 1] = src[:, col:col + 1]
+    gap = 2 if a.guide.get("plate") else 0
+    t, tw = _guide_text(a, right - left - iw - gap if a.guide.get("plate") else None)
+    if a.guide.get("plate"):
+        ix = left + max(0, round((right + 1 - left - iw - gap - tw) / 2))
+        tx = ix + iw + gap
+        if a.guide.get("right"):
+            tx, ix = ix, ix + gap + int(np.ceil(tw))
+    else:
+        ix, tx = x0, x1
+        if a.guide.get("right"):
+            ix = w - iw
+            tx = max(0.0, ix - tw - 2)
+    out[:, ix:ix + iw] = src[:, x0:x1]
+    text = draw_text({**t, "at": [tx + float(t.get("outline", 0)), h / 2 + float(t["size"]) * 0.33]}, w, h)
+    return text + out * (1 - text[..., 3:])
 
 
 def load_moves(lang: str) -> list[Move]:
@@ -273,7 +335,34 @@ def _over(dst: np.ndarray, color: tuple[int, int, int, int], mask: Image.Image) 
     dst[...] = src * a + dst * (1 - a)
 
 
+def text_box(t: dict, w: int, h: int) -> tuple[int, int, int, int]:
+    """The part of a w x h rectangle an upright text and its plate can reach, with room to spare."""
+    tw, px, (ax, ay) = text_width(t), float(t.get("size", 10)), t["at"]
+    x0 = ax - {"left": 0, "center": tw / 2, "right": tw}[t.get("align", "left")]
+    y1 = ay + float(t.get("lead", px * 1.05)) * t["text"].count("\n") + px
+    px0, py0, px1, py1 = t.get("plate") or (x0, ay, x0, ay)
+    pad = 16
+    return (max(0, int(min(x0, px0)) - pad), max(0, int(min(ay - 1.5 * px, py0)) - pad),
+            min(w, int(max(x0 + tw, px1)) + pad), min(h, int(max(y1, py1)) + pad))
+
+
 def draw_text(t: dict, w: int, h: int) -> np.ndarray:
+    """`_draw_text`; on a big rectangle only the text's own area is drawn (the result is the same)."""
+    if w * h < 20000 or t.get("rotate") or t.get("skew") or t.get("stack"):
+        return _draw_text(t, w, h)
+    x0, y0, x1, y1 = text_box(t, w, h)
+    if x1 <= x0 or y1 <= y0:
+        raise SpecError(f"{t['text']!r} is outside its {w}x{h} rectangle")
+    part = {**t, "at": [t["at"][0] - x0, t["at"][1] - y0]}
+    if t.get("plate") is not None:
+        a, b, c, d = t["plate"]
+        part["plate"] = [a - x0, b - y0, c - x0, d - y0]
+    out = np.zeros((h, w, 4), np.float32)
+    out[y0:y1, x0:x1] = _draw_text(part, x1 - x0, y1 - y0)
+    return out
+
+
+def _draw_text(t: dict, w: int, h: int) -> np.ndarray:
     """One text element as a premultiplied (h, w, 4) float layer at 1x; raises if it leaves the rectangle."""
     px = float(t.get("size", 10))
     font = _font(t["font"], px, t.get("weight"))
@@ -483,6 +572,10 @@ class Editor:
         old = self.pic.sprites
         assets = self.tex.assets
         for k, a in enumerate(assets):
+            if a.guide:
+                s = old[a.sprite]
+                if guide_size(a, s.w, s.h) != (s.w, s.h):
+                    assets[k] = a = replace(a, size=guide_size(a, s.w, s.h))
             if a.grow:
                 if a.sprite is None:
                     raise SpecError(f"{a.id}: only a BUV sprite can grow")
@@ -605,6 +698,10 @@ class Editor:
             x, y, w, h, p = self.target(a)
             ov = layer(a, w, h)
             base = self.pic.rgba(p, self.index[y:y + h, x:x + w]).astype(np.float32) / 255
+            if a.guide:
+                s = self.pic.sprites[a.sprite]
+                orig = self.pic.rgba(p, self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w])
+                ov = guide_layer(a, orig, w, h)
             if a.keys:
                 ov = key_layer(a, self.pic.rgba(p, self.index[y:y + h, x:x + w]))
             if a.mode == "replace":
@@ -623,8 +720,10 @@ class Editor:
             rgb = np.where(al > 0, comp[..., :3] / np.maximum(al, 1e-6), 0)
             want = np.rint(np.clip(np.concatenate([rgb, al], 2), 0, 1) * 255).astype(np.uint8)
             ch = changed
-            if a.mode == "replace":
-                ch[:] = True
+            if a.mode == "replace":            # pixels that stay as they are keep their palette entry
+                ch = (want != self.pic.rgba(p, self.index[y:y + h, x:x + w])).any(2) if a.guide else np.ones_like(ch)
+                if a.guide:
+                    ch &= (want[..., 3] > 0) | (self.pic.rgba(p, self.index[y:y + h, x:x + w])[..., 3] > 0)
             by_pal.setdefault(p, []).append((x, y, w, h, want, ch))
         for p, items in sorted(by_pal.items()):
             skip = np.zeros_like(self.changed)

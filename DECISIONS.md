@@ -169,3 +169,16 @@ The owner reviewed the S12 pilot gallery and approved it for batch work.
 | D-020.2 | Vertical brush strips | Upright English letters in capitals, stacked one under the other, instead of text turned sideways (approved as "BOKU WINS!"). |
 | D-020.3 | Desk bubbles with two Japanese lines | A bigger bubble, drawn by us in the same style, with the English under the Japanese (needs position work in code). |
 | D-020.4 | Other pilot styles | Approved as shown: title subtitle, field prompts with an English row, button guides with the English to the right, one-line desk bubbles. |
+
+## D-021: S12 part 2 texture review (locked, 2026-11-30)
+The owner reviewed the part 2 gallery. Supersedes D-020.4 for button guides and field prompts, the quote marks in D-012.1, and adds the `replace` uses D-018.3 asks a ruling for.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-021.1 | QUESTIONS.md batch 6 (Q30-Q33) | The recommendations: fishing log plates stay; the radio exercise card and toothbrush calendar stay skipped; "Hardcore Passwords"; the title's subtitle up and the rows down. |
+| D-021.2 | Controller button labels | **English only:** the Japanese words go, the game's button icon stays (`replace`). Claude applied it to the field prompts too, as they are button labels; the owner has not been asked about the prompts on their own. |
+| D-021.3 | Eraser record | "WIN" and "LOSS" replace the Japanese. |
+| D-021.4 | Memo 076 | The translucent plate, like the other memos (D-020.1). |
+| D-021.5 | Title subtitle | "Me and the Secret Map" in double quotes; clear of the menu rows. |
+| D-021.6 | Sizes | Larger English on the fishing rigs, the settings panels, the 50-yen notes and the signs (sign text may stick out of the silhouette a little). |
+| D-021.7 | Rubber-Monster poster | Slightly transparent white containers over the Japanese labels, with the English on them; nothing is drawn over the characters. |

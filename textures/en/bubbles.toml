@@ -205,7 +205,9 @@ height = 256
   id = "insect-state"
   sprite = 10
   style = "guide"
-  beside = "Check Bug"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "View Bug Status" }
 
 [[texture]]
 file = "system/submenu_diary.bin.gzx"
@@ -315,25 +317,33 @@ child = [0]
   id = "diary-back"
   sprite = 10
   style = "guide"
-  beside = "Back"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "diary-ok"
   sprite = 11
   style = "guide"
-  beside = "OK"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "diary-prev"
   sprite = 12
   style = "guide"
-  beside = "Prev"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Previous Page", icon = [0, 19] }
 
   [[texture.asset]]
   id = "diary-next"
   sprite = 13
   style = "guide"
-  beside = "Next"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Next Page", icon = [73, 94], right = true }
 
   [[texture.asset]]
   id = "keys-diary"

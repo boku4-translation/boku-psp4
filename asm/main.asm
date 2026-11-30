@@ -25,7 +25,6 @@
 .include "asm/menus.asm"
 .include "asm/qixmenu.asm"
 .include "asm/shopmenu.asm"
-.include "asm/prompts.asm"
 .include "asm/bubbles.asm"
 .include "asm/guides.asm"
 .include "asm/ctrl.asm"

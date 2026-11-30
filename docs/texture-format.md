@@ -47,6 +47,7 @@ Shorter forms for an asset:
 | `below = "Diary"` | the sprite grows downward (and wider if needed), the text centred under the drawing |
 | `bubble = { rect, tail, line }` | our own speech bubble, drawn under the original (an ellipse in `rect` and the polygon `tail`) |
 | `clip = { oval, same }` | with `bubble`: the original's white and outline go and only the label stays. The outline lies outside the ellipse in the box `oval`; with `same` it is also what (all but one of) these sprites share, for labels that reach past the ellipse |
+| `guide = { text, icon, plate, right }` | mode `replace` only: a button label. The columns `icon` of the original (the button, default `[0, 17]`) stay, the words are replaced. `plate = true`: the dark plate is rebuilt from one of its own clean columns and the group is centred on it; `right = true`: the icon stands after the words |
 | `keys = true`, `copy` | mode `replace` only: a name key sheet, drawn from the NENT key rows; `copy` takes cells from other cells of the original |
 
 A `[[layout]]` entry moves a sprite on the screen, in a window-layout child next to the texture (research/textures.md "Window layouts"):

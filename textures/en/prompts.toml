@@ -1,99 +1,93 @@
-# Field prompts, sysdata.bin[18]: the Japanese row stays, the English sits on its own row under it.
-# asm/prompts.asm draws the taller sprites 12 rows higher.
+# Field prompts, sysdata.bin[18]: the game's button icon and plate, our words (D-021.2).
 
 [style.prompt]
 font = "Dosis"
 size = 12
 weight = 700
 color = "ffffff"
-outline = 0.7
+outline = 0.5
 outline_color = "000000"
-align = "center"
-plate_color = "00000072"
-plate_radius = 0
 
 [[texture]]
 file = "system/sysdata.bin"
 child = [18]
-height = 232
 
   [[texture.asset]]
   id = "prompt-jump-fish"
   sprite = 0
-  move = [26, 2]
-  size = [180, 30]
   style = "prompt"
-  text = [{ text = "Jump in the sea / Fish", at = [90, 26], plate = [2, 17, 178, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Jump in the sea / Fish", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "prompt-jump"
   sprite = 1
-  move = [2, 162]
-  size = [108, 30]
   style = "prompt"
-  text = [{ text = "Jump in the sea", at = [54, 26], plate = [2, 17, 106, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Jump in the sea", icon = [7, 24], plate = true }
 
   [[texture.asset]]
   id = "prompt-ditch"
   sprite = 2
-  move = [2, 130]
-  size = [116, 30]
   style = "prompt"
-  text = [{ text = "Lift the ditch cover", at = [58, 26], plate = [2, 17, 114, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Lift the ditch cover", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "prompt-block"
   sprite = 3
-  move = [2, 66]
-  size = [172, 30]
   style = "prompt"
-  text = [{ text = "Flip the concrete block", at = [86, 26], plate = [2, 17, 170, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Flip the concrete block", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "prompt-tree"
   sprite = 4
-  move = [2, 194]
-  size = [96, 30]
   style = "prompt"
-  text = [{ text = "Examine the tree", at = [48, 26], plate = [2, 17, 94, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Check the tree", icon = [7, 24], plate = true }
 
   [[texture.asset]]
   id = "prompt-jump-fish-boat"
   sprite = 5
-  move = [2, 34]
-  size = [244, 30]
   style = "prompt"
-  text = [{ text = "Jump in the sea / Fish / Call the boat", at = [122, 26], plate = [2, 17, 242, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Jump in the sea / Fish / Call the boat", icon = [6, 23], plate = true }
 
   [[texture.asset]]
   id = "prompt-fish"
   sprite = 6
-  move = [102, 194]
-  size = [96, 30]
   style = "prompt"
-  text = [{ text = "Fish", at = [48, 26], plate = [2, 17, 94, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Fish", icon = [8, 25], plate = true }
 
   [[texture.asset]]
   id = "prompt-jump-boat"
   sprite = 7
-  move = [2, 98]
-  size = [170, 30]
   style = "prompt"
-  text = [{ text = "Jump in the sea / Call the boat", at = [85, 26], plate = [2, 17, 168, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Jump in the sea / Call the boat", icon = [7, 24], plate = true }
 
   [[texture.asset]]
   id = "prompt-close"
   sprite = 8
-  move = [122, 130]
-  size = [114, 30]
   style = "prompt"
-  note = "Pilot: field prompt."
-  text = [{ text = "Close", at = [57, 26], plate = [2, 17, 112, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Close", icon = [7, 63], plate = true }
 
   [[texture.asset]]
   id = "prompt-dance"
   sprite = 9
-  move = [114, 162]
-  size = [104, 30]
   style = "prompt"
-  text = [{ text = "Stop dancing", at = [52, 26], plate = [2, 17, 102, 30] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Stop dancing", icon = [6, 23], plate = true }

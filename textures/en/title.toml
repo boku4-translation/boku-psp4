@@ -23,5 +23,5 @@ child = [1]
   note = "Pilot: title subtitle (owner's wording, D-012.1), in two rows."
   text = [
     { text = "My Summer Vacation 4: The Seto Inland Sea Boy Detectives -", at = [186, 118] },
-    { text = "'Me and the Secret Map'", at = [186, 130] },
+    { text = "\"Me and the Secret Map\"", at = [186, 130] },
   ]

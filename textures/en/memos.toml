@@ -13,10 +13,9 @@ file = "system/diary_img/nik_076.tm2.arn"
   [[texture.asset]]
   id = "memo-076"
   style = "memo"
-  note = "Pilot: handwritten hint memo with room."
   text = [
     { text = "~ Info Memo ~", at = [80, 30], size = 11 },
-    { text = "30 kinds of Rubber-Monsters\nin all. Don't forget!", at = [80, 130], size = 10.5, lead = 9.5 },
+    { text = "There are 30 kinds of\nRubber-Monsters in all.\nDon't forget!", at = [80, 79], size = 14, lead = 18, plate = [7, 55, 152, 132], plate_color = "fdfdfdd2", plate_radius = 4, plate_feather = 2 },
   ]
 
 [[texture]]

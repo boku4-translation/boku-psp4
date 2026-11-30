@@ -85,3 +85,16 @@ def test_layout_moves_take_the_shadow_along_and_refuse_a_missing_record():
     assert struct.unpack_from("<4h", out, 36) == (200, 251, 81, 16)
     with pytest.raises(textures.SpecError, match="no layout record"):
         textures.move_records(rec, [textures.Move("f", [0], (2, 1), (5, 5), (6, 6), None)])
+
+
+def test_guide_keeps_the_icon_and_drops_the_words():
+    # Catches: an English-only guide that changes the button icon, or leaves some of the Japanese behind.
+    raw, _ = picture(sprites=((0, 0, 40, 16),))
+    a = textures.Asset("g", "replace", 0, 0, None, None, (0, 0), [], None, "", "r", guide={"text": "Ok", "icon": [0, 16]},
+                       guide_style={"font": "Dosis", "size": 10, "weight": 800, "color": "ff2000"})
+    new = tim2.Picture(textures.apply(raw, textures.Texture("t.bin", [], 64, [a], Path("t"))))
+    old, s = tim2.Picture(raw).rgba(0), new.sprites[0]
+    img = new.rgba(0)[s.y:s.y + s.h, s.x:s.x + s.w]
+    assert (img[:, :16] == old[:16, :16]).all()
+    assert not img[:, 34:, 3].any()                       # past the short English: empty
+    assert (img[:, 16:34, 3] > 100).any()

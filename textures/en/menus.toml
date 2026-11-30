@@ -1,6 +1,6 @@
-# Pause menu and sub-menus.
+# Fishing gear menu: button guides (D-021.2).
 
-[style.guide]         # button guides: the Japanese, then the English to its right
+[style.guide]
 font = "Dosis"
 size = 12
 weight = 700
@@ -16,24 +16,31 @@ child = [0]
   [[texture.asset]]
   id = "fish-back"
   sprite = 0
-  move = [2, 64]
-  size = [84, 16]
   style = "guide"
-  note = "Pilot: tight small button."
-  text = [{ text = "Back", at = [54, 12] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
 
   [[texture.asset]]
   id = "fish-ok"
   sprite = 1
-  move = [2, 82]
-  size = [66, 16]
   style = "guide"
-  text = [{ text = "OK", at = [45, 12] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
 
   [[texture.asset]]
   id = "fish-change"
   sprite = 2
-  move = [2, 100]
-  size = [88, 16]
   style = "guide"
-  text = [{ text = "Change", at = [45, 12] }]
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change" }
+
+  [[texture.asset]]
+  id = "fish-camera"
+  sprite = 3
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Camera", icon = [0, 32] }
