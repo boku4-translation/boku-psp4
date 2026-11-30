@@ -176,7 +176,7 @@ The owner reviewed the part 2 gallery. Supersedes D-020.4 for button guides and 
 | # | Topic | Ruling |
 |---|---|---|
 | D-021.1 | QUESTIONS.md batch 6 (Q30-Q33) | The recommendations: fishing log plates stay; the radio exercise card and toothbrush calendar stay skipped; "Hardcore Passwords"; the title's subtitle up and the rows down. |
-| D-021.2 | Controller button labels | **English only:** the Japanese words go, the game's button icon stays (`replace`). Claude applied it to the field prompts too, as they are button labels; the owner has not been asked about the prompts on their own. |
+| D-021.2 | Controller button labels | **English only:** the Japanese words go, the game's button icon stays (`replace`). The field prompts too (confirmed by the owner, 2026-11-30). |
 | D-021.3 | Eraser record | "WIN" and "LOSS" replace the Japanese. |
 | D-021.4 | Memo 076 | The translucent plate, like the other memos (D-020.1). |
 | D-021.5 | Title subtitle | "Me and the Secret Map" in double quotes; clear of the menu rows. |
