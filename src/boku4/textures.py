@@ -36,7 +36,7 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel", "patch"}
 PANEL_KEYS = {"sprites", "at", "wipe"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
 LABEL_KEYS = {"text", "box"}
@@ -75,6 +75,7 @@ class Asset:
     copy: tuple = ()                  # key sheet cells taken from another cell of the original: (from, to)
     strip: str | None = None          # a vertical brush strip: English capitals stacked beside it (D-020.2)
     strip_style: dict | None = None
+    patch: tuple | None = None        # the rectangle of a sprite that is repainted in the colour of its top-left pixel
     label: dict | None = None         # a speech bubble's words, English only (D-022), fitted into a box
     label_style: dict | None = None
     cells: dict | None = None         # a row of equal cells (numerals), each widened for its own English
@@ -134,6 +135,10 @@ def load(lang: str) -> list[Texture]:
                     assets[k] = replace(assets[k], guide=a["guide"], guide_style=styles.get(a.get("style", ""), {}))
                 if a.get("strip"):
                     assets[k] = replace(assets[k], strip=row_text(lang, a["strip"]), strip_style=styles[a["style"]])
+                if a.get("patch"):
+                    if assets[k].mode != "replace" or assets[k].size:
+                        raise SpecError(f"{path.name}: {a['id']}: patch is only for mode replace, at the original size")
+                    assets[k] = replace(assets[k], patch=tuple(a["patch"]))
                 if a.get("label"):
                     if bad := set(a["label"]) - LABEL_KEYS:
                         raise SpecError(f"{path.name}: {a['id']}: unknown label keys {sorted(bad)}")
@@ -927,7 +932,10 @@ class Editor:
                 ov = guide_layer(a, orig, w, h)
             if a.keys:
                 ov = key_layer(a, self.pic.rgba(p, self.index[y:y + h, x:x + w]))
-            if a.mode == "replace":
+            if a.patch:
+                x0, y0, x1, y1 = a.patch
+                base[y0:y1, x0:x1] = base[y0, x0]
+            elif a.mode == "replace":
                 base[:] = 0
             pb = base.copy()
             pb[..., :3] *= base[..., 3:]
@@ -947,6 +955,9 @@ class Editor:
                 ch = (want != self.pic.rgba(p, self.index[y:y + h, x:x + w])).any(2) if a.guide or a.panel else np.ones_like(ch)
                 if a.guide or a.panel:
                     ch &= (want[..., 3] > 0) | (self.pic.rgba(p, self.index[y:y + h, x:x + w])[..., 3] > 0)
+                if a.patch:                    # nothing but the rectangle and the ink
+                    ch = changed.copy()
+                    ch[y0:y1, x0:x1] = True
             by_pal.setdefault(p, []).append((x, y, w, h, want, ch))
         for p, items in sorted(by_pal.items()):
             skip = np.zeros_like(self.changed)

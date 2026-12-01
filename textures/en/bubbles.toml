@@ -134,6 +134,14 @@ height = 256
   size = [40, 28]
   label = { text = "Back" }
 
+  [[texture.asset]]
+  id = "desk-purse"
+  sprite = 12
+  mode = "replace"
+  reason = "English only in speech bubbles: the sign after the amount (D-026)."
+  patch = [49, 8, 62, 21]
+  text = [{ text = "¥", at = [56, 19], font = "Dosis", size = 16.5, weight = 500, color = "ffffff", align = "center", shadow = [0.8, 0.8], shadow_color = "000000b0" }]
+
 [[texture]]
 file = "system/submenu_insect.bin.gzx"
 child = [0]

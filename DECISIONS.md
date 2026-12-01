@@ -214,3 +214,6 @@ The owner's ruling for S13.
 |---|---|---|
 | D-025.1 | Diary drawings with Japanese | The English is **added beside the Japanese**, which stays (D-018). The English-only rulings (D-021.2, D-022, D-024) do not extend to the drawings. |
 | D-025.2 | Day headers (day_01 to day_31) | The same: English beside the Japanese. |
+
+## D-026: The purse's money sign (locked, 2026-12-01)
+The owner's ruling: the sign after the amount in the desk purse's bubble becomes "¥", in the same place.
