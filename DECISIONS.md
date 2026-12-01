@@ -206,3 +206,10 @@ The owner's ruling. Adds the `replace` use D-018.3 asks a ruling for; the sizes 
 | # | Topic | Ruling |
 |---|---|---|
 | D-024.1 | `title-rows`, `demo-rows`, all `config-` panels | The Japanese goes; only the English stays. |
+
+## D-025: Sketchbook drawings (locked, 2026-12-01)
+The owner's ruling for S13.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-025.1 | Diary drawings with Japanese | The English is **added beside the Japanese**, which stays (D-018). The English-only rulings (D-021.2, D-022, D-024) do not extend to the drawings. |
