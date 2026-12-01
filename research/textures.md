@@ -33,5 +33,8 @@ Where a menu's sprites are drawn. Three kinds; the first two are data children n
 ## Map menus
 The pictures of a map's child 10 (research/surfaces.md "Map menu lists") were not in the S05 triage. Byte copies in every map of the surface: SHOP [0] (guides), TURI [0] (fishing guides, "cm", a bait note), KIGA [0] (guides) and [1] (the diary in the bag), TAIK [0] (drum game: scores, "miss", bonus) and [1] (button help), C08xxx [0] (OK guide, right/wrong stamps).
 
+- **Layouts** are sized records in child 3 and 4 (TAIK: 3 and 4, TURI: 3, KIGA: 3 and 4, C08: 1), byte copies too. A C08 stamp and the 12 C08 pictures are in no text surface.
+- **Catch screen:** `0x089B2710` (texts at fixed x, numbers `0x089B0F6C`; t1 = 1 puts a colon in front). **Diary entry:** `0x0887E3FC` with places in `0x08AA2170` (0x30 bytes per kind and quadrant: 4-7 fish, 8-11 insects; +4 unit, +8 time, +0x24 size), time cell `0x0887C8E4` (asm/catch.asm).
+
 ## Diary images
 Each `diary_img/*.tm2.arn` is also a gzip member of `diary_n.bin` or `diary_dfi.bin`; the build finds the copy by its hash and replaces it too.

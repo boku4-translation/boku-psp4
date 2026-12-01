@@ -108,6 +108,7 @@ class Move:
     to: tuple[int, int]
     size: tuple[int, int] | None      # sized records: the new size (the old one is the sprite's)
     form: str = ""                    # "prepare" (bug sumo) or "eraser": see move_records
+    maps: list[str] = field(default_factory=list)      # more files with a byte copy of the same layout
 
 
 # ---------------------------------------------------------------- specs
@@ -170,9 +171,12 @@ def load(lang: str) -> list[Texture]:
 
 
 def _copies(t: dict) -> list[str]:
-    """The other maps of a map-menu surface (`maps`, research/surfaces.md "Map menu lists"); its first map is `file`."""
+    """The other maps of a map-menu surface (`maps`, research/surfaces.md "Map menu lists"); its first map is `file`.
+    A picture no text surface covers lists its other maps itself."""
     if not t.get("maps"):
         return []
+    if isinstance(t["maps"], list):
+        return [f"map_gz/M_{m}.bin.gz" for m in t["maps"]]
     from boku4 import systext
     files = [rel for rel, _ in systext.targets(f"{t['maps']}:{systext.BY_CODE[t['maps']].parts[0].children[0]:03d}:000")]
     if t["file"] != files[0]:
@@ -407,7 +411,7 @@ def panel_layer(a: Asset, orig: np.ndarray, imgs: list[np.ndarray], text: np.nda
 def load_moves(lang: str) -> list[Move]:
     return [Move(m["file"], list(m["child"]), tuple(m["sprite"]) if isinstance(m["sprite"], list) else m["sprite"],
                  tuple(m["at"]), tuple(m.get("to", m["at"])), tuple(m["size"]) if "size" in m else None,
-                 m.get("form", ""))
+                 m.get("form", ""), _copies(m))
             for path in sorted((ROOT / lang).glob("*.toml"))
             for m in tomllib.loads(path.read_text(encoding="utf-8")).get("layout", [])]
 
@@ -1079,7 +1083,8 @@ def replacements(lang: str, original, current, level: int = 9) -> dict[str, byte
             diary[hashlib.sha256(original(t.file)).digest()] = out[t.file]
     places: dict[tuple, list[Move]] = {}
     for m in load_moves(lang):
-        places.setdefault((m.file, *m.child), []).append(m)
+        for rel in [m.file, *m.maps]:
+            places.setdefault((rel, *m.child), []).append(m)
     for (path, *child), moves in places.items():
         out[path] = _descend(out.get(path) or current(path), child, lambda raw, v=moves: move_records(raw, v), level)
     if diary:

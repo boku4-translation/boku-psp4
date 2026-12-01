@@ -15,6 +15,12 @@ weight = 700
 color = "000000"
 stretch = 0.96
 
+[style.entry]         # on a diary entry: the game tints the white ink
+font = "Dosis"
+size = 11
+weight = 700
+color = "ffffff"
+
 [style.key]           # the typed name on the diary cover
 font = "PatrickHand"
 size = 15
@@ -392,3 +398,21 @@ child = [0]
   style = "key"
   keys = true
   copy = [[107, 105], [108, 106], [109, 107]]
+
+  [[texture.asset]]
+  id = "diary-unit-cm"
+  sprite = 14
+  style = "entry"
+  beside = "cm"
+
+  [[texture.asset]]
+  id = "diary-unit-mm"
+  sprite = 17
+  style = "entry"
+  beside = "mm"
+
+  [[texture.asset]]
+  id = "diary-time"
+  sprite = 20
+  style = "entry"
+  cells = { texts = ["Morning", "Noon", "Afternoon", "Evening", "Night"], step = 78, at = [55, 9.3] }

@@ -1,5 +1,5 @@
-# Button guides inside the maps (child 10: shop, fishing, change of clothes, drum dance, secret base). `maps` names
-# the surface whose other maps hold a byte copy of the picture.
+# Pictures inside the maps (child 10: shop, fishing, change of clothes, drum dance, secret base). `maps` names the
+# surface whose other maps hold a byte copy of the picture, or lists them.
 
 [style.guide]         # as in guides.toml
 font = "Dosis"
@@ -9,6 +9,48 @@ color = "ffffff"
 shadow = [0.7, 0.7]
 outline = 0.4
 outline_color = "00000090"
+
+[style.unit]          # units and small labels on the game's dark plates
+font = "Dosis"
+size = 11
+weight = 700
+color = "ffffff"
+outline = 0.8
+outline_color = "101010e0"
+
+[style.points]        # the drum game's points
+font = "Nunito"
+size = 12
+weight = 900
+color = "ff5050"
+outline = 1.8
+outline_color = "141414"
+
+[style.burst]         # the words of the drum game's burst and bubble
+font = "Nunito"
+size = 13
+weight = 900
+color = "ff4847"
+align = "center"
+
+[style.burstwhite]
+font = "Nunito"
+size = 13
+weight = 900
+color = "ffffff"
+
+[style.cover]         # on the diary's cover
+font = "PatrickHand"
+size = 11
+color = "20160a"
+align = "center"
+
+[style.stamp]         # beside the quiz's stamps
+font = "Nunito"
+size = 13
+weight = 900
+outline = 1.4
+outline_color = "101010d0"
 
 [[texture]]
 file = "map_gz/M_B05000.bin.gz"
@@ -35,6 +77,7 @@ maps = "SHOP"
 file = "map_gz/M_B01000.bin.gz"
 child = [10, 0]
 maps = "TURI"
+height = 160
 
   [[texture.asset]]
   id = "guide-map-fish-cast"
@@ -60,6 +103,29 @@ maps = "TURI"
   reason = "English only, the button icon kept (D-021.2)."
   guide = { text = "Quit", plate = true, icon = [7, 23] }
 
+  [[texture.asset]]
+  id = "map-fish-cm"
+  sprite = 0
+  style = "guide"
+  beside = "cm"
+
+  [[texture.asset]]
+  id = "map-fish-bait"
+  sprite = 26
+  style = "unit"
+  size = [244, 36]
+  keep = [0, 18]
+  text = [{ text = "Use it as often as you like: only 1 is used up a day", at = [122, 13], align = "center", plate = [2, 1, 242, 18], plate_color = "00000072", plate_radius = 0 }]
+
+[[layout]]
+file = "map_gz/M_B01000.bin.gz"
+child = [10, 3]
+maps = "TURI"
+sprite = 126
+at = [129, 250]
+to = [129, 232]
+size = [244, 36]
+
 [[texture]]
 file = "map_gz/M_A16000.bin.gz"
 child = [10, 0]
@@ -82,9 +148,21 @@ maps = "KIGA"
   guide = { text = "Change" }
 
 [[texture]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 1]
+maps = "KIGA"
+
+  [[texture.asset]]
+  id = "map-diary-cover"
+  sprite = 12
+  style = "cover"
+  text = [{ text = "Picture Diary", at = [55, 65], rotate = -2 }]
+
+[[texture]]
 file = "map_gz/M_B24001.bin.gz"
 child = [10, 0]
 maps = "TAIK"
+height = 256
 
   [[texture.asset]]
   id = "guide-map-drum-quit"
@@ -93,3 +171,264 @@ maps = "TAIK"
   mode = "replace"
   reason = "English only, the button icon kept (D-021.2)."
   guide = { text = "Quit", plate = true, icon = [7, 23] }
+
+  [[texture.asset]]
+  id = "drum-nomiss"
+  sprite = 6
+  style = "unit"
+  size = [76, 12]
+  keep = [44, 0]
+  text = [{ text = "No Miss", at = [42, 10], align = "right" }]
+
+  [[texture.asset]]
+  id = "drum-score-unit-7"
+  sprite = 7
+  style = "unit"
+  size = [20, 28]
+  keep = [0, 8]
+  text = [{ text = "PTS", at = [10, 8], align = "center", size = 10 }]
+
+  [[texture.asset]]
+  id = "drum-score-unit-8"
+  sprite = 8
+  style = "unit"
+  size = [20, 28]
+  keep = [0, 8]
+  text = [{ text = "PTS", at = [10, 8], align = "center", size = 10, color = "ffff30" }]
+
+  [[texture.asset]]
+  id = "drum-best"
+  sprite = 19
+  style = "unit"
+  size = [108, 33]
+  keep = [0, 13]
+  text = [{ text = "Boku's Best (pts)", at = [56, 10], align = "center", plate = [8, 0, 108, 13], plate_color = "00000097", plate_radius = 0 }]
+
+  [[texture.asset]]
+  id = "drum-miss"
+  sprite = 33
+  style = "burst"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  patch = [10, 15, 38, 26]
+  text = [{ text = "Miss!", at = [24, 25] }]
+
+  [[texture.asset]]
+  id = "drum-bonus"
+  sprite = 39
+  style = "burstwhite"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  bubble = { rect = [0, 6, 46, 40], tail = [[21, 1], [26, 9], [17, 9]], line = 1.2, fill = "ff4847" }
+  label = { text = "No-Miss\nBonus!", box = [4, 11, 43, 35] }
+
+  [[texture.asset]]
+  id = "drum-plus-1"
+  sprite = 35
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pt", at = [40, 16] }]
+
+  [[texture.asset]]
+  id = "drum-plus-2"
+  sprite = 38
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16] }]
+
+  [[texture.asset]]
+  id = "drum-plus-3"
+  sprite = 41
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16] }]
+
+  [[texture.asset]]
+  id = "drum-plus-4"
+  sprite = 43
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16] }]
+
+  [[texture.asset]]
+  id = "drum-plus-5"
+  sprite = 45
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16] }]
+
+  [[texture.asset]]
+  id = "drum-minus-1"
+  sprite = 34
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pt", at = [40, 16], color = "60c8ff" }]
+
+  [[texture.asset]]
+  id = "drum-minus-2"
+  sprite = 37
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16], color = "60c8ff" }]
+
+  [[texture.asset]]
+  id = "drum-minus-3"
+  sprite = 40
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16], color = "60c8ff" }]
+
+  [[texture.asset]]
+  id = "drum-minus-4"
+  sprite = 42
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16], color = "60c8ff" }]
+
+  [[texture.asset]]
+  id = "drum-minus-5"
+  sprite = 44
+  style = "points"
+  size = [60, 20]
+  text = [{ text = "pts", at = [40, 16], color = "60c8ff" }]
+
+[[texture]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 1]
+maps = "TAIK"
+height = 256
+
+  [[texture.asset]]
+  id = "drum-help"
+  sprite = 0
+  style = "unit"
+  size = [216, 92]
+  text = [
+    { text = "Hit the Middle", at = [44, 37], align = "center", size = 13 },
+    { text = "Hit the Rim", at = [44, 80], align = "center", size = 13 },
+  ]
+
+  [[texture.asset]]
+  id = "drum-help-small"
+  sprite = 1
+  style = "unit"
+  text = [
+    { text = "Hit Middle", at = [47, 33], align = "center", size = 10 },
+    { text = "Hit Rim", at = [47, 58], align = "center", size = 10 },
+  ]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 106
+at = [192, 80]
+to = [148, 80]
+size = [76, 12]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 107
+at = [212, 14]
+to = [212, 6]
+size = [20, 28]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 107
+at = [294, 14]
+to = [294, 6]
+size = [20, 28]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 119
+at = [372, 23]
+to = [372, 10]
+size = [108, 33]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 137
+at = [221, 22]
+to = [211, 22]
+size = [60, 20]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 140
+at = [221, 22]
+to = [211, 22]
+size = [60, 20]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 4]
+maps = "TAIK"
+sprite = 134
+at = [221, 22]
+to = [211, 22]
+size = [60, 20]
+
+[[layout]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 3]
+maps = "TAIK"
+sprite = 0
+at = [148, 88]
+to = [148, 88]
+size = [216, 92]
+
+[[texture]]
+file = "map_gz/M_C08000.bin.gz"
+child = [10, 0]
+maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C08102", "C08103", "C08104", "C08105"]
+width = 256
+
+  [[texture.asset]]
+  id = "guide-map-base-ok"
+  sprite = 0
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK", plate = true, icon = [7, 24] }
+
+  [[texture.asset]]
+  id = "quiz-wrong"
+  sprite = 1
+  style = "stamp"
+  size = [98, 64]
+  text = [{ text = "Wrong!", at = [46, 46], color = "39b5fe" }]
+
+  [[texture.asset]]
+  id = "quiz-correct"
+  sprite = 2
+  style = "stamp"
+  size = [98, 48]
+  text = [{ text = "Correct!", at = [39, 36], color = "fe6e6e" }]
+
+[[layout]]
+file = "map_gz/M_C08000.bin.gz"
+child = [10, 1]
+maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C08102", "C08103", "C08104", "C08105"]
+sprite = 101
+at = [263, 176]
+size = [98, 64]
+
+[[layout]]
+file = "map_gz/M_C08000.bin.gz"
+child = [10, 1]
+maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C08102", "C08103", "C08104", "C08105"]
+sprite = 102
+at = [268, 182]
+size = [98, 48]

@@ -119,6 +119,8 @@ def test_layout_moves_take_the_shadow_along_and_refuse_a_missing_record():
     assert struct.unpack_from("<4h", out, 8) == (2, 5, 186, 20)
     with pytest.raises(textures.SpecError, match="no layout record"):
         textures.move_records(rec, [textures.Move("f", [0], (2, 1), (5, 5), (6, 6), None)])
+    # a layout (or picture) repeated in maps that no text surface names: missing copies would stay Japanese
+    assert textures._copies({"file": "map_gz/M_A.bin.gz", "maps": ["B"]}) == ["map_gz/M_B.bin.gz"]
 
 
 def test_guide_keeps_the_icon_and_drops_the_words():

@@ -293,3 +293,59 @@ def play(iso: Path | None, day: int, log=print) -> int:
             shutil.copy2(f, out / f"day{day:02d}-{stamp}-{k}.png")
         log(f"play: {len(new)} screenshot(s) -> {out}")
     return 0
+
+
+NEXT_MAP = 0x088390B4       # in 0x08839024 (room change): the next map's name, NUL-terminated, is at sp
+
+
+def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = None, log=print) -> int:
+    """`boku4 warp MAP`: walk out of the base state's room, with the next map's name replaced; saves
+    work/states/<iso-stem>/MAP.ppst and a capture. `var` pokes script variables ("E8=1", hex) first."""
+    iso = iso or config.BUILD / "boku4-en.iso"
+    try:
+        require_matching(iso)
+    except StaleStates as e:
+        log(f"warp: {e}")
+        return 1
+    if not (config.DISC / "cdimg" / "map_gz" / f"M_{name}.bin.gz").is_file():
+        log(f"warp: no map {name}")
+        return 2
+    exe = config.ppsspp()
+    proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=base_path(iso))
+    try:
+        time.sleep(3)
+        gs = _gs(dbg)
+        dbg.write(gs + DAY, bytes([day, 7, 0]))
+        dbg.write(PERIOD, bytes([1]))
+        for v in var or []:
+            n, val = (int(x, 16) for x in v.split("="))
+            dbg.write(gs + 0x9978 + n, bytes([val]))
+        dbg.call("cpu.breakpoint.add", address=NEXT_MAP, enabled=True)
+        for (x, y), secs in WALK_OUT[:1]:
+            dbg.analog(x, y)
+            time.sleep(secs)
+        dbg.analog(*WALK_OUT[1][0])
+        hit, end = False, time.monotonic() + 30
+        while not hit and time.monotonic() < end:
+            time.sleep(0.2)
+            if dbg.call("cpu.status").get("stepping"):
+                gpr = next(c for c in dbg.call("cpu.getAllRegs")["categories"] if c["name"] == "GPR")
+                sp = dict(zip(gpr["registerNames"], gpr["uintValues"]))["sp"]
+                dbg.call("cpu.breakpoint.remove", address=NEXT_MAP)
+                dbg.write(sp, name.encode() + bytes(8 - len(name)))
+                dbg.send("cpu.resume")
+                hit = True
+            else:                   # not press(): it waits for frames, and none pass at the breakpoint
+                dbg.send("input.buttons.press", button="circle", duration=4)
+        dbg.analog(0, 0)
+        if not hit:
+            log("warp: the room change did not happen")
+            return 1
+        time.sleep(7)               # fade out, load, fade in
+        cap, dest = ppsspp.capture_window(proc.pid), set_dir(iso) / f"{name}.ppst"
+        dest.with_suffix(".png").write_bytes(cap.png())
+        ppsspp.save_state(exe, proc, dest)
+        log(f"warp: {name} on day {day} -> {dest}" + ("" if live(cap) else " (black picture)"))
+        return 0 if live(cap) else 1
+    finally:
+        ppsspp.quit_(proc, dbg)

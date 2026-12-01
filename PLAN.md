@@ -19,7 +19,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S11 | M2 | Resolve review flags, consistency review, lock wording, owner spot-check (D-007.2) | done; spot-check ruled (D-016), the missed shop and map menu text added, word-order pass; tag m2-text |
 | J1 | M2 | Joke and wordplay review of the whole English (D-010) | done; 386 items reviewed, 15 weak jokes fixed and 43 joke names locked (D-017); tag j1-done |
 | T2 | M2 | Test trim | done; cosmic-ray per-test kills (tools/mutation_kills.py): 5,593 of 7,856 covered mutants killed, 0 of 42 tests redundant, none deleted |
-| S12 | M3 Textures | Texture pipeline, menus, title | doing; part 1: pipeline and pilot (D-018), pilot approved (D-020); part 2: menus, title, memos, 50-yen game; part 3: both sumo games, prompts; part 4: the map-menu pictures, unseen screens |
+| S12 | M3 Textures | Texture pipeline, menus, title | doing; part 1: pipeline and pilot (D-018), pilot approved (D-020); part 2: menus, title, memos, 50-yen game; part 3: both sumo games, prompts; part 4 (paused): the map-menu pictures, catch screen, diary entries; part 5: gates, unseen screens |
 | S13 | M3 | Diaries, map textures, photos | todo |
 | T3 | M3 | Test trim | todo |
 | S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | todo |
