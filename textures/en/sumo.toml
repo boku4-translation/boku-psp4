@@ -1,24 +1,1185 @@
-# Bug sumo: the brush-lettered result strips. They are drawn in one tint over white ink, so the English is
-# plain white brush lettering, upright letters stacked beside the Japanese.
+# Bug sumo: the base, the bouts, the notebook (musi/msumo2tx_sys) and the move names (musi/textext*).
 
-[style.brush]
+[style.brush]         # brush strips and their numerals: the game tints the white ink and draws its shadow
 font = "Knewave"
 size = 15
 stretch = 1.15
 color = "ffffff"
-stack = true
 spacing = 1.2
+
+[style.label]         # bubble labels: the game tints the white ink black
+font = "Dosis"
+size = 11
+weight = 700
+color = "ffffff"
+lead = 10
+stretch = 0.94
+
+[style.label2]        # under a two-row Japanese label
+font = "Dosis"
+size = 10
+weight = 700
+color = "ffffff"
+lead = 9
+stretch = 0.87
+
+[style.red]           # on the yellow bubbles
+font = "Dosis"
+size = 12
+weight = 800
+color = "e8332c"
+align = "center"
+
+[style.bubbletext]    # a label that is part of its bubble
+font = "Dosis"
+size = 10.5
+weight = 700
+color = "000000"
+align = "center"
+lead = 9.5
+stretch = 0.94
+
+[style.guide]         # button guides, as in guides.toml
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+shadow = [0.7, 0.7]
+outline = 0.4
+outline_color = "00000090"
+
+[style.sign]          # on wooden signs, as in panels.toml
+font = "Dosis"
+size = 11
+weight = 800
+color = "1c120a"
+align = "center"
+outline = 1.0
+outline_color = "d8b274e0"
+
+[style.board]         # brushed on the tilted boards
+font = "PatrickHand"
+size = 15
+color = "1c120a"
+align = "center"
+rotate = 10
+outline = 0.9
+outline_color = "b98f5ad0"
+
+[style.chalk]         # chalk on the dark wood
+font = "PatrickHand"
+size = 15
+color = "e6e6e6"
+align = "center"
+outline = 1.3
+outline_color = "2a1d12f0"
+
+[[texture]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [0]
+height = 256
+width = 512
+
+  [[texture.asset]]
+  id = "sumo-bubble-0"
+  sprite = 0
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+
+  [[texture.asset]]
+  id = "sumo-bubble-1"
+  sprite = 1
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[6, 2], [24, 12], [12, 20]], line = 1.3 }
+  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+
+  [[texture.asset]]
+  id = "sumo-bubble-2"
+  sprite = 2
+  size = [84, 64]
+  clip = { oval = [0, 0, 1, 1] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[78, 2], [60, 12], [72, 20]], line = 1.3 }
+  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+
+  [[texture.asset]]
+  id = "sumo-label-6"
+  sprite = 6
+  style = "label"
+  below = "Stamina"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-7"
+  sprite = 7
+  style = "label2"
+  below = "Move Rate"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-8"
+  sprite = 8
+  style = "label"
+  below = "Think Speed"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-9"
+  sprite = 9
+  style = "label"
+  below = "Push"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-10"
+  sprite = 10
+  style = "label"
+  below = "Footing"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-11"
+  sprite = 11
+  style = "label2"
+  below = "Free a Bug"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-12"
+  sprite = 12
+  style = "label2"
+  below = "Make a Bug Team"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-13"
+  sprite = 13
+  style = "label2"
+  below = "Swap Sumo Bugs"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-14"
+  sprite = 14
+  style = "label"
+  below = "Bug Cage"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-15"
+  sprite = 15
+  style = "label2"
+  below = "Jumbo"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-16"
+  sprite = 16
+  style = "label2"
+  below = "Change Mode"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-17"
+  sprite = 17
+  style = "label2"
+  below = "Practice Menu"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-18"
+  sprite = 18
+  style = "label"
+  below = "Change Level"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-19"
+  sprite = 19
+  style = "label"
+  below = "Place Bug"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-20"
+  sprite = 20
+  style = "label"
+  below = "Gong"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-label-21"
+  sprite = 21
+  style = "label"
+  below = "Match Notes"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-new-move"
+  sprite = 5
+  size = [56, 52]
+  keep = [4, 0]
+  text = [{ text = "New Move!", at = [28, 49], font = "Dosis", size = 11, weight = 800, color = "000000", align = "center", outline = 1.2, outline_color = "ffffff" }]
+
+  [[texture.asset]]
+  id = "sumo-tournament-on"
+  sprite = 47
+  style = "label"
+  below = "In a Tournament"
+  gap = 0
+
+  [[texture.asset]]
+  id = "sumo-guide-back"
+  sprite = 22
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
+
+  [[texture.asset]]
+  id = "sumo-guide-ok"
+  sprite = 23
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK" }
+
+  [[texture.asset]]
+  id = "sumo-guide-turn"
+  sprite = 24
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Prev / Next", icon = [0, 33] }
+
+  [[texture.asset]]
+  id = "sumo-guide-nudge"
+  sprite = 25
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Nudge Your Bug" }
+
+  [[texture.asset]]
+  id = "sumo-guide-shake"
+  sprite = 26
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Shake the Ring", icon = [0, 74] }
+
+  [[texture.asset]]
+  id = "sumo-guide-start"
+  sprite = 50
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Start Match" }
+
+  [[texture.asset]]
+  id = "sumo-guide-quit"
+  sprite = 51
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Quit" }
+
+  [[texture.asset]]
+  id = "sumo-guide-state"
+  sprite = 52
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Bug Status" }
+
+  [[texture.asset]]
+  id = "sumo-guide-leave"
+  sprite = 53
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Stop Watching" }
+
+  [[texture.asset]]
+  id = "sumo-mm"
+  sprite = 31
+  style = "guide"
+  beside = "mm"
+  gap = 0
+
+[[texture]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [1]
+height = 256
+width = 512
+
+  [[texture.asset]]
+  id = "sumo-up-0"
+  sprite = 0
+  size = [84, 64]
+  keep = [16, 12]
+  clip = { ink = "e8332c", box = [40, 28, 64, 47] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3, fill = "ffffa0" }
+  note = "D-020.3: our own bigger bubble; only the game's UP stays from the original."
+
+  [[texture.asset]]
+  id = "sumo-up-1"
+  sprite = 1
+  size = [84, 64]
+  keep = [16, 14]
+  clip = { ink = "e8332c", box = [40, 28, 64, 47] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[62, 2], [44, 10], [56, 16]], line = 1.3, fill = "ffffa0" }
+  note = "D-020.3: our own bigger bubble; only the game's UP stays from the original."
+
+  [[texture.asset]]
+  id = "sumo-up-2"
+  sprite = 2
+  size = [84, 64]
+  keep = [16, 12]
+  clip = { ink = "e8332c", box = [35, 26, 60, 45] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[78, 63], [58, 54], [68, 46]], line = 1.3, fill = "ffffa0" }
+  note = "D-020.3: our own bigger bubble; only the game's UP stays from the original."
+
+  [[texture.asset]]
+  id = "sumo-in-use"
+  sprite = 3
+  size = [84, 64]
+  keep = [10, 3]
+  clip = { ink = "e8332c", box = [6, 22, 58, 42] }
+  style = "red"
+  bubble = { rect = [1, 0, 83, 60], line = 1.3, fill = "ffffa0" }
+  text = [{ text = "In Use", at = [42, 55], size = 11 }]
+
+  [[texture.asset]]
+  id = "sumo-used"
+  sprite = 52
+  size = [84, 64]
+  keep = [10, 3]
+  clip = { ink = "e8332c", box = [4, 12, 60, 40] }
+  style = "red"
+  bubble = { rect = [1, 0, 83, 60], line = 1.3, fill = "ffffa0" }
+  text = [{ text = "Used", at = [42, 55], size = 11 }]
+
+  [[texture.asset]]
+  id = "sumo-sign-back"
+  sprite = 24
+  style = "sign"
+  text = [{ text = "Back", at = [32, 31] }]
+
+  [[texture.asset]]
+  id = "sumo-sign-close"
+  sprite = 25
+  style = "sign"
+  size = [56, 38]
+  text = [{ text = "Close", at = [28, 35] }]
+
+  [[texture.asset]]
+  id = "sumo-sign-swap"
+  sprite = 27
+  style = "sign"
+  size = [64, 38]
+  text = [{ text = "Swap", at = [32, 34] }]
+
+  [[texture.asset]]
+  id = "sumo-worth"
+  sprite = 40
+  size = [230, 32]
+  text = [{ text = "It is worth this many saw stags", at = [2, 28], font = "Dosis", size = 12, weight = 700, color = "202020" }]
+
+  [[texture.asset]]
+  id = "sumo-stamina"
+  sprite = 46
+  size = [60, 40]
+  text = [{ text = "STAMINA", at = [30, 38], font = "Dosis", size = 13, weight = 800, color = "ffe08a", align = "center", outline = 1.2, outline_color = "5a2c00" }]
+
+[[texture]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [3]
+
+  [[texture.asset]]
+  id = "sumo-notebook"
+  sprite = 2
+  text = [{ text = "Bug Swap Notebook", at = [100, 26], font = "PatrickHand", size = 12, color = "c83214", align = "center", rotate = -21, outline = 0.8, outline_color = "e2bd52e0" }]
+
+[[texture]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [4]
+
+  [[texture.asset]]
+  id = "sumo-dojo"
+  sprite = 1
+  style = "chalk"
+  text = [{ text = "Dojo", at = [52, 56] }]
+
+  [[texture.asset]]
+  id = "sumo-match"
+  sprite = 2
+  style = "chalk"
+  text = [{ text = "Match", at = [52, 56], color = "e6d21e" }]
+
+  [[texture.asset]]
+  id = "sumo-board-free-sparring"
+  sprite = 3
+  style = "board"
+  text = [{ text = "Free Sparring", at = [60, 47], size = 12 }]
+
+  [[texture.asset]]
+  id = "sumo-board-same-opponent"
+  sprite = 4
+  style = "board"
+  text = [{ text = "Same Opponent", at = [60, 47], size = 12 }]
+
+  [[texture.asset]]
+  id = "sumo-board-team-contest"
+  sprite = 5
+  style = "board"
+  text = [{ text = "Team Contest", at = [60, 47], size = 12 }]
+
+  [[texture.asset]]
+  id = "sumo-board-strong"
+  sprite = 6
+  style = "board"
+  text = [{ text = "Strong", at = [60, 47], size = 15 }]
+
+  [[texture.asset]]
+  id = "sumo-board-weak"
+  sprite = 7
+  style = "board"
+  text = [{ text = "Weak", at = [60, 47], size = 15 }]
+
+  [[texture.asset]]
+  id = "sumo-record"
+  sprite = 11
+  text = [{ text = "Match Record", at = [58, 35], font = "PatrickHand", size = 13, color = "ffffff", align = "center", rotate = 2, outline = 1.2, outline_color = "0a50b4" }]
 
 [[texture]]
 file = "musi/msumo2tx_sys.bin.gzx"
 child = [5]
-height = 472
+height = 384
+width = 512
 
   [[texture.asset]]
-  id = "sumo-boku-wins"
-  sprite = 16
-  move = [0, 328]
-  size = [54, 140]
+  id = "sumo-strip-0"
+  sprite = 0
   style = "brush"
-  note = "Pilot: brush strip; the sprite is 22 px wider, with the English letters stacked to the right of the Japanese (owner's idea)."
-  text = [{ text = "BOKU WINS!", at = [43, 2] }]
+  strip = "KEIK:001:006"
+
+  [[texture.asset]]
+  id = "sumo-strip-1"
+  sprite = 1
+  style = "brush"
+  strip = "KEIK:001:007"
+
+  [[texture.asset]]
+  id = "sumo-strip-2"
+  sprite = 2
+  style = "brush"
+  strip = "KEIK:001:008"
+
+  [[texture.asset]]
+  id = "sumo-strip-3"
+  sprite = 3
+  style = "brush"
+  strip = "KEIK:001:009"
+
+  [[texture.asset]]
+  id = "sumo-strip-4"
+  sprite = 4
+  style = "brush"
+  strip = "KEIK:001:010"
+
+  [[texture.asset]]
+  id = "sumo-strip-5"
+  sprite = 5
+  style = "brush"
+  strip = "Winning Move"
+
+  [[texture.asset]]
+  id = "sumo-strip-6"
+  sprite = 6
+  style = "brush"
+  strip = "BASE:013:212"
+
+  [[texture.asset]]
+  id = "sumo-strip-7"
+  sprite = 7
+  style = "brush"
+  strip = "BASE:013:213"
+
+  [[texture.asset]]
+  id = "sumo-strip-8"
+  sprite = 8
+  style = "brush"
+  strip = "BASE:013:211"
+
+  [[texture.asset]]
+  id = "sumo-strip-9"
+  sprite = 9
+  style = "brush"
+  strip = "BASE:013:214"
+
+  [[texture.asset]]
+  id = "sumo-strip-10"
+  sprite = 10
+  style = "brush"
+  strip = "Bug Sumo Contest"
+
+  [[texture.asset]]
+  id = "sumo-strip-11"
+  sprite = 11
+  style = "brush"
+  strip = "Round 1"
+
+  [[texture.asset]]
+  id = "sumo-strip-12"
+  sprite = 12
+  style = "brush"
+  strip = "Semis"
+
+  [[texture.asset]]
+  id = "sumo-strip-13"
+  sprite = 13
+  style = "brush"
+  strip = "Final"
+
+  [[texture.asset]]
+  id = "sumo-strip-16"
+  sprite = 16
+  style = "brush"
+  strip = "Boku wins!"
+
+  [[texture.asset]]
+  id = "sumo-strip-17"
+  sprite = 17
+  style = "brush"
+  strip = "Boku loses"
+
+  [[texture.asset]]
+  id = "sumo-strip-20"
+  sprite = 20
+  style = "brush"
+  strip = "Rematch"
+
+  [[texture.asset]]
+  id = "sumo-score"
+  sprite = 14
+  style = "brush"
+  size = [54, 92]
+  text = [{ text = "WIN", at = [43, 1], stack = true, size = 11 }, { text = "LOSS", at = [43, 50], stack = true, size = 11 }]
+
+  [[texture.asset]]
+  id = "sumo-draw"
+  sprite = 15
+  style = "brush"
+  size = [40, 46]
+  text = [{ text = "DRAW", at = [32, 1], stack = true, size = 11, stretch = 1 }]
+
+  [[texture.asset]]
+  id = "sumo-digits-big"
+  sprite = 18
+  style = "brush"
+  cells = { texts = ["0", "1", "2", "3", "4", "5"], step = 64, at = [43, 23] }
+
+  [[texture.asset]]
+  id = "sumo-digits-small"
+  sprite = 19
+  style = "brush"
+  cells = { texts = ["0", "1", "2", "3", "4", "5"], step = 40, at = [32, 18] }
+
+[[texture]]
+file = "musi/textext076.pm2"
+width = 512
+height = 192
+style = "brush"
+strips = "BASE:013:049"
+
+[[texture]]
+file = "musi/textext077.pm2"
+width = 512
+height = 216
+style = "brush"
+strips = "BASE:013:075"
+
+[[texture]]
+file = "musi/textext078.pm2"
+width = 256
+height = 512
+style = "brush"
+strips = "BASE:013:013"
+
+[[texture]]
+file = "musi/textext079.pm2"
+width = 256
+height = 448
+style = "brush"
+strips = "BASE:013:001"
+
+[[texture]]
+file = "musi/textext080.pm2"
+width = 256
+height = 384
+style = "brush"
+strips = "BASE:013:039"
+
+[[texture]]
+file = "musi/textext081.pm2"
+width = 256
+height = 320
+style = "brush"
+strips = "BASE:013:027"
+
+[[texture]]
+file = "musi/textext082.pm2"
+width = 256
+height = 448
+style = "brush"
+strips = "BASE:013:059"
+
+[[texture]]
+file = "musi/textext083.pm2"
+width = 256
+height = 448
+style = "brush"
+strips = "BASE:013:085"
+
+[[texture]]
+file = "musi/textext084.pm2"
+width = 256
+height = 320
+style = "brush"
+strips = "BASE:013:095"
+
+[[texture]]
+file = "musi/textext085.pm2"
+width = 256
+height = 256
+style = "brush"
+strips = "BASE:013:105"
+
+[[texture]]
+file = "musi/textext086.pm2"
+width = 256
+height = 384
+style = "brush"
+strips = "BASE:013:125"
+
+[[texture]]
+file = "musi/textext087.pm2"
+width = 256
+height = 384
+style = "brush"
+strips = "BASE:013:117"
+
+[[texture]]
+file = "musi/textext088.pm2"
+width = 512
+height = 256
+style = "brush"
+strips = "BASE:013:133"
+
+[[texture]]
+file = "musi/textext089.pm2"
+width = 128
+height = 384
+style = "brush"
+strips = "BASE:013:143"
+
+[[texture]]
+file = "musi/textext090.pm2"
+width = 256
+height = 384
+style = "brush"
+strips = "BASE:013:153"
+
+[[texture]]
+file = "musi/textext091.pm2"
+width = 256
+height = 448
+style = "brush"
+strips = "BASE:013:163"
+
+[[texture]]
+file = "musi/textext092.pm2"
+width = 512
+height = 384
+style = "brush"
+strips = "BASE:013:177"
+
+[[texture]]
+file = "musi/textext093.pm2"
+width = 512
+height = 216
+style = "brush"
+strips = "BASE:013:192"
+
+[[texture]]
+file = "musi/textext150.pm2"
+width = 128
+height = 448
+style = "brush"
+strips = "BASE:013:202"
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [-105, 22]
+to = [-105, 6]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 14]
+at = [-93, 38]
+to = [-84, 22]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 6]
+at = [-398, -55]
+to = [-388, -55]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 20]
+at = [-390, -80]
+to = [-380, -76]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 21]
+at = [-390, -80]
+to = [-380, -76]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 22]
+at = [-390, -80]
+to = [-380, -76]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 23]
+at = [-390, -80]
+to = [-380, -76]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 0]
+at = [-205, -102]
+to = [-205, -118]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 8]
+at = [-201, -87]
+to = [-191, -107]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 3]
+at = [-205, -102]
+to = [-205, -118]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 52]
+at = [-205, -102]
+to = [-205, -118]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 20]
+at = [-191, -112]
+to = [-181, -128]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 21]
+at = [-191, -112]
+to = [-181, -128]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 22]
+at = [-191, -112]
+to = [-181, -128]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 23]
+at = [-191, -112]
+to = [-181, -128]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 9]
+at = [-164, -17]
+to = [-154, -17]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 20]
+at = [-162, -42]
+to = [-152, -38]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 21]
+at = [-162, -42]
+to = [-152, -38]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 22]
+at = [-162, -42]
+to = [-152, -38]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 23]
+at = [-162, -42]
+to = [-152, -38]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 2]
+at = [-52, -99]
+to = [-72, -115]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 10]
+at = [-46, -85]
+to = [-56, -104]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 3]
+at = [-52, -99]
+to = [-72, -115]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 52]
+at = [-52, -99]
+to = [-72, -115]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 20]
+at = [-38, -109]
+to = [-48, -125]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 21]
+at = [-38, -109]
+to = [-48, -125]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 22]
+at = [-38, -109]
+to = [-48, -125]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 23]
+at = [-38, -109]
+to = [-48, -125]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 0]
+at = [-292, 12]
+to = [-292, -4]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 7]
+at = [-280, 23]
+to = [-270, 2]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 3]
+at = [-292, 12]
+to = [-292, -4]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 52]
+at = [-292, 12]
+to = [-292, -4]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 20]
+at = [-278, 2]
+to = [-268, -14]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 21]
+at = [-278, 2]
+to = [-268, -14]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 22]
+at = [-278, 2]
+to = [-268, -14]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [1, 23]
+at = [-278, 2]
+to = [-268, -14]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [-337, 85]
+to = [-337, 69]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 11]
+at = [-325, 95]
+to = [-315, 80]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [-349, 169]
+to = [-349, 153]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 12]
+at = [-342, 180]
+to = [-339, 164]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [-249, 184]
+to = [-249, 168]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 13]
+at = [-242, 195]
+to = [-239, 179]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [-104, 197]
+to = [-104, 181]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 15]
+at = [-96, 208]
+to = [-86, 192]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 16]
+at = [50, 59]
+to = [55, 64]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 2]
+at = [105, 54]
+to = [85, 54]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 17]
+at = [113, 63]
+to = [100, 69]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 18]
+at = [112, 69]
+to = [98, 74]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [213, 50]
+to = [213, 34]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 19]
+at = [220, 66]
+to = [230, 50]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [328, 174]
+to = [328, 158]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 20]
+at = [341, 190]
+to = [350, 174]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 0]
+at = [403, 175]
+to = [396, 159]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"
+sprite = [0, 21]
+at = [409, 191]
+to = [411, 175]
+
+[[texture]]
+file = "musi/jumbo_data.bin"
+child = [2]
+height = 128
+width = 256
+
+  [[texture.asset]]
+  id = "jumbo-sort"
+  sprite = 0
+  style = "bubbletext"
+  size = [84, 64]
+  keep = [10, 2]
+  clip = { oval = [4, 4, 60, 41] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[80, 63], [68, 46], [58, 54]], line = 1.3 }
+  text = [{ text = "Sort", at = [42, 50], size = 12 }]
+
+  [[texture.asset]]
+  id = "jumbo-guide-state"
+  sprite = 1
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Bug Status" }
+
+[[layout]]
+file = "musi/jumbo_data.bin"
+child = [0]
+sprite = [0, 0]
+at = [354, 198]
+to = [334, 182]

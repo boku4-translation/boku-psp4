@@ -17,6 +17,15 @@ color = "ffffff"
 outline = 1.1
 outline_color = "000000"
 
+[style.bubbletext]    # as in bubbles.toml
+font = "Dosis"
+size = 10.5
+weight = 700
+color = "000000"
+align = "center"
+lead = 9.5
+stretch = 0.94
+
 [style.key]           # the typed name on the diary cover
 font = "PatrickHand"
 size = 15
@@ -532,6 +541,16 @@ width = 256
 height = 256
 
   [[texture.asset]]
+  id = "tournament-start"
+  sprite = 0
+  style = "bubbletext"
+  size = [92, 68]
+  keep = [14, 1]
+  clip = { oval = [5, 4, 59, 41] }
+  bubble = { rect = [1, 0, 91, 64], tail = [[3, 67], [16, 50], [28, 59]], line = 1.3 }
+  text = [{ text = "Start the\nTournament", at = [46, 48], size = 9.5, lead = 8.5 }]
+
+  [[texture.asset]]
   id = "guide-musitournament-back"
   sprite = 1
   style = "guide"
@@ -660,3 +679,76 @@ child = [4]
 sprite = 101
 at = [212, 251]
 size = [50, 16]
+
+[[texture]]
+file = "system/lupe.bin.gzx"
+child = [0]
+height = 128
+
+  [[texture.asset]]
+  id = "guide-lupe-back"
+  sprite = 0
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
+
+  [[texture.asset]]
+  id = "guide-lupe-camera"
+  sprite = 1
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Camera", icon = [0, 32] }
+
+  [[texture.asset]]
+  id = "guide-lupe-touch"
+  sprite = 2
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Touch the Bug" }
+
+  [[texture.asset]]
+  id = "guide-lupe-move"
+  sprite = 3
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Direction", icon = [0, 51] }
+
+  [[texture.asset]]
+  id = "guide-lupe-turn"
+  sprite = 4
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Turn", icon = [0, 43] }
+
+[[layout]]
+file = "musi/musitournament.bin"
+child = [0]
+sprite = [2, 0]
+at = [250, 18]
+to = [250, -2]
+
+[[layout]]
+file = "musi/musitournament.bin"
+child = [0]
+sprite = [2, 0]
+at = [206, 18]
+to = [206, -2]
+
+[[layout]]
+file = "system/lupe.bin.gzx"
+child = [3]
+sprite = 102
+at = [209, 251]
+size = [90, 16]
+
+[[layout]]
+file = "system/lupe.bin.gzx"
+child = [3]
+sprite = 103
+at = [20, 234]
+size = [99, 16]

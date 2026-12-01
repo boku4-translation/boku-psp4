@@ -58,6 +58,10 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
 - `asm/vwf.asm`: when the item colour (+0x18) has R + G + B < 0x180 (`DARK_SUM`), `vwf_pre` draws the twin (`vwf_twins`, 2048 u16 from `build/font/twins.bin`), and `vwf_advance`, `vwf_centre` and `@vwf_cellw` measure it (twins have the plain advance in `widths.bin`). Light text (dialogue, white titles) is unchanged.
 - The build wraps a surface with the twin widths when its layout.toml section has `plain = true` (`Layout.widths_for`); without it the wrap uses the wider bold widths (safe, but lines break early). Seen in PPSSPP on the eraser bios and names, 2026-11-26.
 
+## Drop shadows (S12 part 3)
+- Many menus draw a text twice: black with alpha 0xC0 at (+1, +1), then the real colour. Black is dark text, so it drew our plain twins, and the pool draws the twins' page after the light glyphs' page: the shadow lay over the white text (the eraser-sumo names, "Small Carrier", were unreadable; seen in PPSSPP).
+- `vwf_shadow` (`asm/vwf.asm`): an item whose colour is exactly black with alpha 0xC0 counts as light text, so the shadow uses the same glyphs, page and advances as the text above it and stays under it. The shadow is kept (D-008.1); dark text on light panels keeps its twins (D-013.1).
+
 ## Horizontal shade (`asm/shade.asm`)
 - Both shade styles jump to our method instead (the `j` at `0x088E4950` and `0x088E4958`). It draws the object's colour as a full-width band from y 188 to the screen bottom, with a 20 px soft edge above it, using the game's own helpers. The game still decides when the shade is drawn.
 

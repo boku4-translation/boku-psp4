@@ -1,0 +1,95 @@
+# Button guides inside the maps (child 10: shop, fishing, change of clothes, drum dance, secret base). `maps` names
+# the surface whose other maps hold a byte copy of the picture.
+
+[style.guide]         # as in guides.toml
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+shadow = [0.7, 0.7]
+outline = 0.4
+outline_color = "00000090"
+
+[[texture]]
+file = "map_gz/M_B05000.bin.gz"
+child = [10, 0]
+maps = "SHOP"
+
+  [[texture.asset]]
+  id = "guide-map-shop-ok"
+  sprite = 0
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "OK", plate = true, icon = [7, 24] }
+
+  [[texture.asset]]
+  id = "guide-map-shop-cancel"
+  sprite = 1
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cancel", plate = true, icon = [7, 24] }
+
+[[texture]]
+file = "map_gz/M_B01000.bin.gz"
+child = [10, 0]
+maps = "TURI"
+
+  [[texture.asset]]
+  id = "guide-map-fish-cast"
+  sprite = 23
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Cast", plate = true, icon = [7, 24] }
+
+  [[texture.asset]]
+  id = "guide-map-fish-log"
+  sprite = 24
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Catch & Rigs", plate = true, icon = [8, 39] }
+
+  [[texture.asset]]
+  id = "guide-map-fish-quit"
+  sprite = 25
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Quit", plate = true, icon = [7, 23] }
+
+[[texture]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 0]
+maps = "KIGA"
+
+  [[texture.asset]]
+  id = "guide-map-clothes-back"
+  sprite = 0
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Back" }
+
+  [[texture.asset]]
+  id = "guide-map-clothes-change"
+  sprite = 1
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change" }
+
+[[texture]]
+file = "map_gz/M_B24001.bin.gz"
+child = [10, 0]
+maps = "TAIK"
+
+  [[texture.asset]]
+  id = "guide-map-drum-quit"
+  sprite = 0
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Quit", plate = true, icon = [7, 23] }

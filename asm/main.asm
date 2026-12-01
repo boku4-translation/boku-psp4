@@ -28,6 +28,8 @@
 .include "asm/bubbles.asm"
 .include "asm/guides.asm"
 .include "asm/ctrl.asm"
+.include "asm/sumo.asm"
+.include "asm/prompts.asm"
 
 .if org() > FREE_END
   .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"

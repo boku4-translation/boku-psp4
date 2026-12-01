@@ -35,6 +35,18 @@ EN_GAP         equ 2            ; line pitch 16 + 2; fixed advance (cells not ou
 CENTRE         equ 0x8040       ; + n (n < 64): centre the next line on n fixed-advance cells
 KEY            equ 0x8080       ; the next cell is a key: centred in one fixed advance (name entry)
 DARK_SUM       equ 0x180        ; item colour R + G + B below this: draw our plain twins (latinfont.build_twins)
+SHADOW         equ 0xC0000000   ; the colour (ABGR) of a text's drop-shadow copy, drawn under the light text
+
+; sum = the item's R + G + B; a drop shadow counts as light, so it uses the light text's glyphs and widths: its
+; twins would sit on a font page that is drawn after (over) the light text. s0 = item.
+.macro vwf_shadow, sum, tmp
+    lw      tmp, 0x18(s0)
+    lui     at, hi(SHADOW)
+    bne     tmp, at, @@notshadow
+    nop
+    addiu   sum, sum, DARK_SUM
+@@notshadow:
+.endmacro
 
 ; vwf_pre: replaces the remap call. a1 = cell, a0 = text system (from the delay
 ; slot). Blank cells of ours advance the pen and go straight to the next cell.
@@ -67,6 +79,7 @@ vwf_pre:
     addu    t0, t0, t1
     lbu     t1, 0x1A(s0)
     addu    t0, t0, t1
+    vwf_shadow t0, t1
     sltiu   t0, t0, DARK_SUM
     beqz    t0, @@go
     sll     t1, a1, 1
@@ -91,6 +104,7 @@ vwf_centre:
     addu    t4, t4, t6
     lbu     t6, 0x1A(s0)
     addu    t4, t4, t6
+    vwf_shadow t4, t6
     sltiu   t6, t4, DARK_SUM
     andi    t0, a1, 0x3F
     mult    t0, s7
@@ -165,6 +179,7 @@ vwf_key:
     addu    t0, t0, t3
     lbu     t3, 0x1A(s0)
     addu    t0, t0, t3
+    vwf_shadow t0, t3
     sltiu   t0, t0, DARK_SUM      ; t0 = 1: dark text
     sll     t3, a1, 1
     lui     t4, hi(vwf_twins)
@@ -200,6 +215,7 @@ vwf_advance:
     addu    t3, t3, t1
     lbu     t1, 0x1A(s0)
     addu    t3, t3, t1
+    vwf_shadow t3, t1
     sltiu   t3, t3, DARK_SUM
     beqz    t3, @@ours
     sll     t1, t0, 1

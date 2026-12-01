@@ -12,11 +12,13 @@ Output is deterministic: no random numbers, stable orders, the pinned Pillow dra
 
 from __future__ import annotations
 
+import functools
 import hashlib
 import html
+import re
 import struct
 import tomllib
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 import numpy as np
@@ -34,8 +36,11 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
+CELL_KEYS = {"texts", "step", "at"}
+STRIP_W = 22              # the column of stacked letters next to a brush strip
+STRIP_H = 224             # the tallest strip the sumo screens have room for
 BUBBLE_KEYS = {"rect", "tail", "line", "fill", "ink"}
 DIARY_ARCHIVES = ("system/diary_n.bin", "system/diary_dfi.bin")
 
@@ -65,6 +70,10 @@ class Asset:
     keys: list[str] | None = None     # a name key sheet: the character of each 16x16 cell, 10 per row
     key_style: dict | None = None
     copy: tuple = ()                  # key sheet cells taken from another cell of the original: (from, to)
+    strip: str | None = None          # a vertical brush strip: English capitals stacked beside it (D-020.2)
+    strip_style: dict | None = None
+    cells: dict | None = None         # a row of equal cells (numerals), each widened for its own English
+    cell_style: dict | None = None
 
 
 @dataclass
@@ -75,6 +84,8 @@ class Texture:
     assets: list[Asset]
     spec: Path
     width: int | None = None          # new picture width, a power of two
+    maps: list[str] = field(default_factory=list)      # more files with a byte copy of the same picture (map menus)
+    fold: bool = False                # a 4 bpp picture twice as tall as allowed, stored as two layers of an 8 bpp one
 
     @property
     def name(self) -> str:
@@ -90,6 +101,7 @@ class Move:
     at: tuple[int, int]
     to: tuple[int, int]
     size: tuple[int, int] | None      # sized records: the new size (the old one is the sprite's)
+    form: str = ""                    # "prepare" (bug sumo) or "eraser": see move_records
 
 
 # ---------------------------------------------------------------- specs
@@ -109,21 +121,109 @@ def load(lang: str) -> list[Texture]:
                     if assets[k].mode != "replace":
                         raise SpecError(f"{path.name}: {a['id']}: guide is only for mode replace")
                     assets[k] = replace(assets[k], guide=a["guide"], guide_style=styles.get(a.get("style", ""), {}))
+                if a.get("strip"):
+                    assets[k] = replace(assets[k], strip=row_text(lang, a["strip"]), strip_style=styles[a["style"]])
+                if a.get("cells"):
+                    if bad := set(a["cells"]) - CELL_KEYS:
+                        raise SpecError(f"{path.name}: {a['id']}: unknown cells keys {sorted(bad)}")
+                    assets[k] = replace(assets[k], cells=a["cells"], cell_style=styles[a["style"]])
                 if a.get("keys"):
                     if assets[k].mode != "replace":
                         raise SpecError(f"{path.name}: {a['id']}: keys is only for mode replace")
                     assets[k] = replace(assets[k], keys=_key_chars(lang), key_style=styles.get(a.get("style", ""), {}),
                                         copy=tuple(map(tuple, a.get("copy", []))))
+            if t.get("strips"):            # every real sprite is a strip, its text the next item of a row list
+                assets += _strip_run(lang, t, styles[t["style"]])
             for a in assets:
                 if a.id in seen:
                     raise SpecError(f"{path.name}: asset id {a.id} used twice")
                 seen.add(a.id)
-            out.append(Texture(t["file"], list(t.get("child", [])), t.get("height"), assets, path, t.get("width")))
+            out.append(Texture(t["file"], list(t.get("child", [])), t.get("height"), assets, path, t.get("width"),
+                               _copies(t), t.get("fold", False)))
     names = [t.name for t in out]
     for n in names:
         if names.count(n) > 1:
             raise SpecError(f"{n}: listed in two [[texture]] tables")
     return out
+
+
+def _copies(t: dict) -> list[str]:
+    """The other maps of a map-menu surface (`maps`, research/surfaces.md "Map menu lists"); its first map is `file`."""
+    if not t.get("maps"):
+        return []
+    from boku4 import systext
+    files = [rel for rel, _ in systext.targets(f"{t['maps']}:{systext.BY_CODE[t['maps']].parts[0].children[0]:03d}:000")]
+    if t["file"] != files[0]:
+        raise SpecError(f"{t['file']}: the first map of {t['maps']} is {files[0]}")
+    return files[1:]
+
+
+@functools.cache
+def _rows(lang: str) -> tuple[dict[str, str], dict[str, str]]:
+    """English texts by id, and for a system id the first id with the same Japanese (the one the TSV lists)."""
+    from boku4 import systext, translation
+    texts = {r.id: r.text for r in translation.load(lang)}
+    first: dict[tuple, str] = {}
+    return texts, {i: first.setdefault((i.rsplit(":", 1)[0], *w), i) for i, w in systext.all_texts()}
+
+
+def row_text(lang: str, text: str) -> str:
+    """The words of a strip: a row id (its English), or plain words. Capitals (D-020.2); a hyphen would be a bar
+    between two stacked letters, so it becomes a space."""
+    if re.fullmatch(r"[A-Z]{4}:[0-9]{3}:[0-9]{3}", text):
+        texts, same = _rows(lang)
+        row = text if texts.get(text) else same.get(text, text)
+        if not texts.get(row):
+            raise SpecError(f"strip {text}: no English text")
+        text = texts[row]
+    return text.upper().replace("-", " ")
+
+
+def _strip_run(lang: str, t: dict, style: dict) -> list[Asset]:
+    """The strips of one move-name picture: sprite n shows item first + n; 8x8 sprites are empty."""
+    code, child, first = t["strips"].split(":")
+    out = []
+    for i, s in enumerate(tim2.Picture(read(Texture(t["file"], list(t.get("child", [])), None, [], Path()))).sprites):
+        if s.h > 8:
+            row = f"{code}:{child}:{int(first) + i:03d}"
+            out.append(Asset(f"strip-{Path(t['file']).stem}-{i}", "overlay", i, 0, None, None, (0, 0), [], None, "", "",
+                             strip=row_text(lang, row), strip_style=style))
+    return out
+
+
+def strip_asset(a: Asset, w: int, h: int) -> Asset:
+    """The asset with its size and its stacked English: as large as fits the Japanese's height, and a taller
+    sprite only when the letters would get too small."""
+    style = {**a.strip_style, "text": a.strip, "stack": True}
+    for px, room in [(x / 2, h) for x in range(30, 21, -1)] + [(x / 2, max(h, STRIP_H)) for x in range(22, 13, -1)]:
+        f = _font(style["font"], px, style.get("weight"))
+        sp = float(style.get("spacing", 0))
+        tall = wide = 0.0
+        for ch in a.strip:
+            if ch == " ":
+                tall += 0.4 * px
+                continue
+            x0, y0, x1, y1 = f.getbbox(ch, anchor="ls")
+            tall += (y1 - y0) / SS + sp
+            wide = max(wide, (x1 - x0) / SS)
+        if tall + 3 <= room:
+            break
+    else:
+        raise SpecError(f"{a.id}: {a.strip!r} does not fit in {STRIP_H} px")
+    t = {**style, "size": px, "stretch": min(float(style.get("stretch", 1)), (STRIP_W - 2) / wide),
+         "at": [w + STRIP_W / 2, 2]}
+    return replace(a, size=(w + STRIP_W, max(h, int(np.ceil(tall)) + 3)), texts=[*a.texts, t], strip=None)
+
+
+def cells_asset(a: Asset, w: int, h: int) -> Asset:
+    """The asset with its size and the texts of its cells; cell n of the original moves to n * step."""
+    n, step = len(a.cells["texts"]), a.cells["step"]
+    if w % n or step < w // n:
+        raise SpecError(f"{a.id}: {n} cells of {w / n} px do not go into steps of {step}")
+    x, y = a.cells["at"]
+    texts = [{**a.cell_style, "align": "center", "text": s, "at": [i * step + x, y]}
+             for i, s in enumerate(a.cells["texts"])]
+    return replace(a, size=(n * step, h), texts=[*a.texts, *texts])
 
 
 def _key_chars(lang: str) -> list[str]:
@@ -219,7 +319,8 @@ def guide_layer(a: Asset, orig: np.ndarray, w: int, h: int) -> np.ndarray:
 
 def load_moves(lang: str) -> list[Move]:
     return [Move(m["file"], list(m["child"]), tuple(m["sprite"]) if isinstance(m["sprite"], list) else m["sprite"],
-                 tuple(m["at"]), tuple(m.get("to", m["at"])), tuple(m["size"]) if "size" in m else None)
+                 tuple(m["at"]), tuple(m.get("to", m["at"])), tuple(m["size"]) if "size" in m else None,
+                 m.get("form", ""))
             for path in sorted((ROOT / lang).glob("*.toml"))
             for m in tomllib.loads(path.read_text(encoding="utf-8")).get("layout", [])]
 
@@ -231,6 +332,16 @@ def move_records(b: bytes, moves: list[Move]) -> bytes:
     out = bytearray(b)
     for m in moves:
         n = 0
+        if m.form:                         # 16-byte records with the (texture, sprite) pair as below, then s16 x, y
+            at, pair = {"prepare": (1, "<BB"), "eraser": (8, "<hh")}[m.form]
+            xy = {"prepare": 4, "eraser": 12}[m.form]
+            for o in range(0, len(b) - 15, 16):
+                if struct.unpack_from(pair, b, o + at) == m.sprite and struct.unpack_from("<hh", b, o + xy) == m.at:
+                    struct.pack_into("<hh", out, o + xy, *m.to)
+                    n += 1
+            if not n:
+                raise SpecError(f"{m.file}{m.child}: no layout record of sprite {m.sprite} at {m.at}")
+            continue
         if isinstance(m.sprite, int):
             for o in range(0, len(b) - 15, 4):
                 if struct.unpack_from("<4h", b, o) == (m.sprite, 0, *m.at):
@@ -534,6 +645,13 @@ def _outline(img: np.ndarray, clip: dict, others: list[np.ndarray]) -> np.ndarra
     """Pixels of a speech bubble that its redrawn copy replaces: the white fill, the outline and the tail. The
     label inside is left whole. The outline lies outside the ellipse in the box `oval` and, where a label
     reaches past that ellipse, is what `others` (bubbles of the same shape, other labels) all but one show too."""
+    if "ink" in clip:                  # everything goes but the drawing in this colour and its 1 px border
+        ink = np.abs(img[..., :3].astype(int) - rgba(clip["ink"])[:3]).max(2) < 100
+        if "box" in clip:
+            x0, y0, x1, y1 = clip["box"]
+            ys, xs = np.mgrid[:img.shape[0], :img.shape[1]]
+            ink &= (xs >= x0) & (xs < x1) & (ys >= y0) & (ys < y1)
+        return ~np.asarray(Image.fromarray(ink).convert("L").filter(ImageFilter.MaxFilter(3))).astype(bool)
     x0, y0, x1, y1 = clip["oval"]
     ys, xs = np.mgrid[:img.shape[0], :img.shape[1]] + 0.5
     out = ((xs - (x0 + x1) / 2) / ((x1 - x0) / 2)) ** 2 + ((ys - (y0 + y1) / 2) / ((y1 - y0) / 2)) ** 2 > 1
@@ -556,9 +674,14 @@ class Editor:
         self.clut = pic.clut.copy()
         self.changed = np.zeros((h, self.w), bool)       # overlay pixels, in the new atlas
         self.kept: dict[int, tuple[int, int]] = {}      # sprite -> keep offset
+        self.cut: dict[int, list[tuple[int, int, int]]] = {}    # sprite -> columns (from, width, to) of its cells
         self.report: list[str] = []
 
     # -- layout
+
+    def pieces(self, i: int, s: tim2.Sprite) -> list[tuple[int, int, int]]:
+        """Where the columns of the original drawing go: (from, width, to)."""
+        return self.cut.get(i, [(0, s.w, 0)])
 
     def transparent(self, p: int) -> int:
         zero = np.nonzero(self.pic.palette(p)[:, 3] == 0)[0]
@@ -576,6 +699,10 @@ class Editor:
                 s = old[a.sprite]
                 if guide_size(a, s.w, s.h) != (s.w, s.h):
                     assets[k] = a = replace(a, size=guide_size(a, s.w, s.h))
+            if a.strip:
+                assets[k] = a = strip_asset(a, old[a.sprite].w, old[a.sprite].h)
+            if a.cells:
+                assets[k] = a = cells_asset(a, old[a.sprite].w, old[a.sprite].h)
             if a.grow:
                 if a.sprite is None:
                     raise SpecError(f"{a.id}: only a BUV sprite can grow")
@@ -600,6 +727,8 @@ class Editor:
                 spots = [(old[i].x, old[i].y)] if stay else []
                 spots += [(x, y) for y in range(0, H - h + 1, 2) for x in range(0, W - w + 1, 2)]
                 for x, y in spots:         # one empty pixel around: the game may filter
+                    if self.tex.fold and y < 512 < y + h:
+                        continue
                     if x + w <= W and y + h <= H and not occ[max(0, y - 1):y + h + 1, max(0, x - 1):x + w + 1].any():
                         break
                 else:
@@ -654,8 +783,12 @@ class Editor:
         for a in moved:
             s, n = old[a.sprite], self.sprites[a.sprite]
             self.index[n.y:n.y + n.h, n.x:n.x + n.w] = self.transparent(self.pic.sprite_palette(s))
+            if a.cells:
+                cw, step = s.w // len(a.cells["texts"]), a.cells["step"]
+                self.cut[a.sprite] = [(i * cw, cw, i * step) for i in range(len(a.cells["texts"]))]
             kx, ky = n.x + a.keep[0], n.y + a.keep[1]
-            self.index[ky:ky + s.h, kx:kx + s.w] = self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w]
+            for sx, cw, dx in self.pieces(a.sprite, s):
+                self.index[ky:ky + s.h, kx + dx:kx + dx + cw] = self.pic.index[s.y:s.y + s.h, s.x + sx:s.x + sx + cw]
         for a in self.tex.assets:          # the original's outline goes where our own bubble replaces it
             if a.clip:
                 if a.mode == "skip" or not a.bubble or a.sprite is None:
@@ -775,22 +908,25 @@ class Editor:
                 continue
             kx, ky = self.kept.get(i, (0, 0))
             a = old.rgba(p, old.index[s.y:s.y + s.h, s.x:s.x + s.w])
-            r = (slice(n.y + ky, n.y + ky + s.h), slice(n.x + kx, n.x + kx + s.w))
-            diff = (a != new.rgba(p, new.index[r])).any(2) & ~self.changed[r]
-            if diff.any():
-                raise SpecError(f"{self.tex.name}: sprite {i}: {int(diff.sum())} pixels changed outside the overlays")
-            full = (slice(n.y, n.y + n.h), slice(n.x, n.x + n.w))     # what the sprite gained must be empty
-            extra = new.rgba(p, new.index[full])[..., 3].astype(bool) & ~self.changed[full]
-            extra[ky:ky + s.h, kx:kx + s.w] = False
+            full = (slice(n.y, n.y + n.h), slice(n.x, n.x + n.w))
+            img, ours = new.rgba(p, new.index[full]), self.changed[full]
+            extra = img[..., 3].astype(bool) & ~ours     # what the sprite gained must be empty
+            for sx, cw, dx in self.pieces(i, s):
+                r = (slice(ky, ky + s.h), slice(kx + dx, kx + dx + cw))
+                diff = (a[:, sx:sx + cw] != img[r]).any(2) & ~ours[r]
+                if diff.any():
+                    raise SpecError(f"{self.tex.name}: sprite {i}: {int(diff.sum())} pixels changed outside the overlays")
+                extra[r] = False
             if extra.any():
                 raise SpecError(f"{self.tex.name}: sprite {i}: its enlarged part is not empty")
 
     def run(self) -> bytes:
         self.relayout()
         self.paint()
-        out = self.pic.encode(self.index, self.clut, self.sprites)
+        out = self.pic.encode(self.index, self.clut, self.sprites, self.tex.fold)
         self.verify(tim2.Picture(out))
-        return out
+        self.flat = out                    # before a fold: the picture the gallery shows
+        return tim2.fold(out) if self.tex.fold else out
 
 
 def apply(raw: bytes, tex: Texture) -> bytes:
@@ -828,8 +964,16 @@ def replacements(lang: str, original, current, level: int = 9) -> dict[str, byte
     for t in load(lang):
         if all(a.mode == "skip" for a in t.assets):
             continue
-        b = out.get(t.file) or current(t.file)
-        out[t.file] = _descend(b, t.child, lambda raw, t=t: apply(raw, t), level)
+        pics: list[tuple[bytes, bytes]] = []           # original picture -> new picture
+
+        def edit(raw: bytes, t=t) -> bytes:
+            if not pics:
+                pics.append((raw, apply(raw, t)))
+            if raw != pics[0][0]:
+                raise SpecError(f"{t.name}: its copies are not all the same picture")
+            return pics[0][1]
+        for rel in [t.file, *t.maps]:
+            out[rel] = _descend(out.get(rel) or current(rel), t.child, edit, level)
         if "/diary_img/" in t.file:
             diary[hashlib.sha256(original(t.file)).digest()] = out[t.file]
     places: dict[tuple, list[Move]] = {}
@@ -890,7 +1034,8 @@ def gallery(lang: str, out: Path | None = None, log=print) -> Path:
     for t in load(lang):
         pic = tim2.Picture(read(t))
         ed = Editor(pic, t)
-        new = tim2.Picture(ed.run())
+        ed.run()
+        new = tim2.Picture(ed.flat)
         for a in t.assets:
             if a.mode == "skip":
                 rows.append(f"<tr><td><b>{html.escape(a.id)}</b><br>skip: {html.escape(a.reason)}</td></tr>")

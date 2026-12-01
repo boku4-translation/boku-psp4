@@ -83,6 +83,13 @@ def test_layout_moves_take_the_shadow_along_and_refuse_a_missing_record():
                                               textures.Move("f", [0], 100, (212, 251), (200, 251), (81, 16))])
     assert struct.unpack_from("<hh", out, 4) == (270, 251) and struct.unpack_from("<hh", out, 20) == (271, 252)
     assert struct.unpack_from("<4h", out, 36) == (200, 251, 81, 16)
+    # the sumo screens' own record forms (a "prepare" record must not match as a window record, nor the reverse)
+    prep = struct.pack("<4B4h", 11, 1, 2, 99, -52, -99, -1, -1) + bytes(4)
+    out = textures.move_records(prep, [textures.Move("f", [0], (1, 2), (-52, -99), (-72, -115), None, "prepare")])
+    assert struct.unpack_from("<hh", out, 4) == (-72, -115)
+    er = struct.pack("<ii4h", 11, 10, 2, 5, 218, 20)
+    out = textures.move_records(er, [textures.Move("f", [0], (2, 5), (218, 20), (186, 20), None, "eraser")])
+    assert struct.unpack_from("<4h", out, 8) == (2, 5, 186, 20)
     with pytest.raises(textures.SpecError, match="no layout record"):
         textures.move_records(rec, [textures.Move("f", [0], (2, 1), (5, 5), (6, 6), None)])
 
@@ -98,3 +105,33 @@ def test_guide_keeps_the_icon_and_drops_the_words():
     assert (img[:, :16] == old[:16, :16]).all()
     assert not img[:, 34:, 3].any()                       # past the short English: empty
     assert (img[:, 16:34, 3] > 100).any()
+
+
+def test_strips_stack_the_english_and_cells_move_whole():
+    # Catches: a strip whose long name shrinks past reading or pushes the Japanese, numeral cells cut by their step,
+    # and a folded picture (two 4 bpp layers in one 8 bpp one) that mixes the layers or cuts a sprite at the fold.
+    style = {"font": "Knewave", "size": 15, "stretch": 1.15, "color": "ffffff", "spacing": 1.2}
+    raw, _ = picture(w=128, h=48, sprites=((0, 0, 32, 48), (32, 0, 64, 16)))
+    strip = textures.Asset("s", "overlay", 0, 0, None, None, (0, 0), [], None, "", "",
+                           strip="GIANT SPIN CRADLE", strip_style=style)
+    cells = textures.Asset("c", "overlay", 1, 0, None, None, (0, 0), [], None, "", "",
+                           cells={"texts": ["1", "2"], "step": 54, "at": [43, 12]}, cell_style={**style, "size": 10})
+    ed = textures.Editor(tim2.Picture(raw), textures.Texture("t", [], 1024, [strip, cells], Path("t"), 512, fold=True))
+    folded, old, flat = tim2.Picture(ed.run()), tim2.Picture(raw), tim2.Picture(ed.flat)
+    s, c = flat.sprites
+    assert s.w == 32 + textures.STRIP_W and 100 < s.h <= textures.STRIP_H        # grown, not shrunk to 48 px
+    img = flat.rgba(0)
+    assert (img[s.y:s.y + 48, s.x:s.x + 32] == old.rgba(0)[:48, :32]).all()
+    for k in (0, 1):
+        assert (img[c.y:c.y + 16, c.x + 54 * k:c.x + 54 * k + 32] == old.rgba(0)[:16, 32 + 32 * k:64 + 32 * k]).all()
+    assert (folded.w, folded.h, folded.bpp) == (512, 512, 8)
+    # a sprite of the lower half decodes the same through the high nibble
+    low = tim2.Sprite(0, 600, 32, 16, 0, 4, 3)
+    tall = flat.index.copy()
+    tall[600:616, :32] = np.arange(512).reshape(16, 32) % 16
+    q = tim2.Picture(tim2.fold(flat.encode(tall, flat.clut, [s, low], tall=True)))
+    t = q.sprites[1]
+    assert (t.y, t.csa) == (88, 16)
+    assert (q.rgba(q.sprite_palette(t), q.index[88:104, :32]) == flat.rgba(0, tall[600:616, :32])).all()
+    with pytest.raises(ValueError, match="across the fold"):
+        tim2.fold(flat.encode(tall, flat.clut, [s, tim2.Sprite(0, 500, 32, 16 * 2, 0, 4, 3)], tall=True))

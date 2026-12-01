@@ -253,3 +253,13 @@ D-016.5 says the bug-net button hint is a texture. It is glyph text (the HINT li
 - **Q31. Radio exercise card and toothbrush calendar.** Skipped: they are pictures with no free room, and the menu next to them names and explains them in English. Recommended: keep skipped. Alternative: small plates over the titles.
 - **Q32. Settings, Passwords: "Hardcore Passwords".** Literally "maniac(-level) passwords". Recommended: "Hardcore". Alternatives: "Geeky", "Expert".
 - **Q33. Title screen.** The menu rows overlapped the approved subtitle, so the subtitle moved up 15-17 px (and is slightly smaller) and the rows down 12 px. The owner asked for the move up (2026-11-30). Recommended: keep.
+
+## Batch 7 (S12 part 3, sumo textures): open
+
+Gallery: `work/textures/en/gallery.html` (local), or play the two sumo games.
+
+- **Q34. Long names on the brush strips.** The English is stacked in capitals beside the Japanese. Names of up to about 12 letters are large; the longest ("Adventure Antarctica", "Man of the Food Stall", "Sickle Guillotine") go down to 7-9 px letters. Recommended: keep. Alternative: shorter strip-only forms for the longest ones (they would differ from the lists).
+- **Q35. Boards and chalk in the bug-sumo base.** The English stands over the lower part of the Japanese ("Dojo", "Match", "Free Sparring"...), because the ring box is drawn over the free part of the picture below it. Recommended: keep; pointing at them also shows an English bubble. Alternative: leave the boards in Japanese.
+- **Q36. The chocolate box.** "Monster Choco" is added on the open flap. Recommended: keep. Alternative: leave the box as drawn.
+- **Q37. Strip wording.** "Lead / Second / Middle / Vice-Captain / Captain" for the team bouts, "Bug Sumo Contest", "Round 1 / Semis / Final", "Rematch", "Winning Move", "Draw", "Evenly Matched", "1st Match", "Winner". Recommended: as drafted (positions and results as in the menus).
+- **Q38. Labels.** "Match Notes" for the bubble over the Match Record tag (the Japanese uses two different words), "Change Level" for the Weak / Strong switch, "Nudge Your Bug" (as MSUM:004:007), "Stop Watching". Recommended: as drafted.

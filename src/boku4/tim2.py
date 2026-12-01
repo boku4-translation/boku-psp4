@@ -116,13 +116,13 @@ class Picture:
         return s.csa * 16 // self.palette_size
 
     def encode(self, index: np.ndarray, clut: np.ndarray | None = None,
-               sprites: list[Sprite] | None = None) -> bytes:
+               sprites: list[Sprite] | None = None, tall: bool = False) -> bytes:
         """The file with new indices, palettes and sprite table. A taller or wider index array grows the picture;
         a new width is a power of two. The game takes the size from the header (seen in PPSSPP, S12)."""
         h, w = index.shape
         if w < self.w or h < self.h or w != self.w and w & (w - 1):
             raise ValueError(f"cannot change the picture from {self.w}x{self.h} to {w}x{h}")
-        if (w, h) != (self.w, self.h) and max(w, h) > 512:      # the GE's largest texture
+        if (w, h) != (self.w, self.h) and max(w, h // 2 if tall else h) > 512:      # the GE's largest texture
             raise ValueError(f"{w}x{h} is past 512")
         idx = index.astype(np.uint8)
         lin = (idx[:, 0::2] | idx[:, 1::2] << 4) if self.bpp == 4 else idx
@@ -137,3 +137,36 @@ class Picture:
         for i, s in enumerate(sprites or []):
             struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + 12 * i, s.x, s.y, s.w, s.h, s.csa, s.psm, s.cpsm)
         return bytes(head) + data + clut_raw + self.raw[self.clut_at + len(clut_raw):]
+
+
+def fold(raw: bytes) -> bytes:
+    """A 4 bpp PIM2 of up to twice the GE's height (one palette) as an 8 bpp one: the upper half in the low nibble
+    of each pixel, the lower half in the high nibble, and one 256-colour palette per half that looks at its nibble
+    only. The game takes the picture's format from the GsTex0 word and each sprite's palette from the BUV table."""
+    p = Picture(raw)
+    half = p.h // 2
+    if p.bpp != 4 or p.palettes != 1 or not p.swizzled or p.h % 16 or not p.sprites:
+        raise ValueError("only a swizzled 4 bpp picture with one palette and a sprite table can be folded")
+    data = swizzle(p.index[:half] | p.index[half:] << 4)
+    i = np.arange(256)
+    clut = np.concatenate([p.clut[i & 15], p.clut[i >> 4]]).astype(np.uint8).tobytes()
+    head = bytearray(raw[:p.img_at])
+    struct.pack_into("<IIIHH", head, PIC, p.hdr_size + len(data) + len(clut), len(clut), len(data), p.hdr_size, 512)
+    head[PIC + 0x12] |= 0x80               # the CLUT type of the 8 bpp PIM2s on the disc
+    head[PIC + 0x13] = 5
+    struct.pack_into("<HH", head, PIC + 0x14, p.w, half)
+    tex0 = struct.unpack_from("<I", head, PIC + 0x18)[0]       # the game takes the format from here: PSMT4 -> PSMT8
+    struct.pack_into("<I", head, PIC + 0x18, tex0 & ~0x3F00000 | 0x1300000)
+    for k, s in enumerate(p.sprites):
+        low = s.y < half
+        if low and s.y + s.h > half:
+            raise ValueError(f"sprite {k} lies across the fold")
+        struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + 12 * k, s.x, s.y if low else s.y - half, s.w, s.h,
+                         0 if low else 16, 5, s.cpsm)
+    out = bytes(head) + data + clut
+    q = Picture(out)
+    for s, t in zip(p.sprites, q.sprites):
+        a = p.rgba(0, p.index[s.y:s.y + s.h, s.x:s.x + s.w])
+        if (a != q.rgba(q.sprite_palette(t), q.index[t.y:t.y + t.h, t.x:t.x + t.w])).any():
+            raise ValueError("the folded picture looks different")
+    return out

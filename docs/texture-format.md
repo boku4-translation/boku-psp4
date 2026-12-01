@@ -12,6 +12,8 @@ file = "system/submenu_fish.bin.gzx"   # path inside cdimg
 child = [0]                            # OFS3 children down to the picture (leave out for a plain file)
 height = 256                           # optional: a taller picture (at most 512)
 width = 256                            # optional: a wider picture, a power of two
+fold = true                            # optional: see "Brush strips"
+maps = "SHOP"                          # optional: the picture repeats in every map of this map-menu surface
 
   [[texture.asset]]
   id = "fish-back"            # unique; names the gallery files
@@ -46,10 +48,17 @@ Shorter forms for an asset:
 | `beside = "Back"` | the sprite grows to the right and the text stands there (`gap`: distance, default 1) |
 | `below = "Diary"` | the sprite grows downward (and wider if needed), the text centred under the drawing |
 | `bubble = { rect, tail, line }` | our own speech bubble, drawn under the original (an ellipse in `rect` and the polygon `tail`) |
+| `clip = { ink, box }` | with `bubble`: only the drawing in the colour `ink` (and its 1 px border) inside `box` stays |
 | `clip = { oval, same }` | with `bubble`: the original's white and outline go and only the label stays. The outline lies outside the ellipse in the box `oval`; with `same` it is also what (all but one of) these sprites share, for labels that reach past the ellipse |
 | `guide = { text, icon, plate, right }` | mode `replace` only: a button label. The columns `icon` of the original (the button, default `[0, 17]`) stay, the words are replaced. `plate = true`: the dark plate is rebuilt from one of its own clean columns and the group is centred on it; `right = true`: the icon stands after the words |
+| `strip = "MONK:031:000"` | a vertical brush strip (D-020.2): the sprite grows 22 px to the right and the English stands there, stacked capitals as large as the Japanese height allows (a taller sprite only below 11 px). The text is a row id, whose English is looked up, or plain words; a hyphen becomes a space |
+| `cells = { texts, step, at }` | a row of equal cells (numerals): cell n moves to n * `step` whole and gets `texts[n]`, centred at `at` in its new cell |
 | `keys = true`, `copy` | mode `replace` only: a name key sheet, drawn from the NENT key rows; `copy` takes cells from other cells of the original |
 
+## Brush strips
+`strips = "BASE:013:049"` with a `style` on a `[[texture]]` makes every sprite larger than 8x8 a strip: sprite n shows item 049 + n (a repeated item takes the English of the first row with the same Japanese). `fold = true` is for a 4 bpp picture with one palette that needs more than 512 rows: `height` may go to 1024, no sprite may cross row 512, and the build stores it as an 8 bpp picture whose nibbles are the two halves.
+
+## Layouts
 A `[[layout]]` entry moves a sprite on the screen, in a window-layout child next to the texture (research/textures.md "Window layouts"):
 
 ```toml
@@ -66,6 +75,14 @@ child = [4]
 sprite = 100               # a sized record: its id; `size` gives the grown sprite's size
 at = [212, 251]
 size = [81, 16]
+
+[[layout]]
+file = "musi/msumo2tx_sys.bin.gzx"
+child = [7, 1]
+form = "prepare"           # the sumo screens' records: "prepare" (bug sumo) or "eraser" (kesidata.bin[2])
+sprite = [1, 2]
+at = [-52, -99]
+to = [-72, -115]
 ```
 
 The build stops when ink leaves its rectangle, when an enlarged sprite overlaps another one, or when any pixel outside the overlay would decode differently. Colours go into palette entries no other pixel uses, then to the nearest existing colours.

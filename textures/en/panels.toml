@@ -24,6 +24,12 @@ align = "center"
 outline = 1.0
 outline_color = "d8b274e0"
 
+[style.chart]         # the tournament chart's red marker
+font = "PatrickHand"
+size = 15
+color = "b84a4a"
+align = "center"
+
 [style.cover]
 font = "PatrickHand"
 size = 14
@@ -534,4 +540,28 @@ child = [1]
   text = [
     { text = "Station 21", at = [39.5, 43.4], size = 10, stretch = 1.00, plate = [14, 35, 65, 45], plate_color = "ffffffdc", plate_radius = 1.5 },
     { text = " ", at = [8, 12], size = 8, plate = [0, 3, 16, 25], plate_color = "ffffffdc", plate_radius = 0 },
+  ]
+
+[[texture]]
+file = "musi/musitournament.bin"
+child = [4]
+
+  [[texture.asset]]
+  id = "tournament-team"
+  sprite = 0
+  style = "chart"
+  note = "JOKE: the crossed-out kanji and the kana under it (the kid misspelled 'chart') stay visible."
+  text = [
+    { text = "Bug Sumo Contest", at = [122, 18] },
+    { text = "Tournament Chart", at = [352, 18] },
+  ]
+
+  [[texture.asset]]
+  id = "tournament-singles"
+  sprite = 1
+  style = "chart"
+  text = [
+    { text = "Bug Sumo Contest", at = [122, 18] },
+    { text = "Tournament Chart", at = [352, 18] },
+    { text = "Singles", at = [46, 108], color = "303030", size = 14 },
   ]

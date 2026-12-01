@@ -1,0 +1,657 @@
+# Rubber-Monster (eraser) sumo: kesigomu/ksumo2tx_sys.
+
+[style.brush]         # brush strips and their numerals: the game tints the white ink and draws its shadow
+font = "Knewave"
+size = 15
+stretch = 1.15
+color = "ffffff"
+spacing = 1.2
+
+[style.ordinal]       # the bout number
+font = "Knewave"
+size = 10
+stretch = 0.95
+color = "ffffff"
+
+[style.bubbletext]    # a label that is part of its bubble
+font = "Dosis"
+size = 10.5
+weight = 700
+color = "000000"
+align = "center"
+lead = 9.5
+stretch = 0.94
+
+[style.guide]         # button guides, as in guides.toml
+font = "Dosis"
+size = 12
+weight = 700
+color = "ffffff"
+shadow = [0.7, 0.7]
+outline = 0.4
+outline_color = "00000090"
+
+[style.sign]          # on wooden signs, as in panels.toml
+font = "Dosis"
+size = 11
+weight = 800
+color = "1c120a"
+align = "center"
+outline = 1.0
+outline_color = "d8b274e0"
+
+[style.chalk]         # chalk on the dark wood
+font = "PatrickHand"
+size = 15
+color = "e6e6e6"
+align = "center"
+outline = 1.3
+outline_color = "2a1d12f0"
+
+[[texture]]
+file = "kesigomu/ksumo2tx_sys.bin"
+child = [0]
+height = 192
+width = 256
+
+  [[texture.asset]]
+  id = "ksumo-bubble-0"
+  sprite = 0
+  style = "bubbletext"
+  size = [84, 64]
+  keep = [10, 2]
+  clip = { oval = [5, 6, 59, 43] }
+  bubble = { rect = [1, 4, 83, 64], tail = [[6, 2], [24, 12], [12, 20]], line = 1.3 }
+  text = [{ text = "Change Mode", at = [42, 53], size = 9.5 }]
+
+  [[texture.asset]]
+  id = "ksumo-bubble-1"
+  sprite = 1
+  style = "bubbletext"
+  size = [84, 64]
+  keep = [10, 4]
+  clip = { oval = [4, 4, 60, 41] }
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  text = [{ text = "Gong", at = [42, 49], size = 12 }]
+
+  [[texture.asset]]
+  id = "ksumo-bubble-2"
+  sprite = 2
+  style = "bubbletext"
+  size = [96, 68]
+  keep = [16, 0]
+  clip = { oval = [4, 4, 60, 41] }
+  bubble = { rect = [1, 0, 95, 64], tail = [[3, 67], [16, 50], [28, 59]], line = 1.3 }
+  text = [{ text = "Place Your\nRubber-Monster", at = [48, 46], size = 10.5, lead = 9, stretch = 0.84 }]
+
+  [[texture.asset]]
+  id = "ksumo-bubble-3"
+  sprite = 3
+  style = "bubbletext"
+  size = [96, 68]
+  keep = [16, 0]
+  clip = { oval = [4, 4, 60, 41] }
+  bubble = { rect = [1, 0, 95, 64], tail = [[3, 67], [16, 50], [28, 59]], line = 1.3 }
+  text = [{ text = "Choose a\nRubber-Monster", at = [48, 46], size = 10.5, lead = 9, stretch = 0.84 }]
+
+  [[texture.asset]]
+  id = "ksumo-guide-shake"
+  sprite = 4
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Shake the Ring", icon = [0, 74] }
+
+  [[texture.asset]]
+  id = "ksumo-guide-view"
+  sprite = 5
+  style = "guide"
+  mode = "replace"
+  reason = "English only, the button icon kept (D-021.2)."
+  guide = { text = "Change View" }
+
+[[texture]]
+file = "kesigomu/ksumo2tx_sys.bin"
+child = [1]
+
+  [[texture.asset]]
+  id = "ksumo-sign-back"
+  sprite = 13
+  style = "sign"
+  text = [{ text = "Back", at = [32, 31] }]
+
+  [[texture.asset]]
+  id = "ksumo-sign-out"
+  sprite = 14
+  style = "sign"
+  text = [{ text = "Take Out", at = [28, 26], size = 10 }]
+
+  [[texture.asset]]
+  id = "ksumo-practice"
+  sprite = 20
+  style = "chalk"
+  text = [{ text = "Practice", at = [52, 55], size = 14 }]
+
+  [[texture.asset]]
+  id = "ksumo-for-keeps"
+  sprite = 21
+  style = "chalk"
+  text = [{ text = "For Keeps", at = [52, 55], size = 14, color = "e6d21e" }]
+
+  [[texture.asset]]
+  id = "ksumo-choco"
+  sprite = 22
+  text = [{ text = "Monster Choco", at = [68, 27], font = "Dosis", size = 10, weight = 800, color = "d02818", rotate = -20, stretch = 0.82, outline = 0.8, outline_color = "ffffffc0" }]
+
+[[texture]]
+file = "kesigomu/ksumo2tx_sys.bin"
+child = [2]
+height = 1024
+width = 512
+fold = true
+
+  [[texture.asset]]
+  id = "ksumo-digits"
+  sprite = 1
+  style = "ordinal"
+  cells = { texts = ["1ST", "2ND", "3RD", "4TH", "5TH", "6TH", "7TH", "8TH", "9TH"], step = 54, at = [43, 21] }
+
+  [[texture.asset]]
+  id = "ksumo-bout"
+  sprite = 0
+  style = "brush"
+  strip = "Match"
+
+  [[texture.asset]]
+  id = "ksumo-winner"
+  sprite = 2
+  style = "brush"
+  strip = "Winner"
+
+  [[texture.asset]]
+  id = "ksumo-even"
+  sprite = 34
+  style = "brush"
+  strip = "Evenly Matched"
+
+  [[texture.asset]]
+  id = "ksumo-name-3"
+  sprite = 3
+  style = "brush"
+  strip = "MONK:031:000"
+
+  [[texture.asset]]
+  id = "ksumo-name-4"
+  sprite = 4
+  style = "brush"
+  strip = "MONK:031:001"
+
+  [[texture.asset]]
+  id = "ksumo-name-5"
+  sprite = 5
+  style = "brush"
+  strip = "MONK:031:002"
+
+  [[texture.asset]]
+  id = "ksumo-name-6"
+  sprite = 6
+  style = "brush"
+  strip = "MONK:031:003"
+
+  [[texture.asset]]
+  id = "ksumo-name-7"
+  sprite = 7
+  style = "brush"
+  strip = "MONK:031:004"
+
+  [[texture.asset]]
+  id = "ksumo-name-8"
+  sprite = 8
+  style = "brush"
+  strip = "MONK:031:006"
+
+  [[texture.asset]]
+  id = "ksumo-name-9"
+  sprite = 9
+  style = "brush"
+  strip = "MONK:031:005"
+
+  [[texture.asset]]
+  id = "ksumo-name-10"
+  sprite = 10
+  style = "brush"
+  strip = "MONK:031:007"
+
+  [[texture.asset]]
+  id = "ksumo-name-11"
+  sprite = 11
+  style = "brush"
+  strip = "MONK:031:008"
+
+  [[texture.asset]]
+  id = "ksumo-name-12"
+  sprite = 12
+  style = "brush"
+  strip = "MONK:031:009"
+
+  [[texture.asset]]
+  id = "ksumo-name-13"
+  sprite = 13
+  style = "brush"
+  strip = "MONK:031:010"
+
+  [[texture.asset]]
+  id = "ksumo-name-14"
+  sprite = 14
+  style = "brush"
+  strip = "MONK:031:011"
+
+  [[texture.asset]]
+  id = "ksumo-name-15"
+  sprite = 15
+  style = "brush"
+  strip = "MONK:031:012"
+
+  [[texture.asset]]
+  id = "ksumo-name-16"
+  sprite = 16
+  style = "brush"
+  strip = "MONK:031:013"
+
+  [[texture.asset]]
+  id = "ksumo-name-17"
+  sprite = 17
+  style = "brush"
+  strip = "MONK:031:014"
+
+  [[texture.asset]]
+  id = "ksumo-name-18"
+  sprite = 18
+  style = "brush"
+  strip = "MONK:031:015"
+
+  [[texture.asset]]
+  id = "ksumo-name-19"
+  sprite = 19
+  style = "brush"
+  strip = "MONK:031:016"
+
+  [[texture.asset]]
+  id = "ksumo-name-20"
+  sprite = 20
+  style = "brush"
+  strip = "MONK:031:017"
+
+  [[texture.asset]]
+  id = "ksumo-name-21"
+  sprite = 21
+  style = "brush"
+  strip = "MONK:031:018"
+
+  [[texture.asset]]
+  id = "ksumo-name-22"
+  sprite = 22
+  style = "brush"
+  strip = "MONK:031:019"
+
+  [[texture.asset]]
+  id = "ksumo-name-23"
+  sprite = 23
+  style = "brush"
+  strip = "MONK:031:020"
+
+  [[texture.asset]]
+  id = "ksumo-name-24"
+  sprite = 24
+  style = "brush"
+  strip = "MONK:031:021"
+
+  [[texture.asset]]
+  id = "ksumo-name-25"
+  sprite = 25
+  style = "brush"
+  strip = "MONK:031:022"
+
+  [[texture.asset]]
+  id = "ksumo-name-26"
+  sprite = 26
+  style = "brush"
+  strip = "MONK:031:023"
+
+  [[texture.asset]]
+  id = "ksumo-name-27"
+  sprite = 27
+  style = "brush"
+  strip = "MONK:031:024"
+
+  [[texture.asset]]
+  id = "ksumo-name-28"
+  sprite = 28
+  style = "brush"
+  strip = "MONK:031:025"
+
+  [[texture.asset]]
+  id = "ksumo-name-29"
+  sprite = 29
+  style = "brush"
+  strip = "MONK:031:026"
+
+  [[texture.asset]]
+  id = "ksumo-name-30"
+  sprite = 30
+  style = "brush"
+  strip = "MONK:031:027"
+
+  [[texture.asset]]
+  id = "ksumo-name-31"
+  sprite = 31
+  style = "brush"
+  strip = "MONK:031:028"
+
+  [[texture.asset]]
+  id = "ksumo-name-32"
+  sprite = 32
+  style = "brush"
+  strip = "MONK:031:029"
+
+  [[texture.asset]]
+  id = "ksumo-name-33"
+  sprite = 33
+  style = "brush"
+  strip = "MONK:031:030"
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 1]
+at = [328, 174]
+to = [328, 158]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 3]
+at = [109, 176]
+to = [109, 156]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 2]
+at = [213, 50]
+to = [213, 30]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 2]
+at = [252, 16]
+to = [242, 16]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 3]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 4]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 5]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 6]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 7]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 9]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 8]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 10]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 11]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 12]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 13]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 14]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 15]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 16]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 17]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 18]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 19]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 20]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 21]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 22]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 23]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 24]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 25]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 26]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 27]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 28]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 29]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 30]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 31]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 32]
+at = [218, 20]
+to = [186, 20]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 33]
+at = [218, 36]
+to = [186, 36]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 0]
+at = [224, 90]
+to = [213, 90]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [2, 34]
+at = [224, 58]
+to = [213, 58]
