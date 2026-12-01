@@ -139,7 +139,10 @@ child = [1]
   [[texture.asset]]
   id = "ksumo-choco"
   sprite = 22
-  text = [{ text = "Monster Choco", at = [68, 27], font = "Dosis", size = 10, weight = 800, color = "d02818", rotate = -20, stretch = 0.82, outline = 0.8, outline_color = "ffffffc0" }]
+  text = [
+    { text = "Monster Choco", at = [92.0, 25.7], font = "Dosis", size = 10.0, weight = 800, align = "center", rotate = -21.8, stretch = 0.94, color = "ffffff", outline = 1.35, outline_color = "ffffff" },
+    { text = "Monster Choco", at = [92.0, 25.7], font = "Dosis", size = 10.0, weight = 800, align = "center", rotate = -21.8, stretch = 0.94, color = "ffff00", outline = 0.65, outline_color = "d80000" },
+  ]
 
 [[texture]]
 file = "kesigomu/ksumo2tx_sys.bin"

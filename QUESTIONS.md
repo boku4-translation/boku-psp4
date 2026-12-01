@@ -254,7 +254,7 @@ D-016.5 says the bug-net button hint is a texture. It is glyph text (the HINT li
 - **Q32. Settings, Passwords: "Hardcore Passwords".** Literally "maniac(-level) passwords". Recommended: "Hardcore". Alternatives: "Geeky", "Expert".
 - **Q33. Title screen.** The menu rows overlapped the approved subtitle, so the subtitle moved up 15-17 px (and is slightly smaller) and the rows down 12 px. The owner asked for the move up (2026-11-30). Recommended: keep.
 
-## Batch 7 (S12 part 3, sumo textures): open
+## Batch 7 (S12 part 3, sumo textures): answered, D-023
 
 Gallery: `work/textures/en/gallery.html` (local), or play the two sumo games.
 

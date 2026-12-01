@@ -189,3 +189,13 @@ The owner's ruling after S12 part 3. Supersedes D-020.3 (the English under the J
 | # | Topic | Ruling |
 |---|---|---|
 | D-022.1 | Speech bubbles | The Japanese text goes completely; only the English stays. This covers every speech bubble done in S12: desk, insect set, diary, both sumo games (with the "In Use" / "Used" badges and the "New Move!" burst), Jumbo and the tournament. |
+
+## D-023: S12 part 3 review, QUESTIONS.md batch 7 (locked, 2026-12-01)
+The owner took the recommendations on all of batch 7 and asked for one change.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-023.1 | Long names on the brush strips (Q34) | Keep the full names; the letters get smaller. |
+| D-023.2 | Boards and chalk in the bug-sumo base (Q35) | Keep the English over the lower part of the Japanese. |
+| D-023.3 | Chocolate box (Q36) | Keep "Monster Choco", inside the shaded part of the lid only: bright yellow, one thin red outline, then one thin white outline. |
+| D-023.4 | Strip wording and labels (Q37, Q38) | As drafted. |
