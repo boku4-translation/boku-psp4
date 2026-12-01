@@ -150,3 +150,18 @@ def test_strips_stack_the_english_and_cells_move_whole():
     assert (q.rgba(q.sprite_palette(t), q.index[88:104, :32]) == flat.rgba(0, tall[600:616, :32])).all()
     with pytest.raises(ValueError, match="across the fold"):
         tim2.fold(flat.encode(tall, flat.clut, [s, tim2.Sprite(0, 500, 32, 16 * 2, 0, 4, 3)], tall=True))
+
+
+def test_panel_background_drops_the_lettering_and_its_shadow():
+    # Catches: a rebuilt panel background that keeps specks of the old labels, or changes clean pixels.
+    rng = np.random.default_rng(7)
+    bg = np.zeros((20, 30, 4), np.uint8)
+    bg[..., 0], bg[..., 3] = rng.integers(120, 126, (20, 30)), 255
+    panels = []
+    for k in range(6):
+        p = bg.copy()
+        p[2 + 3 * k:4 + 3 * k, 3:27, :3] = 40, 0, 0            # shadow
+        p[1 + 3 * k:3 + 3 * k, 2:26, :3] = 255                 # lettering
+        panels.append(p)
+    out = textures.panel_background(panels).astype(int)
+    assert np.abs(out - bg).max() <= 10

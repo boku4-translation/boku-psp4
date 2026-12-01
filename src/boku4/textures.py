@@ -36,7 +36,8 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel"}
+PANEL_KEYS = {"sprites", "at", "wipe"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
 LABEL_KEYS = {"text", "box"}
 CELL_KEYS = {"texts", "step", "at"}
@@ -66,6 +67,7 @@ class Asset:
     grow: tuple[str, dict, float] | None = None       # ("beside" | "below", text element, gap)
     clip: dict | None = None          # how to tell the original outline (it goes) from the label (it stays)
     bubble: dict | None = None        # our own speech bubble, drawn under the original's kept part
+    panel: dict | None = None         # a choice panel redrawn on the background its siblings share
     guide: dict | None = None         # a button guide redrawn: the original's button icon and our words
     guide_style: dict | None = None
     keys: list[str] | None = None     # a name key sheet: the character of each 16x16 cell, 10 per row
@@ -118,6 +120,12 @@ def load(lang: str) -> list[Texture]:
         for t in data.get("texture", []):
             assets = [_asset(a, styles, path) for a in t.get("asset", [])]
             for k, a in enumerate(t.get("asset", [])):
+                if a.get("panel"):
+                    if bad := set(a["panel"]) - PANEL_KEYS:
+                        raise SpecError(f"{path.name}: {a['id']}: unknown panel keys {sorted(bad)}")
+                    if assets[k].mode != "replace":
+                        raise SpecError(f"{path.name}: {a['id']}: panel is only for mode replace")
+                    assets[k] = replace(assets[k], panel=a["panel"])
                 if a.get("guide"):
                     if bad := set(a["guide"]) - GUIDE_KEYS:
                         raise SpecError(f"{path.name}: {a['id']}: unknown guide keys {sorted(bad)}")
@@ -354,6 +362,41 @@ def guide_layer(a: Asset, orig: np.ndarray, w: int, h: int) -> np.ndarray:
     out[:, ix:ix + iw] = src[:, x0:x1]
     text = draw_text({**t, "at": [tx + float(t.get("outline", 0)), h / 2 + float(t["size"]) * 0.33]}, w, h)
     return text + out * (1 - text[..., 3:])
+
+
+def panel_background(imgs: list[np.ndarray]) -> np.ndarray:
+    """The background that same-sized panels with different lettering share, RGBA8. Lettering and its shadow differ
+    from panel to panel, the background does not: per pixel the colour most panels agree on, the brighter one on a
+    tie (a shadow is darker). A pixel no two panels agree on takes the colour its neighbours in the row suggest."""
+    st = np.stack(imgs).astype(int)
+    near = (np.abs(st[:, None] - st[None]).max(4) <= 10)              # (n, n, h, w): which panels agree
+    grey = st[..., :3].min(3) > 0.3 * np.maximum(st[..., :3].max(3), 1)   # white lettering, whole or half
+    votes = np.where(grey, -1, near.sum(1))
+    score = votes * 1000 + st[..., :3].sum(3)
+    pick = score.argmax(0)
+    bg = np.take_along_axis(st, pick[None, ..., None].repeat(4, 3), 0)[0]
+    best = np.take_along_axis(votes, pick[None], 0)[0]
+    for _ in range(2):              # lone dark or light points: shadows that two labels cast on the same pixel
+        pad = np.pad(bg, ((1, 1), (1, 1), (0, 0)), "edge")
+        around = np.stack([pad[1 + dy:pad.shape[0] - 1 + dy, 1 + dx:pad.shape[1] - 1 + dx] for dx in (-1, 1) for dy in (0,)])
+        ref = around.max(0)
+        off = (best < 3) | (best < 6) & (bg[..., 0] < ref[..., 0] - 20)
+        bg = np.where(off[..., None], ref, bg)
+    return bg.astype(np.uint8)
+
+
+def panel_layer(a: Asset, orig: np.ndarray, imgs: list[np.ndarray], text: np.ndarray) -> np.ndarray:
+    """The panel (or a strip of it, at `at`) with the parts in `wipe` (default: all) back to the background, and our
+    text over it; premultiplied."""
+    h, w = orig.shape[:2]
+    bg = panel_background(imgs)
+    x, y = a.panel.get("at", (0, 0))
+    out = orig.copy()
+    for x0, y0, x1, y1 in a.panel.get("wipe", [(0, 0, w, h)]):
+        out[y0:y1, x0:x1] = bg[y + y0:y + y1, x + x0:x + x1]
+    f = out.astype(np.float32) / 255
+    f[..., :3] *= f[..., 3:]
+    return text + f * (1 - text[..., 3:])
 
 
 def load_moves(lang: str) -> list[Move]:
@@ -873,6 +916,11 @@ class Editor:
             x, y, w, h, p = self.target(a)
             ov = layer(a, w, h)
             base = self.pic.rgba(p, self.index[y:y + h, x:x + w]).astype(np.float32) / 255
+            if a.panel:
+                def own(j):
+                    q = self.pic.sprites[j]
+                    return self.pic.rgba(self.pic.sprite_palette(q), self.pic.index[q.y:q.y + q.h, q.x:q.x + q.w])
+                ov = panel_layer(a, own(a.sprite), [own(j) for j in a.panel["sprites"]], ov)
             if a.guide:
                 s = self.pic.sprites[a.sprite]
                 orig = self.pic.rgba(p, self.pic.index[s.y:s.y + s.h, s.x:s.x + s.w])
@@ -896,8 +944,8 @@ class Editor:
             want = np.rint(np.clip(np.concatenate([rgb, al], 2), 0, 1) * 255).astype(np.uint8)
             ch = changed
             if a.mode == "replace":            # pixels that stay as they are keep their palette entry
-                ch = (want != self.pic.rgba(p, self.index[y:y + h, x:x + w])).any(2) if a.guide else np.ones_like(ch)
-                if a.guide:
+                ch = (want != self.pic.rgba(p, self.index[y:y + h, x:x + w])).any(2) if a.guide or a.panel else np.ones_like(ch)
+                if a.guide or a.panel:
                     ch &= (want[..., 3] > 0) | (self.pic.rgba(p, self.index[y:y + h, x:x + w])[..., 3] > 0)
             by_pal.setdefault(p, []).append((x, y, w, h, want, ch))
         for p, items in sorted(by_pal.items()):

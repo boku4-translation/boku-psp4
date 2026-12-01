@@ -60,7 +60,7 @@ align = "center"
 
 [style.titlerow]
 font = "Nunito"
-size = 15
+size = 17
 weight = 900
 color = "1e8ad8"
 outline = 1.6
@@ -78,32 +78,32 @@ outline_color = "00000090"
 [[texture]]
 file = "title/title.bin.gzx"
 child = [0]
-height = 256
 
   [[texture.asset]]
   id = "title-rows"
   sprite = 18
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "titlerow"
-  size = [292, 88]
   text = [
-    { text = "New Game", at = [148, 18] },
-    { text = "Continue", at = [148, 48] },
-    { text = "Summer Memories", at = [148, 79] },
+    { text = "New Game", at = [3, 18] },
+    { text = "Continue", at = [3, 49] },
+    { text = "Summer Memories", at = [3, 79], stretch = 0.88 },
   ]
 
 [[texture]]
 file = "title/demo_tex.pm2"
-width = 512
 
   [[texture.asset]]
   id = "demo-rows"
   sprite = 1
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "titlerow"
-  size = [292, 88]
   text = [
-    { text = "New Game", at = [148, 18] },
-    { text = "Continue", at = [148, 48] },
-    { text = "Summer Memories", at = [148, 79] },
+    { text = "New Game", at = [3, 18] },
+    { text = "Continue", at = [3, 49] },
+    { text = "Summer Memories", at = [3, 79], stretch = 0.88 },
   ]
 
 [[texture]]
@@ -113,64 +113,264 @@ child = [1]
   [[texture.asset]]
   id = "config-time"
   sprite = 0
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0] }
   text = [
-    { text = "Leisurely", at = [82, 42], size = 10.5 },
-    { text = "Normal", at = [82, 74.5], size = 10.5 },
-    { text = "In a Flash", at = [82, 107], size = 10.5 },
+    { text = "Leisurely", at = [82, 28.1], size = 15 },
+    { text = "Normal", at = [83, 60.1], size = 15 },
+    { text = "In a Flash", at = [84, 92.1], size = 15 },
+  ]
+
+  [[texture.asset]]
+  id = "config-time-leisurely"
+  sprite = 1
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [34, 11] }
+  text = [
+    { text = "Leisurely", at = [48.0, 18.2], size = 20 },
+  ]
+
+  [[texture.asset]]
+  id = "config-time-normal"
+  sprite = 2
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [45, 43] }
+  text = [
+    { text = "Normal", at = [38.0, 18.2], size = 20 },
+  ]
+
+  [[texture.asset]]
+  id = "config-time-flash"
+  sprite = 3
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [14, 75] }
+  text = [
+    { text = "In a Flash", at = [70.0, 18.2], size = 20 },
   ]
 
   [[texture.asset]]
   id = "config-diary"
   sprite = 4
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0] }
   text = [
-    { text = "All in 1 Book", at = [80, 58.5] },
-    { text = "3 Books (Diary / Bugs / Fishing)", at = [80, 108], size = 11.5 },
+    { text = "All in 1 Book", at = [80, 38.1], size = 15 },
+    { text = "3 Separate Books", at = [80, 77.1], size = 15 },
+    { text = "(Diary / Bugs / Fishing)", at = [80, 90.7], size = 11 },
+  ]
+
+  [[texture.asset]]
+  id = "config-diary-one"
+  sprite = 5
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [4, 21] }
+  text = [
+    { text = "All in 1 Book", at = [76, 18.2], size = 20 },
+  ]
+
+  [[texture.asset]]
+  id = "config-diary-three"
+  sprite = 6
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 59] }
+  text = [
+    { text = "3 Separate Books", at = [80, 20.1], size = 21 },
+    { text = "(Diary / Bugs / Fishing)", at = [80, 35.4], size = 13 },
   ]
 
   [[texture.asset]]
   id = "config-tank"
   sprite = 7
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0] }
   text = [
-    { text = "Plastic Tank", at = [80, 58.5] },
-    { text = "Strawberry Case", at = [80, 101.5] },
+    { text = "Plastic Tank", at = [80, 42.1], size = 15 },
+    { text = "Strawberry Case", at = [80, 84.1], size = 15 },
   ]
 
   [[texture.asset]]
   id = "config-password"
   sprite = 10
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "panel"
-  note = "UNSURE: the second kind is literally maniac(-level) passwords, for pop-culture fans."
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0] }
   text = [
-    { text = "Normal Passwords", at = [80, 58.5] },
-    { text = "Hardcore Passwords", at = [80, 101.5] },
-  ]
-
-  [[texture.asset]]
-  id = "config-lives"
-  sprite = 13
-  style = "panel"
-  text = [
-    { text = "Lives", at = [42, 44], size = 12 },
-  ]
-
-  [[texture.asset]]
-  id = "config-difficulty"
-  sprite = 17
-  style = "panel"
-  text = [
-    { text = "Difficulty", at = [38, 43], size = 11 },
+    { text = "Normal Passwords", at = [81, 42.1], size = 15 },
+    { text = "Hardcore Passwords", at = [80, 84.1], size = 15 },
   ]
 
   [[texture.asset]]
   id = "config-voice"
   sprite = 24
+  mode = "replace"
+  reason = "English only (D-024.1)."
   style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0] }
   text = [
-    { text = "Voice + Subtitles", at = [80, 58.5] },
-    { text = "Subtitles Only", at = [80, 101.5] },
+    { text = "Voice + Subtitles", at = [84, 42.1], size = 15 },
+    { text = "Subtitles Only", at = [83, 84.1], size = 15 },
+  ]
+
+  [[texture.asset]]
+  id = "config-tank-plastic"
+  sprite = 8
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 25] }
+  text = [
+    { text = "Plastic Tank", at = [80.0, 18.2], size = 20 },
+  ]
+
+  [[texture.asset]]
+  id = "config-tank-strawberry"
+  sprite = 9
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [11, 67] }
+  text = [
+    { text = "Strawberry Case", at = [69.0, 18.2], size = 20, stretch = 0.88 },
+  ]
+
+  [[texture.asset]]
+  id = "config-password-normal"
+  sprite = 11
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [12, 25] }
+  text = [
+    { text = "Normal Passwords", at = [69.0, 18.4], size = 18.9, stretch = 0.88 },
+  ]
+
+  [[texture.asset]]
+  id = "config-password-hard"
+  sprite = 12
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 67] }
+  text = [
+    { text = "Hardcore Passwords", at = [80.0, 18.2], size = 20, stretch = 0.89 },
+  ]
+
+  [[texture.asset]]
+  id = "config-voice-both"
+  sprite = 25
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [26, 25] }
+  text = [
+    { text = "Voice + Subtitles", at = [58.0, 18.4], size = 18.9, stretch = 0.89 },
+  ]
+
+  [[texture.asset]]
+  id = "config-voice-subs"
+  sprite = 26
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [37, 67] }
+  text = [
+    { text = "Subtitles Only", at = [46.0, 18.4], size = 18.9, stretch = 0.83 },
+  ]
+
+  [[texture.asset]]
+  id = "config-tank-plastic-off"
+  sprite = 27
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 25] }
+  text = [
+    { text = "Plastic Tank", at = [80.0, 17.1], size = 15, color = "8c6e6e" },
+  ]
+
+  [[texture.asset]]
+  id = "config-tank-strawberry-off"
+  sprite = 28
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [11, 67] }
+  text = [
+    { text = "Strawberry Case", at = [69.0, 17.1], size = 15, color = "8c6e6e" },
+  ]
+
+  [[texture.asset]]
+  id = "config-tank-plastic-off-big"
+  sprite = 29
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 25] }
+  text = [
+    { text = "Plastic Tank", at = [80.0, 18.2], size = 20, color = "8c6e6e" },
+  ]
+
+  [[texture.asset]]
+  id = "config-lives"
+  sprite = 13
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0], wipe = [[14, 12, 72, 42], [106, 10, 134, 40], [106, 42, 134, 72], [106, 74, 134, 104]] }
+  text = [
+    { text = "Lives", at = [42, 32.8], size = 17 },
+  ]
+
+  [[texture.asset]]
+  id = "config-lives-5"
+  sprite = 14
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [84, 12], wipe = [[21, 0, 52, 24]] }
+
+  [[texture.asset]]
+  id = "config-lives-4"
+  sprite = 15
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [84, 44], wipe = [[21, 0, 52, 24]] }
+
+  [[texture.asset]]
+  id = "config-lives-3"
+  sprite = 16
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [84, 76], wipe = [[21, 0, 52, 24]] }
+
+  [[texture.asset]]
+  id = "config-difficulty"
+  sprite = 17
+  mode = "replace"
+  reason = "English only (D-024.1)."
+  style = "panel"
+  panel = { sprites = [0, 4, 7, 10, 13, 17, 21, 24], at = [0, 0], wipe = [[6, 12, 66, 42]] }
+  text = [
+    { text = "Difficulty", at = [38, 32.1], size = 15, stretch = 0.93 },
   ]
 
 [[texture]]
@@ -464,7 +664,6 @@ child = [2]
 sprite = 118
 at = [168, 148]
 to = [168, 160]
-size = [292, 88]
 
 # The voice badge next to a spoken line that was skipped.
 [[texture]]

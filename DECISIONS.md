@@ -199,3 +199,10 @@ The owner took the recommendations on all of batch 7 and asked for one change.
 | D-023.2 | Boards and chalk in the bug-sumo base (Q35) | Keep the English over the lower part of the Japanese. |
 | D-023.3 | Chocolate box (Q36) | Keep "Monster Choco", inside the shaded part of the lid only: bright yellow, one thin red outline, then one thin white outline. |
 | D-023.4 | Strip wording and labels (Q37, Q38) | As drafted. |
+
+## D-024: Title rows and settings panels in English only (locked, 2026-12-01)
+The owner's ruling. Adds the `replace` use D-018.3 asks a ruling for; the sizes of D-021.6 for the settings panels are superseded.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-024.1 | `title-rows`, `demo-rows`, all `config-` panels | The Japanese goes; only the English stays. |
