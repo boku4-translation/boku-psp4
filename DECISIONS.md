@@ -182,3 +182,10 @@ The owner reviewed the part 2 gallery. Supersedes D-020.4 for button guides and 
 | D-021.5 | Title subtitle | "Me and the Secret Map" in double quotes; clear of the menu rows. |
 | D-021.6 | Sizes | Larger English on the fishing rigs, the settings panels, the 50-yen notes and the signs (sign text may stick out of the silhouette a little). |
 | D-021.7 | Rubber-Monster poster | Slightly transparent white containers over the Japanese labels, with the English on them; nothing is drawn over the characters. |
+
+## D-022: Speech bubbles in English only (locked, 2026-12-01)
+The owner's ruling after S12 part 3. Supersedes D-020.3 (the English under the Japanese) and D-020.4 for desk bubbles, and adds the `replace` use D-018.3 asks a ruling for. The bigger bubbles of D-020.3 stay.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-022.1 | Speech bubbles | The Japanese text goes completely; only the English stays. This covers every speech bubble done in S12: desk, insect set, diary, both sumo games (with the "In Use" / "Used" badges and the "New Move!" burst), Jumbo and the tournament. |

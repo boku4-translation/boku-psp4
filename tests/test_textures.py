@@ -75,6 +75,21 @@ def test_grown_sprites_are_packed_without_touching_the_others():
         assert (new.rgba(0)[n.y:n.y + s.h, n.x:n.x + s.w] == old.rgba(0)[s.y:s.y + s.h, s.x:s.x + s.w]).all()
 
 
+def test_a_bubble_label_drops_the_japanese_and_keeps_its_own_breaks():
+    # Catches: Japanese left behind in an English-only bubble, words past the box, a forced line break ignored.
+    raw, _ = picture(sprites=((0, 0, 64, 40),), h=48)
+    style = {"font": "Dosis", "size": 13, "weight": 700, "color": "ff2000"}
+    a = textures.Asset("l", "replace", 0, 0, None, None, (0, 0), [], None, "", "r",
+                       label={"text": "Bug Cage", "box": [8, 4, 56, 36]}, label_style=style)
+    img = tim2.Picture(textures.apply(raw, textures.Texture("t.bin", [], None, [a], Path("t")))).rgba(0)[:40, :64]
+    ink = img[..., 3] > 0
+    assert ink.any() and not ink[:2].any() and not ink[38:].any() and not ink[:, :7].any() and not ink[:, 57:].any()
+    two = textures.label_text(textures.replace(a, label={"text": "A\nB C"}), 64, 40)
+    assert two["text"] == "A\nB C"
+    with pytest.raises(textures.SpecError, match="does not fit"):
+        textures.label_text(textures.replace(a, label={"text": "Incomprehensibilities"}), 30, 40)
+
+
 def test_layout_moves_take_the_shadow_along_and_refuse_a_missing_record():
     # Catches: a moved guide that leaves its black twin behind, and a typo in a spec passing silently.
     rec = struct.pack("<hBBhh4h", 0, 1, 2, 310, 251, -1, -1, 0, 0) + struct.pack("<hBBhh4h", 0, 1, 1, 311, 252, -1, -1, 0, 0)

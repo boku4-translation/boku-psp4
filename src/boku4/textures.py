@@ -36,8 +36,9 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
+LABEL_KEYS = {"text", "box"}
 CELL_KEYS = {"texts", "step", "at"}
 STRIP_W = 22              # the column of stacked letters next to a brush strip
 STRIP_H = 224             # the tallest strip the sumo screens have room for
@@ -72,6 +73,8 @@ class Asset:
     copy: tuple = ()                  # key sheet cells taken from another cell of the original: (from, to)
     strip: str | None = None          # a vertical brush strip: English capitals stacked beside it (D-020.2)
     strip_style: dict | None = None
+    label: dict | None = None         # a speech bubble's words, English only (D-022), fitted into a box
+    label_style: dict | None = None
     cells: dict | None = None         # a row of equal cells (numerals), each widened for its own English
     cell_style: dict | None = None
 
@@ -123,6 +126,12 @@ def load(lang: str) -> list[Texture]:
                     assets[k] = replace(assets[k], guide=a["guide"], guide_style=styles.get(a.get("style", ""), {}))
                 if a.get("strip"):
                     assets[k] = replace(assets[k], strip=row_text(lang, a["strip"]), strip_style=styles[a["style"]])
+                if a.get("label"):
+                    if bad := set(a["label"]) - LABEL_KEYS:
+                        raise SpecError(f"{path.name}: {a['id']}: unknown label keys {sorted(bad)}")
+                    if assets[k].mode != "replace":
+                        raise SpecError(f"{path.name}: {a['id']}: label is only for mode replace")
+                    assets[k] = replace(assets[k], label=a["label"], label_style=styles[a["style"]])
                 if a.get("cells"):
                     if bad := set(a["cells"]) - CELL_KEYS:
                         raise SpecError(f"{path.name}: {a['id']}: unknown cells keys {sorted(bad)}")
@@ -213,6 +222,36 @@ def strip_asset(a: Asset, w: int, h: int) -> Asset:
     t = {**style, "size": px, "stretch": min(float(style.get("stretch", 1)), (STRIP_W - 2) / wide),
          "at": [w + STRIP_W / 2, 2]}
     return replace(a, size=(w + STRIP_W, max(h, int(np.ceil(tall)) + 3)), texts=[*a.texts, t], strip=None)
+
+
+def label_text(a: Asset, w: int, h: int) -> dict:
+    """The text element of a label: broken at spaces and after hyphens so that it is as large as the box allows
+    (at most the style's size), then centred. Line breaks in the text itself are kept instead."""
+    x0, y0, x1, y1 = a.label.get("box", (0, 0, w, h))
+    forced = "\n" in a.label["text"]
+    parts = [p for p in re.split(r"(?<=\n)" if forced else r"(?<=-)|(?<= )", a.label["text"]) if p]
+    best: tuple | None = None
+    last = 1 << (len(parts) - 1)
+    for cut in range(last - 1 if forced else 0, last):
+        rows = [parts[0]]
+        for k, p in enumerate(parts[1:]):
+            if cut >> k & 1:
+                rows.append(p)
+            else:
+                rows[-1] += p
+        if len(rows) > 3:
+            continue
+        text = "\n".join(r.strip() for r in rows)
+        for half in range(round(2 * float(a.label_style["size"])), 15, -1):
+            t = {**a.label_style, "text": text, "size": half / 2, "lead": half / 2 * 0.95}
+            if text_width(t) <= x1 - x0 and t["lead"] * (len(rows) - 1) + t["size"] * 0.95 <= y1 - y0:
+                if best is None or (half, -len(rows), -text_width(t)) > best[0]:      # fewer rows, then the even break
+                    best = (half, -len(rows), -text_width(t)), t, len(rows)
+                break
+    if best is None:
+        raise SpecError(f"{a.id}: {a.label['text']!r} does not fit")
+    _, t, n = best
+    return {**t, "align": "center", "at": [(x0 + x1) / 2, (y0 + y1) / 2 - t["lead"] * (n - 1) / 2 + t["size"] * 0.33]}
 
 
 def cells_asset(a: Asset, w: int, h: int) -> Asset:
@@ -701,6 +740,9 @@ class Editor:
                     assets[k] = a = replace(a, size=guide_size(a, s.w, s.h))
             if a.strip:
                 assets[k] = a = strip_asset(a, old[a.sprite].w, old[a.sprite].h)
+            if a.label:
+                assets[k] = a = replace(a, texts=[*a.texts, label_text(a, *(a.size or (old[a.sprite].w, old[a.sprite].h)))],
+                                        label=None)
             if a.cells:
                 assets[k] = a = cells_asset(a, old[a.sprite].w, old[a.sprite].h)
             if a.grow:

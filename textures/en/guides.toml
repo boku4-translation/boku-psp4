@@ -17,14 +17,12 @@ color = "ffffff"
 outline = 1.1
 outline_color = "000000"
 
-[style.bubbletext]    # as in bubbles.toml
+[style.bubbletext]    # a label that is part of its bubble
 font = "Dosis"
-size = 10.5
+size = 13
 weight = 700
 color = "000000"
-align = "center"
-lead = 9.5
-stretch = 0.94
+stretch = 0.96
 
 [style.key]           # the typed name on the diary cover
 font = "PatrickHand"
@@ -544,11 +542,11 @@ height = 256
   id = "tournament-start"
   sprite = 0
   style = "bubbletext"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
   size = [92, 68]
-  keep = [14, 1]
-  clip = { oval = [5, 4, 59, 41] }
   bubble = { rect = [1, 0, 91, 64], tail = [[3, 67], [16, 50], [28, 59]], line = 1.3 }
-  text = [{ text = "Start the\nTournament", at = [46, 48], size = 9.5, lead = 8.5 }]
+  label = { text = "Start the Tournament", box = [12, 11, 80, 53] }
 
   [[texture.asset]]
   id = "guide-musitournament-back"

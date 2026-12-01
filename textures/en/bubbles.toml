@@ -1,31 +1,19 @@
-# Speech bubbles of the desk, the insect set and the diary (D-020.3): our own bigger bubble, the Japanese label in
-# it and the English under the Japanese. The game draws a sprite at its top-left corner; asm/bubbles.asm moves the
+# Speech bubbles of the desk, the insect set and the diary (D-020.3): our own bigger bubble, English only (D-022). The game draws a sprite at its top-left corner; asm/bubbles.asm moves the
 # ones that must grow up or left.
 
-[style.label]         # desk and insect set: the game tints the white ink black
+[style.label]         # desk, insect set, sumo: the game tints the white ink black
 font = "Dosis"
-size = 11
+size = 13
 weight = 700
 color = "ffffff"
-lead = 10
-stretch = 0.94
+stretch = 0.96
 
-[style.label2]        # under a two-row Japanese label
+[style.bubbletext]    # a label that is part of its bubble
 font = "Dosis"
-size = 10
-weight = 700
-color = "ffffff"
-lead = 9
-stretch = 0.87
-
-[style.bubbletext]    # diary: the label is part of the bubble
-font = "Dosis"
-size = 10.5
+size = 13
 weight = 700
 color = "000000"
-align = "center"
-lead = 9.5
-stretch = 0.94
+stretch = 0.96
 
 [style.key]           # the typed name on the diary cover
 font = "PatrickHand"
@@ -54,77 +42,97 @@ height = 256
   size = [84, 64]
   clip = { oval = [0, 0, 1, 1] }
   bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
-  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+  note = "D-020.3: our own bigger bubble; its label is another sprite, drawn over it."
 
   [[texture.asset]]
   id = "desk-diary"
   sprite = 2
   style = "label"
-  gap = 0
-  below = "Diary"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [42, 28]
+  label = { text = "Diary" }
 
   [[texture.asset]]
   id = "desk-insect"
   sprite = 3
-  style = "label2"
-  gap = 0
-  below = "Bug-Catching Kit"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [74, 39]
+  label = { text = "Bug-Catching\nKit", box = [5, 0, 69, 39] }
 
   [[texture.asset]]
   id = "desk-fishing"
   sprite = 4
   style = "label"
-  gap = 0
-  below = "Fishing Gear"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [54, 28]
+  label = { text = "Fishing Gear" }
 
   [[texture.asset]]
   id = "desk-items"
   sprite = 5
-  style = "label2"
-  gap = 0
-  below = "My Stuff Guide"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [55, 39]
+  label = { text = "My Stuff Guide" }
 
   [[texture.asset]]
   id = "desk-food"
   sprite = 6
-  style = "label2"
-  gap = 0
-  below = "Food Pantry"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [50, 39]
+  label = { text = "Food Pantry" }
 
   [[texture.asset]]
   id = "desk-erasers"
   sprite = 7
-  style = "label2"
-  gap = 0
-  below = "Rubber-Monsters"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [65, 39]
+  label = { text = "Rubber-Monsters" }
 
   [[texture.asset]]
   id = "desk-net"
   sprite = 8
   style = "label"
-  gap = 0
-  below = "Bug Net"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Bug Net" }
 
   [[texture.asset]]
   id = "desk-medals"
   sprite = 9
   style = "label"
-  gap = 0
-  below = "Medals"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Medals" }
 
   [[texture.asset]]
   id = "desk-config"
   sprite = 10
   style = "label"
-  gap = 0
-  below = "Settings"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [38, 28]
+  label = { text = "Settings" }
 
   [[texture.asset]]
   id = "desk-back"
   sprite = 11
   style = "label"
-  gap = 0
-  below = "Back"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Back" }
 
 [[texture]]
 file = "system/submenu_insect.bin.gzx"
@@ -149,57 +157,73 @@ height = 256
   id = "insect-cage"
   sprite = 0
   style = "label"
-  gap = 0
-  below = "Bug Cage"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [42, 28]
+  label = { text = "Bug Cage" }
 
   [[texture.asset]]
   id = "insect-jumbo"
   sprite = 1
-  style = "label2"
-  gap = 0
-  below = "Jumbo"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [48, 39]
+  label = { text = "Jumbo" }
 
   [[texture.asset]]
   id = "insect-box"
   sprite = 2
   style = "label"
-  gap = 0
-  below = "Observation Box"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [71, 28]
+  label = { text = "Observation Box" }
 
   [[texture.asset]]
   id = "insect-tank"
   sprite = 3
   style = "label"
-  gap = 0
-  below = "Tank"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Tank" }
 
   [[texture.asset]]
   id = "insect-release"
   sprite = 4
-  style = "label2"
-  gap = 0
-  below = "Let Bug Go"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 39]
+  label = { text = "Let Bug Go" }
 
   [[texture.asset]]
   id = "insect-glass"
   sprite = 5
   style = "label"
-  gap = 0
-  below = "Magnifying Glass"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [72, 28]
+  label = { text = "Magnifying Glass" }
 
   [[texture.asset]]
   id = "insect-drawing"
   sprite = 6
-  style = "label2"
-  gap = 0
-  below = "See Its Drawing"
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [57, 39]
+  label = { text = "See Its Drawing" }
 
   [[texture.asset]]
   id = "insect-collecting"
   sprite = 7
   style = "label"
-  gap = 0
-  below = "Bug Collecting"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [62, 28]
+  label = { text = "Bug Collecting" }
 
   [[texture.asset]]
   id = "insect-state"
@@ -216,102 +240,102 @@ child = [0]
   [[texture.asset]]
   id = "diarybub-writesleep"
   sprite = 0
-  size = [84, 64]
-  keep = [10, 0]
-  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
-  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Write Diary\nand Sleep", at = [42, 46], size = 9.5, lead = 8 }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  label = { text = "Write Diary and Sleep", box = [12, 15, 72, 53] }
 
   [[texture.asset]]
   id = "diarybub-write"
   sprite = 1
-  size = [84, 64]
-  keep = [10, 0]
-  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
-  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Write Diary", at = [42, 46.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  label = { text = "Write Diary", box = [12, 15, 72, 53] }
 
   [[texture.asset]]
   id = "diarybub-diary"
   sprite = 2
-  size = [84, 64]
-  keep = [10, 1]
-  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
-  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Diary", at = [42, 43.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  label = { text = "Diary", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "diarybub-bugs"
   sprite = 3
-  size = [84, 64]
-  keep = [10, 1]
-  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
-  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Bug Collecting", at = [42, 43.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  label = { text = "Bug Collecting", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "diarybub-fish"
   sprite = 4
-  size = [84, 64]
-  keep = [10, 1]
-  clip = { oval = [6, 5, 58, 43], same = [2, 3, 4, 7, 8] }
-  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Fishing Log", at = [42, 43.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  label = { text = "Fishing Log", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "diarybub-bydate"
   sprite = 5
-  size = [84, 64]
-  keep = [10, 5]
-  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
-  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "By Date", at = [42, 47.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  label = { text = "By Date", box = [12, 15, 72, 53] }
 
   [[texture.asset]]
   id = "diarybub-bytype"
   sprite = 6
-  size = [84, 64]
-  keep = [10, 5]
-  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
-  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "By Type", at = [42, 47.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  label = { text = "By Type", box = [12, 15, 72, 53] }
 
   [[texture.asset]]
   id = "diarybub-next"
   sprite = 7
-  size = [84, 64]
-  keep = [10, 1]
-  clip = { oval = [5, 4, 59, 44] }
-  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Next", at = [42, 43.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  label = { text = "Next", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "diarybub-prev"
   sprite = 8
-  size = [84, 64]
-  keep = [10, 1]
-  clip = { oval = [5, 4, 59, 44] }
-  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Previous", at = [42, 43.5] }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
+  label = { text = "Previous", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "diarybub-lights"
   sprite = 9
-  size = [84, 64]
-  keep = [10, 0]
-  clip = { oval = [6, 5, 58, 43], same = [0, 1, 5, 6, 9] }
-  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
   style = "bubbletext"
-  text = [{ text = "Lights Out.\nGood Night!", at = [42, 46], size = 9.5, lead = 8 }]
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
+  bubble = { rect = [1, 4, 83, 64], tail = [[3, 1], [16, 18], [26, 10]], line = 1.3 }
+  label = { text = "Lights Out. Good Night!", box = [12, 15, 72, 53] }
 
   [[texture.asset]]
   id = "diary-back"

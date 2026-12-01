@@ -18,7 +18,7 @@ bubbles_end:
 bub_at 0x08AA094A, 345, 154       ; item 0
 bub_at 0x08AA090E, 366, 170       
 bub_at 0x08AA0950, 394, 74        ; item 1
-bub_at 0x08AA0914, 405, 85        
+bub_at 0x08AA0914, 399, 85        
 bub_at 0x08AA0956, 281, 161       ; item 2
 bub_at 0x08AA091A, 296, 177       
 bub_at 0x08AA095C, 217, 96        ; item 3

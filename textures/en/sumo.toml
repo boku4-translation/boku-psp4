@@ -7,21 +7,20 @@ stretch = 1.15
 color = "ffffff"
 spacing = 1.2
 
-[style.label]         # bubble labels: the game tints the white ink black
+[style.label]         # desk, insect set, sumo: the game tints the white ink black
+font = "Dosis"
+size = 13
+weight = 700
+color = "ffffff"
+stretch = 0.96
+
+[style.note]          # under a Japanese note that is not in a bubble
 font = "Dosis"
 size = 11
 weight = 700
 color = "ffffff"
 lead = 10
 stretch = 0.94
-
-[style.label2]        # under a two-row Japanese label
-font = "Dosis"
-size = 10
-weight = 700
-color = "ffffff"
-lead = 9
-stretch = 0.87
 
 [style.red]           # on the yellow bubbles
 font = "Dosis"
@@ -32,12 +31,10 @@ align = "center"
 
 [style.bubbletext]    # a label that is part of its bubble
 font = "Dosis"
-size = 10.5
+size = 13
 weight = 700
 color = "000000"
-align = "center"
-lead = 9.5
-stretch = 0.94
+stretch = 0.96
 
 [style.guide]         # button guides, as in guides.toml
 font = "Dosis"
@@ -86,7 +83,7 @@ width = 512
   size = [84, 64]
   clip = { oval = [0, 0, 1, 1] }
   bubble = { rect = [1, 0, 83, 60], tail = [[3, 63], [16, 46], [26, 54]], line = 1.3 }
-  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+  note = "D-020.3: our own bigger bubble; its label is another sprite, drawn over it."
 
   [[texture.asset]]
   id = "sumo-bubble-1"
@@ -94,7 +91,7 @@ width = 512
   size = [84, 64]
   clip = { oval = [0, 0, 1, 1] }
   bubble = { rect = [1, 4, 83, 64], tail = [[6, 2], [24, 12], [12, 20]], line = 1.3 }
-  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+  note = "D-020.3: our own bigger bubble; its label is another sprite, drawn over it."
 
   [[texture.asset]]
   id = "sumo-bubble-2"
@@ -102,131 +99,166 @@ width = 512
   size = [84, 64]
   clip = { oval = [0, 0, 1, 1] }
   bubble = { rect = [1, 4, 83, 64], tail = [[78, 2], [60, 12], [72, 20]], line = 1.3 }
-  note = "D-020.3: our own bigger bubble; the Japanese label is another sprite, drawn over it."
+  note = "D-020.3: our own bigger bubble; its label is another sprite, drawn over it."
 
   [[texture.asset]]
   id = "sumo-label-6"
   sprite = 6
   style = "label"
-  below = "Stamina"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [52, 28]
+  label = { text = "Stamina" }
 
   [[texture.asset]]
   id = "sumo-label-7"
   sprite = 7
-  style = "label2"
-  below = "Move Rate"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 39]
+  label = { text = "Move Rate" }
 
   [[texture.asset]]
   id = "sumo-label-8"
   sprite = 8
   style = "label"
-  below = "Think Speed"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [56, 28]
+  label = { text = "Think Speed" }
 
   [[texture.asset]]
   id = "sumo-label-9"
   sprite = 9
   style = "label"
-  below = "Push"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Push" }
 
   [[texture.asset]]
   id = "sumo-label-10"
   sprite = 10
   style = "label"
-  below = "Footing"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [52, 28]
+  label = { text = "Footing" }
 
   [[texture.asset]]
   id = "sumo-label-11"
   sprite = 11
-  style = "label2"
-  below = "Free a Bug"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 39]
+  label = { text = "Free a Bug" }
 
   [[texture.asset]]
   id = "sumo-label-12"
   sprite = 12
-  style = "label2"
-  below = "Make a Bug Team"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [64, 39]
+  label = { text = "Make a Bug Team" }
 
   [[texture.asset]]
   id = "sumo-label-13"
   sprite = 13
-  style = "label2"
-  below = "Swap Sumo Bugs"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [63, 39]
+  label = { text = "Swap Sumo Bugs" }
 
   [[texture.asset]]
   id = "sumo-label-14"
   sprite = 14
   style = "label"
-  below = "Bug Cage"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [41, 28]
+  label = { text = "Bug Cage" }
 
   [[texture.asset]]
   id = "sumo-label-15"
   sprite = 15
-  style = "label2"
-  below = "Jumbo"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [48, 39]
+  label = { text = "Jumbo" }
 
   [[texture.asset]]
   id = "sumo-label-16"
   sprite = 16
-  style = "label2"
-  below = "Change Mode"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [50, 39]
+  label = { text = "Change Mode" }
 
   [[texture.asset]]
   id = "sumo-label-17"
   sprite = 17
-  style = "label2"
-  below = "Practice Menu"
-  gap = 0
+  style = "label"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [53, 39]
+  label = { text = "Practice Menu" }
 
   [[texture.asset]]
   id = "sumo-label-18"
   sprite = 18
   style = "label"
-  below = "Change Level"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [58, 28]
+  label = { text = "Change Level" }
 
   [[texture.asset]]
   id = "sumo-label-19"
   sprite = 19
   style = "label"
-  below = "Place Bug"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [50, 28]
+  label = { text = "Place Bug" }
 
   [[texture.asset]]
   id = "sumo-label-20"
   sprite = 20
   style = "label"
-  below = "Gong"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [40, 28]
+  label = { text = "Gong" }
 
   [[texture.asset]]
   id = "sumo-label-21"
   sprite = 21
   style = "label"
-  below = "Match Notes"
-  gap = 0
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [54, 28]
+  label = { text = "Match Notes" }
 
   [[texture.asset]]
   id = "sumo-new-move"
   sprite = 5
-  size = [56, 52]
-  keep = [4, 0]
-  text = [{ text = "New Move!", at = [28, 49], font = "Dosis", size = 11, weight = 800, color = "000000", align = "center", outline = 1.2, outline_color = "ffffff" }]
+  style = "bubbletext"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [56, 46]
+  bubble = { rect = [10, 8, 46, 38], tail = [[28.0, 0.5], [33.3, 6.9], [41.8, 3.5], [42.4, 11.2], [51.8, 11.7], [47.7, 18.7], [55.5, 23.0], [47.7, 27.3], [51.8, 34.2], [42.4, 34.8], [41.8, 42.5], [33.3, 39.1], [28.0, 45.5], [22.7, 39.1], [14.3, 42.5], [13.6, 34.8], [4.2, 34.3], [8.3, 27.3], [0.5, 23.0], [8.3, 18.7], [4.2, 11.7], [13.6, 11.2], [14.2, 3.5], [22.7, 6.9]], line = 1.4 }
+  label = { text = "New Move!", box = [11, 9, 45, 37] }
 
   [[texture.asset]]
   id = "sumo-tournament-on"
   sprite = 47
-  style = "label"
+  style = "note"
   below = "In a Tournament"
   gap = 0
 
@@ -252,7 +284,7 @@ width = 512
   style = "guide"
   mode = "replace"
   reason = "English only, the button icon kept (D-021.2)."
-  guide = { text = "Prev / Next", icon = [0, 33] }
+  guide = { text = "Prev / Next", icon = [0, 31] }
 
   [[texture.asset]]
   id = "sumo-guide-nudge"
@@ -345,22 +377,22 @@ width = 512
   [[texture.asset]]
   id = "sumo-in-use"
   sprite = 3
-  size = [84, 64]
-  keep = [10, 3]
-  clip = { ink = "e8332c", box = [6, 22, 58, 42] }
   style = "red"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
   bubble = { rect = [1, 0, 83, 60], line = 1.3, fill = "ffffa0" }
-  text = [{ text = "In Use", at = [42, 55], size = 11 }]
+  label = { text = "In Use", box = [13, 28, 71, 54] }
 
   [[texture.asset]]
   id = "sumo-used"
   sprite = 52
-  size = [84, 64]
-  keep = [10, 3]
-  clip = { ink = "e8332c", box = [4, 12, 60, 40] }
   style = "red"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
+  size = [84, 64]
   bubble = { rect = [1, 0, 83, 60], line = 1.3, fill = "ffffa0" }
-  text = [{ text = "Used", at = [42, 55], size = 11 }]
+  label = { text = "Used", box = [13, 28, 71, 54] }
 
   [[texture.asset]]
   id = "sumo-sign-back"
@@ -1163,11 +1195,11 @@ width = 256
   id = "jumbo-sort"
   sprite = 0
   style = "bubbletext"
+  mode = "replace"
+  reason = "English only in speech bubbles (D-022)."
   size = [84, 64]
-  keep = [10, 2]
-  clip = { oval = [4, 4, 60, 41] }
   bubble = { rect = [1, 0, 83, 60], tail = [[80, 63], [68, 46], [58, 54]], line = 1.3 }
-  text = [{ text = "Sort", at = [42, 50], size = 12 }]
+  label = { text = "Sort", box = [12, 11, 72, 49] }
 
   [[texture.asset]]
   id = "jumbo-guide-state"
