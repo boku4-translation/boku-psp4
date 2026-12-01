@@ -138,9 +138,16 @@ height = 256
   id = "desk-purse"
   sprite = 12
   mode = "replace"
-  reason = "English only in speech bubbles: the sign after the amount (D-026)."
+  reason = "English only in speech bubbles: no sign after the amount (D-026)."
   patch = [49, 8, 62, 21]
-  text = [{ text = "¥", at = [56, 19], font = "Dosis", size = 16.5, weight = 500, color = "ffffff", align = "center", shadow = [0.8, 0.8], shadow_color = "000000b0" }]
+
+  [[texture.asset]]
+  id = "desk-purse-sign"
+  sprite = 13
+  mode = "replace"
+  reason = "The sign in front of the amount (D-026): it takes the digit sheet's multiplication cell, which nothing draws (asm/purse.asm)."
+  patch = [100, 0, 110, 16]
+  text = [{ text = "¥", at = [105, 14.2], font = "Dosis", size = 17.5, weight = 500, color = "ffffff", align = "center" }]
 
 [[texture]]
 file = "system/submenu_insect.bin.gzx"

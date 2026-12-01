@@ -19,7 +19,7 @@ boku-psp4/
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
                     tim2.py (PIM2/TIM2 codec), textures.py (`textures`: overlays) - research/textures.md, docs/texture-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates), sweep.py (`sweep`) - research/harness.md
-  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm, menus.asm, qixmenu.asm, shopmenu.asm, bubbles.asm, guides.asm, ctrl.asm, sumo.asm, prompts.asm
+  asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm, menus.asm, qixmenu.asm, shopmenu.asm, bubbles.asm, guides.asm, ctrl.asm, sumo.asm, prompts.asm, purse.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
                     bible.md, glossary.md, style-guide.md, checklist.md (translator guides)

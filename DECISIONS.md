@@ -216,4 +216,4 @@ The owner's ruling for S13.
 | D-025.2 | Day headers (day_01 to day_31) | The same: English beside the Japanese. |
 
 ## D-026: The purse's money sign (locked, 2026-12-01)
-The owner's ruling: the sign after the amount in the desk purse's bubble becomes "¥", in the same place.
+The owner's ruling: the sign after the amount in the desk purse's bubble becomes "¥", and it stands directly in front of the number ("¥80"; `asm/purse.asm`).
