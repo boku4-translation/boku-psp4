@@ -264,7 +264,7 @@ Gallery: `work/textures/en/gallery.html` (local), or play the two sumo games.
 - **Q37. Strip wording.** "Lead / Second / Middle / Vice-Captain / Captain" for the team bouts, "Bug Sumo Contest", "Round 1 / Semis / Final", "Rematch", "Winning Move", "Draw", "Evenly Matched", "1st Match", "Winner". Recommended: as drafted (positions and results as in the menus).
 - **Q38. Labels.** "Match Notes" for the bubble over the Match Record tag (the Japanese uses two different words), "Change Level" for the Weak / Strong switch, "Nudge Your Bug" (as MSUM:004:007), "Stop Watching". Recommended: as drafted.
 
-## Batch 8 (S12 parts 4-5, map-menu pictures and diary entries): Q39-Q42 answered (D-028), Q43 open
+## Batch 8 (S12 parts 4-5, map-menu pictures and diary entries): answered (D-028)
 
 Gallery: `work/textures/en/gallery.html` (local). The new assets: `map-fish-cm`, `map-fish-bait`, `map-diary-cover`, `drum-*`, `guide-map-base-ok`, `quiz-correct`, `quiz-wrong`, `diary-time`, `diary-unit-cm`, `diary-unit-mm`.
 

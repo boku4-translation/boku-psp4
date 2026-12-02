@@ -230,3 +230,4 @@ The owner took the recommendations on Q39-Q41 and asked for changes before S12 c
 | D-028.2 | Diary entry units (Q42) | English only, as the catch screen (D-027): "cm" and "mm" replace the Japanese units; the time of day keeps its English beside the Japanese. |
 | D-028.3 | Drum game button help (`drum-help`, `drum-help-small`) | English only: the Japanese goes and the English stands where it was. |
 | D-028.4 | Quiz stamps | "Correct!" / "Wrong!" run along the stamp's long side, at its angle. |
+| D-028.5 | Closing S12 (Q43) | Option A: S12 closes now. The screens not seen in the game (drum game, bait note, diary cover in the clothes bag, first change of clothes, insect diary entries, a bug-sumo bout, swap notebook, Match mode's boards, tournament, Jumbo, magnifier, bottle return) are checked in S17. |
