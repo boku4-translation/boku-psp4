@@ -38,3 +38,6 @@ The pictures of a map's child 10 (research/surfaces.md "Map menu lists") were no
 
 ## Diary images
 Each `diary_img/*.tm2.arn` is also a gzip member of `diary_n.bin` or `diary_dfi.bin`; the build finds the copy by its hash and replaces it too.
+
+## Fish dish cards (S13)
+`system/fish_food/ffd01..30.pm2.gzx` (no ffd17): one 256x128 8 bpp PIM2 each, no sprite table, the dish name in the speech bubble's lower part. ffd01 has one palette; the other 28 have **two, and only palette 1 decodes cleanly** (palette 0 gives the noisy colours the S05 thumbnails showed; mean neighbour difference higher on all 28). The GsTex0 word says CSA 0, so which palette the game draws is **not proven**: check a dish card in PPSSPP before relying on it. A spec for these needs `palette = 1` on its whole-picture asset.

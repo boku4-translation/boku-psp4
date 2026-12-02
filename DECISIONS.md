@@ -231,3 +231,11 @@ The owner took the recommendations on Q39-Q41 and asked for changes before S12 c
 | D-028.3 | Drum game button help (`drum-help`, `drum-help-small`) | English only: the Japanese goes and the English stands where it was. |
 | D-028.4 | Quiz stamps | "Correct!" / "Wrong!" run along the stamp's long side, at its angle. |
 | D-028.5 | Closing S12 (Q43) | Option A: S12 closes now. The screens not seen in the game (drum game, bait note, diary cover in the clothes bag, first change of clothes, insect diary entries, a bug-sumo bout, swap notebook, Match mode's boards, tournament, Jumbo, magnifier, bottle return) are checked in S17. |
+
+## D-029: Drawings left without English (locked, 2026-12-02)
+The owner's ruling at the start of S13, on the two questions D-025 left open.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-029.1 | Tiny lettering in the line art (nik_056, 061, 282, 284) | `skip`: decorative, the picture reads without it. |
+| D-029.2 | Developer placeholder pages (nik_222, 223, 224) | `skip`: placeholders, probably never shown. |

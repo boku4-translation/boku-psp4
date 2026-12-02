@@ -220,7 +220,7 @@ def _textures(args: argparse.Namespace) -> int:
 
     if args.dump:
         return textures.dump(args.dump)
-    return textures.run(args.lang, args.gallery)
+    return textures.run(args.lang, args.gallery, only=args.only)
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -396,6 +396,7 @@ def build_parser() -> argparse.ArgumentParser:
     tx.add_argument("--gallery", action="store_true", help="also write work/textures/<lang>/gallery.html (before/after)")
     tx.add_argument("--dump", metavar="PREFIX", help="instead: decode every texture under a cdimg path prefix to "
                     "work/textures/dump/, with its sprite list")
+    tx.add_argument("--only", metavar="TEXT", help="only the textures whose spec file name or cdimg path contains TEXT")
     tx.set_defaults(func=_textures)
 
     for verb, (sprint, helptext) in STUBS.items():

@@ -1,0 +1,650 @@
+# Diary pages: day headers and the sketchbook drawings (D-025). English beside the Japanese, which stays.
+# Both copies of each image (diary_img and the diary archives) get the same overlay.
+
+[style.day]
+font = "PatrickHand"
+size = 13
+color = "b4b4b4"
+align = "center"
+
+[style.cap]                   # pencil captions on the drawings: dark ink, a soft halo in the page's slate so it reads over the art
+font = "PatrickHand"
+size = 11
+color = "303030"
+align = "center"
+glow = 1.3
+glow_color = "607080a8"
+
+[[texture]]
+file = "system/diary_img/day_01.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-01"
+  style = "day"
+  text = [{ text = "August 1", at = [64, 29], rotate = -3 }]
+
+[[texture]]
+file = "system/diary_img/day_02.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-02"
+  style = "day"
+  text = [{ text = "August 2", at = [64, 29], rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/day_03.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-03"
+  style = "day"
+  text = [{ text = "August 3", at = [64, 29], rotate = -1 }]
+
+[[texture]]
+file = "system/diary_img/day_04.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-04"
+  style = "day"
+  text = [{ text = "August 4", at = [64, 26], rotate = 3 }]
+
+[[texture]]
+file = "system/diary_img/day_05.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-05"
+  style = "day"
+  text = [{ text = "August 5", at = [64, 29], rotate = -2 }]
+
+[[texture]]
+file = "system/diary_img/day_06.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-06"
+  style = "day"
+  text = [{ text = "August 6", at = [64, 29], rotate = 1 }]
+
+[[texture]]
+file = "system/diary_img/day_07.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-07"
+  style = "day"
+  text = [{ text = "August 7", at = [64, 29], rotate = -3 }]
+
+[[texture]]
+file = "system/diary_img/day_08.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-08"
+  style = "day"
+  text = [{ text = "August 8", at = [64, 29], rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/day_09.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-09"
+  style = "day"
+  text = [{ text = "August 9", at = [64, 29], rotate = 0 }]
+
+[[texture]]
+file = "system/diary_img/day_10.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-10"
+  style = "day"
+  text = [{ text = "August 10", at = [64, 29], rotate = -2 }]
+
+[[texture]]
+file = "system/diary_img/day_11.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-11"
+  style = "day"
+  text = [{ text = "August 11", at = [64, 29], rotate = 3 }]
+
+[[texture]]
+file = "system/diary_img/day_12.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-12"
+  style = "day"
+  text = [{ text = "August 12", at = [64, 29], rotate = -1 }]
+
+[[texture]]
+file = "system/diary_img/day_13.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-13"
+  style = "day"
+  text = [{ text = "August 13", at = [64, 29], rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/day_14.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-14"
+  style = "day"
+  text = [{ text = "August 14", at = [64, 29], rotate = -3 }]
+
+[[texture]]
+file = "system/diary_img/day_15.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-15"
+  style = "day"
+  text = [{ text = "August 15", at = [64, 29], rotate = 1 }]
+
+[[texture]]
+file = "system/diary_img/day_16.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-16"
+  style = "day"
+  text = [{ text = "August 16", at = [64, 29], rotate = -2 }]
+
+[[texture]]
+file = "system/diary_img/day_17.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-17"
+  style = "day"
+  text = [{ text = "August 17", at = [64, 29], rotate = 3 }]
+
+[[texture]]
+file = "system/diary_img/day_18.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-18"
+  style = "day"
+  text = [{ text = "August 18", at = [64, 29], rotate = 0 }]
+
+[[texture]]
+file = "system/diary_img/day_19.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-19"
+  style = "day"
+  text = [{ text = "August 19", at = [64, 29], rotate = -1 }]
+
+[[texture]]
+file = "system/diary_img/day_20.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-20"
+  style = "day"
+  text = [{ text = "August 20", at = [64, 29], rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/day_21.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-21"
+  style = "day"
+  text = [{ text = "August 21", at = [64, 29], rotate = -3 }]
+
+[[texture]]
+file = "system/diary_img/day_22.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-22"
+  style = "day"
+  text = [{ text = "August 22", at = [64, 29], rotate = 1 }]
+
+[[texture]]
+file = "system/diary_img/day_23.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-23"
+  style = "day"
+  text = [{ text = "August 23", at = [64, 29], rotate = -2 }]
+
+[[texture]]
+file = "system/diary_img/day_24.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-24"
+  style = "day"
+  text = [{ text = "August 24", at = [64, 29], rotate = 3 }]
+
+[[texture]]
+file = "system/diary_img/day_25.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-25"
+  style = "day"
+  text = [{ text = "August 25", at = [64, 26], rotate = -1 }]
+
+[[texture]]
+file = "system/diary_img/day_26.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-26"
+  style = "day"
+  text = [{ text = "August 26", at = [64, 29], rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/day_27.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-27"
+  style = "day"
+  text = [{ text = "August 27", at = [64, 29], rotate = -2 }]
+
+[[texture]]
+file = "system/diary_img/day_28.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-28"
+  style = "day"
+  text = [{ text = "August 28", at = [64, 29], rotate = 1 }]
+
+[[texture]]
+file = "system/diary_img/day_29.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-29"
+  style = "day"
+  text = [{ text = "August 29", at = [64, 26], rotate = 3 }]
+
+[[texture]]
+file = "system/diary_img/day_30.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-30"
+  style = "day"
+  text = [{ text = "August 30", at = [64, 29], rotate = -1 }]
+
+[[texture]]
+file = "system/diary_img/day_31.tm2.arn"
+
+  [[texture.asset]]
+  id = "day-31"
+  style = "day"
+  text = [{ text = "August 31", at = [64, 26], rotate = 2 }]
+
+# ---- sketchbook drawings (D-025.1): English beside the Japanese; wording reviewed (Opus-TL)
+
+[[texture]]
+file = "system/diary_img/nik_074.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-074"
+  style = "cap"
+  note = "Boku guesses the dog's name: monkey-chan? bunny-chan? crocodile-chan?"
+  text = [{ text = "Monkey?\nBunny?\nCrocodile?", at = [3, 12], align = "left", size = 10, lead = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_083.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-083"
+  style = "cap"
+  note = "the prayer bell"
+  text = [{ text = "Ding", at = [85, 25], align = "left", size = 13 }]
+
+[[texture]]
+file = "system/diary_img/nik_117.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-117"
+  style = "cap"
+  note = "MATCH A16200:005:06 (the collapse of the Boys' Alliance, A17200:000:00). Top line is white chalk like the Japanese."
+  text = [
+    { text = "The Boys' Alliance...", at = [56, 26], size = 9, color = "e8e8e8", glow_color = "40506090" },
+    { text = "...falls apart", at = [57, 126], size = 10 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_134.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-134"
+  style = "cap"
+  text = [{ text = "Everybody's all here!", at = [88, 38], size = 11 }]
+
+[[texture]]
+file = "system/diary_img/nik_182.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-182"
+  style = "cap"
+  note = "Written in the sand. Locked: Farewell (D-017.2), so DIAC:182's Fartwell slip reads."
+  text = [{ text = "Farewell", at = [68, 135], size = 17, color = "8a5a2e", glow = 1.2, glow_color = "e8c08080", rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/nik_111.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-111"
+  style = "cap"
+  text = [{ text = "Cuter than\nI thought", at = [110, 12], align = "right", lead = 11 }]
+
+[[texture]]
+file = "system/diary_img/nik_135.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-135"
+  style = "cap"
+  note = "Boku practises her name (keep -chan: the joke of A04201:001)"
+  text = [
+    { text = "Kayo-chan", at = [60, 11], align = "left", size = 10 },
+    { text = "Kayo-chan", at = [1, 108], align = "left", size = 10 },
+    { text = "Kayo-chan", at = [109, 100], align = "right", size = 10 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_137.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-137"
+  style = "cap"
+  text = [{ text = "Hee hee hee", at = [2, 10], align = "left", size = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_147.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-147"
+  style = "cap"
+  text = [{ text = "A date?", at = [82, 57] }]
+
+[[texture]]
+file = "system/diary_img/nik_152.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-152"
+  style = "cap"
+  note = "MATCH memo-146"
+  text = [{ text = "What's\nthis about\na baby?", at = [2, 27], align = "left", size = 10, lead = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_155.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-155"
+  style = "cap"
+  text = [{ text = "Let's go!", at = [56, 44], size = 12 }]
+
+[[texture]]
+file = "system/diary_img/nik_192.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-192"
+  style = "cap"
+  text = [{ text = "The cool one\nwas me!", at = [48, 58], lead = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_193.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-193"
+  style = "cap"
+  text = [{ text = "I love you all!", at = [82, 110], size = 12 }]
+
+[[texture]]
+file = "system/diary_img/nik_194.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-194"
+  style = "cap"
+  text = [{ text = "King?", at = [109, 114], align = "right", size = 12 }]
+
+[[texture]]
+file = "system/diary_img/nik_197.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-197"
+  style = "cap"
+  text = [{ text = "Professor\nBug Sumo!", at = [2, 100], align = "left" }]
+
+[[texture]]
+file = "system/diary_img/nik_205.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-205"
+  style = "cap"
+  text = [{ text = "Next time\nI won't lose", at = [85, 11], lead = 11 }]
+
+[[texture]]
+file = "system/diary_img/nik_214.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-214"
+  style = "cap"
+  text = [{ text = "There's\nonly one!", at = [88, 130], lead = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_215.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-215"
+  style = "cap"
+  note = "glossary: mon-keshi hakase"
+  text = [{ text = "Professor\nRubber-\nMonster!", at = [3, 75], align = "left", size = 10, lead = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_226.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-226"
+  style = "cap"
+  text = [
+    { text = "Nothing to draw, so", at = [40, 36], size = 10 },
+    { text = "I drew my picture diary", at = [55, 117], size = 10 },
+    { text = "Picture Diary", at = [53, 100], size = 10 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_227.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-227"
+  style = "cap"
+  text = [
+    { text = "The colors I use most", at = [55, 35], size = 10 },
+    { text = "get short", at = [55, 127] },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_229.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-229"
+  style = "cap"
+  note = "written on the pickle barrel"
+  text = [{ text = "Pickles", at = [50, 80], size = 14, rotate = 2 }]
+
+[[texture]]
+file = "system/diary_img/nik_231.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-231"
+  style = "cap"
+  note = "UNSURE: robot name read as Dalgarn from the drawing; split like the Japanese"
+  text = [
+    { text = "Dal", at = [22, 38], size = 13 },
+    { text = "garn", at = [87, 38], size = 13 },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_236.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-236"
+  style = "cap"
+  text = [
+    { text = "The stain on the ceiling", at = [56, 34] },
+    { text = "looks like a face", at = [48, 123] },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_238.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-238"
+  style = "cap"
+  note = "Big Sis = Noa (glossary)"
+  text = [{ text = "Big Sis's\nmakeup stuff", at = [2, 114], align = "left", size = 10, lead = 9 }]
+
+[[texture]]
+file = "system/diary_img/nik_239.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-239"
+  style = "cap"
+  text = [{ text = "An oil drum\nbigger than me", at = [72, 58], color = "f4ecdc", glow_color = "50303090", lead = 11 }]
+
+[[texture]]
+file = "system/diary_img/nik_240.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-240"
+  style = "cap"
+  text = [
+    { text = "So much ice cream...", at = [56, 34] },
+    { text = "I want some", at = [56, 124] },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_243.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-243"
+  style = "cap"
+  text = [{ text = "The Jizo Statue's house", at = [56, 34], size = 10 }]
+
+[[texture]]
+file = "system/diary_img/nik_244.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-244"
+  style = "cap"
+  text = [
+    { text = "Always there:", at = [55, 36] },
+    { text = "the easygoing bus", at = [52, 125] },
+  ]
+
+[[texture]]
+file = "system/diary_img/nik_150.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-150"
+  style = "cap"
+  note = "JOKE MATCH A03114:006:03 (nantoka-kan)"
+  text = [{ text = "Sense-of-whatever?", at = [22, 37], align = "left" }]
+
+[[texture]]
+file = "system/diary_img/nik_167.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-167"
+  style = "cap"
+  note = "JOKE harusame holds same (shark); MATCH A03000:040:03-08, DIAC:167"
+  text = [{ text = "Which part is the haru?", at = [56, 64] }]
+
+[[texture]]
+file = "system/diary_img/nik_088.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-088"
+  style = "cap"
+  note = "on the vertical sign"
+  text = [{ text = "Safety First", at = [44, 50], align = "left", size = 10, rotate = -90 }]
+
+[[texture]]
+file = "system/diary_img/nik_106.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-106"
+  style = "cap"
+  note = "joke name Goro (glossary)"
+  text = [{ text = "Goro", at = [48, 92], size = 13 }]
+
+[[texture]]
+file = "system/diary_img/nik_138.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-138"
+  style = "cap"
+  note = "written on the gravestone"
+  text = [{ text = "Shimanami\nfamily grave", at = [30, 126], size = 10, lead = 9, color = "404448", glow_color = "a0a4a8a0" }]
+
+[[texture]]
+file = "system/diary_img/nik_159.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-159"
+  style = "cap"
+  note = "locked joke name (D-017.2)"
+  text = [{ text = "Kanpyo\nrolls", at = [94, 104], color = "403830", lead = 11 }]
+
+[[texture]]
+file = "system/diary_img/nik_183.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-183"
+  style = "cap"
+  note = "the password"
+  text = [
+    { text = "Mountain", at = [90, 70] },
+    { text = "River", at = [24, 88] },
+  ]
+
+# ---- skipped drawings
+
+[[texture]]
+file = "system/diary_img/nik_056.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-056"
+  mode = "skip"
+  reason = "tiny decorative lettering in the line art (D-029.1)"
+
+[[texture]]
+file = "system/diary_img/nik_061.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-061"
+  mode = "skip"
+  reason = "tiny decorative lettering in the line art (D-029.1)"
+
+[[texture]]
+file = "system/diary_img/nik_282.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-282"
+  mode = "skip"
+  reason = "tiny decorative lettering in the line art (D-029.1)"
+
+[[texture]]
+file = "system/diary_img/nik_284.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-284"
+  mode = "skip"
+  reason = "tiny decorative lettering in the line art (D-029.1)"
+
+[[texture]]
+file = "system/diary_img/nik_222.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-222"
+  mode = "skip"
+  reason = "developer placeholder page, probably never shown (D-029.2)"
+
+[[texture]]
+file = "system/diary_img/nik_223.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-223"
+  mode = "skip"
+  reason = "developer placeholder page, probably never shown (D-029.2)"
+
+[[texture]]
+file = "system/diary_img/nik_224.tm2.arn"
+
+  [[texture.asset]]
+  id = "nik-224"
+  mode = "skip"
+  reason = "developer placeholder page, probably never shown (D-029.2)"

@@ -1118,10 +1118,15 @@ def _view(img: np.ndarray, scale: int, bg=(96, 112, 128)) -> Image.Image:
     return im.resize((im.width * scale, im.height * scale), Image.Resampling.NEAREST)
 
 
-def check(lang: str, log=print) -> tuple[int, int]:
+def _only(ts: list[Texture], only: str | None) -> list[Texture]:
+    """The textures whose spec file stem or cdimg path contains `only` (all when None)."""
+    return [t for t in ts if not only or only in t.spec.stem or only in t.name]
+
+
+def check(lang: str, log=print, only: str | None = None) -> tuple[int, int]:
     """Apply every spec to the local disc import. Returns (textures, problems)."""
     n = bad = 0
-    for t in load(lang):
+    for t in _only(load(lang), only):
         n += 1
         try:
             ed = Editor(tim2.Picture(read(t)), t)
@@ -1133,13 +1138,14 @@ def check(lang: str, log=print) -> tuple[int, int]:
     return n, bad
 
 
-def gallery(lang: str, out: Path | None = None, log=print) -> Path:
+def gallery(lang: str, out: Path | None = None, log=print, only: str | None = None) -> Path:
     """before/after crops and work/textures/<lang>/gallery.html (game pixels: local only).
-    An `<id>-game.png` capture put in the same folder is shown next to them."""
+    An `<id>-game.png` capture put in the same folder is shown next to them. With `only`, just those
+    textures, on their own page gallery-<only>.html."""
     out = out or OUT / lang
     out.mkdir(parents=True, exist_ok=True)
     rows = []
-    for t in load(lang):
+    for t in _only(load(lang), only):
         pic = tim2.Picture(read(t))
         ed = Editor(pic, t)
         ed.run()
@@ -1166,7 +1172,7 @@ def gallery(lang: str, out: Path | None = None, log=print) -> Path:
             eng = " / ".join(html.escape(x["text"]).replace("\n", " ") for x in a.texts)
             rows.append(f"<tr><td><b>{html.escape(a.id)}</b><br>{html.escape(t.name)}<br>&ldquo;{eng}&rdquo;"
                         f"<br><i>{html.escape(a.note)}</i></td>{''.join(cells)}{game}</tr>")
-    page = out / "gallery.html"
+    page = out / (f"gallery-{re.sub(r'[^A-Za-z0-9_-]', '_', only)}.html" if only else "gallery.html")
     page.write_text("<!doctype html><meta charset='utf-8'><title>Texture gallery (local only)</title>"
                     "<style>body{font:14px sans-serif;background:#222;color:#eee}td{padding:8px;vertical-align:top;"
                     "border-bottom:1px solid #444}img{image-rendering:pixelated;max-width:640px}</style>"
@@ -1236,11 +1242,11 @@ def _sprite_sheet(pic: tim2.Picture, width: int = 1200) -> Image.Image:
     return out
 
 
-def run(lang: str, do_gallery: bool, log=print) -> int:
-    n, bad = check(lang, log)
+def run(lang: str, do_gallery: bool, log=print, only: str | None = None) -> int:
+    n, bad = check(lang, log, only)
     log(f"textures: {n} textures, {bad} with problems")
     if bad:
         return 1
     if do_gallery:
-        gallery(lang, log=log)
+        gallery(lang, log=log, only=only)
     return 0

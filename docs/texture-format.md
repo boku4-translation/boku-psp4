@@ -1,6 +1,6 @@
 # Texture overlays: `textures/<lang>/*.toml`
 
-English is added to the game's textures as overlays (D-018). Overlays are drawn at build time onto the texture from the user's own disc. `uv run boku4 textures` checks every spec, `--gallery` writes local before/after images, `--dump PREFIX` decodes textures and lists their sprites, and `build --lang` applies the specs.
+English is added to the game's textures as overlays (D-018). Overlays are drawn at build time onto the texture from the user's own disc. `uv run boku4 textures` checks every spec, `--gallery` writes local before/after images, `--dump PREFIX` decodes textures and lists their sprites, `--only TEXT` limits the check and gallery to the textures whose spec file or path contains TEXT (page `gallery-TEXT.html`), and `build --lang` applies the specs.
 
 ```toml
 [style.guide]                 # shared text settings; an asset or a text names one with `style`
