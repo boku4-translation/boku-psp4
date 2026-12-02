@@ -304,19 +304,24 @@ height = 256
   id = "drum-help"
   sprite = 0
   style = "unit"
-  size = [216, 92]
+  mode = "replace"
+  reason = "English only (D-028.3)."
+  patch = [[12, 8, 80, 23], [16, 50, 72, 65]]
   text = [
-    { text = "Hit the Middle", at = [44, 37], align = "center", size = 13 },
-    { text = "Hit the Rim", at = [44, 80], align = "center", size = 13 },
+    { text = "Hit the Middle", at = [45, 20], align = "center", size = 13 },
+    { text = "Hit the Rim", at = [44, 62], align = "center", size = 13 },
   ]
 
   [[texture.asset]]
   id = "drum-help-small"
   sprite = 1
   style = "unit"
+  mode = "replace"
+  reason = "English only (D-028.3)."
+  patch = [[30, 16, 70, 26], [26, 40, 68, 50], [26, 17, 30, 26]]
   text = [
-    { text = "Hit Middle", at = [47, 33], align = "center", size = 10 },
-    { text = "Hit Rim", at = [47, 58], align = "center", size = 10 },
+    { text = "Hit Middle", at = [47, 24], align = "center", size = 10 },
+    { text = "Hit Rim", at = [46, 48], align = "center", size = 10 },
   ]
 
 [[layout]]
@@ -382,15 +387,6 @@ at = [221, 22]
 to = [211, 22]
 size = [60, 20]
 
-[[layout]]
-file = "map_gz/M_B24001.bin.gz"
-child = [10, 3]
-maps = "TAIK"
-sprite = 0
-at = [148, 88]
-to = [148, 88]
-size = [216, 92]
-
 [[texture]]
 file = "map_gz/M_C08000.bin.gz"
 child = [10, 0]
@@ -409,15 +405,15 @@ width = 256
   id = "quiz-wrong"
   sprite = 1
   style = "stamp"
-  size = [98, 64]
-  text = [{ text = "Wrong!", at = [46, 46], color = "39b5fe" }]
+  size = [72, 70]
+  text = [{ text = "Wrong!", at = [49, 39], align = "center", rotate = 60, color = "39b5fe" }]
 
   [[texture.asset]]
   id = "quiz-correct"
   sprite = 2
   style = "stamp"
-  size = [98, 48]
-  text = [{ text = "Correct!", at = [39, 36], color = "fe6e6e" }]
+  size = [64, 64]
+  text = [{ text = "Correct!", at = [46, 30], align = "center", rotate = 60, color = "fe6e6e" }]
 
 [[layout]]
 file = "map_gz/M_C08000.bin.gz"
@@ -425,7 +421,7 @@ child = [10, 1]
 maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C08102", "C08103", "C08104", "C08105"]
 sprite = 101
 at = [263, 176]
-size = [98, 64]
+size = [72, 70]
 
 [[layout]]
 file = "map_gz/M_C08000.bin.gz"
@@ -433,4 +429,4 @@ child = [10, 1]
 maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C08102", "C08103", "C08104", "C08105"]
 sprite = 102
 at = [268, 182]
-size = [98, 48]
+size = [64, 64]

@@ -656,3 +656,29 @@ form = "eraser"
 sprite = [2, 34]
 at = [224, 58]
 to = [213, 58]
+
+# the Practice / For Keeps box, 28 px wider (asm/sumo.asm): right corners and right edge
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 12]
+at = [147, 51]
+to = [175, 51]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 14]
+at = [147, 107]
+to = [175, 107]
+
+[[layout]]
+file = "kesigomu/kesidata.bin"
+child = [2]
+form = "eraser"
+sprite = [0, 16]
+at = [150, 59]
+to = [178, 59]

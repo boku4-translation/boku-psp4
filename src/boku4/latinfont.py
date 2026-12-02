@@ -300,7 +300,31 @@ def build_twins(cm: dict[str, int], usage: np.ndarray, glyphs: dict[str, Glyph],
             freq[ch] = freq.get(ch, 0) + 1
     rest = sorted((ch for ch in inked if ord(ch) >= 0x7F and freq.get(ch)), key=lambda ch: (-freq[ch], ch))
     chars = sorted(ascii_ + rest[:len(cand) - len(ascii_)])
-    return dict(zip(chars, cand))
+    return _stack_clear(chars, cand, cm, glyphs)
+
+
+def _stack_clear(chars: list[str], cand: list[int], cm: dict[str, int], glyphs: dict[str, Glyph]) -> dict[str, int]:
+    """Twin cells so that no glyph sits directly above or below one whose ink reaches the shared edge:
+    upscaled filtering samples one texel past a sprite's top or bottom, so a descender in the cell above
+    showed as a dash over the glyph below (S12: "j" over "p" in red diary text). Glyphs with ink in their
+    top or bottom row go first; a dialogue cell (outlined, 1 px wider) counts from rows 1 and 14."""
+    row = font.PER_ROW
+    edge = {ch: (bool(glyphs[ch][0][0].any()), bool(glyphs[ch][0][15].any())) for ch in chars}
+    fixed = {c: (bool(glyphs[ch][0][:2].any()), bool(glyphs[ch][0][14:].any())) for ch, c in cm.items()}
+    got: dict[int, tuple[bool, bool]] = {}
+
+    def clash(c: int, top: bool, bottom: bool) -> bool:
+        up, down = got.get(c - row) or fixed.get(c - row), got.get(c + row) or fixed.get(c + row)
+        return bool((up and (up[1] or top)) or (down and (down[0] or bottom)))
+    out: dict[str, int] = {}
+    free = list(cand)
+    for ch in sorted(chars, key=lambda ch: (not any(edge[ch]), chars.index(ch))):
+        top, bottom = edge[ch]
+        c = next((c for c in free if not clash(c, top, bottom)), free[0])
+        free.remove(c)
+        out[ch] = c
+        got[c] = (top, bottom)
+    return dict(sorted(out.items()))
 
 
 def write_twins(tw: dict[str, int], path: Path = TWINS) -> None:

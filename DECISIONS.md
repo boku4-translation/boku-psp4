@@ -220,3 +220,13 @@ The owner's ruling: the sign after the amount in the desk purse's bubble becomes
 
 ## D-027: The catch screen's unit (locked, 2026-12-02)
 The owner's ruling: on the fishing catch screen the Japanese unit after each size goes, and only "cm" stays (`replace`, the use D-018.3 asks a ruling for; textures/en/maps.toml, map-fish-cm). The diary entries' units are not covered (QUESTIONS.md Q42).
+
+## D-028: QUESTIONS.md batch 8 and the S12 gallery review (locked, 2026-12-02)
+The owner took the recommendations on Q39-Q41 and asked for changes before S12 closes.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-028.1 | Drum game labels, bait note, quiz stamps (Q39-Q41) | As drafted. |
+| D-028.2 | Diary entry units (Q42) | English only, as the catch screen (D-027): "cm" and "mm" replace the Japanese units; the time of day keeps its English beside the Japanese. |
+| D-028.3 | Drum game button help (`drum-help`, `drum-help-small`) | English only: the Japanese goes and the English stands where it was. |
+| D-028.4 | Quiz stamps | "Correct!" / "Wrong!" run along the stamp's long side, at its angle. |

@@ -94,7 +94,7 @@ def test_a_patch_repaints_its_rectangle_only():
     # Catches: a one-sign replacement that clears or recolours the rest of its sprite.
     raw, _ = picture(sprites=((0, 0, 64, 40),), h=48)
     text = [{"text": "I", "at": [16, 20], "font": "Dosis", "size": 10, "color": "ff2000", "align": "center"}]
-    a = textures.Asset("p", "replace", 0, 0, None, None, (0, 0), text, None, "", "r", patch=(8, 8, 24, 24))
+    a = textures.Asset("p", "replace", 0, 0, None, None, (0, 0), text, None, "", "r", patch=((8, 8, 24, 24),))
     new = tim2.Picture(textures.apply(raw, textures.Texture("t.bin", [], None, [a], Path("t")))).rgba(0)
     old, rest = tim2.Picture(raw).rgba(0), np.ones((40, 64), bool)
     rest[8:24, 8:24] = False

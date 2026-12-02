@@ -136,6 +136,11 @@ def test_plain_twins_cover_ascii_off_charmap_cells_and_smoothing_keeps_corners_s
     glyphs = latinfont.load_glyphs()
     assert not set(cm.values()) & set(tw.values()) and len(set(tw.values())) == len(tw)
     assert {ch for ch in cm if ord(ch) < 0x7F and glyphs[ch][0].any()} <= set(tw)
+    # Catches: a twin under one whose descender reaches the shared cell edge (a red dash over "p", S12)
+    at = {c: ch for ch, c in tw.items()}
+    for c, ch in at.items():
+        up = at.get(c - 32)
+        assert not (up and (glyphs[up][0][15].any() or glyphs[ch][0][0].any())), (up, ch)
     a = np.zeros((16, 16), int)
     a[2, 2] = a[3, 3] = 255                        # a diagonal step
     a[8, 2] = a[9, 2] = a[9, 3] = 255              # an L: inner corner at (8, 3)

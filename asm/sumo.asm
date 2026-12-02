@@ -80,4 +80,9 @@ sumo_end:
 .org 0x089A7448 :: addiu a1, zero, SU_PLATE2
 .org 0x089A7450 :: addiu a3, zero, SU_PLATE2_W
 
+; eraser sumo, the Practice / For Keeps box (0x089A7DF8): 28 px wider for "For Keeps" (S12, owner review). Its
+; right corners and edge are layout records (textures/en/eraser-sumo.toml).
+.org 0x089A7E0C :: addiu a3, zero, 71 + 28      ; the dark fill's width
+.org 0x089A7E60 :: addiu a2, zero, 64 + 28      ; the top and bottom edges' stretched width
+
 .org sumo_end
