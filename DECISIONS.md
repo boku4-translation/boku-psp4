@@ -217,3 +217,6 @@ The owner's ruling for S13.
 
 ## D-026: The purse's money sign (locked, 2026-12-01)
 The owner's ruling: the sign after the amount in the desk purse's bubble becomes "¥", and it stands directly in front of the number ("¥80"; `asm/purse.asm`).
+
+## D-027: The catch screen's unit (locked, 2026-12-02)
+The owner's ruling: on the fishing catch screen the Japanese unit after each size goes, and only "cm" stays (`replace`, the use D-018.3 asks a ruling for; textures/en/maps.toml, map-fish-cm). The diary entries' units are not covered (QUESTIONS.md Q42).

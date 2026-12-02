@@ -263,3 +263,13 @@ Gallery: `work/textures/en/gallery.html` (local), or play the two sumo games.
 - **Q36. The chocolate box.** "Monster Choco" is added on the open flap. Recommended: keep. Alternative: leave the box as drawn.
 - **Q37. Strip wording.** "Lead / Second / Middle / Vice-Captain / Captain" for the team bouts, "Bug Sumo Contest", "Round 1 / Semis / Final", "Rematch", "Winning Move", "Draw", "Evenly Matched", "1st Match", "Winner". Recommended: as drafted (positions and results as in the menus).
 - **Q38. Labels.** "Match Notes" for the bubble over the Match Record tag (the Japanese uses two different words), "Change Level" for the Weak / Strong switch, "Nudge Your Bug" (as MSUM:004:007), "Stop Watching". Recommended: as drafted.
+
+## Batch 8 (S12 parts 4-5, map-menu pictures and diary entries): open
+
+Gallery: `work/textures/en/gallery.html` (local). The new assets: `map-fish-cm`, `map-fish-bait`, `map-diary-cover`, `drum-*`, `guide-map-base-ok`, `quiz-correct`, `quiz-wrong`, `diary-time`, `diary-unit-cm`, `diary-unit-mm`.
+
+- **Q39. The drum game's labels.** "No Miss", "PTS" over the score units, "Boku's Best (pts)" above the best-score bar, "pt" / "pts" beside the +1...+5 and -1...-5 popups, "Hit the Middle" / "Hit the Rim" (and "Hit Middle" / "Hit Rim" in the small help box). The English is added beside or above the Japanese, which stays. The "Miss!" burst and the "No-Miss Bonus!" bubble are English only, as speech bubbles are (D-022). Recommended: as drafted. Not seen in the game: the drum game could not be started on a test build.
+- **Q40. The fishing bait note.** "Use it as often as you like: only 1 is used up a day", on its own dark row above the Japanese note. Recommended: as drafted.
+- **Q41. The quiz stamps.** "Correct!" (red) and "Wrong!" (blue) beside the tilted Japanese stamps, in the stamp's colour. Seen in the game: "Wrong!". Recommended: keep.
+- **Q42. Diary entries of fish and insects.** The time of day in English beside the Japanese ("Morning", "Noon", "Afternoon", "Evening", "Night"), and "cm" / "mm" after the Japanese unit; the size moved right to make room. Seen in the game (a fish entry). Recommended: keep. Or, like the catch screen (D-027): English only for the diary's units too.
+- **Q43. Closing S12.** Still not seen in the game: the drum game, the bait note, the diary cover in the clothes bag, the first change of clothes, the "Correct!" stamp, the insect entries, a bug-sumo bout, the swap notebook, Match mode's boards, the tournament, Jumbo, the magnifier and the bottle return. **A.** Close S12 now and check these in S17 (recommended: each needs a long play to reach, and the gallery shows each picture). **B.** Keep S12 open until each is seen.

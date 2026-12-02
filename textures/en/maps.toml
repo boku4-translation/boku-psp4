@@ -107,7 +107,9 @@ height = 160
   id = "map-fish-cm"
   sprite = 0
   style = "guide"
-  beside = "cm"
+  mode = "replace"
+  reason = "The catch screen's unit in English only (D-027)."
+  text = [{ text = "cm", at = [2, 13], size = 15 }]
 
   [[texture.asset]]
   id = "map-fish-bait"

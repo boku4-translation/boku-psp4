@@ -4,10 +4,10 @@
 ; Catch screen, drawn by 0x089B2710. Each text is an item of the map's fishing list at a fixed x; the numbers are
 ; sprites (0x089B0F6C, a3 = x; counts by digit). Row 1: name, size / count. Row 2: total, average, biggest.
 CT_ROW1_NUM equ 270
-CT_ROW1_SEP equ 366
+CT_ROW1_SEP equ 340
 CT_TOTAL    equ 16
 CT_AVERAGE  equ 140
-CT_BIGGEST  equ 306
+CT_BIGGEST  equ 282
 
 ; The time of day on a diary entry is one of five cells of a sheet (textures/en/bubbles.toml, diary-time).
 DE_CELL     equ 78              ; cell width (was 32)
