@@ -283,7 +283,7 @@ Review log: `translation/en/review/s14-r1.tsv`.
 - **Q46. "Push Boost".** One bug-sumo call (oshi-kyouka) has no on-screen strip; drafted as "Push Boost", like the strip "Footing Boost". Recommended: keep.
 - **Q47. Theme song (mv01, mv03).** Whisper's lyric words are guesses in places (the chorus, the bridge); those cues carry `# UNSURE` in `movies.tsv`. Recommended: a listen together with the overlay check at the S14 exit (D-037), then fix the English.
 
-## Batch 10 (S14 part 8, the movie watch): open
+## Batch 10 (S14 part 8, the movie watch): Q48 answered (D-040.2), Q49 open
 
 How to watch a movie with the overlay and sound: in `boku-psp4/`, `uv run boku4 movie-sheets --watch --movies mv03` (or `mv01`) opens PPSSPP and plays it (without `--watch` it also takes the screenshots, which makes the sound stutter); the per-second sheets are in `work/movies/en/<movie>/sheet.png`.
 

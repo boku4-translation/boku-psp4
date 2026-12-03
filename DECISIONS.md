@@ -326,3 +326,4 @@ The owner watched mv03 with the overlay (S14 part 8): the subtitles look right a
 | # | Topic | Ruling |
 |---|---|---|
 | D-040.1 | The bus stop sign in the establishing shot (mv03 opening, mv01 close) | Gets a caption of what it mainly says (the stop's name and where the bus goes), as a `sign` cue: white at the top, apart from speech (bottom) and lyrics (yellow, top). The burned-in sign stays (D-007.4). |
+| D-040.2 | Lyrics over the scrolling credits in mv03 (Q48) | Kept as is: no band behind lyric cues; they overlap only while a credit passes the top rows. |
