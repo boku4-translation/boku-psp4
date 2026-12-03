@@ -269,3 +269,10 @@ The owner's ruling at the start of S13 task 4 (`map_gz/M_I*` stills). D-032 appl
 | D-033.1 | The production credit (I37) | The Japanese credit stays untouched; an English line goes under it: "Produced and copyrighted by Sony Computer Entertainment Inc." (company name exact, nothing added). |
 | D-033.2 | The Rubber-Monster poster (I31) | Only the headline gets English; the 30 small names stay as drawn (the game names them in the Rubber-Monster list). |
 | D-033.3 | The door sign (I27) | The English goes on the door beside the paper, in the sign's red marker; the Japanese stays fully visible. |
+
+## D-034: 3D sea signs (locked, 2026-12-03)
+The owner's ruling at the start of S13 task 5 (`3dmap_gz/W*.arc`).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-034.1 | How | The sea signs are tiny textures (32-128 px) filled with lettering, so the English goes **over** the Japanese at the same size, keeping each sign's paint, colours and board (an exception to D-032.1's "beside first"). The 32 px signs get one or two short words. |

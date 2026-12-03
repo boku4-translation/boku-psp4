@@ -20,7 +20,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | J1 | M2 | Joke and wordplay review of the whole English (D-010) | done; 386 items reviewed, 15 weak jokes fixed and 43 joke names locked (D-017); tag j1-done |
 | T2 | M2 | Test trim | done; cosmic-ray per-test kills (tools/mutation_kills.py): 5,593 of 7,856 covered mutants killed, 0 of 42 tests redundant, none deleted |
 | S12 | M3 Textures | Texture pipeline, menus, title | done (2026-12-02); unseen screens moved to S17 (D-028.5) |
-| S13 | M3 | Diaries, map textures, photos | in progress (parts 1-2: diary done; part 3: fish dish cards done; part 4: map backgrounds done; part 5: cutscene stills done) |
+| S13 | M3 | Diaries, map textures, photos | in progress (parts 1-2: diary done; part 3: fish dish cards done; part 4: map backgrounds done; part 5: cutscene stills done; part 6: 3D sea signs done) |
 | T3 | M3 | Test trim | todo |
 | S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | todo |
 | S15 | M5 Patcher | Patcher core, payload audit | todo |

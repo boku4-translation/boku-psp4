@@ -992,6 +992,7 @@ class Editor:
                 new = _reduce(cols[need], cnt[need] * (cols[need][:, 3] + 16.0), len(spare)) if need.any() else cols[:0]
                 for slot, c in zip(spare, new):
                     pal[slot] = c
+                pal = self.pic.representable(pal)          # a 16-bit CLUT stores 5551
                 live = live + spare[:len(new)]
             self.clut[self.pic.clut_order(p)] = pal
             lut = np.array(live)

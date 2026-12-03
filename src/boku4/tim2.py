@@ -31,6 +31,19 @@ class Sprite:
     cpsm: int             # GE CLUT format: 3 = 8888
 
 
+def unpack5551(v: np.ndarray) -> np.ndarray:
+    """16-bit CLUT entries (R in the low 5 bits, then G, B, and A in bit 15) as (n, 4) RGBA8."""
+    v = v.astype(np.uint16)
+    c = np.stack([v & 31, v >> 5 & 31, v >> 10 & 31], 1).astype(np.uint8)
+    return np.concatenate([c << 3 | c >> 2, np.where(v >> 15, 255, 0).astype(np.uint8)[:, None]], 1)
+
+
+def pack5551(c: np.ndarray) -> np.ndarray:
+    """(n, 4) RGBA8 as 16-bit CLUT entries; exact for colours `unpack5551` made."""
+    c = c.astype(np.uint16)
+    return ((c[:, 0] >> 3) | (c[:, 1] >> 3) << 5 | (c[:, 2] >> 3) << 10 | (c[:, 3] >= 128) << 15).astype("<u2")
+
+
 def swizzle(lin: np.ndarray) -> bytes:
     h, wb = lin.shape
     out = []
@@ -61,8 +74,9 @@ class Picture:
          self.clut_type, self.img_type, self.w, self.h) = struct.unpack_from("<IIIHHBBBBHH", raw, PIC)
         if self.img_type not in (4, 5) or self.mips > 1:   # 0 = 1 level
             raise ValueError(f"image type {self.img_type}, {self.mips} mip levels: not supported")
-        if self.clut_type & 0x7F != 3:
-            raise ValueError(f"CLUT type {self.clut_type:#x}: not 32-bit")
+        if self.clut_type & 0x7F not in (1, 3):
+            raise ValueError(f"CLUT type {self.clut_type:#x}: not 16 or 32-bit")
+        self.clut_bytes = 2 if self.clut_type & 0x7F == 1 else 4
         self.bpp = 4 if self.img_type == 4 else 8
         self.stride = self.w * self.bpp // 8
         self.img_at = PIC + self.hdr_size
@@ -76,7 +90,14 @@ class Picture:
         lin = (unswizzle(data, self.stride, self.h) if self.swizzled
                else np.frombuffer(data, np.uint8).reshape(self.h, self.stride))
         self.index = (np.stack([lin & 15, lin >> 4], 2).reshape(self.h, self.w) if self.bpp == 4 else lin.copy())
-        self.clut = np.frombuffer(raw, np.uint8, self.colours * 4, self.clut_at).reshape(-1, 4).copy()
+        if self.clut_bytes == 2:
+            self.clut = unpack5551(np.frombuffer(raw, "<u2", self.colours, self.clut_at))
+        else:
+            self.clut = np.frombuffer(raw, np.uint8, self.colours * 4, self.clut_at).reshape(-1, 4).copy()
+
+    def representable(self, colours: np.ndarray) -> np.ndarray:
+        """RGBA8 colours as the CLUT will store them (16-bit CLUTs round to 5551)."""
+        return unpack5551(pack5551(colours)) if self.clut_bytes == 2 else colours
 
     @property
     def sprite_stride(self) -> int:
@@ -136,7 +157,8 @@ class Picture:
         idx = index.astype(np.uint8)
         lin = (idx[:, 0::2] | idx[:, 1::2] << 4) if self.bpp == 4 else idx
         data = swizzle(lin) if self.swizzled else lin.tobytes()
-        clut_raw = (self.clut if clut is None else clut).astype(np.uint8).tobytes()
+        c = (self.clut if clut is None else clut).astype(np.uint8)
+        clut_raw = pack5551(c).tobytes() if self.clut_bytes == 2 else c.tobytes()
         head = bytearray(self.raw[:self.img_at])
         grow = len(data) - self.img_size
         if grow:
@@ -155,7 +177,7 @@ def fold(raw: bytes) -> bytes:
     only. The game takes the picture's format from the GsTex0 word and each sprite's palette from the BUV table."""
     p = Picture(raw)
     half = p.h // 2
-    if p.bpp != 4 or p.palettes != 1 or not p.swizzled or p.h % 16 or not p.sprites:
+    if p.bpp != 4 or p.palettes != 1 or not p.swizzled or p.h % 16 or not p.sprites or p.clut_bytes != 4:
         raise ValueError("only a swizzled 4 bpp picture with one palette and a sprite table can be folded")
     data = swizzle(p.index[:half] | p.index[half:] << 4)
     i = np.arange(256)

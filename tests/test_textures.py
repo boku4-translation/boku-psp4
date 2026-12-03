@@ -55,6 +55,26 @@ def test_a_buw_sprite_table_is_read_and_written_at_its_own_stride():
     assert out.sprites == moved and out.raw[0x48 + 12:0x48 + 14] == bytes([0, 0xFF])
 
 
+def test_a_16_bit_clut_round_trips_and_stores_new_colours_as_5551():
+    # Catches: the 3D sea textures' 16-bit CLUTs (type 0x01/0x81) decoded with the wrong bit order or alpha, a
+    # re-encode that is not byte-identical, or an overlay colour that changes when the CLUT packs it to 5551.
+    raw, index = picture()
+    hdr = struct.unpack_from("<H", raw, 0x1C)[0]
+    ramp = np.array([i | (31 - i) << 5 | (i * 2 % 32) << 10 | (i >= 8) << 15 for i in range(16)], "<u2")
+    head = bytearray(raw[:0x10 + hdr])
+    head[0x10 + 0x12] = 0x81
+    struct.pack_into("<II", head, 0x10, struct.unpack_from("<I", raw, 0x10)[0] - 32, 32)
+    raw16 = bytes(head) + raw[0x10 + hdr:-64] + ramp.tobytes()
+    pic = tim2.Picture(raw16)
+    assert pic.clut[3].tolist() == [3 << 3 | 3 >> 2, 28 << 3 | 28 >> 2, 6 << 3 | 6 >> 2, 0]
+    assert pic.clut[9, 3] == 255 and pic.encode(pic.index) == raw16
+    ed = textures.Editor(pic, spec())
+    ed.run()
+    new = tim2.Picture(ed.flat)
+    assert (new.clut == pic.representable(new.clut)).all()
+    assert (new.rgba(0, ed.index) == tim2.Picture(new.encode(ed.index)).rgba(0, ed.index)).all()
+
+
 def test_overlay_keeps_every_pixel_outside_it():
     # Catches: an overlay that changes the Japanese (palette entry reuse, a bad move), and the layout faults
     # the build must refuse: ink past the rectangle, a sprite grown over its neighbour.

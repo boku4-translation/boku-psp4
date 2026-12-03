@@ -5,7 +5,7 @@ Code: `src/boku4/tim2.py` (codec), `src/boku4/textures.py` (overlays). Triage an
 ## Picture files
 - One picture per PIM2 or TIM2 file: 16-byte file header, picture header at +0x10 (u32 total, CLUT size, image size; u16 header size, colours; u8 format, mip levels, CLUT type, image type; u16 width, height). Mip levels 0 and 1 both mean one level. Pixels follow the header, then the palettes.
 - Image type 4 = 4 bpp (low nibble first), 5 = 8 bpp. **PIM2 is swizzled** (16-byte x 8-row blocks; a height that is no multiple of 8 ends in shorter blocks, as `sysdata.bin[18]`, 256x162), **TIM2 is linear**.
-- CLUT type & 0x7F = 3: 32-bit RGBA. All UI and diary textures use it. Type 1 (16-bit) is in the 3D sea, insect and fish model textures, type 0 images in `photo_img` and `mochimono`: not decoded yet (S13 if the 3D sea signs need it).
+- CLUT type & 0x7F = 3: 32-bit RGBA. All UI and diary textures use it. Type 1 (16-bit) is in the 3D sea, insect and fish model textures: RGBA 5551, R in the low 5 bits, A in bit 15 (decoded S13; `tim2` expands to RGBA8 and packs back exactly, new overlay colours are rounded to 5551; all 1216 `3dmap_gz` pictures round-trip byte-identically). Type 0 images in `photo_img` and `mochimono`: not decoded yet.
 - Round trip: every 32-bit picture on the disc re-encodes byte for byte.
 - A texture with several palettes (fish dishes, medals) only looked undecodable in S05: each BUV sprite names its palette.
 
