@@ -56,7 +56,7 @@ child = [6]
   sprite = 1
   note = "On the tiled wall above the awning, along its slope (owner review); both Japanese names stay."
   text = [
-    { text = "Station Front Shop  NANOHANA", at = [190, 17], font = "Dosis", size = 9.5, weight = 800, color = "f8e050", align = "center", outline = 1, outline_color = "b0302ce0", rotate = -5 }
+    { text = "Station Front Shop  NANOHANA", at = [190, 17], font = "Dosis", size = 9.5, weight = 800, color = "f8e050", align = "center", outline = 1, outline_color = "b0302ce0", rotate = -3 }
   ]
 
 [[texture]]
