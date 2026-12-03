@@ -276,3 +276,11 @@ The owner's ruling at the start of S13 task 5 (`3dmap_gz/W*.arc`).
 | # | Topic | Ruling |
 |---|---|---|
 | D-034.1 | How | The sea signs are tiny textures (32-128 px) filled with lettering, so the English goes **over** the Japanese at the same size, keeping each sign's paint, colours and board (an exception to D-032.1's "beside first"). The 32 px signs get one or two short words. |
+
+## D-035: PSP menu pictures (locked, 2026-12-03)
+The owner's ruling at S13 task 6 (`PSP_GAME/PIC0.PNG`, `ICON0.PNG`).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-035.1 | PIC0 | The 6-line Japanese blurb is replaced by an English blurb in the same white rounded lettering; the Japanese logo stays (as D-001.5). |
+| D-035.2 | ICON0 | Stays as it is: the logo is the game's identity and the icon is tiny. |

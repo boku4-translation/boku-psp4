@@ -1,0 +1,12 @@
+# PSP menu pictures (S13 task 6, D-035): PSP_GAME/PIC0.PNG on the ISO. The Japanese blurb above the logo is
+# replaced by the English blurb in the same white rounded lettering; the Japanese logo stays (D-035.1).
+# ICON0.PNG stays as it is (D-035.2).
+
+[[png]]
+id = "pic0-blurb"
+file = "PSP_GAME/PIC0.PNG"
+note = "The back-of-box blurb (D-035.1): Series 0 = the first bullet train; the 'one disc' is the UMD."
+clear = [[0, 0, 280, 98], [280, 0, 310, 90]]
+text = [
+  { text = "Hop on a Series 0 bullet train and\nGO to the summer of 1985!\nBeetles, stag beetles, hero erasers,\ntreasure hunts, Bon dances, and a first crush...?\nWe packed it all onto this one disc.\nPlay your heart out across the five islands\nand three seas of the Seto Inland Sea!", at = [155, 19], font = "Nunito", size = 10.5, weight = 800, lead = 12.3, color = "ffffff", align = "center", outline = 1.2, outline_color = "2a2a2a" },
+]

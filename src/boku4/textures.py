@@ -1116,6 +1116,58 @@ def read(tex: Texture, disc: Path | None = None) -> bytes:
     return got[0]
 
 
+# ---------------------------------------------------------------- PNG files on the ISO (PIC0, D-035)
+
+PNG_KEYS = {"id", "file", "clear", "text", "note"}
+
+
+def png_specs(lang: str) -> list[dict]:
+    """The `[[png]]` tables of the spec files: an ISO PNG (`file`, e.g. PSP_GAME/PIC0.PNG), rectangles made
+    transparent (`clear`), and text drawn over it."""
+    out = []
+    for path in sorted((ROOT / lang).glob("*.toml")):
+        for p in tomllib.loads(path.read_text(encoding="utf-8")).get("png", []):
+            if bad := set(p) - PNG_KEYS:
+                raise SpecError(f"{path.name}: {p.get('id', '?')}: unknown png keys {sorted(bad)}")
+            for t in p.get("text", []):
+                if bad := set(t) - TEXT_KEYS:
+                    raise SpecError(f"{path.name}: {p['id']}: unknown text keys {sorted(bad)}")
+            out.append(p)
+    return out
+
+
+def render_png(p: dict, raw: bytes) -> bytes:
+    """The ISO PNG `raw` with the spec's rectangles cleared and its text drawn over (RGBA, same size)."""
+    import io
+    im = Image.open(io.BytesIO(raw))
+    mode = im.mode
+    orig = np.asarray(im.convert("RGBA"))
+    img = orig.astype(np.float32) / 255
+    h, w = img.shape[:2]
+    changed = np.zeros((h, w), bool)
+    for x0, y0, x1, y1 in p.get("clear", []):
+        img[y0:y1, x0:x1] = 0
+        changed[y0:y1, x0:x1] = True
+    pb = img.copy()
+    pb[..., :3] *= img[..., 3:]
+    for t in p.get("text", []):
+        ov = draw_text(t, w, h)
+        pb = ov + pb * (1 - ov[..., 3:])
+        changed |= ov[..., 3] > 0
+    al = pb[..., 3:]
+    rgb = np.where(al > 0, pb[..., :3] / np.maximum(al, 1e-6), 0)
+    new = np.rint(np.clip(np.concatenate([rgb, al], 2), 0, 1) * 255).astype(np.uint8)
+    out = Image.fromarray(np.where(changed[..., None], new, orig), "RGBA")      # untouched pixels exactly as they were
+    buf = io.BytesIO()
+    (out if mode == "RGBA" else out.convert(mode)).save(buf, "PNG", optimize=True)
+    return buf.getvalue()
+
+
+def png_replacements(lang: str, read) -> dict[str, bytes]:
+    """{ISO path: new PNG}. `read(path)` gives the original file from the source ISO."""
+    return {p["file"]: render_png(p, read(p["file"])) for p in png_specs(lang)}
+
+
 def replacements(lang: str, original, current, level: int = 9) -> dict[str, bytes]:
     """{cdimg path: new bytes}. `original(path)` reads a disc file, `current(path)` the file as built so far."""
     out: dict[str, bytes] = {}
@@ -1187,6 +1239,16 @@ def check(lang: str, log=print, only: str | None = None) -> tuple[int, int]:
         except (SpecError, ValueError) as e:
             bad += 1
             log(f"ERROR {t.name}: {e}")
+    for p in png_specs(lang):
+        if only and only not in p["id"] and only not in p["file"]:
+            continue
+        n += 1
+        try:
+            render_png(p, (config.DISC / "iso" / p["file"]).read_bytes())
+            log(f"ok    {p['file']}: {len(p.get('text', []))} texts")
+        except (SpecError, ValueError, OSError) as e:
+            bad += 1
+            log(f"ERROR {p['file']}: {e}")
     return n, bad
 
 
@@ -1224,6 +1286,18 @@ def gallery(lang: str, out: Path | None = None, log=print, only: str | None = No
             eng = " / ".join(html.escape(x["text"]).replace("\n", " ") for x in a.texts)
             rows.append(f"<tr><td><b>{html.escape(a.id)}</b><br>{html.escape(t.name)}<br>&ldquo;{eng}&rdquo;"
                         f"<br><i>{html.escape(a.note)}</i></td>{''.join(cells)}{game}</tr>")
+    import io
+    for p in png_specs(lang):
+        if only and only not in p["id"] and only not in p["file"]:
+            continue
+        raw = (config.DISC / "iso" / p["file"]).read_bytes()
+        cells = []
+        for tag, b in (("before", raw), ("after", render_png(p, raw))):
+            _view(np.asarray(Image.open(io.BytesIO(b)).convert("RGBA")), 2).save(out / f"{p['id']}-{tag}.png")
+            cells.append(f'<td><img src="{p["id"]}-{tag}.png"><br>{tag} (x2)</td>')
+        eng = " / ".join(html.escape(x["text"]).replace("\n", " ") for x in p.get("text", []))
+        rows.append(f"<tr><td><b>{html.escape(p['id'])}</b><br>{html.escape(p['file'])}<br>&ldquo;{eng}&rdquo;"
+                    f"<br><i>{html.escape(p.get('note', ''))}</i></td>{''.join(cells)}<td></td></tr>")
     page = out / (f"gallery-{re.sub(r'[^A-Za-z0-9_-]', '_', only)}.html" if only else "gallery.html")
     page.write_text("<!doctype html><meta charset='utf-8'><title>Texture gallery (local only)</title>"
                     "<style>body{font:14px sans-serif;background:#222;color:#eee}td{padding:8px;vertical-align:top;"

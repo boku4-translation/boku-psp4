@@ -88,6 +88,21 @@ def test_grime_and_light_touch_only_the_overlay_and_repeat_exactly():
     assert lit[8, 5, 0] < lit[8, 10, 0] and (lit[..., :3] <= lit[..., 3:] + 1e-6).all()
 
 
+def test_an_iso_png_keeps_its_size_mode_and_pixels_outside_the_cleared_box():
+    # Catches: PIC0 (D-035.1) rewritten at another size or colour mode (the XMB would reject it), or the kept
+    # logo touched by the blurb's clearing.
+    import io
+    src = Image.fromarray(np.random.default_rng(1).integers(0, 256, (40, 60, 4), np.uint8), "RGBA")
+    buf = io.BytesIO()
+    src.save(buf, "PNG")
+    out = Image.open(io.BytesIO(textures.render_png({"clear": [[0, 0, 60, 20]], "text": [
+        {"text": "Hi", "at": [30, 14], "font": "Dosis", "size": 10, "color": "ffffff", "align": "center"}]},
+        buf.getvalue())))
+    a = np.asarray(out)
+    assert out.size == (60, 40) and out.mode == "RGBA"
+    assert (a[22:] == np.asarray(src)[22:]).all() and a[0, 0, 3] == 0 and a[5:16, 20:40, 3].max() > 0
+
+
 def test_overlay_keeps_every_pixel_outside_it():
     # Catches: an overlay that changes the Japanese (palette entry reuse, a bad move), and the layout faults
     # the build must refuse: ink past the rectangle, a sprite grown over its neighbour.

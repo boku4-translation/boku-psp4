@@ -172,7 +172,7 @@ child = [4, 82]
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
   grime = 0.7
   text = [
-    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
+    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [11.5, 36], size = 10, color = "ece6d8", stretch = 0.74, rotate = -90, outline = 0.6, outline_color = "20140c", plate = [0, 7, 31, 64], plate_color = "7c5a44", plate_radius = 0 }
   ]
 
 [[texture]]
@@ -184,7 +184,7 @@ child = [4, 81]
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
   grime = 0.7
   text = [
-    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
+    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [11.5, 36], size = 10, color = "ece6d8", stretch = 0.74, rotate = -90, outline = 0.6, outline_color = "20140c", plate = [0, 7, 31, 64], plate_color = "7c5a44", plate_radius = 0 }
   ]
 
 [[texture]]
@@ -196,7 +196,7 @@ child = [4, 82]
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
   grime = 0.7
   text = [
-    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
+    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [11.5, 36], size = 10, color = "ece6d8", stretch = 0.74, rotate = -90, outline = 0.6, outline_color = "20140c", plate = [0, 7, 31, 64], plate_color = "7c5a44", plate_radius = 0 }
   ]
 
 [[texture]]
@@ -208,7 +208,7 @@ child = [4, 81]
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
   grime = 0.7
   text = [
-    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
+    { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [11.5, 36], size = 10, color = "ece6d8", stretch = 0.74, rotate = -90, outline = 0.6, outline_color = "20140c", plate = [0, 7, 31, 64], plate_color = "7c5a44", plate_radius = 0 }
   ]
 
 [[texture]]

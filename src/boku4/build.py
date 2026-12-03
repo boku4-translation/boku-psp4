@@ -152,6 +152,9 @@ def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: b
                                         lambda p: replaced.get(p) or original(by_path[p]), level)
             replaced.update(new)
             log(f"textures: {len(new)} files with overlays")
+            pngs = textures.png_replacements(textures_lang, lambda p: image.read_file(image.find(p)))
+            extra.update(pngs)
+            log(f"textures: {len(pngs)} ISO pictures ({', '.join(sorted(pngs)) or 'none'})")
 
         with open(img_tmp, "wb") as out:
             dfi.pack(index, out, lambda f: replaced.get(f.path) or original(f))
