@@ -92,6 +92,7 @@ Missed by the S05 hunts, found when the owner met the untranslated shop in play.
 - **Formats.** See [textures.md](textures.md) (codec, sprite table, draw calls).
 - **Diaries are stored twice.** Each of the 502 diary images exists in `diary_img/` and again, byte for byte, as a gzip member of `diary_n.bin` (271) or `diary_dfi.bin` (231). Patch both copies unless S13 finds which one the game reads.
 - **Map backgrounds** (slot 6) are texture atlases with time-of-day variants. Sizes are fixed, and each variant needs the same edit.
+  - **S13 survey (A-H, 510 files, 494 unique pictures, BUW tables decoded):** each scene's first variant and the 148 variants with their own layout, at about game size. The variants relight the same pieces; none adds a sign. Under the fansub standard (D-032.4) 11 signs get English (`textures/en/backgrounds.toml`): the G07 door hint, Yoshida's board, its game posters (B05, B07) and croquette board, the post office (B17), the Aoike welcome board and the road's "slow" (D02), the Far Beach board (E11), Kazenoura Shipping (C09), the toothbrushing calendar (A08) and the stairs note (A10). Each sign is in every lighting variant of its scene; matching by normalised cross-correlation (S13 scratch) found the piece in each (a few move to another sprite at night). Night copies of the shop posters are left (too dark to read). What stays as drawn is listed at the top of `backgrounds.toml`.
 
 | Tier | Images with Japanese | What |
 |---|---|---|

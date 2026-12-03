@@ -250,3 +250,13 @@ The owner's ruling after the part 1 review: the English on the drawings (D-025.1
 
 ## D-031: Fish dish card names drawn over the Japanese (locked, 2026-12-03)
 The owner's ruling after the S13 part 3 review: the English dish names under the Japanese (size 9, in the white band) were too small. The English is drawn **over** the Japanese dish name, larger (size 13), on a soft semi-transparent white plate, so the Japanese shows faintly through. An exception to "English beside the Japanese" for these 29 cards only (`textures/en/dishes.toml`). ffd16 is shortened to "Striped beakfish in Japanese gravy" to fit one line.
+
+## D-032: Map signs (locked, 2026-12-03)
+The owner's ruling at the start of S13 task 3 (field map backgrounds).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-032.1 | How | Keep as much of each original sign visible as possible. English beside the Japanese where the piece has room; **over** the Japanese only when it really has to be. |
+| D-032.2 | Whether | Weigh each sign: one the player does not need (a name the dialogue already gives, decoration) may stay untranslated, with the reason in its spec (`skip`). |
+| D-032.3 | Tiny lettering | Only lettering a player can read at game size is translated (price tags, packaging, small posters are skipped), as D-029. |
+| D-032.4 | The fansub standard (owner, 2026-12-03) | Follow good typesetting fansubs: any sign a Japanese player can read and gets information or flavour from gets English, even when the dialogue also gives the name (shop and place names, notices, posters with content, road markings). Skipped: lettering too small or blurred to read, packaging, spines, shelf labels. Placement as D-032.1. The list: Yoshida's shop front, its game and croquette posters, the post office, the island welcome board, the road's "slow", the beach board, the ferry company board, the toothbrushing calendar, the stairs note, the G07 door hint. |
