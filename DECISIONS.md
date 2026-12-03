@@ -239,3 +239,11 @@ The owner's ruling at the start of S13, on the two questions D-025 left open.
 |---|---|---|
 | D-029.1 | Tiny lettering in the line art (nik_056, 061, 282, 284) | `skip`: decorative, the picture reads without it. |
 | D-029.2 | Developer placeholder pages (nik_222, 223, 224) | `skip`: placeholders, probably never shown. |
+
+## D-030: The drawings' English goes under the picture (locked, 2026-12-02)
+The owner's ruling after the part 1 review: the English on the drawings (D-025.1) was too small to read. The translation of each drawing's own words is written **under the picture as a caption line**, in quotation marks ("Monkey? Bunny? Crocodile?"), in a rough pencil font in grey. The drawing and its Japanese stay untouched. How the line is drawn (a taller picture, or the game's caption text) follows from an in-game test.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-030.1 | How (owner, 2026-12-03, after the PPSSPP tests) | The game's own caption: a second line `{color}"..."{/color}` after Boku's red sentence, drawn pencil grey (`asm/pencil.asm`), in the game's font. A taller picture does not work (the diary draws only the original rows). Quotation marks kept. The 10 free drawings with no caption get the grey line alone in their empty slot. |
+| D-030.2 | Day headers | Darker: pencil grey 606060 (owner, 2026-12-02). |

@@ -55,6 +55,29 @@ def test_ofs3_splice_remaps_offsets_names_and_total():
     assert new.total - arc.total == new.entries[1].offset - arc.entries[1].offset > 0
 
 
+def test_ofs3_fill_appends_empty_entries_without_moving_children():
+    # Catches: filling an empty entry (D-030, the free drawings' captions) moving or overwriting another child,
+    # a stale `total`, a misaligned new child, or a fill combined with a grown child losing either edit.
+    kids = [b"A" * 20, b"", b"C" * 7]
+    body = bytearray(32)                       # count + 3 entries of 8 bytes, padded to 16
+    offs = []
+    for c in kids:
+        offs.append(len(body) if c else 0)
+        body += c + bytes(-len(c) % 16)
+    struct.pack_into("<I", body, 0, 3)
+    for i, c in enumerate(kids):
+        struct.pack_into("<II", body, 4 + i * 8, offs[i], len(c))
+    arc = Ofs3(b"OFS3" + struct.pack("<IBBHI", 16, 0, 0, 16, len(body)) + bytes(body))
+
+    new = Ofs3(arc.rewrite({1: b"filled"}))
+    assert [new.child(i) for i in range(3)] == [kids[0], b"filled", kids[2]]
+    assert [new.entries[i].offset for i in (0, 2)] == [arc.entries[i].offset for i in (0, 2)]
+    assert new.entries[1].offset % 16 == 0 and len(new.raw) == BASE + new.total
+
+    both = Ofs3(arc.rewrite({0: b"X" * 40, 1: b"filled"}))
+    assert [both.child(i) for i in range(3)] == [b"X" * 40, b"filled", kids[2]]
+
+
 def _dfi(entries: list[tuple[int, int, str, int, int]]) -> bytes:
     """Index bytes from (is_dir, link, name, sector, size) entries, root first."""
     names = b""

@@ -27,7 +27,7 @@ H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
 | plain text | wrapped and paged automatically to the English box (`vwf.wrap`, research/renderer.md) |
 | ` // ` (space, two slashes, space) | force a new page |
 | `{n}` | force a new row (lists, letters) |
-| `{color}`...`{/color}` | the second text colour |
+| `{color}`...`{/color}` | the second text colour: pencil grey in horizontal text (`asm/pencil.asm`); used for the words written in a diary drawing (D-030) |
 | `{num:5E}` | a number the game fills in (here from variable 0x5E, up to 3 digits); keep the same tag where the number goes |
 | `{G:hex}` | a raw glyph cell (rare: a symbol we keep from the Japanese font) |
 | `{X:hex}` | any other control word, kept as is |
@@ -36,6 +36,9 @@ H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
 The effect tags and what each one does: [research/text-effects.md](../research/text-effects.md). Every effect in the Japanese line must appear in the English line, or the row needs a `# EFFECT` note saying why (lint checks this).
 
 Page timing is automatic. In voiced (auto-advancing) lines every English page stays up at least 1 s plus about 20 characters a second, even past the end of the voice clip, and a button press still turns the page (`asm/pagetime.asm`).
+
+## Empty slots
+A few diary drawings have no caption at all: their DIAC child is empty (size 0), so `extract` lists no Japanese for them. A row may still give such an id English (`systext.blank_slots`, only for the surfaces in `systext.FILLABLE`); it needs a status and a `# NOTE` or `# EFFECT` saying why, and the build appends the string to the archive without moving any other child.
 
 ## Choices
 A choice list is one text shown by the choice command (research/event-bytecode.md, "Choices"): its `{n}`-separated rows are the prompt rows, if any, then one row per option. The game takes the number of options and the box from a fixed preset, so **keep the exact row count and the option order**. `lint` checks the row count.

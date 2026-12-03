@@ -499,8 +499,9 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                     log=print) -> dict[str, str]:
     """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
     rows = [r for r in load(lang) if r.text or r.speaker]
+    fills = [r for r in rows if r.id not in ja.group and r.id in systext.blank_slots()]   # empty children (D-030)
     for r in rows:
-        if r.id not in ja.group:
+        if r.id not in ja.group and r not in fills:
             raise ValueError(f"{r.file}:{r.line}: unknown id {r.id}")
     by_group, override = split_overrides(rows, ja)
     out: dict[str, str] = {}
@@ -523,6 +524,8 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                 out[i] = dialogue
     for i, r in override.items():
         out[i] = sysnote(r, i) if ja.unwrapped(i) else vwf.notation(layout.words(r))
+    for r in fills:
+        out[r.id] = vwf.notation(system_words(r, layout))
     if fill == "id":
         for g, ids in ja.members.items():
             if g in by_group:

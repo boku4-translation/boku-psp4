@@ -146,6 +146,10 @@ class Ofs3:
         """Return the archive with children replaced ({entry index: new bytes})."""
         if not replacements:
             return self.raw
+        fills = {i: d for i, d in replacements.items() if self.entries[i].size == 0}
+        if fills:
+            rest = {i: d for i, d in replacements.items() if i not in fills}
+            return Ofs3(self.rewrite(rest) if rest else self.raw)._fill(fills)
         align = self.alignment
         spans = sorted((e.offset, e.offset + e.size) for e in self.entries if e.size)
         # (start, old_end, new bytes) for each replaced child, in disc order
@@ -190,4 +194,21 @@ class Ofs3:
             if self.named:
                 struct.pack_into("<I", out, off + 8, new_pos(e.name_offset))
         struct.pack_into("<I", out, 12, new_pos(self.total))
+        return bytes(out)
+
+    def _fill(self, fills: dict[int, bytes]) -> bytes:
+        """Give empty entries (size 0) data: appended after the last child, aligned, so no other child moves
+        (S13, D-030: captions of the diary's free drawings). Only for unnamed archives that end at `total`."""
+        if self.named or len(self.raw) != BASE + self.total:
+            raise ValueError("can only fill empty entries of an unnamed archive that ends at its data")
+        align = self.alignment
+        out = bytearray(self.raw)
+        for i in sorted(fills):
+            data = fills[i]
+            if self.entries[i].size or not data:
+                raise ValueError(f"entry {i}: not an empty entry, or no data to fill it with")
+            pos = len(out) - BASE
+            struct.pack_into("<II", out, 20 + i * 8, pos, len(data))
+            out += data + bytes(-len(data) % align)
+        struct.pack_into("<I", out, 12, len(out) - BASE)
         return bytes(out)

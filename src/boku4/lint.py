@@ -114,6 +114,21 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             rep.err(f"{w}: duplicate id")
             continue
         seen.add(r.id)
+        if r.id not in ja.group and r.id in systext.blank_slots():
+            # an empty child the English fills (D-030): no Japanese to compare, so it must say why it exists
+            if translation.load_status(lang).get(r.id) not in translation.STATUSES:
+                rep.err(f"{w}: status missing (status.tsv)")
+            if not {k for k, _ in r.comments} & {"NOTE", "EFFECT"}:
+                rep.err(f"{w}: fills an empty slot: needs a # NOTE or # EFFECT saying why")
+            try:
+                for m in translation.system_fit(r, layout)[1]:
+                    rep.err(f"{w}: {m}")
+            except ValueError as e:
+                rep.err(f"{w}: {e}")
+            stats["translated"] += 1
+            stats["fills"] += 1
+            stats["unsure"] += "UNSURE" in {k for k, _ in r.comments}
+            continue
         if r.id not in ja.group:
             rep.err(f"{w}: unknown id (not in work/text/ja.tsv)")
             continue

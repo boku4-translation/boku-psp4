@@ -83,7 +83,8 @@ DIAC:070:000		I met Kimiko in the sea. Kimiko is a turtle.
 DIAC:071:000		Manga Big Sis is a funny person.
 DIAC:072:000		I wrote down something important.
 DIAC:073:000		I found a secret passage.
-DIAC:074:000		What was that dog's name again?
+DIAC:074:000		What was that dog's name again?{n}{color}"Monkey? Bunny? Crocodile?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_074).
 DIAC:075:000		I went to Yoshida's.
 DIAC:077:000		I met Princess Tomoko.
 DIAC:078:000		I met Mame.
@@ -91,13 +92,15 @@ DIAC:079:000		I rode a boat for the first time. There was a dog.
 DIAC:080:000		I asked for a fish dish for the first time.
 DIAC:081:000		We took a bath together.
 DIAC:082:000		I took a bath with Taiyo.
-DIAC:083:000		I helped with the evening prayers.
+DIAC:083:000		I helped with the evening prayers.{n}{color}"Ding"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_083).
 # NOTE otsutome, the evening prayers at the family altar (glossary)
 DIAC:084:000		I got pocket money.
 DIAC:085:000		The Spirit Tree is huge!
 DIAC:086:000		Taiyo became my rival.
 DIAC:087:000		I landed on Acchi Island for the first time.
-DIAC:088:000		I met Uncle at the shipyard.
+DIAC:088:000		I met Uncle at the shipyard.{n}{color}"Safety First"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_088).
 DIAC:089:000		I met Sayuri, who makes pudding for goats.
 # JOKE Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks)
 DIAC:091:000		The flower's name is Fishy Crow TV.
@@ -112,17 +115,20 @@ DIAC:102:000		I had a contest with Big Sis.
 DIAC:103:000		There were lots of shrimp.
 DIAC:104:000		I'm taking on the drum contest.
 DIAC:105:000		I'm going on a date.
-DIAC:106:000		What was Goro again?
+DIAC:106:000		What was Goro again?{n}{color}"Goro"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_106).
 # JOKE gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06
 DIAC:107:000		I found the secret base.
 DIAC:109:000		Uncle looks kind of down.
-DIAC:111:000		I was mean to the girls.
+DIAC:111:000		I was mean to the girls.{n}{color}"Cuter than I thought"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_111).
 DIAC:112:000		Big Sis is a monster.
 DIAC:113:000		Kimiko does her own thing.
 DIAC:114:000		I talked with Seventy-Five.
 DIAC:115:000		I lost the race.
 DIAC:116:000		I won the race.
-DIAC:117:000		I always knew this day would come.
+DIAC:117:000		I always knew this day would come.{n}{color}"The Boys' Alliance... falls apart"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_117).
 DIAC:119:000		They say there's a zashiki-warashi here.
 DIAC:121:000		I was given an important letter to deliver.
 DIAC:122:000		She went off alone.
@@ -136,11 +142,15 @@ DIAC:130:000		Sis is coming.
 DIAC:131:000		It was no good.
 DIAC:132:000		It was okay.
 DIAC:133:000		I got a high score.
-DIAC:134:000		All the relatives are here.
-DIAC:135:000		I learned a name.
+DIAC:134:000		All the relatives are here.{n}{color}"Everybody's all here!"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_134).
+DIAC:135:000		I learned a name.{n}{color}"Kayo-chan, Kayo-chan, Kayo-chan"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_135).
 DIAC:136:000		Did I get taller?
-DIAC:137:000		The King of Terror.
-DIAC:138:000		I visited the graves.
+DIAC:137:000		The King of Terror.{n}{color}"Hee hee hee"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_137).
+DIAC:138:000		I visited the graves.{n}{color}"Shimanami family grave"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_138).
 DIAC:139:000		I heard about Grandpa.
 DIAC:140:000		Father and Mother had a suspicious talk.
 DIAC:141:000		The contest is starting!
@@ -148,17 +158,22 @@ DIAC:142:000		I won.
 DIAC:143:000		I lost.
 DIAC:144:000		I saw the lantern floating.
 DIAC:145:000		Everyone went home.
-DIAC:147:000		They were on a date.
-DIAC:150:000		She's staying with us till the end.
+DIAC:147:000		They were on a date.{n}{color}"A date?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_147).
+DIAC:150:000		She's staying with us till the end.{n}{color}"Sense-of-whatever?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_150).
 DIAC:151:000		She looked lonely.
-DIAC:152:000		The baby case is a mystery.
+DIAC:152:000		The baby case is a mystery.{n}{color}"What's this about a baby?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_152).
 DIAC:153:000		Sayuri is gone.
 DIAC:154:000		They were talking about their mom.
-DIAC:155:000		I decided to go.
+DIAC:155:000		I decided to go.{n}{color}"Let's go!"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_155).
 DIAC:156:000		I found the real one.
 DIAC:157:000		We got into the old castle!
 DIAC:158:000		A shortcut opened!
-DIAC:159:000		I'm about to remember...
+DIAC:159:000		I'm about to remember...{n}{color}"Kanpyo rolls"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_159).
 DIAC:160:000		What she was looking for.
 DIAC:161:000		I finally got the key.
 DIAC:162:000		I opened the lock.
@@ -166,7 +181,8 @@ DIAC:163:000		Water came out.
 DIAC:164:000		I found it.
 DIAC:165:000		I got a tank.
 DIAC:166:000		Uncle is still young.
-DIAC:167:000		What about harusame?
+DIAC:167:000		What about harusame?{n}{color}"Which part is the haru?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_167).
 # JOKE harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there
 DIAC:168:000		I won the championship and got praised.
 DIAC:169:000		The culprit was Ultra.
@@ -183,9 +199,11 @@ DIAC:179:000		I said goodbye to the two of them.
 DIAC:180:000		I got praised for collecting Rubber-Monsters.
 DIAC:181:000		Farewell, Mr. Seventy-Five.
 # NOTE Nanajuugo-san: the diary adds -san at the farewell, so Mr.
-DIAC:182:000		At first I made a mistake and wrote "fartwell."
+DIAC:182:000		At first I made a mistake and wrote "fartwell."{n}{color}"Farewell"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_182).
 # JOKE the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell
-DIAC:183:000		I said the password.
+DIAC:183:000		I said the password.{n}{color}"Mountain" "River"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_183).
 DIAC:184:000		The Yoshida brothers went to training camp.
 DIAC:185:000		The preliminary started.
 DIAC:186:000		Taiyo went to training camp.
@@ -195,10 +213,14 @@ DIAC:189:000		The singles contest started.
 DIAC:190:000		Mame is mysterious.
 DIAC:191:000		I took a photo to remember.
 DIAC:192:000		I told them straight.
-DIAC:194:000		What's King Ookuwa X?
+DIAC:193:000		I told them straight.{n}{color}"I love you all!"{/color}
+# EFFECT D-030, override (shares its Japanese with DIAC:192): the grey {color} line is the words written in the drawing (nik_193).
+DIAC:194:000		What's King Ookuwa X?{n}{color}"King?"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_194).
 DIAC:195:000		For the team contest, you make a team.
 DIAC:196:000		Let's train with the training gear.
-DIAC:197:000		I finished my bug sumo lessons.
+DIAC:197:000		I finished my bug sumo lessons.{n}{color}"Professor Bug Sumo!"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_197).
 DIAC:198:000		I beat Super Kabuton.
 # NOTE the kids' bugs as in the glossary; 'Deadly Shitomeya' as in the sumo list
 DIAC:199:000		I beat Deadly Shitomeya.
@@ -207,7 +229,8 @@ DIAC:201:000		I beat Hiratan.
 DIAC:202:000		I beat King Ookuwa X.
 DIAC:203:000		I beat the hermit crab.
 DIAC:204:000		I won the preliminary.
-DIAC:205:000		I came in second at the preliminary.
+DIAC:205:000		I came in second at the preliminary.{n}{color}"Next time I won't lose"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_205).
 DIAC:206:000		I lost at the preliminary.
 DIAC:207:000		I came in second at the team contest.
 DIAC:208:000		I lost at the team contest.
@@ -216,8 +239,10 @@ DIAC:210:000		I came in second at the singles contest.
 DIAC:211:000		I lost at the singles contest.
 DIAC:212:000		Rubber-Monster sumo is amazing.
 DIAC:213:000		There are Rubber-Monsters in the sea too.
-DIAC:214:000		There are rare Rubber-Monsters, I hear.
-DIAC:215:000		I finished my Rubber-Monster lessons.
+DIAC:214:000		There are rare Rubber-Monsters, I hear.{n}{color}"There's only one!"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_214).
+DIAC:215:000		I finished my Rubber-Monster lessons.{n}{color}"Professor Rubber-Monster!"{/color}
+# EFFECT D-030: the grey {color} line is the words written in the drawing (nik_215).
 DIAC:216:000		There's a legendary Rubber-Monster, I hear.
 DIAC:217:000		The bridge is done.
 DIAC:218:000		I opened the door on Tonari Island.
@@ -225,6 +250,28 @@ DIAC:222:000		Picture diary 222: simple caption
 # NOTE a developer's placeholder left in the original ('picture diary NNN, simple text'); probably never shown
 DIAC:223:000		Picture diary 223: simple caption
 DIAC:224:000		Picture diary 224: simple caption
+DIAC:226:000		{color}"Nothing to draw, so I drew my picture diary"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_226).
+DIAC:227:000		{color}"The colors I use most get short"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_227).
+DIAC:229:000		{color}"Pickles"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_229).
+DIAC:231:000		{color}"Dalgarn"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_231).
+# UNSURE the robot's name, read from the drawing as daru...gaan; probably a made-up robot
+DIAC:236:000		{color}"The stain on the ceiling looks like a face"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_236).
+DIAC:238:000		{color}"Big Sis's makeup stuff"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_238).
+# NOTE Big Sis = Noa, who calls herself oneechan (glossary)
+DIAC:239:000		{color}"An oil drum bigger than me"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_239).
+DIAC:240:000		{color}"So much ice cream... I want some"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_240).
+DIAC:243:000		{color}"The Jizo Statue's house"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_243).
+DIAC:244:000		{color}"The easygoing bus that's always there"{/color}
+# EFFECT D-030: fills the empty caption slot; the grey {color} line is the words written in the drawing (nik_244).
 DIAC:245:000		Picture diary 245: simple caption
 DIAC:246:000		Picture diary 246: simple caption
 DIAC:247:000		Picture diary 247: simple caption

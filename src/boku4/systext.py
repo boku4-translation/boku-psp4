@@ -306,6 +306,30 @@ def file_texts(s: Surface, rel: str, data: bytes) -> Iterator[tuple[str, list[in
                     yield text_id(s.code, c, k), w
 
 
+FILLABLE = ("DIAC",)    # surfaces whose empty children a row may fill (D-030: captions of the free drawings)
+_blank: set[str] | None = None
+
+
+def blank_slots(disc: Path | None = None) -> set[str]:
+    """Ids (item 0) of the empty children (size 0) of the FILLABLE one-string-per-child surfaces: the entry
+    exists but holds no text, so `extract` lists no Japanese for it. A row may give it one English string
+    (lint and build accept it; `Ofs3.rewrite` appends the data)."""
+    global _blank
+    if _blank is None or disc is not None:
+        root = (disc or config.DISC) / "cdimg"
+        out: set[str] = set()
+        for code in FILLABLE:
+            s = BY_CODE[code]
+            for rel in s.files:
+                payload = unwrap((root / rel).read_bytes())[2]
+                for part in s.parts:
+                    o = archive(payload, part.path)
+                    if part.shape == "S" and part.children is None:
+                        out |= {text_id(code, c, 0) for c, e in enumerate(o.entries) if not e.size}
+        _blank = out
+    return _blank
+
+
 def _aq_span(b: bytes) -> tuple[int, int]:
     off, size = aq_block(b)
     return off, off + size
@@ -363,6 +387,9 @@ def patch_file(rel: str, data: bytes, reps: dict[str, list[int]], level: int = 9
         dst = next(d for r, d in targets(text_id(code, child, 0)) if r == rel)
         part = s.part(child)
         old = archive(payload, part.path).child(dst)
+        if not old and code in FILLABLE and set(new) == {0}:     # an empty child (blank_slots): one new string
+            edits.setdefault(part.path, {})[dst] = to_bytes(new[0] + [END])
+            continue
         edits.setdefault(part.path, {})[dst] = splice(old, part.shape, new)
     out = _apply(payload, edits)
     return data if out == payload else wrap(k, m, out, level)
