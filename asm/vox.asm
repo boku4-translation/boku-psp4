@@ -26,7 +26,7 @@ VOX_LINE        equ 0x088E6904
 VOX_TEXTSYS     equ 0x08ADC584
 VOX_BANKS       equ 0x08ADECAC
 VOX_TIME        equ 0x08A64EFC   ; sceKernelGetSystemTimeLow stub
-VOX_LAYER       equ 0xD          ; the layer menus draw lines in
+VOX_LAYER       equ 0x10         ; the top layer: above the screen fades (0xD, the menus' line layer, is under them)
 VOX_Y           equ 216          ; subtitles.VOX_Y
 
 voxs_play:                           ; sp already lowered by the hook's delay slot
