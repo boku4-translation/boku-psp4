@@ -284,3 +284,11 @@ The owner's ruling at S13 task 6 (`PSP_GAME/PIC0.PNG`, `ICON0.PNG`).
 |---|---|---|
 | D-035.1 | PIC0 | The 6-line Japanese blurb is replaced by an English blurb in the same white rounded lettering; the Japanese logo stays (as D-001.5). |
 | D-035.2 | ICON0 | Stays as it is: the logo is the game's identity and the icon is tiny. |
+
+## D-036: S13 gallery and the could tier (locked, 2026-12-03)
+The owner's ruling at the S13 gallery checkpoint (task 7).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-036.1 | The S13 gallery | Approved as shown (diary, dish cards, map signs, stills, sea signs, PIC0), with the owner's review changes already made. |
+| D-036.2 | The could tier | All three stay as drawn: the tissue box's product text (`musi/sumoeffectdata.bin.gzx[50][1]`, packaging as D-032.4), the 28 Rubber-Monster skins' embossed decals (4 designs x 7 colours, too small as D-029 / D-032.3), and the tiny lettering on the menu item icons (diary book, eraser cards, model-kit box). |

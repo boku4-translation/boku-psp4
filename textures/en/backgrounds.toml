@@ -6,7 +6,8 @@
 #
 # Left as drawn (D-032.3): bus plates, price tags, shelf labels, manga covers, wall scrolls, the small red words on
 # Yoshida's board (coupons, daily goods, groceries), the other posters in the shop window, the toothbrushing
-# calendar's two tiny lines, a small warning post in D03 and the two weathered boards in H06 (illegible).
+# calendar's two tiny lines, a small warning post in D03 and the two weathered boards in H06 (illegible); the paper on
+# the hallway door in A13 (14x18 px: English beside it would be 3-4 px tall; its close-up still, I27, has the English).
 
 [style.hint]          # white lettering on the game's dark grey plate, as the Japanese
 font = "Dosis"
