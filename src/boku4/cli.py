@@ -39,6 +39,12 @@ def _audit(args: argparse.Namespace) -> int:
     return audit.run_staged()
 
 
+def _voice(args: argparse.Namespace) -> int:
+    from boku4 import voice
+
+    return voice.run(only=args.only, jobs=args.jobs)
+
+
 def _import(args: argparse.Namespace) -> int:
     from boku4 import config, importer
 
@@ -398,6 +404,13 @@ def build_parser() -> argparse.ArgumentParser:
                     "work/textures/dump/, with its sprite list")
     tx.add_argument("--only", metavar="TEXT", help="only the textures whose spec file name or cdimg path contains TEXT")
     tx.set_defaults(func=_textures)
+
+    vo = sub.add_parser("voice", help="decode every sound bank (vgmstream) -> work/voice/wav/ and work/voice/clips.tsv "
+                        "(game audio: never commit)")
+    vo.add_argument("--only", metavar="TEXT", help="only the banks whose path under cdimg/sound contains TEXT "
+                    "(writes clips-partial.tsv)")
+    vo.add_argument("--jobs", type=int, default=8, help="banks decoded in parallel (default 8)")
+    vo.set_defaults(func=_voice)
 
     for verb, (sprint, helptext) in STUBS.items():
         s = sub.add_parser(verb, help=f"{helptext} [{sprint}]")
