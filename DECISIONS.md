@@ -300,3 +300,11 @@ The owner's ruling at the end of S14 part 2, after the movie audio was transcrib
 |---|---|---|
 | D-037.1 | Theme song lyrics | The sung theme song in mv01 (opening) and mv03 (ending) gets English lyric subtitles, our own rendering, styled apart from speech (fansub style). Lines the song already sings in English stay as sung. Speech (narrator, the train conversation) is subtitled as normal. |
 | D-037.2 | mv02_1-5 | These five share one music-only track with no speech and no on-screen Japanese: they need no subtitles. The exit check's per-second screenshots confirm the overlay shows nothing there. |
+
+## D-038: Voice clips with no text (locked, 2026-12-03)
+The owner's ruling at S14 part 3, after the minigame and ending clips were transcribed and matched against the game text (research/surfaces.md "Voice").
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-038.1 | Bug sumo and eraser sumo | **Every clip with words gets a subtitle**, cheers included: the opponent kids and eraser rivals, the announcer's calls (also when the move strip already shows the move, since a call often adds a cheer) and the short cheers. Wordless clips (grunts, breaths) get none. |
+| D-038.2 | Story clips with no text | The spoken day-32 ending clips and `005022_00` get subtitles; the wordless shared `700000_*` clips get none. |

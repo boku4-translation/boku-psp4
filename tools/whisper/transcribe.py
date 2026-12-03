@@ -65,6 +65,9 @@ def main() -> int:
     p.add_argument("--compute-type", default="float16")
     p.add_argument("--beam-size", type=int, default=5)
     p.add_argument("--check", action="store_true", help="only load the model on the device and exit")
+    p.add_argument("--timed", action="store_true", help="subtitle timing: word timestamps in each segment")
+    p.add_argument("--vad", action="store_true",
+                   help="voice-activity filter (tighter speech times, but it drops sung lyrics)")
     a = p.parse_args()
 
     _cuda_dlls()
@@ -89,11 +92,15 @@ def main() -> int:
     with out.open("a", encoding="utf-8", newline="\n") as fh:
         for i, f in enumerate(todo, 1):
             segs, info = model.transcribe(_load_wav(f), language=a.language, beam_size=a.beam_size,
-                                          vad_filter=False, condition_on_previous_text=False)
-            rec = {"file": f, "seconds": round(info.duration, 3), "language": info.language,
-                   "segments": [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
-                                 "avg_logprob": round(s.avg_logprob, 3),
-                                 "no_speech_prob": round(s.no_speech_prob, 3)} for s in segs]}
+                                          vad_filter=a.vad, word_timestamps=a.timed,
+                                          condition_on_previous_text=False)
+            rec = {"file": f, "seconds": round(info.duration, 3), "language": info.language, "segments": []}
+            for s in segs:
+                seg = {"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
+                       "avg_logprob": round(s.avg_logprob, 3), "no_speech_prob": round(s.no_speech_prob, 3)}
+                if a.timed and s.words:
+                    seg["words"] = [[round(w.start, 2), round(w.end, 2), w.word] for w in s.words]
+                rec["segments"].append(seg)
             fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             fh.flush()
             if i % 50 == 0 or i == len(todo):

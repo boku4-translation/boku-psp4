@@ -14,7 +14,25 @@ from collections import Counter
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 
-from boku4 import config, ebtext, systext, textcodec, translation, vwf
+from boku4 import config, ebtext, subtitles, systext, textcodec, translation, vwf
+
+SUB_MAX_PX = 440    # a subtitle row: the 480 px screen less 20 px each side (S14)
+SUB_MAX_ROWS = 2
+
+
+def subtitle_problems(r: "translation.Row", layout) -> list[str]:
+    """A subtitle is one cue on screen: no page breaks, at most two rows of SUB_MAX_PX in the dialogue
+    font. The speaker column is for translators only; the overlay draws just the text."""
+    if translation.PAGE_SEP in r.text:
+        return ["a subtitle has no pages: split it into two cues instead of ` // `"]
+    try:
+        words = layout.words(translation.Row(r.id, "", r.text, r.file, r.line))
+    except ValueError as e:
+        return [str(e)]
+    box = replace(layout.box, x=0, max_width=SUB_MAX_PX, lines_per_page=99)
+    placed = vwf.pages(words + [vwf.END], layout.widths, box)
+    rows = len({y for page in placed for _, _, y in page})
+    return [f"{rows} rows: a subtitle takes at most {SUB_MAX_ROWS} rows of {SUB_MAX_PX} px"] if rows > SUB_MAX_ROWS else []
 
 SURFACES = config.REPO / "research" / "surfaces.tsv"
 TEXT_KINDS = ("glyph", "utf8", "sjis")
@@ -164,6 +182,10 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
                  else [i for i in ja.members[g] if i == r.id or i not in own])
         if systext.is_sys(r.id):
             _check_system(r, w, jtext, ja, layout, kinds, rep, reach)
+            continue
+        if subtitles.is_sub(r.id):
+            for m in subtitle_problems(r, layout):
+                rep.err(f"{w}: {m}")
             continue
         if r.id in ja.choice:
             _check_system(r, w, jtext, ja, layout, kinds, rep, reach)

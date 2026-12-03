@@ -20,7 +20,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 
-from boku4 import config, ebtext, systext, textcodec, vwf
+from boku4 import config, ebtext, subtitles, systext, textcodec, vwf
 
 ROOT = config.REPO / "translation"
 HEADER = "id\tspeaker\ttext"
@@ -244,6 +244,8 @@ class Japanese:
         cp = ja_tsv.with_name("choices.tsv")
         choice = ({ln.split("\t")[0] for ln in cp.read_text(encoding="utf-8").splitlines()[1:] if ln}
                   if cp.is_file() else set())
+        if ja_tsv == config.WORK / "text" / "ja.tsv":    # the real import: add the subtitle rows (S14)
+            subtitles.extend(text, group, members, order, day)
         return cls(text, voice, group, dict(members), order, day, choice)
 
 
@@ -258,7 +260,8 @@ def init(lang: str, ja: Japanese, log=print) -> int:
             new[f"sys-{i.split(':', 1)[0].lower()}" if ja.day[i] == "sys" else ja.day[i]].append(i)
     added = 0
     for day, ids in sorted(new.items()):
-        p = d / (f"{day}.tsv" if day.startswith("sys-") else "any.tsv" if day == "any" else f"day{day}.tsv")
+        p = d / (f"{day}.tsv" if day.startswith("sys-") else "any.tsv" if day == "any"
+                 else subtitles.FILES[day] if day in subtitles.FILES else f"day{day}.tsv")
         body = p.read_text(encoding="utf-8") if p.is_file() else HEADER + "\n"
         body += "".join(f"{i}\t\t\n" for i in ids)
         p.write_text(body, encoding="utf-8", newline="\n")
@@ -516,6 +519,8 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
 
     for g, r in by_group.items():
         dialogue = None
+        if subtitles.is_sub(r.id):      # subtitles are not game text: the S14 overlay draws them
+            continue
         for i in ja.members[g]:     # the rule differs per id (S wraps, L does not), so system ids are built one by one
             if ja.unwrapped(i):
                 out[i] = sysnote(r, i)
@@ -523,12 +528,14 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                 dialogue = dialogue or vwf.notation(layout.words(r))
                 out[i] = dialogue
     for i, r in override.items():
+        if subtitles.is_sub(i):
+            continue
         out[i] = sysnote(r, i) if ja.unwrapped(i) else vwf.notation(layout.words(r))
     for r in fills:
         out[r.id] = vwf.notation(system_words(r, layout))
     if fill == "id":
         for g, ids in ja.members.items():
-            if g in by_group:
+            if g in by_group or subtitles.is_sub(ids[0]):
                 continue
             for i in ids:
                 if systext.is_sys(i) and not ebtext.is_ebot(i):   # short, fits any menu: the last two id fields

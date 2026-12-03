@@ -189,7 +189,7 @@ def _summary(clips: list[Clip], texts: dict[str, list[str]], table: Path) -> Non
     print(f"  voiced texts naming no clip in any bank: {len(missing)} clip names")
 
 
-def whisper(kinds: list[str], limit: int | None = None) -> int:
+def whisper(kinds: list[str], limit: int | None = None, timed: bool = False) -> int:
     """Transcribe the distinct sounds of the given kinds with tools/whisper (its own env, a
     subprocess) into work/voice/whisper.jsonl. Resumable: files already there are skipped."""
     table = OUT / "clips.tsv"
@@ -208,6 +208,8 @@ def whisper(kinds: list[str], limit: int | None = None) -> int:
     lst = OUT / "whisper-todo.txt"
     lst.write_text("\n".join(files) + "\n", encoding="utf-8")
     cmd = ["uv", "run", "--project", "tools/whisper", "python", "tools/whisper/transcribe.py",
-           "--models", str(models), "--out", str(OUT / "whisper.jsonl"), "--list", str(lst)]
+           "--models", str(models), "--out", str(OUT / ("movies-timed.jsonl" if timed else "whisper.jsonl")), "--list", str(lst)]
+    if timed:
+        cmd.append("--timed")
     env = {**os.environ, "HF_HUB_DISABLE_SYMLINKS_WARNING": "1"}
     return subprocess.run(cmd, cwd=config.REPO, env=env).returncode

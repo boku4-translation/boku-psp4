@@ -42,13 +42,18 @@ def _audit(args: argparse.Namespace) -> int:
 def _voice(args: argparse.Namespace) -> int:
     from boku4 import voice
 
+    if args.subtitles:
+        from boku4 import subtitles
+
+        subtitles.write_source()
+        return 0
     return voice.run(only=args.only, jobs=args.jobs)
 
 
 def _whisper(args: argparse.Namespace) -> int:
     from boku4 import voice
 
-    return voice.whisper(args.kind.split(","), args.limit)
+    return voice.whisper(args.kind.split(","), args.limit, timed=args.timed)
 
 
 def _import(args: argparse.Namespace) -> int:
@@ -416,6 +421,8 @@ def build_parser() -> argparse.ArgumentParser:
     vo.add_argument("--only", metavar="TEXT", help="only the banks whose path under cdimg/sound contains TEXT "
                     "(writes clips-partial.tsv)")
     vo.add_argument("--jobs", type=int, default=8, help="banks decoded in parallel (default 8)")
+    vo.add_argument("--subtitles", action="store_true", help="instead: write the subtitle rows' Japanese (what "
+                    "Whisper heard) to work/voice/ja.tsv for tl-init, lint and the reader")
     vo.set_defaults(func=_voice)
 
     wh = sub.add_parser("whisper", help="transcribe decoded sounds with tools/whisper -> work/voice/whisper.jsonl "
@@ -423,6 +430,8 @@ def build_parser() -> argparse.ArgumentParser:
     wh.add_argument("--kind", default="voice-only,bank-only",
                     help="comma list of clips.tsv kinds (text, voice-only, bank-only, bgm, aq, se)")
     wh.add_argument("--limit", type=int, help="only the first N sounds")
+    wh.add_argument("--timed", action="store_true", help="word timestamps, into work/voice/movies-timed.jsonl "
+                    "(the movie cue timing; use with --kind movie)")
     wh.set_defaults(func=_whisper)
 
     for verb, (sprint, helptext) in STUBS.items():

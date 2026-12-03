@@ -6,10 +6,14 @@ How the files in `translation/<lang>/` work. Code: `src/boku4/translation.py`. T
 | File | Content |
 |---|---|
 | `dayNN.tsv`, `any.tsv` | the lines, one file per day (`any` = not placed yet). The split follows `work/text/scenes.tsv` and may change when the day variable is decoded; ids never change, so moving rows between files is safe |
+| `voice.tsv` | subtitles for voice clips that no text carries (D-038: the sumo games, the ending's untexted lines). Id `VOX:<clip>` |
+| `movies.tsv` | subtitles for the movies' speech and song lyrics (D-037). Id `MOV:<movie>:<nn>`; the cue's timing and kind (`speech` or `lyric`) are in `translation/movie-cues.tsv`, shared by every language |
 | `status.tsv` | `id<TAB>status` for every row |
 | `locked.tsv` | `id<TAB>digest<TAB>ruling`: wording the owner locked. The digest is the first 12 hex digits of SHA-1 over `speaker<TAB>text`; `lint` fails if a locked row changes. Change one only with a new owner ruling |
 
 `boku4 tl-init --lang <lang>` adds a stub row for every Japanese line no file covers yet. It never changes existing rows.
+
+**Subtitle rows** (`voice.tsv`, `movies.tsv`): the Japanese is what speech recognition heard, not game text, so it can be wrong (sung lyrics most of all): listen to the clip in `work/voice/wav/` when a line reads oddly, and add `# UNSURE` when unsure. To get it locally: `boku4 voice`, `boku4 whisper --kind voice-only,bank-only`, `boku4 whisper --kind movie --timed`, then `boku4 voice --subtitles` (writes `work/voice/ja.tsv`). A subtitle is one cue on screen: at most two rows of 440 px and no ` // ` pages (`lint`); the speaker column is for translators and is not drawn.
 
 ## Rows
 ```

@@ -1,3 +1,4 @@
+from dataclasses import replace
 from boku4 import translation, vwf
 
 
@@ -326,3 +327,18 @@ def test_lint_fails_a_joke_name_row_that_lost_the_term_and_a_range_with_no_rows(
     lint.check_joke_names("en", translation.load("en"), rep)
     assert len(rep.errors) == 2
     assert "A:000:01" in rep.errors[0] and "Z:000-002 has no row" in rep.errors[1]
+
+
+def test_subtitle_rows_fit_two_rows_and_take_no_pages():
+    # Catches: a subtitle (S14) checked as dialogue (box width, page counts) instead of as one
+    # on-screen cue: at most two 440 px rows, no ` // ` pages, the speaker never drawn.
+    from boku4 import lint
+
+    layout = translation.Layout.load("en")
+    ok = translation.Row("MOV:mv01:01", "Narrator", "When I was a kid, I loved the view from the train window.",
+                         "movies.tsv", 2)
+    assert lint.subtitle_problems(ok, layout) == []
+    long = replace(ok, text=" ".join(["summer"] * 40))
+    assert "rows" in lint.subtitle_problems(long, layout)[0]
+    paged = replace(ok, text="Where are you going? // The sea?")
+    assert "no pages" in lint.subtitle_problems(paged, layout)[0]
