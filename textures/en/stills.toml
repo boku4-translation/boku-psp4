@@ -18,7 +18,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -31,7 +31,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -54,9 +54,9 @@ child = [6]
   [[texture.asset]]
   id = "st-i20000-nanohana-awning"
   sprite = 1
-  note = "Over the small copy of the name on the awning's front edge; the big name above stays."
+  note = "On the tiled wall above the awning, along its slope (owner review); both Japanese names stay."
   text = [
-    { text = "Station Front Shop  NANOHANA", at = [180, 79], font = "Dosis", size = 10, weight = 800, color = "f8e050", align = "center", outline = 1, outline_color = "b0302ce0", plate = [38, 67, 330, 83], plate_color = "ee8e84f4", plate_radius = 1 }
+    { text = "Station Front Shop  NANOHANA", at = [190, 17], font = "Dosis", size = 9.5, weight = 800, color = "f8e050", align = "center", outline = 1, outline_color = "b0302ce0", rotate = -5 }
   ]
 
 [[texture]]
@@ -80,8 +80,8 @@ child = [6]
   sprite = 1
   note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
   text = [
-    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "2c3a2c", align = "center", rotate = 2, glow = 1.2, glow_color = "f0f0e8b0" },
-    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "d43a1e", align = "center", rotate = 2, glow = 1.2, glow_color = "f0f0e8a0" }
+    { text = "Come in and", at = [62, 241], font = "PatrickHand", size = 16, color = "2c3a2c", align = "center", rotate = 2, outline = 0.7, outline_color = "f0f0e8" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 19, color = "d43a1e", align = "center", rotate = 2, outline = 0.7, outline_color = "f0f0e8" }
   ]
 
 [[texture]]
@@ -93,8 +93,8 @@ child = [6]
   sprite = 1
   note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
   text = [
-    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "313626", align = "center", rotate = 2, glow = 1.2, glow_color = "ffdfc8b0" },
-    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "eb361a", align = "center", rotate = 2, glow = 1.2, glow_color = "ffdfc8a0" }
+    { text = "Come in and", at = [62, 241], font = "PatrickHand", size = 16, color = "313626", align = "center", rotate = 2, outline = 0.7, outline_color = "ffdfc8" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 19, color = "eb361a", align = "center", rotate = 2, outline = 0.7, outline_color = "ffdfc8" }
   ]
 
 [[texture]]
@@ -106,8 +106,8 @@ child = [6]
   sprite = 1
   note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
   text = [
-    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "2f3221", align = "center", rotate = 2, glow = 1.2, glow_color = "ffceb0b0" },
-    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "e33217", align = "center", rotate = 2, glow = 1.2, glow_color = "ffceb0a0" }
+    { text = "Come in and", at = [62, 241], font = "PatrickHand", size = 16, color = "2f3221", align = "center", rotate = 2, outline = 0.7, outline_color = "ffceb0" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 19, color = "e33217", align = "center", rotate = 2, outline = 0.7, outline_color = "ffceb0" }
   ]
 
 [[texture]]
@@ -381,7 +381,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -394,7 +394,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -407,7 +407,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -420,7 +420,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -433,7 +433,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -446,7 +446,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -459,7 +459,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -472,7 +472,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -485,7 +485,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -498,7 +498,7 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
 
@@ -511,6 +511,6 @@ child = [6]
   sprite = 0
   note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
   text = [
-    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Picture Diary", at = [318, 140], font = "PatrickHand", size = 20, color = "141414", align = "center", rotate = -31, outline = 0.4, outline_color = "141414" },
     { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
   ]
