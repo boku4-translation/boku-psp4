@@ -1,0 +1,516 @@
+# Cutscene stills (S13 task 4): map_gz/M_I* child 6, the still pictures the event scenes are drawn on.
+# D-032: signs a player can read get English, as good typesetting fansubs do (D-032.4), beside the Japanese where
+# there is room and over it only where there is none (D-032.1); D-033 for the credit, the poster and the door sign.
+# Every lighting variant gets the same overlay in its own light. Coordinates are sprite pixels.
+#
+# Left as drawn (D-032.3): the sketchbook pages and the pen tablet (I12), the street banner (I13, too blurred), the
+# letter on the desk (I16), the sake crates (I17, packaging), the boards in the field (I22, too small), the 30
+# Rubber-Monster names on the poster (I31, D-033.2), the fortune teller's numbers (I33), the toy packaging in the
+# treasure box (I36), the guidebook print round the treasure note (I36), the small black place names on the map
+# board (I30, about 5 px), "SKETCH BOOK" (already English).
+
+[[texture]]
+file = "map_gz/M_I11000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i11000-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I11001.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i11001-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I14000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i14000-toy-shop"
+  sprite = 1
+  note = "Above the shop sign, on the foot of the hero banner. JOKE: the name says toy twice (omocha no gangu-ten), kept as Toy Toy Shop."
+  text = [
+    { text = "TOY TOY SHOP", at = [118, 46], font = "Dosis", size = 9, weight = 800, color = "ffffff", align = "center", outline = 1.1, outline_color = "1e5aa0e8" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I20000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i20000-nanohana-awning"
+  sprite = 1
+  note = "Over the small copy of the name on the awning's front edge; the big name above stays."
+  text = [
+    { text = "Station Front Shop  NANOHANA", at = [180, 79], font = "Dosis", size = 10, weight = 800, color = "f8e050", align = "center", outline = 1, outline_color = "b0302ce0", plate = [38, 67, 330, 83], plate_color = "ee8e84f4", plate_radius = 1 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I22000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i22000-no-entry"
+  sprite = 1
+  note = "Under the small no-entry sign on the ground."
+  text = [
+    { text = "NO ENTRY", at = [146, 93], font = "Dosis", size = 7, weight = 800, color = "c42020", align = "center", plate = [129, 86, 163, 95], plate_color = "f4f2ecf0", plate_radius = 1 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I27000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i27000-door-sign"
+  sprite = 1
+  note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
+  text = [
+    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "2c3a2c", align = "center", rotate = 2, glow = 1.2, glow_color = "f0f0e8b0" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "d43a1e", align = "center", rotate = 2, glow = 1.2, glow_color = "f0f0e8a0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I27100.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i27100-door-sign"
+  sprite = 1
+  note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
+  text = [
+    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "313626", align = "center", rotate = 2, glow = 1.2, glow_color = "ffdfc8b0" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "eb361a", align = "center", rotate = 2, glow = 1.2, glow_color = "ffdfc8a0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I27200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i27200-door-sign"
+  sprite = 1
+  note = "On the door under the paper (D-033.3), in its two markers: 'If you come in, I'll kill you!'"
+  text = [
+    { text = "Come in and", at = [62, 244], font = "PatrickHand", size = 13, color = "2f3221", align = "center", rotate = 2, glow = 1.2, glow_color = "ffceb0b0" },
+    { text = "you're DEAD!", at = [62, 262], font = "PatrickHand", size = 15, color = "e33217", align = "center", rotate = 2, glow = 1.2, glow_color = "ffceb0a0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I30000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i30000-map-board"
+  sprite = 1
+  note = "The island map board: the red island names, 'you are here' and the compass (south is up, as drawn). The small black names are left (D-032.3)."
+  text = [
+    { text = "Tonari Island", at = [101, 76], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "Aoike Island", at = [210, 41], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "Kocchi Island", at = [168, 109], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "Kodomo Island", at = [59, 101], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "Wasure Island", at = [270, 168], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "You are\nhere", at = [145, 150], font = "Dosis", size = 6.5, weight = 800, color = "d42020", align = "right", lead = 6.5, outline = 0.9, outline_color = "ffffffe8" },
+    { text = "S", at = [57, 172], font = "Dosis", size = 7, weight = 800, color = "141414", align = "center", outline = 0.9, outline_color = "ffffffe8" },
+    { text = "E", at = [15, 206], font = "Dosis", size = 7, weight = 800, color = "141414", align = "center", outline = 0.9, outline_color = "ffffffe8" },
+    { text = "W", at = [75, 207], font = "Dosis", size = 7, weight = 800, color = "141414", align = "center", outline = 0.9, outline_color = "ffffffe8" },
+    { text = "N", at = [50, 230], font = "Dosis", size = 7, weight = 800, color = "141414", align = "center", outline = 0.9, outline_color = "ffffffe8" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I30100.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i30100-map-board"
+  sprite = 1
+  note = "The island map board: the red island names, 'you are here' and the compass (south is up, as drawn). The small black names are left (D-032.3)."
+  text = [
+    { text = "Tonari Island", at = [101, 76], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "Aoike Island", at = [210, 41], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "Kocchi Island", at = [168, 109], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "Kodomo Island", at = [59, 101], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "Wasure Island", at = [270, 168], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "center", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "You are\nhere", at = [145, 150], font = "Dosis", size = 6.5, weight = 800, color = "e11c15", align = "right", lead = 6.5, outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "S", at = [57, 172], font = "Dosis", size = 7, weight = 800, color = "15120d", align = "center", outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "E", at = [15, 206], font = "Dosis", size = 7, weight = 800, color = "15120d", align = "center", outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "W", at = [75, 207], font = "Dosis", size = 7, weight = 800, color = "15120d", align = "center", outline = 0.9, outline_color = "ffe0a6e8" },
+    { text = "N", at = [50, 230], font = "Dosis", size = 7, weight = 800, color = "15120d", align = "center", outline = 0.9, outline_color = "ffe0a6e8" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I30200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i30200-map-board"
+  sprite = 1
+  note = "The island map board: the red island names, 'you are here' and the compass (south is up, as drawn). The small black names are left (D-032.3)."
+  text = [
+    { text = "Tonari Island", at = [101, 76], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "center", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "Aoike Island", at = [210, 41], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "center", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "Kocchi Island", at = [168, 109], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "center", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "Kodomo Island", at = [59, 101], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "center", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "Wasure Island", at = [270, 168], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "center", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "You are\nhere", at = [145, 150], font = "Dosis", size = 6.5, weight = 800, color = "170509", align = "right", lead = 6.5, outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "S", at = [57, 172], font = "Dosis", size = 7, weight = 800, color = "020306", align = "center", outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "E", at = [15, 206], font = "Dosis", size = 7, weight = 800, color = "020306", align = "center", outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "W", at = [75, 207], font = "Dosis", size = 7, weight = 800, color = "020306", align = "center", outline = 0.9, outline_color = "1c2b4ae8" },
+    { text = "N", at = [50, 230], font = "Dosis", size = 7, weight = 800, color = "020306", align = "center", outline = 0.9, outline_color = "1c2b4ae8" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I31000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i31000-eraser-poster"
+  sprite = 1
+  note = "Under the headline, over the row of number tags (D-033.2: the headline only)."
+  text = [
+    { text = "Rubber-Monster Erasers: all 30 at a glance!", at = [240, 8], font = "Dosis", size = 7.5, weight = 800, color = "d42020", align = "center", plate = [150, 1, 330, 11], plate_color = "f6f6f2f0", plate_radius = 2 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I31100.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i31100-eraser-poster"
+  sprite = 1
+  note = "Under the headline, over the row of number tags (D-033.2: the headline only)."
+  text = [
+    { text = "Rubber-Monster Erasers: all 30 at a glance!", at = [240, 8], font = "Dosis", size = 7.5, weight = 800, color = "b41a1a", align = "center", plate = [150, 1, 330, 11], plate_color = "d1cac4f0", plate_radius = 2 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I31200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i31200-eraser-poster"
+  sprite = 1
+  note = "Under the headline, over the row of number tags (D-033.2: the headline only)."
+  text = [
+    { text = "Rubber-Monster Erasers: all 30 at a glance!", at = [240, 8], font = "Dosis", size = 7.5, weight = 800, color = "e32222", align = "center", plate = [150, 1, 330, 11], plate_color = "fffffef0", plate_radius = 2 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I32000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i32000-old-photo"
+  sprite = 0
+  note = "The 1959 photo: 'August, Showa 34' and 'Kocchi Island Boy Detectives' (glossary), with 'girl' added by hand. Showa year with its Western year (as G03000:014:00)."
+  text = [
+    { text = "August, Showa 34\n(1959)\nKocchi Island\nBoy Detectives", at = [141, 16], font = "Dosis", size = 9, weight = 700, lead = 10, color = "221a14", align = "left" },
+    { text = "(and Girl)", at = [106, 128], font = "PatrickHand", size = 11, color = "2e2822", align = "center", rotate = 8 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I32100.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i32100-old-photo"
+  sprite = 0
+  note = "The 1959 photo: 'August, Showa 34' and 'Kocchi Island Boy Detectives' (glossary), with 'girl' added by hand. Showa year with its Western year (as G03000:014:00)."
+  text = [
+    { text = "August, Showa 34\n(1959)\nKocchi Island\nBoy Detectives", at = [141, 16], font = "Dosis", size = 9, weight = 700, lead = 10, color = "271e18", align = "left" },
+    { text = "(and Girl)", at = [106, 128], font = "PatrickHand", size = 11, color = "342f29", align = "center", rotate = 8 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I32200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i32200-old-photo"
+  sprite = 0
+  note = "The 1959 photo: 'August, Showa 34' and 'Kocchi Island Boy Detectives' (glossary), with 'girl' added by hand. Showa year with its Western year (as G03000:014:00)."
+  text = [
+    { text = "August, Showa 34\n(1959)\nKocchi Island\nBoy Detectives", at = [141, 16], font = "Dosis", size = 9, weight = 700, lead = 10, color = "413429", align = "left" },
+    { text = "(and Girl)", at = [106, 128], font = "PatrickHand", size = 11, color = "585045", align = "center", rotate = 8 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I35000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i35000-treasure-map"
+  sprite = 0
+  note = "The children's island map, in its pencil: the island names and the compass (south up, as drawn)."
+  text = [
+    { text = "Tonari Island", at = [140, 34], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Acchi Island", at = [440, 39], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Kocchi Island", at = [128, 180], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Kodomo Island", at = [44, 162], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Wasure Island", at = [440, 219], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "S", at = [47, 195], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "E", at = [10, 243], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "W", at = [63, 240], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "N", at = [51, 262], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I35200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i35200-treasure-map"
+  sprite = 0
+  note = "The children's island map, in its pencil: the island names and the compass (south up, as drawn)."
+  text = [
+    { text = "Tonari Island", at = [140, 34], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Acchi Island", at = [440, 39], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Kocchi Island", at = [128, 180], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Kodomo Island", at = [44, 162], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "Wasure Island", at = [440, 219], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "S", at = [47, 195], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "E", at = [10, 243], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "W", at = [63, 240], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "N", at = [51, 262], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I36001.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i36001-treasure-note"
+  sprite = 3
+  note = "The clue in the box, as Boku reads it out (F08000:000:19); under the paper, as it fills the map."
+  text = [
+    { text = "Join the power, heart and weight of seven, and the door will open.\nThat is the proof of friendship.", at = [172, 231], font = "PatrickHand", size = 10.5, lead = 11, color = "ffffff", align = "center", outline = 1.1, outline_color = "20242ae0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I36101.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i36101-treasure-note"
+  sprite = 3
+  note = "The clue in the box, as Boku reads it out (F08000:000:19); under the paper, as it fills the map."
+  text = [
+    { text = "Join the power, heart and weight of seven, and the door will open.\nThat is the proof of friendship.", at = [172, 231], font = "PatrickHand", size = 10.5, lead = 11, color = "fce0bd", align = "center", outline = 1.1, outline_color = "20201fe0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I37000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i37000-credit"
+  sprite = 0
+  note = "D-033.1: the credit in English under the Japanese, which stays."
+  text = [
+    { text = "Produced and copyrighted by\nSony Computer Entertainment Inc.", at = [240, 170], font = "Dosis", size = 12.5, weight = 600, lead = 17, color = "f0f0f0", align = "center" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I39000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i39000-torn-map-tonari"
+  sprite = 9
+  note = "The torn treasure map: the same labels as I35000, moved with their piece."
+  text = [
+    { text = "Tonari Island", at = [140, 34], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+  [[texture.asset]]
+  id = "st-i39000-torn-map-acchi"
+  sprite = 5
+  note = "The torn treasure map: the same labels as I35000, moved with their piece."
+  text = [
+    { text = "Acchi Island", at = [184, 39], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+  [[texture.asset]]
+  id = "st-i39000-torn-map-kocchi"
+  sprite = 8
+  note = "The torn treasure map: the same labels as I35000, moved with their piece."
+  text = [
+    { text = "Kocchi Island", at = [52, 22], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+  [[texture.asset]]
+  id = "st-i39000-torn-map-wasure"
+  sprite = 6
+  note = "The torn treasure map: the same labels as I35000, moved with their piece."
+  text = [
+    { text = "Wasure Island", at = [96, 107], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+  [[texture.asset]]
+  id = "st-i39000-torn-map-south"
+  sprite = 10
+  note = "The torn treasure map: the same labels as I35000, moved with their piece."
+  text = [
+    { text = "Kodomo Island", at = [44, 50], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "S", at = [47, 83], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "E", at = [10, 131], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "W", at = [44, 136], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" },
+    { text = "N", at = [26, 152], font = "PatrickHand", size = 12.5, color = "3a3632", align = "center", outline = 0.9, outline_color = "f0e8ccb0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40000-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40001.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40001-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40002.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40002-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40003.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40003-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40004.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40004-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40005.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40005-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40007.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40007-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40008.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40008-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40009.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40009-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40010.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40010-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]
+
+[[texture]]
+file = "map_gz/M_I40011.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "st-i40011-picture-diary-cover"
+  sprite = 0
+  note = "The diary's cover: 'picture diary' in marker on the yellow band, '4th year' on the name label. English on the green under the band, and on the label."
+  text = [
+    { text = "Picture Diary", at = [402, 42], font = "PatrickHand", size = 22, color = "f6f0d8", align = "center", rotate = -16, outline = 1.2, outline_color = "141414" },
+    { text = "Grade 4", at = [184, 120], font = "PatrickHand", size = 9, color = "2a2a2a", align = "center", rotate = -18 }
+  ]

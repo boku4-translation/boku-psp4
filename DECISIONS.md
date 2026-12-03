@@ -260,3 +260,12 @@ The owner's ruling at the start of S13 task 3 (field map backgrounds).
 | D-032.2 | Whether | Weigh each sign: one the player does not need (a name the dialogue already gives, decoration) may stay untranslated, with the reason in its spec (`skip`). |
 | D-032.3 | Tiny lettering | Only lettering a player can read at game size is translated (price tags, packaging, small posters are skipped), as D-029. |
 | D-032.4 | The fansub standard (owner, 2026-12-03) | Follow good typesetting fansubs: any sign a Japanese player can read and gets information or flavour from gets English, even when the dialogue also gives the name (shop and place names, notices, posters with content, road markings). Skipped: lettering too small or blurred to read, packaging, spines, shelf labels. Placement as D-032.1. The list: Yoshida's shop front, its game and croquette posters, the post office, the island welcome board, the road's "slow", the beach board, the ferry company board, the toothbrushing calendar, the stairs note, the G07 door hint. |
+
+## D-033: Cutscene stills (locked, 2026-12-03)
+The owner's ruling at the start of S13 task 4 (`map_gz/M_I*` stills). D-032 applies to the rest.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-033.1 | The production credit (I37) | The Japanese credit stays untouched; an English line goes under it: "Produced and copyrighted by Sony Computer Entertainment Inc." (company name exact, nothing added). |
+| D-033.2 | The Rubber-Monster poster (I31) | Only the headline gets English; the 30 small names stay as drawn (the game names them in the Rubber-Monster list). |
+| D-033.3 | The door sign (I27) | The English goes on the door beside the paper, in the sign's red marker; the Japanese stays fully visible. |
