@@ -38,12 +38,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-a08000-toothbrush-calendar"
   sprite = 8
-  note = "Over the title (it fills the sheet's top); the month and the numbers stay. The two tiny lines skipped."
-  text = [
-    { text = "Toothbrushing Calendar", at = [62, 15], font = "Dosis", size = 8.5, weight = 800, color = "1e1e1e", align = "center", stretch = 0.92, plate = [18, 5, 107, 19], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Start", at = [11, 37], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [2, 29, 21, 39], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Goal!", at = [139, 98], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [130, 91, 148, 100], plate_color = "e6e6e0f0", plate_radius = 1 }
-  ]
+  note = "Drawn by hand by the owner (layers/toothbrush-calendar.png, 160x120, the PSD is in work/s13/manual/). Same in all three variants."
+  layer = "layers/toothbrush-calendar.png"
 
 [[texture]]
 file = "map_gz/M_A08100.bin.gz"
@@ -52,12 +48,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-a08100-toothbrush-calendar"
   sprite = 8
-  note = "Over the title (it fills the sheet's top); the month and the numbers stay. The two tiny lines skipped."
-  text = [
-    { text = "Toothbrushing Calendar", at = [62, 15], font = "Dosis", size = 8.5, weight = 800, color = "1e1e1e", align = "center", stretch = 0.92, plate = [18, 5, 107, 19], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Start", at = [11, 37], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [2, 29, 21, 39], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Goal!", at = [139, 98], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [130, 91, 148, 100], plate_color = "e6e6e0f0", plate_radius = 1 }
-  ]
+  note = "Drawn by hand by the owner (layers/toothbrush-calendar.png, 160x120, the PSD is in work/s13/manual/). Same in all three variants."
+  layer = "layers/toothbrush-calendar.png"
 
 [[texture]]
 file = "map_gz/M_A08200.bin.gz"
@@ -66,12 +58,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-a08200-toothbrush-calendar"
   sprite = 8
-  note = "Over the title (it fills the sheet's top); the month and the numbers stay. The two tiny lines skipped."
-  text = [
-    { text = "Toothbrushing Calendar", at = [62, 15], font = "Dosis", size = 8.5, weight = 800, color = "1e1e1e", align = "center", stretch = 0.92, plate = [18, 5, 107, 19], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Start", at = [11, 37], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [2, 29, 21, 39], plate_color = "e6e6e0f0", plate_radius = 1 },
-    { text = "Goal!", at = [139, 98], font = "Dosis", size = 7, weight = 800, color = "1e1e1e", align = "center", plate = [130, 91, 148, 100], plate_color = "e6e6e0f0", plate_radius = 1 }
-  ]
+  note = "Drawn by hand by the owner (layers/toothbrush-calendar.png, 160x120, the PSD is in work/s13/manual/). Same in all three variants."
+  layer = "layers/toothbrush-calendar.png"
 
 [[texture]]
 file = "map_gz/M_A10000.bin.gz"
@@ -80,9 +68,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10000-stairs-note"
   sprite = 1
-  note = "Under the note on the wall: Don't go up the stairs in your shoes."
+  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
   text = [
-    { text = "No shoes on\nthe stairs!", at = [136, 134], font = "Dosis", size = 8, weight = 800, lead = 8.5, color = "f2f2ea", align = "center", outline = 0.9, outline_color = "202020e0" }
+    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "141414", align = "center", rotate = 11, outline = 1, outline_color = "8fa3b2e0" }
   ]
 
 [[texture]]
@@ -92,9 +80,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10100-stairs-note"
   sprite = 1
-  note = "Under the note on the wall: Don't go up the stairs in your shoes."
+  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
   text = [
-    { text = "No shoes on\nthe stairs!", at = [136, 134], font = "Dosis", size = 8, weight = 800, lead = 8.5, color = "ffffff", align = "center", outline = 0.9, outline_color = "2c2427e0" }
+    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "1c1719", align = "center", rotate = 11, outline = 1, outline_color = "c7badbe0" }
   ]
 
 [[texture]]
@@ -104,9 +92,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10101-stairs-note"
   sprite = 1
-  note = "Under the note on the wall: Don't go up the stairs in your shoes."
+  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
   text = [
-    { text = "No shoes on\nthe stairs!", at = [136, 134], font = "Dosis", size = 8, weight = 800, lead = 8.5, color = "ffffff", align = "center", outline = 0.9, outline_color = "2c2427e0" }
+    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "1c1719", align = "center", rotate = 11, outline = 1, outline_color = "c7badbe0" }
   ]
 
 [[texture]]
@@ -116,9 +104,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10200-stairs-note"
   sprite = 1
-  note = "Under the note on the wall: Don't go up the stairs in your shoes."
+  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
   text = [
-    { text = "No shoes on\nthe stairs!", at = [136, 134], font = "Dosis", size = 8, weight = 800, lead = 8.5, color = "838a8a", align = "center", outline = 0.9, outline_color = "111213e0" }
+    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "0b0b0c", align = "center", rotate = 11, outline = 1, outline_color = "4d5d69e0" }
   ]
 
 [[texture]]
@@ -130,7 +118,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "3a2a14", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "3a2a14", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6, rotate = -3.5 }
   ]
 
   [[texture.asset]]
@@ -158,7 +146,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "3a2a14", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "3a2a14", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6, rotate = -3.5 }
   ]
 
   [[texture.asset]]
@@ -186,7 +174,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "422c15", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "422c15", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6, rotate = -3.5 }
   ]
 
   [[texture.asset]]
@@ -214,7 +202,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "422c15", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "422c15", align = "center", outline = 1.3, outline_color = "ffffffe8", spacing = 0.6, rotate = -3.5 }
   ]
 
   [[texture.asset]]
@@ -242,7 +230,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "110f07", align = "center", outline = 1.3, outline_color = "4c5959e8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "110f07", align = "center", outline = 1.3, outline_color = "4c5959e8", spacing = 0.6, rotate = -3.5 }
   ]
 
 [[texture]]
@@ -254,7 +242,7 @@ child = [6]
   sprite = 1
   note = "On the awning under the board: the board is filled by the Japanese."
   text = [
-    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "110f07", align = "center", outline = 1.3, outline_color = "4c5959e8", spacing = 0.6 }
+    { text = "YOSHIDA'S STORE", at = [108, 59], font = "Dosis", size = 12, weight = 800, color = "110f07", align = "center", outline = 1.3, outline_color = "4c5959e8", spacing = 0.6, rotate = -3.5 }
   ]
 
 [[texture]]
@@ -288,9 +276,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17000-post-office"
   sprite = 1
-  note = "Under the name on the white wall. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
   text = [
-    { text = "Kocchi Island Post Office", at = [166, 31], font = "Dosis", size = 9, weight = 700, color = "3c3c3c", align = "center", glow = 1.2, glow_color = "ffffffa0" }
+    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "3c3c3c", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "ffffffa0" }
   ]
 
 [[texture]]
@@ -300,9 +288,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17001-post-office"
   sprite = 1
-  note = "Under the name on the white wall. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
   text = [
-    { text = "Kocchi Island Post Office", at = [166, 31], font = "Dosis", size = 9, weight = 700, color = "3c3c3c", align = "center", glow = 1.2, glow_color = "ffffffa0" }
+    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "3c3c3c", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "ffffffa0" }
   ]
 
 [[texture]]
@@ -312,9 +300,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17100-post-office"
   sprite = 1
-  note = "Under the name on the white wall. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
   text = [
-    { text = "Kocchi Island Post Office", at = [166, 31], font = "Dosis", size = 9, weight = 700, color = "433b28", align = "center", glow = 1.2, glow_color = "fffcaba0" }
+    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "433b28", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "fffcaba0" }
   ]
 
 [[texture]]
@@ -324,9 +312,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17101-post-office"
   sprite = 1
-  note = "Under the name on the white wall. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
   text = [
-    { text = "Kocchi Island Post Office", at = [166, 31], font = "Dosis", size = 9, weight = 700, color = "433b28", align = "center", glow = 1.2, glow_color = "fffcaba0" }
+    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "433b28", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "fffcaba0" }
   ]
 
 [[texture]]
@@ -336,9 +324,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17200-post-office"
   sprite = 1
-  note = "Under the name on the white wall. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
   text = [
-    { text = "Kocchi Island Post Office", at = [166, 31], font = "Dosis", size = 9, weight = 700, color = "040d13", align = "center", glow = 1.2, glow_color = "12364fa0" }
+    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "040d13", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "12364fa0" }
   ]
 
 [[texture]]
@@ -348,9 +336,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-c09000-kazenoura-shipping"
   sprite = 0
-  note = "On the wall under the company's board."
+  note = "On the light wall under the company's board, in the building's perspective."
   text = [
-    { text = "Kazenoura Shipping", at = [38, 29], font = "Dosis", size = 7.5, weight = 800, color = "3a3530", align = "center", stretch = 0.85, glow = 1, glow_color = "ffffffa0" }
+    { text = "Kazenoura Shipping", at = [39, 28], font = "Dosis", size = 8, weight = 800, color = "3a3530", align = "center", stretch = 0.85, rotate = 3.5, glow = 1, glow_color = "ffffffa0" }
   ]
 
 [[texture]]
@@ -360,9 +348,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-c09100-kazenoura-shipping"
   sprite = 0
-  note = "On the wall under the company's board."
+  note = "On the light wall under the company's board, in the building's perspective."
   text = [
-    { text = "Kazenoura Shipping", at = [38, 29], font = "Dosis", size = 7.5, weight = 800, color = "3f301f", align = "center", stretch = 0.85, glow = 1, glow_color = "ffe8a6a0" }
+    { text = "Kazenoura Shipping", at = [39, 28], font = "Dosis", size = 8, weight = 800, color = "3f301f", align = "center", stretch = 0.85, rotate = 3.5, glow = 1, glow_color = "ffe8a6a0" }
   ]
 
 [[texture]]
@@ -412,9 +400,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-e11000-far-beach"
   sprite = 0
-  note = "Above the board, in the leaves (the evening and night board is a piece of its own, 76x56)."
+  note = "Above the board, in the leaves of the background piece (every variant has the board there too)."
   text = [
-    { text = "Far Beach Swimming Area", at = [166, 139], font = "Dosis", size = 7, weight = 800, color = "ffffff", align = "center", stretch = 0.8, outline = 0.9, outline_color = "183018e0" }
+    { text = "Far Beach\nSwimming Area", at = [165, 127], font = "Dosis", size = 9.5, weight = 800, lead = 10, color = "ffffff", align = "center", outline = 1, outline_color = "183018e0" }
   ]
 
 [[texture]]
@@ -423,10 +411,10 @@ child = [6]
 
   [[texture.asset]]
   id = "bg-e11100-far-beach"
-  sprite = 4
-  note = "Above the board, in the leaves (the evening and night board is a piece of its own, 76x56)."
+  sprite = 0
+  note = "Above the board, in the leaves of the background piece (every variant has the board there too)."
   text = [
-    { text = "Far Beach Swimming Area", at = [34, 7], font = "Dosis", size = 7, weight = 800, color = "ffd1ab", align = "center", stretch = 0.8, outline = 0.9, outline_color = "192710e0" }
+    { text = "Far Beach\nSwimming Area", at = [165, 127], font = "Dosis", size = 9.5, weight = 800, lead = 10, color = "ffd1ab", align = "center", outline = 1, outline_color = "192710e0" }
   ]
 
 [[texture]]
@@ -435,8 +423,8 @@ child = [6]
 
   [[texture.asset]]
   id = "bg-e11200-far-beach"
-  sprite = 4
-  note = "Above the board, in the leaves (the evening and night board is a piece of its own, 76x56)."
+  sprite = 0
+  note = "Above the board, in the leaves of the background piece (every variant has the board there too)."
   text = [
-    { text = "Far Beach Swimming Area", at = [34, 7], font = "Dosis", size = 7, weight = 800, color = "334c73", align = "center", stretch = 0.8, outline = 0.9, outline_color = "050e0be0" }
+    { text = "Far Beach\nSwimming Area", at = [165, 127], font = "Dosis", size = 9.5, weight = 800, lead = 10, color = "334c73", align = "center", outline = 1, outline_color = "050e0be0" }
   ]
