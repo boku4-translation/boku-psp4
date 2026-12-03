@@ -25,7 +25,7 @@ from boku4 import prx
 
 EBOOT_PATH = "PSP_GAME/SYSDIR/EBOOT.BIN"
 DECRYPTED_SHA256 = "e799dfc22eabb9aa5d66ad76a161bb398e7cd95738496af1baecac8735264275"
-FREE_SIZE = 0x20000  # our code and data, after the original bss (research/eboot.md)
+FREE_SIZE = 0x40000  # our code and data, after the original bss (research/eboot.md); 256 KB since S14 (the movie subtitles' pixels)
 RECORD_FORMAT = "boku4-eboot-patch/1"
 _COPY = re.compile(r"COPYORIG ([0-9A-F]{8}) ([0-9A-F]{8}) ([0-9A-F]{4})")
 

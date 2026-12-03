@@ -89,6 +89,9 @@ def _build(args: argparse.Namespace) -> int:
         texts = {**lang_texts, **(texts or {})}
         from boku4 import ebtext, extract
 
+        from boku4 import subtitles
+
+        subtitles.write_bin(args.lang)
         n_eb = ebtext.write_asm(texts, extract.codec().encode)
         if n_eb:
             print(f"EBOOT text: {n_eb} strings -> {ebtext.ASM}")
@@ -106,6 +109,9 @@ def _build(args: argparse.Namespace) -> int:
 
         translation.NAME_SLOTS.unlink(missing_ok=True)      # a build without a language keeps the game's table
         ebtext.ASM.unlink(missing_ok=True)                  # and the game's EBOOT strings
+        from boku4 import subtitles
+
+        subtitles.write_bin(None)                           # and no movie subtitles
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
                          with_font=args.font, textures_lang=args.lang)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:

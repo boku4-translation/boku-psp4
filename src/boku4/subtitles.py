@@ -11,8 +11,9 @@ from __future__ import annotations
 
 import csv
 import json
+import struct
 import unicodedata
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 from boku4 import config
@@ -103,3 +104,151 @@ def extend(text: dict, group: dict, members: dict, order: list, day: dict) -> No
             members[group[i]] = [i]
             order.append(i)
             day[i] = r["kind"]
+
+
+# ---------------------------------------------------------------- the movie overlay's data (task 5)
+# `build --lang` renders every translated cue of movies.tsv with our Latin font and packs it into
+# build/subs/subs.bin, which asm/subs.asm includes; at run time the hook after each decoded movie frame
+# blends the cues whose time span holds the frame's pts into the frame (research/surfaces.md "Movies").
+# Our bytes only: our font's pixels and our English.
+
+BIN = config.BUILD / "subs" / "subs.bin"
+PTS = 90000                     # PSMF timestamps tick at 90 kHz
+SCREEN_W, SCREEN_H = 480, 272
+BOTTOM = 8                      # px between a speech cue's last row and the screen's lower edge
+TOP = 8                         # lyric cues sit at the top (fansub style, D-037.1)
+FILL = {"speech": (255, 255, 255), "lyric": (255, 236, 150)}   # lyrics: warm yellow, apart from speech
+# Movie table order (0x08AA6110, 11 records): mv01, mv03, mv02_1..5, then mv01 four more times.
+TABLE = ["mv01", "mv03", "mv02_1", "mv02_2", "mv02_3", "mv02_4", "mv02_5", "mv01", "mv01", "mv01", "mv01"]
+CUE_SIZE = 24                   # u32 start, u32 end, u16 x, y, w, h, u32 data, u32 palette (offsets from BIN start)
+LEVELS = 4                      # alpha and fill levels each: a pixel is one nibble (alpha * 4 + fill)
+
+
+def _shift(a, dx: int, dy: int):
+    import numpy as np
+    out = np.zeros_like(a)
+    h, w = a.shape
+    out[max(dy, 0):h + min(dy, 0), max(dx, 0):w + min(dx, 0)] = a[max(-dy, 0):h - max(dy, 0), max(-dx, 0):w - max(dx, 0)]
+    return out
+
+
+def render(text: str, layout, glyphs) -> "tuple[np.ndarray, np.ndarray]":
+    """One cue -> (alpha, fill) float maps in 0..1, rows centred, cropped to the ink plus the outline.
+    The dialogue look (D-008.1): bold at 65%, a 1 px black outline, the engine's drop shadow at (+1, +1)."""
+    import numpy as np
+    from boku4 import translation, vwf
+
+    words = layout.words(translation.Row("sub", "", text, "", 0))
+    box = replace(layout.box, x=0, y=0, max_width=10_000, lines_per_page=99)
+    placed = [p for page in vwf.pages(words + [vwf.END], layout.widths, box) for p in page]
+    back = {cell: ch for ch, cell in layout.charmap.items()}
+    rows: dict[int, list[tuple[int, int]]] = {}
+    for cell, x, y in placed:
+        rows.setdefault(y, []).append((cell, x))
+    pitch = layout.box.line_pitch
+    width = 4 + max(x + 16 for cell, x, _ in placed)
+    ink = np.zeros((len(rows) * pitch + 4, width + 24), np.float32)
+    for r, y in enumerate(sorted(rows)):
+        cells = rows[y]
+        right = max(x + (layout.widths.advance(c, layout.box.fixed_advance)) for c, x in cells)
+        off = 2 + (width - right) // 2
+        for cell, x in cells:
+            g = glyphs.get(back.get(cell, ""))
+            if g is not None:
+                ink[2 + r * pitch:2 + r * pitch + 16, off + x:off + x + 16] = np.maximum(
+                    ink[2 + r * pitch:2 + r * pitch + 16, off + x:off + x + 16], g[0].astype(np.float32) / 15)
+    bold = np.maximum(ink, _shift(ink, 1, 0) * 0.65)
+    ring = bold.copy()
+    for dx in (-1, 0, 1):
+        for dy in (-1, 0, 1):
+            ring = np.maximum(ring, _shift(bold, dx, dy) * (1.0 if dx == 0 or dy == 0 else 0.5))
+    alpha = np.maximum(ring, _shift(ring, 1, 1) * 0.6)
+    fill = np.divide(bold, alpha, out=np.zeros_like(bold), where=alpha > 0).clip(0, 1)
+    ys, xs = np.nonzero(alpha > 0.01)
+    sl = (slice(ys.min(), ys.max() + 1), slice(xs.min(), xs.max() + 1))
+    return alpha[sl], fill[sl]
+
+
+def palette(rgb: tuple[int, int, int]) -> bytes:
+    """16 entries of (u32 premultiplied 0x00BBGGRR, u32 inverse alpha 0..256): out = (dst * inv >> 8) + pre."""
+    out = b""
+    for a in range(LEVELS):
+        for f in range(LEVELS):
+            inv = 256 - round(256 * a / (LEVELS - 1))
+            keep = (256 - inv) / 256                    # the alpha the blend really applies
+            pre = [int(c * f / (LEVELS - 1) * keep) for c in rgb]
+            if a == 0:
+                pre, inv = [0, 0, 0], 256
+            out += struct.pack("<II", pre[0] | pre[1] << 8 | pre[2] << 16, inv)
+    return out
+
+
+def rle(alpha, fill) -> bytes:
+    """Nibble pixels (alpha level * 4 + fill level, 0 = clear), run-length coded row-major; runs may
+    cross row ends (the asm counts w per row). Byte 0x00-0x7F: (b + 1) clear pixels; 0x80-0xFF: a run of
+    ((b >> 4) & 7) + 1 pixels of value b & 15."""
+    import numpy as np
+    top = LEVELS - 1
+    a = np.rint(alpha * top).astype(int)
+    f = np.rint(fill * top).astype(int)
+    px = np.where(a > 0, a * LEVELS + f, 0).ravel().tolist()
+    out = bytearray()
+    i = 0
+    while i < len(px):
+        cap = 128 if px[i] == 0 else 8
+        j = i
+        while j < len(px) and j - i < cap and px[j] == px[i]:
+            j += 1
+        out.append(j - i - 1 if px[i] == 0 else 0x80 | (j - i - 1) << 4 | px[i])
+        i = j
+    return bytes(out)
+
+
+def pack(lang: str, log=print) -> bytes | None:
+    """The overlay data for `lang`'s translated movie cues, or None when none is translated."""
+    from boku4 import latinfont, translation
+
+    rows = {r.id: r for r in translation.parse(translation.lang_dir(lang) / FILES["movie"])}
+    layout = translation.Layout.load(lang)
+    glyphs = latinfont.load_glyphs()
+    per: dict[str, list[tuple[Cue, "np.ndarray", "np.ndarray"]]] = {}
+    for cue in cues():
+        r = rows.get(cue.id)
+        if r is None or not r.text or r.text == translation.EMPTY:
+            continue
+        per.setdefault(cue.id.split(":")[1], []).append((cue, *render(r.text, layout, glyphs)))
+    if not per:
+        return None
+    pal = {k: palette(rgb) for k, rgb in FILL.items()}
+    names = list(dict.fromkeys(TABLE))
+    head = 8 * len(TABLE)
+    pal_at = {k: head + 128 * n for n, k in enumerate(pal)}
+    cue_at = head + 128 * len(pal)
+    first = {m: cue_at + CUE_SIZE * sum(len(per.get(n, [])) for n in names[:names.index(m)]) for m in names}
+    data_at = cue_at + CUE_SIZE * sum(len(v) for v in per.values())
+    table, recs, blobs = b"", b"", b""
+    for m in TABLE:
+        table += struct.pack("<II", first[m], len(per.get(m, [])))
+    for m in names:
+        for cue, alpha, fill in per.get(m, []):
+            h, w = alpha.shape
+            x = (SCREEN_W - w) // 2
+            y = TOP if cue.kind == "lyric" else SCREEN_H - BOTTOM - h
+            blob = rle(alpha, fill)
+            recs += struct.pack("<IIHHHHII", round(cue.start * PTS), round(cue.end * PTS), x, y, w, h,
+                                data_at + len(blobs), pal_at["lyric" if cue.kind == "lyric" else "speech"])
+            blobs += blob + bytes(-len(blob) % 4)
+    out = table + b"".join(pal.values()) + recs + blobs
+    log(f"movie subtitles: {sum(len(v) for v in per.values())} cues, {len(out)} bytes -> {BIN.relative_to(config.REPO)}")
+    return out
+
+
+def write_bin(lang: str | None, log=print) -> int:
+    """Write build/subs/subs.bin for `lang` (None or nothing translated: remove it). Returns its size."""
+    BIN.unlink(missing_ok=True)
+    data = pack(lang, log) if lang else None
+    if not data:
+        return 0
+    BIN.parent.mkdir(parents=True, exist_ok=True)
+    BIN.write_bytes(data)
+    return len(data)

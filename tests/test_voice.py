@@ -41,3 +41,24 @@ def test_pmf_audio_keeps_bare_frames_across_packet_splits():
     assert oma[:3] == b"ea3" and oma[10:13] == b"EA3"
     assert int.from_bytes(oma[10 + 33:10 + 36], "big") == params
     assert oma[10 + 96:] == b"".join(frames)
+
+
+def test_subtitle_rle_matches_the_asm_decoder():
+    # Catches: a pixel stream the overlay (asm/subs.asm) decodes wrongly: clear runs over 128 px,
+    # ink runs over 8 px, runs that cross a row end, a last run cut short.
+    import numpy as np
+    from boku4 import subtitles
+
+    w, h = 150, 3
+    alpha = np.zeros((h, w), np.float32)
+    alpha[0, 140:150] = 1.0          # an ink run that crosses into row 1
+    alpha[1, 0:12] = 1.0
+    alpha[2, 5] = 1 / 3
+    fill = np.ones((h, w), np.float32)
+    fill[1, 3] = 0.0
+    want = np.where(np.rint(alpha * 3) > 0, np.rint(alpha * 3) * 4 + np.rint(fill * 3), 0).astype(int)
+    got, data = [], subtitles.rle(alpha, fill)
+    for b in data:                   # the asm's reading of each byte
+        run, px = ((b >> 4 & 7) + 1, b & 15) if b & 0x80 else (b + 1, 0)
+        got += [px] * run
+    assert got == want.ravel().tolist()
