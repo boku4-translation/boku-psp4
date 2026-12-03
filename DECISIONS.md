@@ -308,3 +308,14 @@ The owner's ruling at S14 part 3, after the minigame and ending clips were trans
 |---|---|---|
 | D-038.1 | Bug sumo and eraser sumo | **Every clip with words gets a subtitle**, cheers included: the opponent kids and eraser rivals, the announcer's calls (also when the move strip already shows the move, since a call often adds a cheer) and the short cheers. Wordless clips (grunts, breaths) get none. |
 | D-038.2 | Story clips with no text | The spoken day-32 ending clips and `005022_00` get subtitles; the wordless shared `700000_*` clips get none. |
+
+## D-039: QUESTIONS.md batch 9 (locked, 2026-12-03)
+The owner took the recommendations on [QUESTIONS.md](QUESTIONS.md) batch 9 (S14 part 4, voice and movie subtitles).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-039.1 | Ending clip `VOX:320011_02` (Q44) | Keep the subtitle "...nothing is left." although the box says much the same (D-038.2). |
+| D-039.2 | The fifth bug-sumo voice `musi000-018` (Q45) | Left unnamed (the speaker column is not drawn). |
+| D-039.3 | "Push Boost" (Q46) | Kept for the call with no on-screen strip (oshi-kyouka), like "Footing Boost". |
+| D-039.4 | Theme song lyrics (Q47) | The owner listens to the song with the overlay at the S14 exit; the `# UNSURE` lyric cues are fixed then. |
+

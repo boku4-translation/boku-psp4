@@ -274,7 +274,7 @@ Gallery: `work/textures/en/gallery.html` (local). The new assets: `map-fish-cm`,
 - **Q42. Diary entries of fish and insects.** The time of day in English beside the Japanese ("Morning", "Noon", "Afternoon", "Evening", "Night"), and "cm" / "mm" after the Japanese unit; the size moved right to make room. Seen in the game (a fish entry). Recommended: keep. Or, like the catch screen (D-027): English only for the diary's units too.
 - **Q43. Closing S12.** Still not seen in the game: the drum game, the bait note, the diary cover in the clothes bag, the first change of clothes, the "Correct!" stamp, the insect entries, a bug-sumo bout, the swap notebook, Match mode's boards, the tournament, Jumbo, the magnifier and the bottle return. **A.** Close S12 now and check these in S17 (recommended: each needs a long play to reach, and the gallery shows each picture). **B.** Keep S12 open until each is seen.
 
-## Batch 9 (S14 part 4, voice and movie subtitles): open, none blocking
+## Batch 9 (S14 part 4, voice and movie subtitles): answered (D-039)
 
 Review log: `translation/en/review/s14-r1.tsv`.
 
