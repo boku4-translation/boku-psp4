@@ -1,73 +1,103 @@
 id	speaker	text
-MOV:mv01:01		
-MOV:mv01:02		
-MOV:mv01:03		
-MOV:mv01:04		
-MOV:mv01:05		
-MOV:mv01:06		
-MOV:mv01:07		
-MOV:mv01:08		
-MOV:mv01:09		
-MOV:mv01:10		
-MOV:mv01:11		
-MOV:mv01:12		
-MOV:mv01:13		
-MOV:mv01:14		
-MOV:mv01:15		
-MOV:mv01:16		
-MOV:mv01:17		
-MOV:mv01:18		
-MOV:mv01:19		
-MOV:mv01:20		
-MOV:mv01:21		
-MOV:mv01:22		
-MOV:mv01:23		
-MOV:mv01:24		
-MOV:mv01:25		
-MOV:mv01:26		
-MOV:mv01:27		
-MOV:mv01:28		
-MOV:mv01:29		
-MOV:mv01:30		
-MOV:mv03:01		
-MOV:mv03:02		
-MOV:mv03:03		
-MOV:mv03:04		
-MOV:mv03:05		
-MOV:mv03:06		
-MOV:mv03:07		
-MOV:mv03:08		
-MOV:mv03:09		
-MOV:mv03:10		
-MOV:mv03:11		
-MOV:mv03:12		
-MOV:mv03:13		
-MOV:mv03:14		
-MOV:mv03:15		
-MOV:mv03:16		
-MOV:mv03:17		
-MOV:mv03:18		
-MOV:mv03:19		
-MOV:mv03:20		
-MOV:mv03:21		
-MOV:mv03:22		
-MOV:mv03:23		
-MOV:mv03:24		
-MOV:mv03:25		
-MOV:mv03:26		
-MOV:mv03:27		
-MOV:mv03:28		
-MOV:mv03:29		
-MOV:mv03:30		
-MOV:mv03:31		
-MOV:mv03:32		
-MOV:mv03:33		
-MOV:mv03:34		
-MOV:mv03:35		
-MOV:mv03:36		
-MOV:mv03:37		
-MOV:mv03:38		
-MOV:mv03:39		
-MOV:mv03:40		
-MOV:mv03:41		
-MOV:mv03:42		
+MOV:mv01:01	Narrator	When I was a child, I loved the scenery I could see from the train window.
+MOV:mv01:02	Stranger	Where are you going?
+MOV:mv01:03	Stranger	Say, kiddo, where are you going?
+MOV:mv01:04	Boku	The Seto Inland Sea.
+# UNSURE Whisper heard "nantokakkai"; took it as Seto Naikai (the Seto Inland Sea), which fits the sound and the stranger's "The sea?"; mv01:28 seems to repeat it
+MOV:mv01:05	Stranger	The sea?
+MOV:mv01:06	Stranger	Ooh, nice.
+MOV:mv01:07	Stranger	All by yourself?
+MOV:mv01:08	Boku	Uh-huh.
+MOV:mv01:09	Stranger	Don't you get lonely?
+MOV:mv01:10	Boku	Nope.
+# NOTE "un" agreeing with a negative question ("not lonely?" "right") becomes "Nope." in English
+MOV:mv01:11	Boku	My relatives are coming to get me at the bullet train station.
+MOV:mv01:12	Boku	I'm staying there the whole summer vacation.
+MOV:mv01:13	Stranger	I see.
+MOV:mv01:14	Stranger	Bet you can't wait, huh?
+# NOTE kitaido takamaru na, "your expectations must be rising"
+MOV:mv01:15	Boku	What nice weather...
+# UNSURE speaker: tenki ii naa could be Boku or the stranger; no text names it
+MOV:mv01:16	Narrator	It was the first of August.
+MOV:mv01:17	Song	Play it cool, but watch with fire in your eyes
+# NOTE theme song lyrics (D-037.1): our own rendering; mv03:08-16 repeat this verse word for word
+MOV:mv01:18	Song	Smile, with the tears still in your eyes
+MOV:mv01:19	Song	Pulling the red leather jacket close
+MOV:mv01:20	Song	I'll give you my bandana of love
+MOV:mv01:21	Song	Holding you tight in the rain, yeah
+# UNSURE heard "dakishimete sou" here and "dakishimeru sensou" in mv03:12 (same line); read as dakishimete + a sung "yeah"
+MOV:mv01:22	Song	Sparkling, on the edge, like it's nothing
+# UNSURE heard "ki ni iranai sarigenaku" here but "kirakira girigiri sarigenaku" in mv03:13 (same chorus line); took the mv03 hearing. sarigenaku (casually, like it's nothing) is the song's hook: always "like it's nothing"
+MOV:mv01:23	Song	That's the way I do things
+MOV:mv01:24	Song	Sparkling, on the edge, like it's nothing
+# UNSURE same chorus line as mv01:22
+MOV:mv01:25	Song	Like it's nothing, I just live my life
+MOV:mv01:26	Stranger	Hey, kid.
+MOV:mv01:27	Boku	What?
+MOV:mv01:28	Stranger	You said the Inland Sea, right? Should you really be sleeping?
+# UNSURE Whisper heard "nantoka kaette itteta kedo"; read as "Seto Naikai tte itteta kedo" ("you said the Inland Sea, but"), matching mv01:04
+MOV:mv01:29	Boku	Why?
+MOV:mv01:30	Stranger	Because look, it's the sea!
+MOV:mv03:01		{empty}
+# VOICE giggle, no words (D-038)
+MOV:mv03:02		{empty}
+# VOICE laughing breaths (hi, fu, fu), no words (D-038)
+MOV:mv03:03		{empty}
+# VOICE long shout, no words (D-038)
+MOV:mv03:04		Go for it! Go for it! Go for it!
+# UNSURE speaker: a cheer, no text names who; label once the movie is checked
+MOV:mv03:05	Narrator	The things that happened that summer,
+MOV:mv03:06	Narrator	I will never, ever forget them.
+MOV:mv03:07	Narrator	...Probably.
+# JOKE deadpan undercut of the solemn vow (tabun, "probably"); keep it short and dry
+MOV:mv03:08	Song	Play it cool, but watch with fire in your eyes
+MOV:mv03:09	Song	Smile, with the tears still in your eyes
+MOV:mv03:10	Song	Pulling the red leather jacket close
+MOV:mv03:11	Song	I'll give you my bandana of love
+# NOTE heard "banbana", the same line as mv01:20 ("bandana")
+MOV:mv03:12	Song	Holding you tight in the rain, yeah
+# UNSURE heard "dakishimeru sensou" ("hug war"), a mishearing of the mv01:21 line; same English
+MOV:mv03:13	Song	Sparkling, on the edge, like it's nothing
+# UNSURE chorus line: see mv01:22
+MOV:mv03:14	Song	That's the way I do things
+MOV:mv03:15	Song	Sparkling, on the edge, like it's nothing
+MOV:mv03:16	Song	Like it's nothing, I just live my life
+MOV:mv03:17	Song	I want you baby, I need you baby, I want you baby, let's go
+# NOTE sung in English: kept as sung (D-037.1)
+MOV:mv03:18	Song	I want you baby, I need you baby, I want you baby, let's go
+MOV:mv03:19	Song	Holding tight, as far as it goes, past loneliness and meetings, go on, the real you...
+# UNSURE garbled: "shimete iku dokomademo kodoku deai koete yuke honto omae wo"; shimete may be kimete, honto = honto no; best reading of the meaning
+MOV:mv03:20	Song	You, all sparkling, like it's nothing, that's how the two of us love
+# UNSURE heard "kinkin na kimi" here and "kirikiri na kimi" in mv03:39/41 (same line); took it as kirakira na kimi, echoing the chorus kirakira. futari no koi no yarikata = "the way we two love"
+MOV:mv03:21	Song	You being you, like it's nothing, like it's nothing, I just live my life
+# UNSURE "kimi ga kimi ni" is unclear (maybe kimi wa kimi ni, "you as you"); the tail matches the chorus
+MOV:mv03:22	Song	Love is glancing back and playing games
+# UNSURE heard "furinuki kutsukake" (makes no sense); took it as furimuki kakehiki (glancing back, playing games), which sounds alike
+MOV:mv03:23	Song	I'd bet my life on you, but act like I don't care
+MOV:mv03:24	Song	You look so sweet when you've been crying
+MOV:mv03:25	Song	'Cause I'll always be right here
+MOV:mv03:26	Song	In the burning wind, someone crying out for me
+# UNSURE "moeru kaze ni ore wo sakebu hito": may be misheard; literal "in the burning wind, a person shouting me"
+MOV:mv03:27	Song	Blazing, on the edge, like it's nothing
+# UNSURE heard "girigiragiri sani ga naku" ("sani cries"); took it as giragira girigiri sarigenaku, the second-verse chorus (cf. mv03:13)
+MOV:mv03:28	Song	That's the way I do things
+MOV:mv03:29	Song	Blazing, on the edge, like it's nothing
+# UNSURE same as mv03:27
+MOV:mv03:30	Song	Like it's nothing, I just live my life
+# UNSURE heard "sani ga naku ikiru dake sa"; read as sarigenaku ikiru dake sa (mv03:16)
+MOV:mv03:31	Song	I want you baby
+# NOTE sung in English (D-037.1)
+MOV:mv03:32	Song	I need you baby
+MOV:mv03:33	Song	I want you baby, let's go!
+MOV:mv03:34	Song	I want you baby, I need you baby
+MOV:mv03:35	Song	I want you baby, let's go!
+MOV:mv03:36	Song	Loving you, in love, all the way
+# UNSURE "suki de koi ni dokomademo" may be misheard; parallels the dokomademo of mv03:19
+MOV:mv03:37	Song	This love I chose, I just can't let go
+MOV:mv03:38	Song	of you
+# NOTE 37-38 are one sentence: kimeta ai wa hanasenai hodo omae wo
+MOV:mv03:39	Song	You, all sparkling, like it's nothing
+# UNSURE heard "kirikiri na kimi"; same line as mv03:20
+MOV:mv03:40	Song	That's how the two of us love
+MOV:mv03:41	Song	You, all sparkling, like it's nothing
+MOV:mv03:42	Song	Like it's nothing, I just live my life

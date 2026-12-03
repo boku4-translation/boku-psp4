@@ -273,3 +273,12 @@ Gallery: `work/textures/en/gallery.html` (local). The new assets: `map-fish-cm`,
 - **Q41. The quiz stamps.** "Correct!" (red) and "Wrong!" (blue) beside the tilted Japanese stamps, in the stamp's colour. Seen in the game: "Wrong!". Recommended: keep.
 - **Q42. Diary entries of fish and insects.** The time of day in English beside the Japanese ("Morning", "Noon", "Afternoon", "Evening", "Night"), and "cm" / "mm" after the Japanese unit; the size moved right to make room. Seen in the game (a fish entry). Recommended: keep. Or, like the catch screen (D-027): English only for the diary's units too.
 - **Q43. Closing S12.** Still not seen in the game: the drum game, the bait note, the diary cover in the clothes bag, the first change of clothes, the "Correct!" stamp, the insect entries, a bug-sumo bout, the swap notebook, Match mode's boards, the tournament, Jumbo, the magnifier and the bottle return. **A.** Close S12 now and check these in S17 (recommended: each needs a long play to reach, and the gallery shows each picture). **B.** Keep S12 open until each is seen.
+
+## Batch 9 (S14 part 4, voice and movie subtitles): open, none blocking
+
+Review log: `translation/en/review/s14-r1.tsv`.
+
+- **Q44. Ending clip `VOX:320011_02`.** The voice says "...nothing is left", and the box on screen already says "nothing at all remains" (I40010:000:01). Recommended: keep the subtitle (D-038.2 subtitles every spoken ending clip; the repeat is mild). Alternative: `{empty}`.
+- **Q45. The fifth bug-sumo voice (`musi000-018`).** An eager kid's voice that matches none of the named opponents. The speaker column is not drawn, so it changes nothing on screen. Recommended: leave it unnamed. Alternative: name it if you recognise it when playing.
+- **Q46. "Push Boost".** One bug-sumo call (oshi-kyouka) has no on-screen strip; drafted as "Push Boost", like the strip "Footing Boost". Recommended: keep.
+- **Q47. Theme song (mv01, mv03).** Whisper's lyric words are guesses in places (the chorus, the bridge); those cues carry `# UNSURE` in `movies.tsv`. Recommended: a listen together with the overlay check at the S14 exit (D-037), then fix the English.

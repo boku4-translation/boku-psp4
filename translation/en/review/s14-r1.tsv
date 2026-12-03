@@ -1,0 +1,44 @@
+id	file	category	severity	current	proposed	reason	resolution
+VOX:005022_00	voice.tsv	romaji	nit	romaji "dame da kora"	"dame da korya"	Hepburn of the heard words is korya	fixed
+VOX:320003_03	voice.tsv	naturalness	should	Huh? Sorry, that one's not for sale. It's Mister's precious treasure.	Huh? Sorry, that one's not for sale. It's my precious treasure.	an adult calling himself "Mister" in the third person reads oddly in English; ojisan self-reference is plain "my" in English	fixed
+VOX:320005_04	voice.tsv	added	must	Hey, a 500-yen coin, just lying here!	Hey! Found a 500-yen coin!	"just lying here" is not in the Japanese ("500-en dama mikke!"); the scene carries the "lying around" link on its own (D-001.3)	fixed
+VOX:320012_03	voice.tsv	no-cjk	must	kanji in comment	romaji/English	legal rule: no Japanese characters in committed files	fixed
+VOX:003521_38	voice.tsv	no-cjk	must	kanji in comment	romaji/English	legal rule: no Japanese characters in committed files	fixed
+VOX:003525_24	voice.tsv	tone	should	So this is Horn Spear!	That's Horn Spear for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003525_29	voice.tsv	tone	should	So this is Prima Donna!	That's Prima Donna for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003525_26	voice.tsv	tone	should	So this is Double Spin Kick!	That's Double Spin Kick for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003525_16	voice.tsv	tone	should	So this is Somersault Kick!	That's Somersault Kick for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003525_17	voice.tsv	tone	should	So this is Triple Spin Kick!	That's Triple Spin Kick for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003525_33	voice.tsv	tone	should	So this is Shell Throw!	That's Shell Throw for you!	kore ga X da ze is Taiyo showing off his own bug's move (musi1 = Taiyo), not discovering it; same English for all six	fixed
+VOX:003532_22	voice.tsv	move-name	should	Dazzle Dance, the mini one!	Dazzle Dance: Mini!	move name must equal the strip BASE:013:106 exactly; "chiisai hou" is most likely Whisper mishearing the strip's sho (mini)	fixed
+VOX:003521_44	voice.tsv	naturalness	should	Yeah! Heh, I knew it, the great me is the strongest!	Yeah! Heh, I knew it, yours truly is the strongest!	"the great me" is unidiomatic; "yours truly" carries the boastful ore-sama	fixed
+MOV:mv01:04	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:10	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:14	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:15	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:21	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:22	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv01:28	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:02	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:07	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:11	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:12	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:19	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:20	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:21	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:22	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:26	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:27	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:30	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:36	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:38	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:39	movies.tsv	no-cjk	must	kana/kanji quoted in comment	romaji/English (same content)	legal rule: no Japanese characters in committed files	fixed
+MOV:mv03:06	movies.tsv	naturalness	nit	I will never forget them, not ever.	I will never, ever forget them.	smoother; keeps the solemn vow that "...Probably." undercuts	fixed
+VOX:003520_44	voice.tsv	speaker	should	Announcer (all musi rows)	musi1xx Taiyo, musi2xx Pettan, musi3xx Junior, musi4xx Mame, musi0xx unnamed	each voice shares its "new move" clip (003521_08..11) byte-for-byte with taiyo/taro/jiro/mei.sgd; speech style agrees (Pettan's Kansai yan). 637 speaker cells and 5 voice notes updated; slot notes now say "musi voice banks"	fixed
+VOX:003524_32	voice.tsv	move-name	nit	Push Boost (4 voices)	Push Boost (kept)	oshi-kyouka has no BASE:013 strip; English modelled on Footing Boost and the Push stat; NOTE added	left
+VOX:003523_01	voice.tsv	speaker	nit	(musi000-018 voice)	unnamed	fifth voice shares no clip with a named bank; maybe Boku or Tomoko. Not drawn, so harmless	owner
+VOX:320011_02	voice.tsv	redundancy	should	...nothing is left.	...nothing is left. (kept)	English box I40010:000:01 already says "nothing at all remains"; kept because D-038.2 subtitles every spoken day-32 ending clip. Alternative: {empty}, or reword the box to end on "nothing at all..." (other file, not touched)	owner
+VOX:003520_91	voice.tsv	tone	nit	Go! Go! Go!	Go! Go! Go! (kept)	"ei! ei! ei!" may be a kiai or the start of ei ei oo (D-015.2 "Let's go!" before a bout); either way a cheer, existing UNSURE kept	left
+VOX:003520_65	voice.tsv	empty	nit	Hup!	Hup! (kept)	"ei!" effort shout kept as a word like "Hi-yah!" (003521_03); grunts like 003541_07 stay {empty} (D-038.1)	left
+VOX:003541_06	voice.tsv	consistency	nit	Go for it!	Go for it! (kept)	ganbare is "Go for it!" in kesi, "Go, go!" in musi (003520_59, 003521_02): different speakers and games, both fine	left
+MOV:mv01:22	movies.tsv	unsure	nit	Sparkling, on the edge, like it's nothing	(kept)	chorus reading is a guess across mv01/mv03 hearings; UNSURE kept as briefed	left
