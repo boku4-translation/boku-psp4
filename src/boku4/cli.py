@@ -45,6 +45,12 @@ def _voice(args: argparse.Namespace) -> int:
     return voice.run(only=args.only, jobs=args.jobs)
 
 
+def _whisper(args: argparse.Namespace) -> int:
+    from boku4 import voice
+
+    return voice.whisper(args.kind.split(","), args.limit)
+
+
 def _import(args: argparse.Namespace) -> int:
     from boku4 import config, importer
 
@@ -411,6 +417,13 @@ def build_parser() -> argparse.ArgumentParser:
                     "(writes clips-partial.tsv)")
     vo.add_argument("--jobs", type=int, default=8, help="banks decoded in parallel (default 8)")
     vo.set_defaults(func=_voice)
+
+    wh = sub.add_parser("whisper", help="transcribe decoded sounds with tools/whisper -> work/voice/whisper.jsonl "
+                        "(game speech: never commit)")
+    wh.add_argument("--kind", default="voice-only,bank-only",
+                    help="comma list of clips.tsv kinds (text, voice-only, bank-only, bgm, aq, se)")
+    wh.add_argument("--limit", type=int, help="only the first N sounds")
+    wh.set_defaults(func=_whisper)
 
     for verb, (sprint, helptext) in STUBS.items():
         s = sub.add_parser(verb, help=f"{helptext} [{sprint}]")
