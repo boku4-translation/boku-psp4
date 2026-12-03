@@ -292,3 +292,11 @@ The owner's ruling at the S13 gallery checkpoint (task 7).
 |---|---|---|
 | D-036.1 | The S13 gallery | Approved as shown (diary, dish cards, map signs, stills, sea signs, PIC0), with the owner's review changes already made. |
 | D-036.2 | The could tier | All three stay as drawn: the tissue box's product text (`musi/sumoeffectdata.bin.gzx[50][1]`, packaging as D-032.4), the 28 Rubber-Monster skins' embossed decals (4 designs x 7 colours, too small as D-029 / D-032.3), and the tiny lettering on the menu item icons (diary book, eraser cards, model-kit box). |
+
+## D-037: Movie subtitles: song lyrics and the music-only movies (locked, 2026-12-03)
+The owner's ruling at the end of S14 part 2, after the movie audio was transcribed (research/surfaces.md "Voice").
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-037.1 | Theme song lyrics | The sung theme song in mv01 (opening) and mv03 (ending) gets English lyric subtitles, our own rendering, styled apart from speech (fansub style). Lines the song already sings in English stay as sung. Speech (narrator, the train conversation) is subtitled as normal. |
+| D-037.2 | mv02_1-5 | These five share one music-only track with no speech and no on-screen Japanese: they need no subtitles. The exit check's per-second screenshots confirm the overlay shows nothing there. |
