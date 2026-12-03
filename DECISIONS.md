@@ -319,3 +319,10 @@ The owner took the recommendations on [QUESTIONS.md](QUESTIONS.md) batch 9 (S14 
 | D-039.3 | "Push Boost" (Q46) | Kept for the call with no on-screen strip (oshi-kyouka), like "Footing Boost". |
 | D-039.4 | Theme song lyrics (Q47) | The owner listens to the song with the overlay at the S14 exit; the `# UNSURE` lyric cues are fixed then. |
 
+
+## D-040: the S14 movie watch (locked, 2026-12-03)
+The owner watched mv03 with the overlay (S14 part 8): the subtitles look right as they are.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-040.1 | The bus stop sign in the establishing shot (mv03 opening, mv01 close) | Gets a caption of what it mainly says (the stop's name and where the bus goes), as a `sign` cue: white at the top, apart from speech (bottom) and lyrics (yellow, top). The burned-in sign stays (D-007.4). |

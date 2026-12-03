@@ -35,7 +35,7 @@ class Cue:
     id: str
     start: float
     end: float
-    kind: str           # speech | lyric (D-037.1: lyrics are styled apart)
+    kind: str           # speech | lyric (D-037.1: lyrics are styled apart) | sign (D-040.1: a burned-in sign)
 
 
 def cues() -> list[Cue]:
@@ -81,6 +81,8 @@ def write_source(log=print) -> int:
         movie = cue.id.split(":")[1]
         segs = timed.get(f"{movie}.wav") or timed.get(f"{movie.split('_')[0]}_1.wav", [])
         text = " ".join(s["text"] for s in segs if abs(s["start"] - cue.start) < 0.05)
+        if cue.kind == "sign":
+            text = "(sign)"            # burned-in picture text, not speech: no transcript (D-040.1)
         rows.append((cue.id, "movie", f"{cue.end - cue.start:.2f}", text))
     SOURCE.write_text("id\tkind\tseconds\ttext\n" + "".join("\t".join(r) + "\n" for r in rows),
                       encoding="utf-8", newline="\n")
@@ -116,7 +118,7 @@ BIN = config.BUILD / "subs" / "subs.bin"
 PTS = 90000                     # PSMF timestamps tick at 90 kHz
 SCREEN_W, SCREEN_H = 480, 272
 BOTTOM = 8                      # px between a speech cue's last row and the screen's lower edge
-TOP = 8                         # lyric cues sit at the top (fansub style, D-037.1)
+TOP = 8                         # lyric and sign cues sit at the top (fansub style, D-037.1, D-040.1)
 FILL = {"speech": (255, 255, 255), "lyric": (255, 236, 150)}   # lyrics: warm yellow, apart from speech
 # Movie table order (0x08AA6110, 11 records): mv01, mv03, mv02_1..5, then mv01 four more times.
 TABLE = ["mv01", "mv03", "mv02_1", "mv02_2", "mv02_3", "mv02_4", "mv02_5", "mv01", "mv01", "mv01", "mv01"]
@@ -233,7 +235,7 @@ def pack(lang: str, log=print) -> bytes | None:
         for cue, alpha, fill in per.get(m, []):
             h, w = alpha.shape
             x = (SCREEN_W - w) // 2
-            y = TOP if cue.kind == "lyric" else SCREEN_H - BOTTOM - h
+            y = TOP if cue.kind in ("lyric", "sign") else SCREEN_H - BOTTOM - h
             blob = rle(alpha, fill)
             recs += struct.pack("<IIHHHHII", round(cue.start * PTS), round(cue.end * PTS), x, y, w, h,
                                 data_at + len(blobs), pal_at["lyric" if cue.kind == "lyric" else "speech"])

@@ -38,6 +38,12 @@ MOV:mv01:28	Stranger	You said the Inland Sea, right? Should you really be sleepi
 # UNSURE Whisper heard "nantoka kaette itteta kedo"; read as "Seto Naikai tte itteta kedo" ("you said the Inland Sea, but"), matching mv01:04
 MOV:mv01:29	Boku	Why?
 MOV:mv01:30	Stranger	Because look, it's the sea!
+MOV:mv01:31	Sign	Shiomachi Pier bus stop, for Ogo Station
+# NOTE sign caption (D-040.1): the bus stop sign in the establishing shot reads Nakaseto Chuo Bus / Shiomachi Pier / for Ogo Station (timetable below); names as in the glossary
+# UNSURE the Ogo reading (glossary)
+MOV:mv03:00	Sign	Shiomachi Pier bus stop, for Ogo Station
+# NOTE sign caption (D-040.1): the bus stop sign in the establishing shot reads Nakaseto Chuo Bus / Shiomachi Pier / for Ogo Station (timetable below); names as in the glossary
+# UNSURE the Ogo reading (glossary)
 MOV:mv03:01		{empty}
 # VOICE giggle, no words (D-038)
 MOV:mv03:02		{empty}

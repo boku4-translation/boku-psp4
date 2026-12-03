@@ -60,7 +60,8 @@ def _movie_sheets(args: argparse.Namespace) -> int:
     from boku4 import config, moviesheet
 
     iso = Path(args.iso) if args.iso else config.BUILD / f"boku4-{args.lang}.iso"
-    return moviesheet.run(iso, args.movies.split(",") if args.movies else list(moviesheet.MOVIES), args.lang)
+    return moviesheet.run(iso, args.movies.split(",") if args.movies else list(moviesheet.MOVIES), args.lang,
+                          watch=args.watch)
 
 
 def _import(args: argparse.Namespace) -> int:
@@ -452,6 +453,7 @@ def build_parser() -> argparse.ArgumentParser:
     ms.add_argument("--lang", default="en")
     ms.add_argument("--iso", help="ISO to play (default build/boku4-<lang>.iso)")
     ms.add_argument("--movies", help="comma list (default all 7: mv01,mv03,mv02_1..mv02_5)")
+    ms.add_argument("--watch", action="store_true", help="only play the movies (no screenshots: smooth sound)")
     ms.set_defaults(func=_movie_sheets)
 
     for verb, (sprint, helptext) in STUBS.items():

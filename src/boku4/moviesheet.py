@@ -52,8 +52,9 @@ def _wait_break(dbg: ppsspp.Debugger, timeout: float, press: bool) -> bool:
     return False
 
 
-def capture(iso: Path, movie: str, out: Path, log=print) -> list[tuple[int, float]]:
-    """Play `movie`, write out/NNN.png for each second; returns (second, pts seconds) shot."""
+def capture(iso: Path, movie: str, out: Path, log=print, watch: bool = False) -> list[tuple[int, float]]:
+    """Play `movie`, write out/NNN.png for each second; returns (second, pts seconds) shot.
+    `watch`: no shots (for a person watching with sound), only wait for the movie's end."""
     exe = config.ppsspp()
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port())
     shots: list[tuple[int, float]] = []
@@ -87,8 +88,8 @@ def capture(iso: Path, movie: str, out: Path, log=print) -> list[tuple[int, floa
                 last, still = pts, time.monotonic()
             elif time.monotonic() - still > 3:
                 break  # the movie has ended
-            if pts < last or pts / 90000 < sec:
-                time.sleep(0.03)
+            if watch or pts < last or pts / 90000 < sec:
+                time.sleep(0.5 if watch else 0.03)
                 continue
             (out / f"{sec:03d}.png").write_bytes(ppsspp.capture_window(proc.pid).png())
             shots.append((sec, pts / 90000))
@@ -117,7 +118,7 @@ def sheet(out: Path, movie: str, shots: list[tuple[int, float]], cues: list) -> 
     return path
 
 
-def ink(png: Path) -> tuple[int, int]:
+def ink(png: Path) -> dict[str, int]:
     """Outlined subtitle pixels in the speech band (bottom) and the lyric band (top) of a shot:
     pixels of the cue's fill colour with a dark outline or shadow 2-4 px below."""
     import numpy as np
@@ -135,7 +136,9 @@ def ink(png: Path) -> tuple[int, int]:
         dark = (r + g + bl) < 150
         return int((fill[:-4] & (dark[2:-2] | dark[3:-1] | dark[4:])).sum())
 
-    return band(0.82, 0.985, subtitles.FILL["speech"]), band(0.01, 0.15, subtitles.FILL["lyric"])
+    return {"speech": band(0.82, 0.985, subtitles.FILL["speech"]),
+            "lyric": band(0.01, 0.15, subtitles.FILL["lyric"]),
+            "sign": band(0.01, 0.15, subtitles.FILL["speech"])}
 
 
 def check(out: Path, shots: list[tuple[int, float]], cues: list) -> list[str]:
@@ -144,9 +147,9 @@ def check(out: Path, shots: list[tuple[int, float]], cues: list) -> list[str]:
     for sec, at in shots:
         if any(abs(at - t) < EDGE for c in cues for t in (c.start, c.end)):
             continue
-        sp, ly = ink(out / f"{sec:03d}.png")
+        got_ink = ink(out / f"{sec:03d}.png")
         kinds = {c.kind for c in cues if c.start <= at < c.end}
-        for kind, got in (("speech", sp), ("lyric", ly)):
+        for kind, got in got_ink.items():
             if kind in kinds and got < NONE:
                 bad.append(f"{at:.2f}s {kind} missing (ink {got})")
             elif kind not in kinds and got >= SHOWN:
@@ -154,7 +157,7 @@ def check(out: Path, shots: list[tuple[int, float]], cues: list) -> list[str]:
     return bad
 
 
-def run(iso: Path, movies: list[str], lang: str, log=print) -> int:
+def run(iso: Path, movies: list[str], lang: str, log=print, watch: bool = False) -> int:
     from boku4 import subtitles, translation
 
     rows = {r.id: r for r in translation.parse(translation.lang_dir(lang) / subtitles.FILES["movie"])}
@@ -165,6 +168,9 @@ def run(iso: Path, movies: list[str], lang: str, log=print) -> int:
             raise SystemExit(f"movie-sheets: unknown movie {m} (one of {', '.join(MOVIES)})")
     fails = 0
     for m in movies:
+        if watch:
+            capture(iso, m, config.WORK / "movies" / lang / m, log, watch=True)
+            continue
         out = config.WORK / "movies" / lang / m
         for p in out.glob("*.png"):
             p.unlink()
