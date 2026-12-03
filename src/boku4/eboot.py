@@ -21,7 +21,7 @@ import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 
-from boku4 import prx
+from boku4 import config, prx
 
 EBOOT_PATH = "PSP_GAME/SYSDIR/EBOOT.BIN"
 DECRYPTED_SHA256 = "e799dfc22eabb9aa5d66ad76a161bb398e7cd95738496af1baecac8735264275"
@@ -90,7 +90,8 @@ def assemble(armips: Path, main_asm: Path, base_path: Path, out_path: Path, layo
            "-strequ", "BASE_ELF", base_path.as_posix(), "-strequ", "OUT_ELF", out_path.as_posix(),
            "-definelabel", "HEADERSIZE", hex(layout.headersize),
            "-definelabel", "FREE_START", hex(layout.free_start),
-           "-definelabel", "FREE_END", hex(layout.free_end)]
+           "-definelabel", "FREE_END", hex(layout.free_end),
+           "-sym", (config.BUILD / "eboot.sym").as_posix()]     # our labels, for breakpoints (dev)
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError(f"armips failed:\n{r.stdout}{r.stderr}")

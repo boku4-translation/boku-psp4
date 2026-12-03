@@ -34,6 +34,7 @@
 .include "asm/catch.asm"
 .include "asm/pencil.asm"
 .include "asm/subs.asm"
+.include "asm/vox.asm"
 
 .if org() > FREE_END
   .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"

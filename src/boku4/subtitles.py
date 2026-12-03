@@ -243,10 +243,100 @@ def pack(lang: str, log=print) -> bytes | None:
     return out
 
 
+VOX_BIN = config.BUILD / "subs" / "vox.bin"
+VOX_REC = 16                    # u32 clip key, u32 length in microseconds, u32 cells offset, u16 x, u16 0
+VOX_Y = 216                     # top of the line's 16 px cells: above the minigames' bottom guides
+
+
+def clip_key(name: str) -> int | None:
+    """`DDDDDD_NN` -> DDDDDD * 100 + NN, the number the asm builds from the bank's name string."""
+    if len(name) != 9 or name[6] != "_" or not (name[:6] + name[7:]).isdigit():
+        return None
+    return int(name[:6]) * 100 + int(name[7:])
+
+
+def bank_clips(data: bytes) -> dict[str, float]:
+    """An SGXD bank's named waves -> length in seconds: NAME entries (u32 type << 16 | wave index,
+    u32 name offset), WAVE entries of 0x38 bytes (rate +0x0C, samples +0x20). research/surfaces.md "Voice"."""
+    out: dict[str, float] = {}
+    n_at, w_at = data.find(b"NAME"), data.find(b"WAVE")
+    if n_at < 0 or w_at < 0:
+        return out
+    count, waves = struct.unpack_from("<I", data, n_at + 12)[0], struct.unpack_from("<I", data, w_at + 12)[0]
+    for k in range(count):
+        kind_index, off = struct.unpack_from("<II", data, n_at + 16 + 8 * k)
+        idx = kind_index & 0xFFFF
+        if kind_index >> 16 != 0x3000 or idx >= waves or off >= len(data):
+            continue
+        name = data[off:data.index(b"\0", off)].decode("ascii", "replace")
+        rate, samples = struct.unpack_from("<I", data, w_at + 16 + 0x38 * idx + 0x0C)[0], \
+            struct.unpack_from("<I", data, w_at + 16 + 0x38 * idx + 0x20)[0]
+        if rate:
+            out[name] = samples / rate
+    return out
+
+
+def clip_lengths(names: set[str]) -> dict[str, float]:
+    """Length of each named clip, read from the imported voice banks (the longest copy wins)."""
+    out: dict[str, float] = {}
+    for bank in sorted((config.DISC / "cdimg" / "sound" / "voice").glob("*.sgd")):
+        for name, secs in bank_clips(bank.read_bytes()).items():
+            if name in names:
+                out[name] = max(out.get(name, 0.0), secs)
+    return out
+
+
+def shown_for(clip_secs: float, text: str) -> float:
+    """How long a VOX line stays up: the clip plus a moment, and at least a reading time
+    (1.2 s plus 1 s per 17 characters), since many calls last under a second."""
+    return max(clip_secs + 0.4, 1.2 + len(text) / 17)
+
+
+def vox_pack(lang: str, log=print) -> bytes | None:
+    """The VOX subtitle table for `lang` (asm/vox.asm): u32 count, then VOX_REC records sorted by key, then
+    each distinct line as game cells ending in 0x8000. x centres the line (our VWF widths)."""
+    from boku4 import translation, vwf
+
+    layout = translation.Layout.load(lang)
+    rows = [r for r in translation.parse(translation.lang_dir(lang) / FILES["voice"])
+            if r.id.startswith(VOX + ":") and r.text and r.text != translation.EMPTY]
+    lengths = clip_lengths({r.id[4:] for r in rows})
+    recs, texts, at = [], b"", {}
+    for r in rows:
+        name = r.id[4:]
+        key = clip_key(name)
+        if key is None or name not in lengths:
+            log(f"vox: {r.id} has no clip in the voice banks, skipped")
+            continue
+        cells = translation.cells(r.text, layout.charmap)
+        if r.text not in at:
+            at[r.text] = len(texts)
+            texts += struct.pack(f"<{len(cells) + 1}H", *cells, 0x8000)
+            texts += bytes(-len(texts) % 4)
+        x = max(0, (SCREEN_W - vwf.measure(cells, layout.widths, layout.box)) // 2)
+        recs.append((key, round(shown_for(lengths[name], r.text) * 1_000_000), at[r.text], x))
+    if not recs:
+        return None
+    recs.sort()
+    head = 4 + VOX_REC * len(recs)
+    out = struct.pack("<I", len(recs)) + b"".join(
+        struct.pack("<IIIHH", k, us, head + off, x, 0) for k, us, off, x in recs) + texts
+    log(f"voice subtitles: {len(recs)} clips, {len(at)} lines, {len(out)} bytes -> {VOX_BIN.relative_to(config.REPO)}")
+    return out
+
+
 def write_bin(lang: str | None, log=print) -> int:
-    """Write build/subs/subs.bin for `lang` (None or nothing translated: remove it). Returns its size."""
+    """Write build/subs/subs.bin (movies) and vox.bin (voice clips) for `lang` (None or nothing
+    translated: remove them). Returns the movie data's size."""
     BIN.unlink(missing_ok=True)
-    data = pack(lang, log) if lang else None
+    VOX_BIN.unlink(missing_ok=True)
+    if not lang:
+        return 0
+    vox = vox_pack(lang, log)
+    if vox:
+        VOX_BIN.parent.mkdir(parents=True, exist_ok=True)
+        VOX_BIN.write_bytes(vox)
+    data = pack(lang, log)
     if not data:
         return 0
     BIN.parent.mkdir(parents=True, exist_ok=True)

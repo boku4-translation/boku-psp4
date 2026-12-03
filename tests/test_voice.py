@@ -62,3 +62,26 @@ def test_subtitle_rle_matches_the_asm_decoder():
         run, px = ((b >> 4 & 7) + 1, b & 15) if b & 0x80 else (b + 1, 0)
         got += [px] * run
     assert got == want.ravel().tolist()
+
+
+def test_vox_clip_length_and_key_follow_the_name_index():
+    # Catches: a VOX line keyed or timed from the wrong wave (the NAME entry's index, not its position,
+    # picks the WAVE entry), or a non-clip name like "!dummy" getting a key the asm would never build.
+    import struct
+
+    from boku4 import subtitles
+
+    names = [(0x30000001, b"003541_04"), (0x30000000, b"003541_00"), (0x3000000F, b"!dummy")]
+    strings = b"".join(n + b"\0" for _, n in names)
+    name_chunk = b"NAME" + struct.pack("<III", 0, 0, len(names))
+    offs, pos = [], len(name_chunk) + 8 * len(names)
+    for _, n in names:
+        offs.append(pos)
+        pos += len(n) + 1
+    name_chunk += b"".join(struct.pack("<II", k, o) for (k, _), o in zip(names, offs)) + strings
+    waves = [struct.pack("<14I", 0, 0, 0, 44100, 0, 0, 0, 0, s, 0, 0, 0, 0, 0) for s in (44100, 22050)]
+    data = name_chunk + b"WAVE" + struct.pack("<III", 0, 0, len(waves)) + b"".join(waves)
+    got = subtitles.bank_clips(data)
+    assert got == {"003541_00": 1.0, "003541_04": 0.5}      # index 0x10 of "!dummy" is past the waves
+    assert subtitles.clip_key("003541_04") == 354104
+    assert subtitles.clip_key("!dummy") is None
