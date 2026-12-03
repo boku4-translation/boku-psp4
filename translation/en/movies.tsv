@@ -25,12 +25,12 @@ MOV:mv01:18	Song	Smile, with the tears still in your eyes
 MOV:mv01:19	Song	Pulling the red leather jacket close
 MOV:mv01:20	Song	I'll give you my bandana of love
 MOV:mv01:21	Song	Holding you tight in the rain, yeah
-# UNSURE heard "dakishimete sou" here and "dakishimeru sensou" in mv03:12 (same line); read as dakishimete + a sung "yeah"
+# NOTE heard "dakishimete sou" here and "dakishimeru sensou" in mv03:12 (same line); read as dakishimete + a sung "yeah" (owner listened: approved, D-040.3)
 MOV:mv01:22	Song	Sparkling, on the edge, like it's nothing
-# UNSURE heard "ki ni iranai sarigenaku" here but "kirakira girigiri sarigenaku" in mv03:13 (same chorus line); took the mv03 hearing. sarigenaku (casually, like it's nothing) is the song's hook: always "like it's nothing"
+# NOTE heard "ki ni iranai sarigenaku" here but "kirakira girigiri sarigenaku" in mv03:13 (same chorus line); took the mv03 hearing. sarigenaku (casually, like it's nothing) is the song's hook: always "like it's nothing" (owner listened: approved, D-040.3)
 MOV:mv01:23	Song	That's the way I do things
 MOV:mv01:24	Song	Sparkling, on the edge, like it's nothing
-# UNSURE same chorus line as mv01:22
+# NOTE same chorus line as mv01:22 (owner listened: approved, D-040.3)
 MOV:mv01:25	Song	Like it's nothing, I just live my life
 MOV:mv01:26	Stranger	Hey, kid.
 MOV:mv01:27	Boku	What?
@@ -62,9 +62,9 @@ MOV:mv03:10	Song	Pulling the red leather jacket close
 MOV:mv03:11	Song	I'll give you my bandana of love
 # NOTE heard "banbana", the same line as mv01:20 ("bandana")
 MOV:mv03:12	Song	Holding you tight in the rain, yeah
-# UNSURE heard "dakishimeru sensou" ("hug war"), a mishearing of the mv01:21 line; same English
+# NOTE heard "dakishimeru sensou" ("hug war"), a mishearing of the mv01:21 line; same English (owner listened: approved, D-040.3)
 MOV:mv03:13	Song	Sparkling, on the edge, like it's nothing
-# UNSURE chorus line: see mv01:22
+# NOTE chorus line: see mv01:22 (owner listened: approved, D-040.3)
 MOV:mv03:14	Song	That's the way I do things
 MOV:mv03:15	Song	Sparkling, on the edge, like it's nothing
 MOV:mv03:16	Song	Like it's nothing, I just live my life
@@ -72,25 +72,25 @@ MOV:mv03:17	Song	I want you baby, I need you baby, I want you baby, let's go
 # NOTE sung in English: kept as sung (D-037.1)
 MOV:mv03:18	Song	I want you baby, I need you baby, I want you baby, let's go
 MOV:mv03:19	Song	Holding tight, as far as it goes, past loneliness and meetings, go on, the real you...
-# UNSURE garbled: "shimete iku dokomademo kodoku deai koete yuke honto omae wo"; shimete may be kimete, honto = honto no; best reading of the meaning
+# NOTE garbled: "shimete iku dokomademo kodoku deai koete yuke honto omae wo"; shimete may be kimete, honto = honto no; best reading of the meaning (owner listened: approved, D-040.3)
 MOV:mv03:20	Song	You, all sparkling, like it's nothing, that's how the two of us love
-# UNSURE heard "kinkin na kimi" here and "kirikiri na kimi" in mv03:39/41 (same line); took it as kirakira na kimi, echoing the chorus kirakira. futari no koi no yarikata = "the way we two love"
+# NOTE heard "kinkin na kimi" here and "kirikiri na kimi" in mv03:39/41 (same line); took it as kirakira na kimi, echoing the chorus kirakira. futari no koi no yarikata = "the way we two love" (owner listened: approved, D-040.3)
 MOV:mv03:21	Song	You being you, like it's nothing, like it's nothing, I just live my life
-# UNSURE "kimi ga kimi ni" is unclear (maybe kimi wa kimi ni, "you as you"); the tail matches the chorus
+# NOTE "kimi ga kimi ni" is unclear (maybe kimi wa kimi ni, "you as you"); the tail matches the chorus (owner listened: approved, D-040.3)
 MOV:mv03:22	Song	Love is glancing back and playing games
-# UNSURE heard "furinuki kutsukake" (makes no sense); took it as furimuki kakehiki (glancing back, playing games), which sounds alike
+# NOTE heard "furinuki kutsukake" (makes no sense); took it as furimuki kakehiki (glancing back, playing games), which sounds alike (owner listened: approved, D-040.3)
 MOV:mv03:23	Song	I'd bet my life on you, but act like I don't care
 MOV:mv03:24	Song	You look so sweet when you've been crying
 MOV:mv03:25	Song	'Cause I'll always be right here
 MOV:mv03:26	Song	In the burning wind, someone crying out for me
-# UNSURE "moeru kaze ni ore wo sakebu hito": may be misheard; literal "in the burning wind, a person shouting me"
+# NOTE "moeru kaze ni ore wo sakebu hito": may be misheard; literal "in the burning wind, a person shouting me" (owner listened: approved, D-040.3)
 MOV:mv03:27	Song	Blazing, on the edge, like it's nothing
-# UNSURE heard "girigiragiri sani ga naku" ("sani cries"); took it as giragira girigiri sarigenaku, the second-verse chorus (cf. mv03:13)
+# NOTE heard "girigiragiri sani ga naku" ("sani cries"); took it as giragira girigiri sarigenaku, the second-verse chorus (cf. mv03:13) (owner listened: approved, D-040.3)
 MOV:mv03:28	Song	That's the way I do things
 MOV:mv03:29	Song	Blazing, on the edge, like it's nothing
-# UNSURE same as mv03:27
+# NOTE same as mv03:27 (owner listened: approved, D-040.3)
 MOV:mv03:30	Song	Like it's nothing, I just live my life
-# UNSURE heard "sani ga naku ikiru dake sa"; read as sarigenaku ikiru dake sa (mv03:16)
+# NOTE heard "sani ga naku ikiru dake sa"; read as sarigenaku ikiru dake sa (mv03:16) (owner listened: approved, D-040.3)
 MOV:mv03:31	Song	I want you baby
 # NOTE sung in English (D-037.1)
 MOV:mv03:32	Song	I need you baby
@@ -98,12 +98,12 @@ MOV:mv03:33	Song	I want you baby, let's go!
 MOV:mv03:34	Song	I want you baby, I need you baby
 MOV:mv03:35	Song	I want you baby, let's go!
 MOV:mv03:36	Song	Loving you, in love, all the way
-# UNSURE "suki de koi ni dokomademo" may be misheard; parallels the dokomademo of mv03:19
+# NOTE "suki de koi ni dokomademo" may be misheard; parallels the dokomademo of mv03:19 (owner listened: approved, D-040.3)
 MOV:mv03:37	Song	This love I chose, I just can't let go
 MOV:mv03:38	Song	of you
 # NOTE 37-38 are one sentence: kimeta ai wa hanasenai hodo omae wo
 MOV:mv03:39	Song	You, all sparkling, like it's nothing
-# UNSURE heard "kirikiri na kimi"; same line as mv03:20
+# NOTE heard "kirikiri na kimi"; same line as mv03:20 (owner listened: approved, D-040.3)
 MOV:mv03:40	Song	That's how the two of us love
 MOV:mv03:41	Song	You, all sparkling, like it's nothing
 MOV:mv03:42	Song	Like it's nothing, I just live my life
