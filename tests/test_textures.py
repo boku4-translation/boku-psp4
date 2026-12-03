@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import pytest
+from PIL import Image
 
 from boku4 import textures, tim2
 
@@ -102,6 +103,16 @@ def test_a_bubble_label_drops_the_japanese_and_keeps_its_own_breaks():
     assert two["text"] == "A\nB C"
     with pytest.raises(textures.SpecError, match="does not fit"):
         textures.label_text(textures.replace(a, label={"text": "Incomprehensibilities"}), 30, 40)
+
+
+def test_a_tinted_layer_takes_the_variants_light(tmp_path):
+    # Catches: a hand-drawn layer drawn at full brightness in a night variant (tint ignored), or the tint
+    # changing its transparency.
+    png = tmp_path / "l.png"
+    Image.fromarray(np.full((4, 4, 4), [200, 200, 200, 255], np.uint8)).save(png)
+    a = textures.Asset("l", "overlay", 0, 0, None, None, (0, 0), [], png, "", "", tint=(0.5, 0.25, 1.0))
+    out = textures.layer(a, 4, 4)
+    assert np.allclose(out[0, 0], [100 / 255, 50 / 255, 200 / 255, 1], atol=1e-3)
 
 
 def test_a_patch_repaints_its_rectangle_only():

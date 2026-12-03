@@ -36,7 +36,8 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "glow_color", "shadow", "shadow_color", "plate", "plate_color", "plate_radius", "plate_feather",
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
-              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel", "patch"}
+              "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel", "patch",
+              "tint"}
 PANEL_KEYS = {"sprites", "at", "wipe"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
 LABEL_KEYS = {"text", "box"}
@@ -80,6 +81,7 @@ class Asset:
     label_style: dict | None = None
     cells: dict | None = None         # a row of equal cells (numerals), each widened for its own English
     cell_style: dict | None = None
+    tint: tuple | None = None         # r, g, b multipliers for the layer: one hand-drawn layer in each variant's light
 
 
 @dataclass
@@ -480,7 +482,8 @@ def _asset(a: dict, styles: dict, path: Path) -> Asset:
         raise SpecError(f"{where}: unknown bubble keys {sorted(bad)}")
     return Asset(a["id"], mode, a.get("sprite"), a.get("palette", 0), tuple(a["move"]) if "move" in a else None,
                  tuple(a["size"]) if "size" in a else None, tuple(a.get("keep", (0, 0))), texts, layer_path,
-                 a.get("note", ""), a.get("reason", ""), grow, a.get("clip"), a.get("bubble"))
+                 a.get("note", ""), a.get("reason", ""), grow, a.get("clip"), a.get("bubble"),
+                 tint=tuple(float(v) for v in a["tint"]) if "tint" in a else None)
 
 
 # ---------------------------------------------------------------- the text layer
@@ -692,6 +695,8 @@ def layer(a: Asset, w: int, h: int) -> np.ndarray:
         im = np.asarray(Image.open(a.layer).convert("RGBA"), np.float32) / 255
         if im.shape[:2] != (h, w):
             raise SpecError(f"{a.id}: layer {a.layer.name} is {im.shape[1]}x{im.shape[0]}, not {w}x{h}")
+        if a.tint:
+            im[..., :3] = np.minimum(im[..., :3] * np.asarray(a.tint, np.float32), 1)
         im[..., :3] *= im[..., 3:]
         out = im + out * (1 - im[..., 3:])
     for t in a.texts:

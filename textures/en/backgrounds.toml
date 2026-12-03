@@ -68,10 +68,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10000-stairs-note"
   sprite = 1
-  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
-  text = [
-    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "141414", align = "center", rotate = 11, outline = 1, outline_color = "8fa3b2e0" }
-  ]
+  note = "Drawn by hand by the owner (layers/stairs-note.png, 168x272, PSD in work/s13/manual/), tinted to each variant's light. The note: Don't go up the stairs in your shoes."
+  layer = "layers/stairs-note.png"
 
 [[texture]]
 file = "map_gz/M_A10100.bin.gz"
@@ -80,10 +78,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10100-stairs-note"
   sprite = 1
-  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
-  text = [
-    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "1c1719", align = "center", rotate = 11, outline = 1, outline_color = "c7badbe0" }
-  ]
+  note = "Drawn by hand by the owner (layers/stairs-note.png, 168x272, PSD in work/s13/manual/), tinted to each variant's light. The note: Don't go up the stairs in your shoes."
+  layer = "layers/stairs-note.png"
+  tint = [1.39, 1.14, 1.23]
 
 [[texture]]
 file = "map_gz/M_A10101.bin.gz"
@@ -92,10 +89,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10101-stairs-note"
   sprite = 1
-  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
-  text = [
-    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "1c1719", align = "center", rotate = 11, outline = 1, outline_color = "c7badbe0" }
-  ]
+  note = "Drawn by hand by the owner (layers/stairs-note.png, 168x272, PSD in work/s13/manual/), tinted to each variant's light. The note: Don't go up the stairs in your shoes."
+  layer = "layers/stairs-note.png"
+  tint = [1.39, 1.14, 1.23]
 
 [[texture]]
 file = "map_gz/M_A10200.bin.gz"
@@ -104,10 +100,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-a10200-stairs-note"
   sprite = 1
-  note = "Above the note on the wall, in its perspective: Don't go up the stairs in your shoes."
-  text = [
-    { text = "No shoes on\nthe stairs!", at = [133, 25], font = "Dosis", size = 10.5, weight = 800, lead = 11, color = "0b0b0c", align = "center", rotate = 11, outline = 1, outline_color = "4d5d69e0" }
-  ]
+  note = "Drawn by hand by the owner (layers/stairs-note.png, 168x272, PSD in work/s13/manual/), tinted to each variant's light. The note: Don't go up the stairs in your shoes."
+  layer = "layers/stairs-note.png"
+  tint = [0.54, 0.57, 0.59]
 
 [[texture]]
 file = "map_gz/M_B05000.bin.gz"
@@ -276,10 +271,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17000-post-office"
   sprite = 1
-  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
-  text = [
-    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "3c3c3c", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "ffffffa0" }
-  ]
+  note = "Drawn by hand by the owner (layers/post-office.png, 288x128, PSD in work/s13/manual/), tinted to each variant's light. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  layer = "layers/post-office.png"
 
 [[texture]]
 file = "map_gz/M_B17001.bin.gz"
@@ -288,10 +281,8 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17001-post-office"
   sprite = 1
-  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
-  text = [
-    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "3c3c3c", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "ffffffa0" }
-  ]
+  note = "Drawn by hand by the owner (layers/post-office.png, 288x128, PSD in work/s13/manual/), tinted to each variant's light. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  layer = "layers/post-office.png"
 
 [[texture]]
 file = "map_gz/M_B17100.bin.gz"
@@ -300,10 +291,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17100-post-office"
   sprite = 1
-  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
-  text = [
-    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "433b28", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "fffcaba0" }
-  ]
+  note = "Drawn by hand by the owner (layers/post-office.png, 288x128, PSD in work/s13/manual/), tinted to each variant's light. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  layer = "layers/post-office.png"
+  tint = [1.12, 0.99, 0.67]
 
 [[texture]]
 file = "map_gz/M_B17101.bin.gz"
@@ -312,10 +302,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17101-post-office"
   sprite = 1
-  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
-  text = [
-    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "433b28", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "fffcaba0" }
-  ]
+  note = "Drawn by hand by the owner (layers/post-office.png, 288x128, PSD in work/s13/manual/), tinted to each variant's light. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  layer = "layers/post-office.png"
+  tint = [1.12, 0.99, 0.67]
 
 [[texture]]
 file = "map_gz/M_B17200.bin.gz"
@@ -324,10 +313,9 @@ child = [6]
   [[texture.asset]]
   id = "bg-b17200-post-office"
   sprite = 1
-  note = "Under the name on the bright wall, in its perspective. The first kanji is the fish kochi: Kocchi Island (glossary)."
-  text = [
-    { text = "Kocchi Island Post Office", at = [176, 30], font = "Dosis", size = 8.5, weight = 700, color = "040d13", align = "center", stretch = 0.85, rotate = 9.5, glow = 1.1, glow_color = "12364fa0" }
-  ]
+  note = "Drawn by hand by the owner (layers/post-office.png, 288x128, PSD in work/s13/manual/), tinted to each variant's light. The first kanji is the fish kochi: Kocchi Island (glossary)."
+  layer = "layers/post-office.png"
+  tint = [0.07, 0.21, 0.31]
 
 [[texture]]
 file = "map_gz/M_C09000.bin.gz"
