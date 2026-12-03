@@ -85,3 +85,12 @@ def test_vox_clip_length_and_key_follow_the_name_index():
     assert got == {"003541_00": 1.0, "003541_04": 0.5}      # index 0x10 of "!dummy" is past the waves
     assert subtitles.clip_key("003541_04") == 354104
     assert subtitles.clip_key("!dummy") is None
+
+
+def test_movie_sheets_play_the_movie_the_overlay_draws():
+    # Catches: movie-sheets setting a movie index whose cues the overlay (subtitles.TABLE) keys to another movie.
+    from boku4 import moviesheet, subtitles
+
+    for name, idx in moviesheet.MOVIES.items():
+        assert subtitles.TABLE[idx] == name
+    assert set(moviesheet.MOVIES) == set(subtitles.TABLE)

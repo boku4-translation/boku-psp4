@@ -282,3 +282,10 @@ Review log: `translation/en/review/s14-r1.tsv`.
 - **Q45. The fifth bug-sumo voice (`musi000-018`).** An eager kid's voice that matches none of the named opponents. The speaker column is not drawn, so it changes nothing on screen. Recommended: leave it unnamed. Alternative: name it if you recognise it when playing.
 - **Q46. "Push Boost".** One bug-sumo call (oshi-kyouka) has no on-screen strip; drafted as "Push Boost", like the strip "Footing Boost". Recommended: keep.
 - **Q47. Theme song (mv01, mv03).** Whisper's lyric words are guesses in places (the chorus, the bridge); those cues carry `# UNSURE` in `movies.tsv`. Recommended: a listen together with the overlay check at the S14 exit (D-037), then fix the English.
+
+## Batch 10 (S14 part 8, the movie watch): open
+
+How to watch a movie with the overlay and sound: `uv run boku4 movie-sheets --movies mv03` (or `mv01`) opens PPSSPP and plays it; the per-second sheets are in `work/movies/en/<movie>/sheet.png`.
+
+- **Q48. Lyrics over the scrolling credits (mv03).** In the ending (about 105-268 s) the burned-in staff credits scroll up through the top of the screen, under our yellow lyric line, so in places the two overlap (D-007.4 keeps the credits). Recommended: a soft dark band behind lyric cues only (about 60% opaque, the cue's width plus a margin), so they stay readable on any background. Alternatives: keep as is (they overlap only while a credit passes the top rows); or move the lyrics to the bottom (the credits also reach the bottom).
+- **Q49. Theme song lyrics (D-039.4).** Listen to mv01 (about 89-142 s) and mv03 (about 109-268 s) with the overlay and note any line to change; the `# UNSURE` lyric cues are fixed from your notes.

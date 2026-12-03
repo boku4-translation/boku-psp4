@@ -22,7 +22,7 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S12 | M3 Textures | Texture pipeline, menus, title | done (2026-12-02); unseen screens moved to S17 (D-028.5) |
 | S13 | M3 | Diaries, map textures, photos | done (diary, fish dish cards, map backgrounds, cutscene stills, 3D sea signs, PIC0; gallery approved, could tier skipped: D-036) |
 | T3 | M3 | Test trim | todo |
-| S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | in progress (parts 1-5: decode, Whisper, subtitle rows drafted and reviewed, movie overlay drawn; voice clips and the exit sheet next) |
+| S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | in progress (parts 1-8: decode, Whisper, subtitle rows drafted and reviewed, movie overlay, voice clip subtitles, per-second movie sheets; open: the owner's movie watch Q48-Q49, a bug-sumo bout check, `005022_00`) |
 | S15 | M5 Patcher | Patcher core, payload audit | todo |
 | S16 | M5 | GUI, packaging, release candidate | todo |
 | T4 | M5 | Test trim | todo |

@@ -56,6 +56,13 @@ def _whisper(args: argparse.Namespace) -> int:
     return voice.whisper(args.kind.split(","), args.limit, timed=args.timed)
 
 
+def _movie_sheets(args: argparse.Namespace) -> int:
+    from boku4 import config, moviesheet
+
+    iso = Path(args.iso) if args.iso else config.BUILD / f"boku4-{args.lang}.iso"
+    return moviesheet.run(iso, args.movies.split(",") if args.movies else list(moviesheet.MOVIES), args.lang)
+
+
 def _import(args: argparse.Namespace) -> int:
     from boku4 import config, importer
 
@@ -439,6 +446,13 @@ def build_parser() -> argparse.ArgumentParser:
     wh.add_argument("--timed", action="store_true", help="word timestamps, into work/voice/movies-timed.jsonl "
                     "(the movie cue timing; use with --kind movie)")
     wh.set_defaults(func=_whisper)
+
+    ms = sub.add_parser("movie-sheets", help="play each movie in PPSSPP, one shot a second -> "
+                        "work/movies/<lang>/<movie>/sheet.png (the subtitle check; game pixels: never commit)")
+    ms.add_argument("--lang", default="en")
+    ms.add_argument("--iso", help="ISO to play (default build/boku4-<lang>.iso)")
+    ms.add_argument("--movies", help="comma list (default all 7: mv01,mv03,mv02_1..mv02_5)")
+    ms.set_defaults(func=_movie_sheets)
 
     for verb, (sprint, helptext) in STUBS.items():
         s = sub.add_parser(verb, help=f"{helptext} [{sprint}]")
