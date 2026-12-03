@@ -8,6 +8,7 @@ armips = "../_private/tools/armips-0.11.0/armips.exe"
 sevenzip = "C:/Program Files/7-Zip/7z.exe"
 pspdecrypt = "../_private/tools/pspdecrypt-1.0/pspdecrypt.exe"
 vgmstream = "../_private/tools/vgmstream-r2168/vgmstream-cli.exe"
+whisper_models = "../_private/tools/whisper-models"   # Whisper weights (S14), outside the repo
 
 [ppsspp]
 debugger_port = 45333   # must equal RemoteISOPort in the PPSSPP ini

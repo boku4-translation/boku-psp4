@@ -1,0 +1,22 @@
+# Separate, pinned environment for speech transcription (S14). Never a dependency of boku4:
+# boku4 runs it as a subprocess (`uv run --project tools/whisper ...`). uv.lock pins every version.
+# Transcripts are game text: they stay in work/ and are never committed.
+[project]
+name = "boku4-whisper"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "faster-whisper",
+    # audio is read with the stdlib and resampled here: faster-whisper 1.2.1's own decoder calls
+    # av.open(metadata_errors=...), which PyAV 15+ removed, and PyAV 14 has no Windows 3.12 wheel
+    "numpy",
+    "scipy",
+    # CUDA 12 runtime libraries for CTranslate2 on Windows (cuBLAS, cuDNN 9)
+    "nvidia-cublas-cu12",
+    "nvidia-cudnn-cu12>=9,<10",
+]
+
+[tool.uv]
+package = false
+# the CUDA wheels must exist for Windows x64 (the newest cuBLAS has Linux wheels only)
+required-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
