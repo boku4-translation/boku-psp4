@@ -75,6 +75,19 @@ def test_a_16_bit_clut_round_trips_and_stores_new_colours_as_5551():
     assert (new.rgba(0, ed.index) == tim2.Picture(new.encode(ed.index)).rgba(0, ed.index)).all()
 
 
+def test_grime_and_light_touch_only_the_overlay_and_repeat_exactly():
+    # Catches: aging noise that changes between builds (unseeded) or leaks outside the English, and a light map
+    # that brightens a premultiplied pixel past its own alpha.
+    ov = np.zeros((16, 16, 4), np.float32)
+    ov[4:12, 4:12] = [0.9, 0.9, 0.9, 1.0]
+    a, b = textures.grime_layer(ov, 0.7, "x"), textures.grime_layer(ov, 0.7, "x")
+    assert (a == b).all() and (a[ov[..., 3] == 0] == 0).all() and a[4:12, 4:12, 0].min() < 0.9
+    base = np.ones((16, 16, 4), np.float32)
+    base[:, :8, :3] = 0.2
+    lit = textures.light_layer(ov, base, 1.0)
+    assert lit[8, 5, 0] < lit[8, 10, 0] and (lit[..., :3] <= lit[..., 3:] + 1e-6).all()
+
+
 def test_overlay_keeps_every_pixel_outside_it():
     # Catches: an overlay that changes the Japanese (palette entry reuse, a bad move), and the layout faults
     # the build must refuse: ink past the rectangle, a sprite grown over its neighbour.

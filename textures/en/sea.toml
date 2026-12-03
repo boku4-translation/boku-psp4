@@ -118,6 +118,7 @@ child = [4, 40]
   [[texture.asset]]
   id = "sea-w01000-40-tunnel-safety"
   note = "The quarry board: the tunnel entrance sign and the Safety First tiles."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "TUNNEL\nENTRANCE", at = [32, 13], size = 9, lead = 11.5, color = "0c0a04", stretch = 0.9, plate = [1, 2, 63, 30], plate_color = "7a5a3c", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SAFETY\nFIRST", at = [32, 46], size = 11, lead = 12.5, color = "1e1a14", plate = [1, 33, 63, 63], plate_color = "ddd4c0", plate_radius = 0 }
@@ -130,6 +131,7 @@ child = [4, 40]
   [[texture.asset]]
   id = "sea-w01001-40-tunnel-safety"
   note = "The quarry board: the tunnel entrance sign and the Safety First tiles."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "TUNNEL\nENTRANCE", at = [32, 13], size = 9, lead = 11.5, color = "0c0a04", stretch = 0.9, plate = [1, 2, 63, 30], plate_color = "7a5a3c", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SAFETY\nFIRST", at = [32, 46], size = 11, lead = 12.5, color = "1e1a14", plate = [1, 33, 63, 63], plate_color = "ddd4c0", plate_radius = 0 }
@@ -142,6 +144,7 @@ child = [4, 40]
   [[texture.asset]]
   id = "sea-w01100-40-tunnel-safety"
   note = "The quarry board: the tunnel entrance sign and the Safety First tiles."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "TUNNEL\nENTRANCE", at = [32, 13], size = 9, lead = 11.5, color = "0c0a04", stretch = 0.9, plate = [1, 2, 63, 30], plate_color = "7a5a3c", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SAFETY\nFIRST", at = [32, 46], size = 11, lead = 12.5, color = "1e1a14", plate = [1, 33, 63, 63], plate_color = "ddd4c0", plate_radius = 0 }
@@ -154,6 +157,7 @@ child = [4, 40]
   [[texture.asset]]
   id = "sea-w01101-40-tunnel-safety"
   note = "The quarry board: the tunnel entrance sign and the Safety First tiles."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "TUNNEL\nENTRANCE", at = [32, 13], size = 9, lead = 11.5, color = "0c0a04", stretch = 0.9, plate = [1, 2, 63, 30], plate_color = "7a5a3c", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SAFETY\nFIRST", at = [32, 46], size = 11, lead = 12.5, color = "1e1a14", plate = [1, 33, 63, 63], plate_color = "ddd4c0", plate_radius = 0 }
@@ -166,6 +170,7 @@ child = [4, 82]
   [[texture.asset]]
   id = "sea-w02000-82-machida-works"
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
   ]
@@ -177,6 +182,7 @@ child = [4, 81]
   [[texture.asset]]
   id = "sea-w02001-81-machida-works"
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
   ]
@@ -188,6 +194,7 @@ child = [4, 82]
   [[texture.asset]]
   id = "sea-w02100-82-machida-works"
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
   ]
@@ -199,6 +206,7 @@ child = [4, 81]
   [[texture.asset]]
   id = "sea-w02101-81-machida-works"
   note = "The factory's vertical board (Machida Seisakusho): Machida Works, read top to bottom."
+  grime = 0.7
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "MACHIDA WORKS", at = [12.5, 36], size = 8, color = "141414", stretch = 0.85, rotate = -90, plate = [2, 9, 30, 62], plate_color = "e8e4da", plate_radius = 0 }
   ]
@@ -210,6 +218,7 @@ child = [4, 59]
   [[texture.asset]]
   id = "sea-w02000-59-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -221,6 +230,7 @@ child = [4, 58]
   [[texture.asset]]
   id = "sea-w02001-58-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -232,6 +242,7 @@ child = [4, 59]
   [[texture.asset]]
   id = "sea-w02100-59-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -243,6 +254,7 @@ child = [4, 58]
   [[texture.asset]]
   id = "sea-w02101-58-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -254,6 +266,7 @@ child = [4, 60]
   [[texture.asset]]
   id = "sea-w03000-60-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -265,6 +278,7 @@ child = [4, 62]
   [[texture.asset]]
   id = "sea-w03100-62-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 55], size = 5.5, lead = 6, color = "2a2a2a", stretch = 0.9, plate = [0, 48, 31, 64], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -276,6 +290,7 @@ child = [4, 48]
   [[texture.asset]]
   id = "sea-w01000-48-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 110], size = 7, lead = 9, color = "2a2a2a", stretch = 0.75, plate = [0, 97, 31, 127], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -287,6 +302,7 @@ child = [4, 48]
   [[texture.asset]]
   id = "sea-w01001-48-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 110], size = 7, lead = 9, color = "2a2a2a", stretch = 0.75, plate = [0, 97, 31, 127], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -298,6 +314,7 @@ child = [4, 48]
   [[texture.asset]]
   id = "sea-w01100-48-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 110], size = 7, lead = 9, color = "2a2a2a", stretch = 0.75, plate = [0, 97, 31, 127], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -309,6 +326,7 @@ child = [4, 48]
   [[texture.asset]]
   id = "sea-w01101-48-kazenoura"
   note = "The ferry company's name, Kazenoura Shipping (glossary)."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KAZENOURA\nSHIPPING", at = [15.5, 110], size = 7, lead = 9, color = "2a2a2a", stretch = 0.75, plate = [0, 97, 31, 127], plate_color = "c8c8c4", plate_radius = 0 }
   ]
@@ -320,6 +338,7 @@ child = [4, 71]
   [[texture.asset]]
   id = "sea-w02000-71-shipyard"
   note = "Aoike Island Shipyard, as two words."
+  light = 1.0
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "AOIKE", at = [16, 13], size = 8, color = "1e1e1e", plate = [0, 0, 32, 32], plate_color = "a8a8a8", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SHIPYARD", at = [16, 26], size = 7, color = "1e1e1e", stretch = 0.8 }
@@ -332,6 +351,7 @@ child = [4, 70]
   [[texture.asset]]
   id = "sea-w02001-70-shipyard"
   note = "Aoike Island Shipyard, as two words."
+  light = 1.0
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "AOIKE", at = [16, 13], size = 8, color = "1e1e1e", plate = [0, 0, 32, 32], plate_color = "a8a8a8", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SHIPYARD", at = [16, 26], size = 7, color = "1e1e1e", stretch = 0.8 }
@@ -344,6 +364,7 @@ child = [4, 71]
   [[texture.asset]]
   id = "sea-w02100-71-shipyard"
   note = "Aoike Island Shipyard, as two words."
+  light = 1.0
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "AOIKE", at = [16, 13], size = 8, color = "1e1e1e", plate = [0, 0, 32, 32], plate_color = "a8a8a8", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SHIPYARD", at = [16, 26], size = 7, color = "1e1e1e", stretch = 0.8 }
@@ -356,6 +377,7 @@ child = [4, 70]
   [[texture.asset]]
   id = "sea-w02101-70-shipyard"
   note = "Aoike Island Shipyard, as two words."
+  light = 1.0
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "AOIKE", at = [16, 13], size = 8, color = "1e1e1e", plate = [0, 0, 32, 32], plate_color = "a8a8a8", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "SHIPYARD", at = [16, 26], size = 7, color = "1e1e1e", stretch = 0.8 }
@@ -368,6 +390,7 @@ child = [4, 55]
   [[texture.asset]]
   id = "sea-w03000-55-quarry"
   note = "Kodomo Island Quarry (glossary), as two words."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KODOMO", at = [16, 12], size = 7, color = "1e1e1e", stretch = 0.85, plate = [0, 0, 32, 32], plate_color = "f4eeea", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "QUARRY", at = [16, 25], size = 7.5, color = "1e1e1e", stretch = 0.9 }
@@ -380,6 +403,7 @@ child = [4, 57]
   [[texture.asset]]
   id = "sea-w03100-57-quarry"
   note = "Kodomo Island Quarry (glossary), as two words."
+  grime = 0.3
   text = [
     { font = "Dosis", weight = 800, align = "center", text = "KODOMO", at = [16, 12], size = 7, color = "1e1e1e", stretch = 0.85, plate = [0, 0, 32, 32], plate_color = "f4eeea", plate_radius = 0 },
     { font = "Dosis", weight = 800, align = "center", text = "QUARRY", at = [16, 25], size = 7.5, color = "1e1e1e", stretch = 0.9 }

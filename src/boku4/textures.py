@@ -37,7 +37,7 @@ TEXT_KEYS = {"text", "at", "font", "size", "weight", "color", "align", "outline"
              "rotate", "skew", "stretch", "spacing", "lead", "stack"}
 ASSET_KEYS = {"id", "mode", "reason", "sprite", "palette", "move", "size", "keep", "text", "layer", "style", "note",
               "beside", "below", "gap", "clip", "bubble", "keys", "copy", "guide", "strip", "cells", "label", "panel", "patch",
-              "tint"}
+              "tint", "grime", "light"}
 PANEL_KEYS = {"sprites", "at", "wipe"}
 GUIDE_KEYS = {"text", "icon", "plate", "right"}
 LABEL_KEYS = {"text", "box"}
@@ -82,6 +82,8 @@ class Asset:
     cells: dict | None = None         # a row of equal cells (numerals), each widened for its own English
     cell_style: dict | None = None
     tint: tuple | None = None         # r, g, b multipliers for the layer: one hand-drawn layer in each variant's light
+    grime: float = 0                  # 0-1: stains and specks on the overlay, so a new sign looks as old as the board
+    light: float = 0                  # 0-1: the original's soft light and shade (its blurred brightness) on the overlay
 
 
 @dataclass
@@ -483,7 +485,50 @@ def _asset(a: dict, styles: dict, path: Path) -> Asset:
     return Asset(a["id"], mode, a.get("sprite"), a.get("palette", 0), tuple(a["move"]) if "move" in a else None,
                  tuple(a["size"]) if "size" in a else None, tuple(a.get("keep", (0, 0))), texts, layer_path,
                  a.get("note", ""), a.get("reason", ""), grow, a.get("clip"), a.get("bubble"),
-                 tint=tuple(float(v) for v in a["tint"]) if "tint" in a else None)
+                 tint=tuple(float(v) for v in a["tint"]) if "tint" in a else None,
+                 grime=float(a.get("grime", 0)), light=float(a.get("light", 0)))
+
+
+def _noise(h: int, w: int, cell: float, rng: np.random.Generator) -> np.ndarray:
+    """Smooth value noise in 0-1: a random grid of about `cell` pixels, scaled up bicubically."""
+    g = rng.random((max(2, round(h / cell) + 2), max(2, round(w / cell) + 2))).astype(np.float32)
+    im = Image.fromarray(g, "F").resize((w + 2 * round(cell), h + 2 * round(cell)), Image.Resampling.BICUBIC)
+    return np.clip(np.asarray(im)[round(cell):round(cell) + h, round(cell):round(cell) + w], 0, 1)
+
+
+def grime_layer(ov: np.ndarray, k: float, seed: str) -> np.ndarray:
+    """The premultiplied overlay aged by k: broad stains that darken and yellow it, and dark specks.
+    Seeded by the asset id, so a build is repeatable."""
+    if k <= 0:
+        return ov
+    h, w = ov.shape[:2]
+    rng = np.random.default_rng(int(hashlib.sha1(seed.encode()).hexdigest()[:8], 16))
+    stain = np.clip((_noise(h, w, 9, rng) * 0.6 + _noise(h, w, 3, rng) * 0.4 - 0.35) / 0.65, 0, 1)
+    speck = (rng.random((h, w)) > 1 - 0.08 * k).astype(np.float32) * 0.5
+    dark = 1 - k * (0.55 * stain + speck)
+    out = ov.copy()
+    out[..., 0] *= dark
+    out[..., 1] *= dark * (1 - 0.06 * k * stain)
+    out[..., 2] *= dark * (1 - 0.16 * k * stain)
+    return out
+
+
+def light_layer(ov: np.ndarray, base: np.ndarray, k: float) -> np.ndarray:
+    """The premultiplied overlay in the original's light: its brightness blurred past the size of the lettering,
+    relative to the average under the overlay, applied with strength k."""
+    if k <= 0:
+        return ov
+    h, w = ov.shape[:2]
+    lum = (base[..., :3] @ np.array([0.299, 0.587, 0.114], np.float32)) * (base[..., 3] > 0)
+    im = Image.fromarray(np.clip(lum * 255, 0, 255).astype(np.uint8))
+    soft = np.asarray(im.filter(ImageFilter.GaussianBlur(max(h, w) / 5)), np.float32) / 255
+    under = ov[..., 3] > 0
+    if not under.any():
+        return ov
+    ratio = soft / max(float(soft[under].mean()), 1e-3)
+    out = ov.copy()
+    out[..., :3] = np.minimum(out[..., :3] * (1 + k * (ratio[..., None] - 1)), out[..., 3:])
+    return out
 
 
 # ---------------------------------------------------------------- the text layer
@@ -942,6 +987,7 @@ class Editor:
                 ov = guide_layer(a, orig, w, h)
             if a.keys:
                 ov = key_layer(a, self.pic.rgba(p, self.index[y:y + h, x:x + w]))
+            ov = grime_layer(light_layer(ov, base, a.light), a.grime, a.id)
             if a.patch:
                 for x0, y0, x1, y1 in a.patch:
                     base[y0:y1, x0:x1] = base[y0, x0]
