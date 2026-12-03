@@ -247,3 +247,6 @@ The owner's ruling after the part 1 review: the English on the drawings (D-025.1
 |---|---|---|
 | D-030.1 | How (owner, 2026-12-03, after the PPSSPP tests) | The game's own caption: a second line `{color}"..."{/color}` after Boku's red sentence, drawn pencil grey (`asm/pencil.asm`), in the game's font. A taller picture does not work (the diary draws only the original rows). Quotation marks kept. The 10 free drawings with no caption get the grey line alone in their empty slot. |
 | D-030.2 | Day headers | Darker: pencil grey 606060 (owner, 2026-12-02). |
+
+## D-031: Fish dish card names drawn over the Japanese (locked, 2026-12-03)
+The owner's ruling after the S13 part 3 review: the English dish names under the Japanese (size 9, in the white band) were too small. The English is drawn **over** the Japanese dish name, larger (size 13), on a soft semi-transparent white plate, so the Japanese shows faintly through. An exception to "English beside the Japanese" for these 29 cards only (`textures/en/dishes.toml`). ffd16 is shortened to "Striped beakfish in Japanese gravy" to fit one line.

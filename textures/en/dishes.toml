@@ -1,18 +1,19 @@
-# Fish dish cards (S13 task 2): the card Aunt's cooked catch is shown on. The dish name stays in Japanese and the
-# English goes in the white band under it, centred like the Japanese (x 108): black with a white outline as the
-# Japanese has, its baseline 8 rows below the lowest row of the Japanese and no lower than 116 (the border is 119).
+# Fish dish cards (S13 task 2): the card Aunt's cooked catch is shown on. The English dish name is drawn over the
+# Japanese on a soft, semi-transparent white plate (owner, 2026-12-03, D-031): the Japanese shows faintly through.
+# Each plate covers that card's Japanese line (measured from the picture) with a few pixels of margin.
 # The card is sprite 1 of a BUW table (216x120, palette 1 on all but ffd01; research/textures.md "Fish dish cards").
 # Wording: the dish rows DIAC:018-046 ("Aunt made me <dish>."), fish names as in sys-fish. No ffd17 on the disc.
 
 [style.dish]
 font = "Dosis"
-size = 9
+size = 13
 weight = 700
-color = "202020"
+color = "1a1a1a"
 align = "center"
 stretch = 0.95
-outline = 1
-outline_color = "ffffff"
+plate_color = "ffffffd8"
+plate_radius = 5
+plate_feather = 1.2
 
 [[texture]]
 file = "system/fish_food/ffd01.pm2.gzx"
@@ -21,7 +22,7 @@ file = "system/fish_food/ffd01.pm2.gzx"
   id = "ffd01"
   sprite = 1
   style = "dish"
-  text = [{ text = "Fried horse mackerel", at = [108, 116] }]
+  text = [{ text = "Fried horse mackerel", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd02.pm2.gzx"
@@ -30,7 +31,7 @@ file = "system/fish_food/ffd02.pm2.gzx"
   id = "ffd02"
   sprite = 1
   style = "dish"
-  text = [{ text = "Spicy pickled sardinella", at = [108, 113] }]
+  text = [{ text = "Spicy pickled sardinella", at = [108, 105], plate = [20, 92, 196, 109] }]
 
 [[texture]]
 file = "system/fish_food/ffd03.pm2.gzx"
@@ -39,7 +40,7 @@ file = "system/fish_food/ffd03.pm2.gzx"
   id = "ffd03"
   sprite = 1
   style = "dish"
-  text = [{ text = "Grilled kisslip cuttlefish", at = [108, 114] }]
+  text = [{ text = "Grilled kisslip cuttlefish", at = [108, 106], plate = [16, 93, 202, 110] }]
 
 [[texture]]
 file = "system/fish_food/ffd04.pm2.gzx"
@@ -48,7 +49,7 @@ file = "system/fish_food/ffd04.pm2.gzx"
   id = "ffd04"
   sprite = 1
   style = "dish"
-  text = [{ text = "Spineless cuttlefish with liver sauce", at = [108, 111] }]
+  text = [{ text = "Spineless cuttlefish with liver sauce", at = [108, 103], plate = [12, 90, 204, 107] }]
 
 [[texture]]
 file = "system/fish_food/ffd05.pm2.gzx"
@@ -57,7 +58,7 @@ file = "system/fish_food/ffd05.pm2.gzx"
   id = "ffd05"
   sprite = 1
   style = "dish"
-  text = [{ text = "Bigfin reef squid sashimi", at = [108, 114] }]
+  text = [{ text = "Bigfin reef squid sashimi", at = [108, 106], plate = [40, 93, 176, 110] }]
 
 [[texture]]
 file = "system/fish_food/ffd06.pm2.gzx"
@@ -67,7 +68,7 @@ file = "system/fish_food/ffd06.pm2.gzx"
   sprite = 1
   style = "dish"
   note = "tsukudani is glossed in the diary row (DIAC:023); the card has room for the name only"
-  text = [{ text = "Bobtail squid tsukudani", at = [108, 109] }]
+  text = [{ text = "Bobtail squid tsukudani", at = [108, 101], plate = [43, 88, 173, 105] }]
 
 [[texture]]
 file = "system/fish_food/ffd07.pm2.gzx"
@@ -76,7 +77,7 @@ file = "system/fish_food/ffd07.pm2.gzx"
   id = "ffd07"
   sprite = 1
   style = "dish"
-  text = [{ text = "Octopus sashimi", at = [108, 116] }]
+  text = [{ text = "Octopus sashimi", at = [108, 109], plate = [10, 96, 206, 113] }]
 
 [[texture]]
 file = "system/fish_food/ffd08.pm2.gzx"
@@ -85,7 +86,7 @@ file = "system/fish_food/ffd08.pm2.gzx"
   id = "ffd08"
   sprite = 1
   style = "dish"
-  text = [{ text = "Simmered webfoot octopus", at = [108, 115] }]
+  text = [{ text = "Simmered webfoot octopus", at = [108, 107], plate = [10, 94, 206, 111] }]
 
 [[texture]]
 file = "system/fish_food/ffd09.pm2.gzx"
@@ -94,7 +95,7 @@ file = "system/fish_food/ffd09.pm2.gzx"
   id = "ffd09"
   sprite = 1
   style = "dish"
-  text = [{ text = "Fried long-arm octopus", at = [108, 116] }]
+  text = [{ text = "Fried long-arm octopus", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd10.pm2.gzx"
@@ -103,7 +104,7 @@ file = "system/fish_food/ffd10.pm2.gzx"
   id = "ffd10"
   sprite = 1
   style = "dish"
-  text = [{ text = "Fried tongue sole", at = [108, 116] }]
+  text = [{ text = "Fried tongue sole", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd11.pm2.gzx"
@@ -112,7 +113,7 @@ file = "system/fish_food/ffd11.pm2.gzx"
   id = "ffd11"
   sprite = 1
   style = "dish"
-  text = [{ text = "Fried marbled flounder", at = [108, 113] }]
+  text = [{ text = "Fried marbled flounder", at = [108, 105], plate = [43, 92, 173, 109] }]
 
 [[texture]]
 file = "system/fish_food/ffd12.pm2.gzx"
@@ -121,7 +122,7 @@ file = "system/fish_food/ffd12.pm2.gzx"
   id = "ffd12"
   sprite = 1
   style = "dish"
-  text = [{ text = "Simmered stone flounder", at = [108, 116] }]
+  text = [{ text = "Simmered stone flounder", at = [108, 110], plate = [10, 97, 206, 114] }]
 
 [[texture]]
 file = "system/fish_food/ffd13.pm2.gzx"
@@ -130,7 +131,7 @@ file = "system/fish_food/ffd13.pm2.gzx"
   id = "ffd13"
   sprite = 1
   style = "dish"
-  text = [{ text = "Halibut sashimi", at = [108, 116] }]
+  text = [{ text = "Halibut sashimi", at = [108, 111], plate = [10, 98, 206, 115] }]
 
 [[texture]]
 file = "system/fish_food/ffd14.pm2.gzx"
@@ -139,7 +140,7 @@ file = "system/fish_food/ffd14.pm2.gzx"
   id = "ffd14"
   sprite = 1
   style = "dish"
-  text = [{ text = "Black sea bream with sudachi lime", at = [108, 113] }]
+  text = [{ text = "Black sea bream with sudachi lime", at = [108, 105], plate = [16, 92, 200, 109] }]
 
 [[texture]]
 file = "system/fish_food/ffd15.pm2.gzx"
@@ -148,7 +149,7 @@ file = "system/fish_food/ffd15.pm2.gzx"
   id = "ffd15"
   sprite = 1
   style = "dish"
-  text = [{ text = "Whole red sea bream, head and all", at = [108, 114] }]
+  text = [{ text = "Whole red sea bream, head and all", at = [108, 106], plate = [16, 93, 200, 110] }]
 
 [[texture]]
 file = "system/fish_food/ffd16.pm2.gzx"
@@ -157,7 +158,7 @@ file = "system/fish_food/ffd16.pm2.gzx"
   id = "ffd16"
   sprite = 1
   style = "dish"
-  text = [{ text = "Striped beakfish with Japanese-style gravy", at = [108, 116] }]
+  text = [{ text = "Striped beakfish in Japanese gravy", at = [108, 109], plate = [10, 96, 206, 113] }]
 
 [[texture]]
 file = "system/fish_food/ffd18.pm2.gzx"
@@ -166,7 +167,7 @@ file = "system/fish_food/ffd18.pm2.gzx"
   id = "ffd18"
   sprite = 1
   style = "dish"
-  text = [{ text = "Mackerel simmered in miso", at = [108, 115] }]
+  text = [{ text = "Mackerel simmered in miso", at = [108, 107], plate = [10, 94, 206, 111] }]
 
 [[texture]]
 file = "system/fish_food/ffd19.pm2.gzx"
@@ -175,7 +176,7 @@ file = "system/fish_food/ffd19.pm2.gzx"
   id = "ffd19"
   sprite = 1
   style = "dish"
-  text = [{ text = "Clear sea bass soup", at = [108, 112] }]
+  text = [{ text = "Clear sea bass soup", at = [108, 104], plate = [53, 91, 164, 108] }]
 
 [[texture]]
 file = "system/fish_food/ffd20.pm2.gzx"
@@ -184,7 +185,7 @@ file = "system/fish_food/ffd20.pm2.gzx"
   id = "ffd20"
   sprite = 1
   style = "dish"
-  text = [{ text = "Cutlassfish grilled in butter", at = [108, 116] }]
+  text = [{ text = "Cutlassfish grilled in butter", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd21.pm2.gzx"
@@ -193,7 +194,7 @@ file = "system/fish_food/ffd21.pm2.gzx"
   id = "ffd21"
   sprite = 1
   style = "dish"
-  text = [{ text = "Curry-grilled mullet", at = [108, 116] }]
+  text = [{ text = "Curry-grilled mullet", at = [108, 109], plate = [10, 96, 206, 113] }]
 
 [[texture]]
 file = "system/fish_food/ffd22.pm2.gzx"
@@ -202,7 +203,7 @@ file = "system/fish_food/ffd22.pm2.gzx"
   id = "ffd22"
   sprite = 1
   style = "dish"
-  text = [{ text = "Gunnel tempura", at = [108, 116] }]
+  text = [{ text = "Gunnel tempura", at = [108, 110], plate = [10, 97, 206, 114] }]
 
 [[texture]]
 file = "system/fish_food/ffd23.pm2.gzx"
@@ -211,7 +212,7 @@ file = "system/fish_food/ffd23.pm2.gzx"
   id = "ffd23"
   sprite = 1
   style = "dish"
-  text = [{ text = "Rainbow wrasse in tomato sauce", at = [108, 116] }]
+  text = [{ text = "Rainbow wrasse in tomato sauce", at = [108, 109], plate = [10, 96, 206, 113] }]
 
 [[texture]]
 file = "system/fish_food/ffd24.pm2.gzx"
@@ -220,7 +221,7 @@ file = "system/fish_food/ffd24.pm2.gzx"
   id = "ffd24"
   sprite = 1
   style = "dish"
-  text = [{ text = "Fried scorpionfish", at = [108, 116] }]
+  text = [{ text = "Fried scorpionfish", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd25.pm2.gzx"
@@ -230,7 +231,7 @@ file = "system/fish_food/ffd25.pm2.gzx"
   sprite = 1
   style = "dish"
   note = "umihebi is the snake eel, a fish (glossary); kabayaki is glossed in the diary row (DIAC:041)"
-  text = [{ text = "Snake eel kabayaki", at = [108, 116] }]
+  text = [{ text = "Snake eel kabayaki", at = [108, 109], plate = [10, 96, 206, 113] }]
 
 [[texture]]
 file = "system/fish_food/ffd26.pm2.gzx"
@@ -239,7 +240,7 @@ file = "system/fish_food/ffd26.pm2.gzx"
   id = "ffd26"
   sprite = 1
   style = "dish"
-  text = [{ text = "Whole roasted mahi-mahi", at = [108, 116] }]
+  text = [{ text = "Whole roasted mahi-mahi", at = [108, 110], plate = [10, 97, 206, 114] }]
 
 [[texture]]
 file = "system/fish_food/ffd27.pm2.gzx"
@@ -248,7 +249,7 @@ file = "system/fish_food/ffd27.pm2.gzx"
   id = "ffd27"
   sprite = 1
   style = "dish"
-  text = [{ text = "Gurnard sashimi with its liver", at = [108, 116] }]
+  text = [{ text = "Gurnard sashimi with its liver", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd28.pm2.gzx"
@@ -257,7 +258,7 @@ file = "system/fish_food/ffd28.pm2.gzx"
   id = "ffd28"
   sprite = 1
   style = "dish"
-  text = [{ text = "Seared pomfret, Aunt-style", at = [108, 115] }]
+  text = [{ text = "Seared pomfret, Aunt-style", at = [108, 107], plate = [10, 94, 206, 111] }]
 
 [[texture]]
 file = "system/fish_food/ffd29.pm2.gzx"
@@ -266,7 +267,7 @@ file = "system/fish_food/ffd29.pm2.gzx"
   id = "ffd29"
   sprite = 1
   style = "dish"
-  text = [{ text = "Jumbo conger eel tempura", at = [108, 116] }]
+  text = [{ text = "Jumbo conger eel tempura", at = [108, 108], plate = [10, 95, 206, 112] }]
 
 [[texture]]
 file = "system/fish_food/ffd30.pm2.gzx"
@@ -276,4 +277,4 @@ file = "system/fish_food/ffd30.pm2.gzx"
   sprite = 1
   style = "dish"
   note = "JOKE umazura-ni: the filefish's Japanese name means 'horse face'; the dish keeps it twice, as DIAC:046 does"
-  text = [{ text = "Horse-face filefish, horse-face style", at = [108, 116] }]
+  text = [{ text = "Horse-face filefish, horse-face style", at = [108, 108], plate = [10, 95, 206, 112] }]
