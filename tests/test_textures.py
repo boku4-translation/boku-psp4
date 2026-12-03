@@ -7,9 +7,11 @@ import pytest
 from boku4 import textures, tim2
 
 
-def picture(w=64, h=42, sprites=((0, 0, 32, 16), (32, 0, 32, 16))):
-    """A swizzled 4 bpp PIM2 of our own with a BUV table; palette 0 is a white alpha ramp."""
-    hdr = 0x30 + 8 + 12 * len(sprites)
+def picture(w=64, h=42, sprites=((0, 0, 32, 16), (32, 0, 32, 16)), tag=b"BUV"):
+    """A swizzled 4 bpp PIM2 of our own with a BUV table (or BUW: 2 more bytes per sprite);
+    palette 0 is a white alpha ramp."""
+    k = tim2.SPRITE_TABLES[tag + bytes(1)]
+    hdr = 0x30 + 8 + k * len(sprites)
     hdr += -hdr % 16
     rng = np.random.default_rng(4)
     index = np.zeros((h, w), np.uint8)
@@ -20,9 +22,10 @@ def picture(w=64, h=42, sprites=((0, 0, 32, 16), (32, 0, 32, 16))):
     head = bytearray(0x10 + hdr)
     head[:8] = b"PIM2\x04\x00\x01\x00"
     struct.pack_into("<IIIHHBBBBHH", head, 0x10, hdr + len(data) + 64, 64, len(data), hdr, 16, 0, 1, 3, 4, w, h)
-    head[0x40:0x48] = b"BUV\x00" + struct.pack("<I", len(sprites))
+    head[0x40:0x48] = tag + bytes(1) + struct.pack("<I", len(sprites))
     for i, (x, y, sw, sh) in enumerate(sprites):
-        struct.pack_into("<HHHHHBB", head, 0x48 + 12 * i, x, y, sw, sh, 0, 4, 3)
+        struct.pack_into("<HHHHHBB", head, 0x48 + k * i, x, y, sw, sh, 0, 4, 3)
+        head[0x48 + k * i + 12:0x48 + k * (i + 1)] = bytes([0, 0xFF])[:k - 12]
     return bytes(head) + data + clut.tobytes(), index
 
 
@@ -38,6 +41,17 @@ def test_codec_round_trip_with_a_partial_swizzle_block():
     pic = tim2.Picture(raw)
     assert (pic.index == index).all()
     assert pic.encode(pic.index) == raw
+
+
+def test_a_buw_sprite_table_is_read_and_written_at_its_own_stride():
+    # Catches: the BUW table of the map atlases and fish dish cards (14-byte records) read as BUV (12), which
+    # gives the sprites wrong rectangles and palettes, or a re-encode that overwrites the 2 extra bytes.
+    raw, _ = picture(tag=b"BUW")
+    pic = tim2.Picture(raw)
+    assert [(s.x, s.w, s.psm) for s in pic.sprites] == [(0, 32, 4), (32, 32, 4)]
+    moved = [tim2.Sprite(0, 8, 32, 16, 0, 4, 3), pic.sprites[1]]
+    out = tim2.Picture(pic.encode(pic.index, sprites=moved))
+    assert out.sprites == moved and out.raw[0x48 + 12:0x48 + 14] == bytes([0, 0xFF])
 
 
 def test_overlay_keeps_every_pixel_outside_it():

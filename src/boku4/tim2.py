@@ -1,8 +1,9 @@
 """PIM2 / TIM2 textures: the codec (research/textures.md).
 
 One picture per file. The pixels are palette indices (4 or 8 bpp), swizzled on PIM2 unless the picture says
-otherwise; the palettes are 32-bit RGBA. UI atlases carry a BUV table in the picture header: one rectangle
-per sprite with the palette it draws with. `encode` writes indices and palettes back over the original file,
+otherwise; the palettes are 32-bit RGBA. UI atlases carry a BUV table in the picture header (map atlases and
+the fish dish cards a BUW table, the same records 2 bytes longer): one rectangle per sprite with the palette
+it draws with. `encode` writes indices and palettes back over the original file,
 so an unchanged picture gives the same bytes.
 """
 
@@ -15,6 +16,7 @@ import numpy as np
 
 PIC = 0x10                # picture header, after the file header
 BUV_AT = 0x40
+SPRITE_TABLES = {b"BUV\x00": 12, b"BUW\x00": 14}     # tag -> record size; BUW's 2 extra bytes are kept as they are
 PSM_BPP = {4: 4, 5: 8}
 
 
@@ -76,11 +78,18 @@ class Picture:
         self.index = (np.stack([lin & 15, lin >> 4], 2).reshape(self.h, self.w) if self.bpp == 4 else lin.copy())
         self.clut = np.frombuffer(raw, np.uint8, self.colours * 4, self.clut_at).reshape(-1, 4).copy()
 
+    @property
+    def sprite_stride(self) -> int:
+        """Bytes per sprite record: 12 for a BUV table, 14 for BUW, 0 when there is no table."""
+        if self.hdr_size <= BUV_AT - PIC:
+            return 0
+        return SPRITE_TABLES.get(self.raw[BUV_AT:BUV_AT + 4], 0)
+
     def _buv(self) -> list[Sprite]:
-        if self.hdr_size <= BUV_AT - PIC or self.raw[BUV_AT:BUV_AT + 4] != b"BUV\x00":
+        if not (k := self.sprite_stride):
             return []
         n = struct.unpack_from("<I", self.raw, BUV_AT + 4)[0]
-        return [Sprite(*struct.unpack_from("<HHHHHBB", self.raw, BUV_AT + 8 + 12 * i)) for i in range(n)]
+        return [Sprite(*struct.unpack_from("<HHHHHBB", self.raw, BUV_AT + 8 + k * i)) for i in range(n)]
 
     @property
     def palette_size(self) -> int:
@@ -135,7 +144,8 @@ class Picture:
             struct.pack_into("<I", head, PIC + 8, len(data))
             struct.pack_into("<HH", head, PIC + 0x14, w, h)
         for i, s in enumerate(sprites or []):
-            struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + 12 * i, s.x, s.y, s.w, s.h, s.csa, s.psm, s.cpsm)
+            struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + self.sprite_stride * i, s.x, s.y, s.w, s.h, s.csa, s.psm,
+                             s.cpsm)
         return bytes(head) + data + clut_raw + self.raw[self.clut_at + len(clut_raw):]
 
 
@@ -161,7 +171,7 @@ def fold(raw: bytes) -> bytes:
         low = s.y < half
         if low and s.y + s.h > half:
             raise ValueError(f"sprite {k} lies across the fold")
-        struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + 12 * k, s.x, s.y if low else s.y - half, s.w, s.h,
+        struct.pack_into("<HHHHHBB", head, BUV_AT + 8 + p.sprite_stride * k, s.x, s.y if low else s.y - half, s.w, s.h,
                          0 if low else 16, 5, s.cpsm)
     out = bytes(head) + data + clut
     q = Picture(out)

@@ -1,0 +1,279 @@
+# Fish dish cards (S13 task 2): the card Aunt's cooked catch is shown on. The dish name stays in Japanese and the
+# English goes in the white band under it, centred like the Japanese (x 108): black with a white outline as the
+# Japanese has, its baseline 8 rows below the lowest row of the Japanese and no lower than 116 (the border is 119).
+# The card is sprite 1 of a BUW table (216x120, palette 1 on all but ffd01; research/textures.md "Fish dish cards").
+# Wording: the dish rows DIAC:018-046 ("Aunt made me <dish>."), fish names as in sys-fish. No ffd17 on the disc.
+
+[style.dish]
+font = "Dosis"
+size = 9
+weight = 700
+color = "202020"
+align = "center"
+stretch = 0.95
+outline = 1
+outline_color = "ffffff"
+
+[[texture]]
+file = "system/fish_food/ffd01.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd01"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Fried horse mackerel", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd02.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd02"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Spicy pickled sardinella", at = [108, 113] }]
+
+[[texture]]
+file = "system/fish_food/ffd03.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd03"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Grilled kisslip cuttlefish", at = [108, 114] }]
+
+[[texture]]
+file = "system/fish_food/ffd04.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd04"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Spineless cuttlefish with liver sauce", at = [108, 111] }]
+
+[[texture]]
+file = "system/fish_food/ffd05.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd05"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Bigfin reef squid sashimi", at = [108, 114] }]
+
+[[texture]]
+file = "system/fish_food/ffd06.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd06"
+  sprite = 1
+  style = "dish"
+  note = "tsukudani is glossed in the diary row (DIAC:023); the card has room for the name only"
+  text = [{ text = "Bobtail squid tsukudani", at = [108, 109] }]
+
+[[texture]]
+file = "system/fish_food/ffd07.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd07"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Octopus sashimi", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd08.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd08"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Simmered webfoot octopus", at = [108, 115] }]
+
+[[texture]]
+file = "system/fish_food/ffd09.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd09"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Fried long-arm octopus", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd10.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd10"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Fried tongue sole", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd11.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd11"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Fried marbled flounder", at = [108, 113] }]
+
+[[texture]]
+file = "system/fish_food/ffd12.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd12"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Simmered stone flounder", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd13.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd13"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Halibut sashimi", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd14.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd14"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Black sea bream with sudachi lime", at = [108, 113] }]
+
+[[texture]]
+file = "system/fish_food/ffd15.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd15"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Whole red sea bream, head and all", at = [108, 114] }]
+
+[[texture]]
+file = "system/fish_food/ffd16.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd16"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Striped beakfish with Japanese-style gravy", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd18.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd18"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Mackerel simmered in miso", at = [108, 115] }]
+
+[[texture]]
+file = "system/fish_food/ffd19.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd19"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Clear sea bass soup", at = [108, 112] }]
+
+[[texture]]
+file = "system/fish_food/ffd20.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd20"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Cutlassfish grilled in butter", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd21.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd21"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Curry-grilled mullet", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd22.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd22"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Gunnel tempura", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd23.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd23"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Rainbow wrasse in tomato sauce", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd24.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd24"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Fried scorpionfish", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd25.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd25"
+  sprite = 1
+  style = "dish"
+  note = "umihebi is the snake eel, a fish (glossary); kabayaki is glossed in the diary row (DIAC:041)"
+  text = [{ text = "Snake eel kabayaki", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd26.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd26"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Whole roasted mahi-mahi", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd27.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd27"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Gurnard sashimi with its liver", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd28.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd28"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Seared pomfret, Aunt-style", at = [108, 115] }]
+
+[[texture]]
+file = "system/fish_food/ffd29.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd29"
+  sprite = 1
+  style = "dish"
+  text = [{ text = "Jumbo conger eel tempura", at = [108, 116] }]
+
+[[texture]]
+file = "system/fish_food/ffd30.pm2.gzx"
+
+  [[texture.asset]]
+  id = "ffd30"
+  sprite = 1
+  style = "dish"
+  note = "JOKE umazura-ni: the filefish's Japanese name means 'horse face'; the dish keeps it twice, as DIAC:046 does"
+  text = [{ text = "Horse-face filefish, horse-face style", at = [108, 116] }]
