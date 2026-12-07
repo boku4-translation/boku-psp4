@@ -338,8 +338,26 @@ width = 512
   id = "sumo-mm"
   sprite = 31
   style = "guide"
-  beside = "mm"
-  gap = 0
+  mode = "replace"
+  reason = "Units in English only, as the catch screen and the diary (D-027, D-028.2); drawn in the cage view's header by code at a fixed x (asm/sumo.asm), so it keeps the sprite's 20 px."
+  size = [20, 16]
+  text = [{ text = "mm", at = [10, 13], align = "center", size = 13.5, weight = 600, outline = 0, shadow = [0, 0] }]
+  note = "Plain white like the digit sprites beside it (sprite 39); the game tints both."
+
+# The bug base's cage view header draws its size unit from this copy (0x0898D5F8, texture slot 0, sprite 1; S17).
+[[texture]]
+file = "system/sysdata.bin"
+child = [46, 1]
+
+  [[texture.asset]]
+  id = "cage-mm"
+  sprite = 1
+  style = "guide"
+  mode = "replace"
+  reason = "Units in English only (D-027, D-028.2); the same sprite as sumo-mm, drawn at a fixed x (asm/sumo.asm)."
+  size = [20, 16]
+  text = [{ text = "mm", at = [10, 13], align = "center", size = 13.5, weight = 600, outline = 0, shadow = [0, 0] }]
+  note = "Plain white like the digit sprite beside it (sprite 2); the game tints both."
 
 [[texture]]
 file = "musi/msumo2tx_sys.bin.gzx"

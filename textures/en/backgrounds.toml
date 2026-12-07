@@ -417,3 +417,110 @@ child = [6]
   text = [
     { text = "Far Beach\nSwimming Area", at = [165, 127], font = "Dosis", size = 9.5, weight = 800, lead = 10, color = "334c73", align = "center", outline = 1, outline_color = "050e0be0" }
   ]
+
+# Bug-sumo contest banners at the secret base (S17): C08001/C08002 the team contest (with flags in C08002),
+# C08003 the singles; C081xx are the night copies. Pieces: sprite 13 (64x24) and 14 (104x40); 15 is the bracket only.
+
+[[texture]]
+file = "map_gz/M_C08001.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08001-sumo-banner-title"
+  sprite = 13
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO", at = [49, 11.5], font = "Dosis", size = 7, weight = 800, color = "d8393c", align = "center", stretch = 0.85, rotate = -29, outline = 1, outline_color = "fffffff0" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-c08001-sumo-banner-bracket"
+  sprite = 14
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "TOURNAMENT", at = [83, 15], font = "Dosis", size = 7, weight = 800, color = "d8393c", align = "center", stretch = 0.85, rotate = -34, outline = 1, outline_color = "fffffff0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_C08101.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08101-sumo-banner-title"
+  sprite = 13
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO", at = [49, 11.5], font = "Dosis", size = 7, weight = 800, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -29, outline = 1, outline_color = "ffe9a2f0" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-c08101-sumo-banner-bracket"
+  sprite = 14
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "TOURNAMENT", at = [83, 15], font = "Dosis", size = 7, weight = 800, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -34, outline = 1, outline_color = "ffe9a2f0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_C08002.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08002-sumo-banner-title"
+  sprite = 13
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO", at = [49, 11.5], font = "Dosis", size = 7, weight = 800, color = "d8393c", align = "center", stretch = 0.85, rotate = -29, outline = 1, outline_color = "fffffff0" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-c08002-sumo-banner-bracket"
+  sprite = 14
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "TOURNAMENT", at = [83, 15], font = "Dosis", size = 7, weight = 800, color = "d8393c", align = "center", stretch = 0.85, rotate = -34, outline = 1, outline_color = "fffffff0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_C08102.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08102-sumo-banner-title"
+  sprite = 13
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO", at = [49, 11.5], font = "Dosis", size = 7, weight = 800, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -29, outline = 1, outline_color = "ffe9a2f0" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-c08102-sumo-banner-bracket"
+  sprite = 14
+  note = "The team contest's bracket banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). Its small grey note is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "TOURNAMENT", at = [83, 15], font = "Dosis", size = 7, weight = 800, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -34, outline = 1, outline_color = "ffe9a2f0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_C08003.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08003-sumo-banner-title"
+  sprite = 14
+  note = "The singles contest's banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). The small note in the blue oval is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO\nCONTEST", at = [91, 12.5], font = "Dosis", size = 6.5, weight = 800, lead = 7, color = "d8393c", align = "center", stretch = 0.85, rotate = -40, outline = 1, outline_color = "fffffff0" }
+  ]
+
+[[texture]]
+file = "map_gz/M_C08103.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-c08103-sumo-banner-title"
+  sprite = 14
+  note = "The singles contest's banner: red brush lettering along the slant, English above it in the leaves, along the same slant, red with a white outline (owner, S17). The small note in the blue oval is illegible at this size and stays (D-032.3)."
+  text = [
+    { text = "BUG SUMO\nCONTEST", at = [91, 12.5], font = "Dosis", size = 6.5, weight = 800, lead = 7, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -40, outline = 1, outline_color = "ffe9a2f0" }
+  ]

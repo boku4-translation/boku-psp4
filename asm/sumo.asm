@@ -24,6 +24,51 @@ ks_digit:                       ; s5 = bout number - 1: its cell is 54 px wide (
     j       0x089A6680
     addiu   a0, s0, 54          ; the cell's right edge
 
+; cage_namew (S17): a1 = u16 name list (items split by 0x8001/0x8002, 0x8000 ends), a2 = item index ->
+; v0 = the item's width in px: our cells by the width table (asm/vwf.asm), other cells 16. Called where the cage
+; view's header took the name's cell count x 16 to place the number after the name (0x0898E0F8).
+cage_namew:
+    andi    a2, a2, 0xFFFF
+    move    v0, zero
+    move    t0, zero                ; item being walked
+    li      t3, vwf_widths
+@@loop:
+    lhu     t1, 0(a1)
+    addiu   a1, a1, 2
+    ori     t2, zero, 0x8000
+    beq     t1, t2, @@done
+    nop
+    sltiu   t2, t1, 0x8000
+    bnez    t2, @@cell
+    nop
+    ori     t2, zero, 0x8001        ; 0x8001 / 0x8002: the next item; other control words take no room
+    subu    t2, t1, t2
+    sltiu   t2, t2, 2
+    beqz    t2, @@loop
+    nop
+    beq     t0, a2, @@done
+    nop
+    b       @@loop
+    addiu   t0, t0, 1
+@@cell:
+    bne     t0, a2, @@loop
+    nop
+    sltiu   t2, t1, 0x800
+    beqz    t2, @@fixed
+    addu    t2, t3, t1
+    lbu     t2, 0(t2)
+    andi    t2, t2, 0x7F
+    bnez    t2, @@add
+    nop
+@@fixed:
+    li      t2, 16
+@@add:
+    b       @@loop
+    addu    v0, v0, t2
+@@done:
+    jr      ra
+    nop
+
 sumo_end:
 
 ; team score: digit, WIN, digit, LOSS; with draws a second column on the left
@@ -84,5 +129,23 @@ sumo_end:
 ; right corners and edge are layout records (textures/en/eraser-sumo.toml).
 .org 0x089A7E0C :: addiu a3, zero, 71 + 28      ; the dark fill's width
 .org 0x089A7E60 :: addiu a2, zero, 64 + 28      ; the top and bottom edges' stretched width
+
+; bug base, the cage view's header (0x0898DFEC, S17): size digits, the mm sprite (msumo[0] sprite 31), the
+; month, LABL "/", the day, LABL "Caught". "Caught" is 48 px against the Japanese 32, so at x 433 it ran off
+; the screen; the whole right-hand group moves 26 px left and "Caught" ends at 455 (the name starts at 24).
+CAGE_DX equ 26
+; the number after the name: x = the name's width + 41 (was its cell count x 16 + 41; an English name of 18 letters
+; put it at x 329, under the mm)
+.org 0x0898E0F8 :: jal cage_namew
+.org 0x0898E104 :: nop  ; was sll v0, v0, 4 (cells to px)
+.org 0x0898E138 :: addiu a2, zero, 0x143 - CAGE_DX  ; size, 3 digits
+.org 0x0898E140 :: addiu a2, zero, 0x14D - CAGE_DX  ; 2 digits
+.org 0x0898E144 :: addiu v0, zero, 0x157 - CAGE_DX  ; 1 digit
+.org 0x0898E170 :: addiu a3, zero, 0x163 - CAGE_DX  ; mm
+.org 0x0898E190 :: addiu a2, zero, 0x182 - CAGE_DX  ; month
+.org 0x0898E1B4 :: addiu a2, zero, 0x18D - CAGE_DX  ; "/"
+.org 0x0898E1C8 :: addiu v0, zero, 0x1A1 - CAGE_DX  ; day, 1 digit
+.org 0x0898E1CC :: addiu a2, zero, 0x19C - CAGE_DX  ; 2 digits
+.org 0x0898E1F4 :: addiu a2, zero, 0x1B1 - CAGE_DX  ; "Caught"
 
 .org sumo_end
