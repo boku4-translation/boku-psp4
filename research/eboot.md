@@ -36,7 +36,7 @@ Findings about `PSP_GAME/SYSDIR/EBOOT.BIN` and how we patch it. Code: `src/boku4
 We convert the module to a **static ELF (`ET_EXEC`) at 0x08804000**: `prx.to_static(MAIN_BASE, FREE_SIZE)`.
 1. Apply every relocation at 0x08804000, and make every vaddr absolute.
 2. Drop the relocation segment and the section headers.
-3. Segment 1's bss becomes file bytes (zeros), and `FREE_SIZE` (0x20000 = 128 KB; 0x40000 = 256 KB since S14, for the movie subtitles' pixels) more zero bytes follow it, starting at 0x08AEEC70 (end of bss, 16-aligned). Our code and data go there.
+3. Segment 1's bss becomes file bytes (zeros), and `FREE_SIZE` (0x20000 = 128 KB; 0x40000 = 256 KB since S14, for the movie subtitles' pixels; 0xA0000 = 640 KB since S15, for the movie credit captions) more zero bytes follow it, starting at 0x08AEEC70 (end of bss, 16-aligned). Our code and data go there.
 4. File offset = vaddr - 0x08803F40 for every segment (`HEADERSIZE`), so one armips `.open` covers the whole file.
 
 Why this one:
