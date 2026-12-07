@@ -3,7 +3,7 @@ MONK:000:000		Leader of the Holy Six. He pulled off the Great Holiday-Traffic Co
 # NOTE 000-030 are the bios of the 31 Rubber-Monsters, in the order of the names (031). The Japanese set them as narrow vertical columns; English is plain running text. Team names: Ryushin Roku-seitai = "the Holy Six" (heroes), Kyoso Roku-jadan = "the Wicked Six" (villains); "U-turn rush" is the holiday traffic jam home, used as a battle name; English "Holiday-Traffic" (J1, D-017).
 MONK:001:000		A stubborn old hermit hiding deep in the forest. He hates dealing with others, but this is no time for that.
 MONK:002:000		He didn't join the Great Counterattack, but he won't forgive anyone who uses the chaos to steal choco batteries!
-# NOTE choko denchi: the chocolate batteries that power the Rubber-Monsters (a nod to Monster Chocolate).
+# NOTE "chocolate batteries": the chocolate batteries that power the Rubber-Monsters (a nod to Monster Chocolate).
 MONK:003:000		One of the Wicked Six. He lost to High Speed Linear in the Great Counterattack and can't stop thinking about him.
 MONK:004:000		Vice-captain of the Holy Six and Super Godspeed Brightman's little buddy. A big hero of the Great Counterattack on the Wicked Six.
 MONK:005:000		One of the Holy Six. Has a strong sense of justice and never bends the rules. Bull the Daughter's little brother.
@@ -27,7 +27,7 @@ MONK:022:000		Member No. 3 of the special unit "Moon Ring". Can explore to the e
 MONK:023:000		An optimist to the core. He had fun watching both the takeover of the Great Tree Forest and the Holy Six's Great Counterattack.
 MONK:024:000		One of the Three Marine Heroes. Fights with unbeatable defense and huge strength. But his hobby is napping.
 MONK:025:000		A who-knows-who guy who does who-knows-what in who-knows-where.
-# NOTE the Japanese repeats "yoku wakaranai" (no idea) three times; English keeps the triple.
+# NOTE the Japanese repeats "no idea" three times; English keeps the triple.
 MONK:026:000		One of the Holy Six. Great at scouting. His little sister went missing in the Blitz, and he's been searching ever since.
 MONK:027:000		Hauls huge loads through the sky. Always coolly weighs profit and loss, so he rarely joins the fighting.
 MONK:028:000		A mysterious beauty on transport duty for the Angel Rescue Corps. She was hurt in the Blitz and lost her memory.

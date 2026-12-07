@@ -35,12 +35,24 @@ def default_payload() -> Path:
     return config.BUILD / "payload"
 
 
+def pspdecrypt_name() -> str:
+    return "pspdecrypt.exe" if os.name == "nt" else "pspdecrypt"
+
+
+def try_find_pspdecrypt(given: Path | None = None) -> Path | None:
+    """find_pspdecrypt without raising: None when it is nowhere (the GUI asks the player)."""
+    try:
+        return find_pspdecrypt(given)
+    except SystemExit:
+        return None
+
+
 def find_pspdecrypt(given: Path | None) -> Path:
     """The player's own pspdecrypt (D-042.1: we never ship it): --pspdecrypt, a copy they put next to the
     payload folder, or local.toml (dev)."""
     if given:
         return given
-    exe = "pspdecrypt.exe" if os.name == "nt" else "pspdecrypt"
+    exe = pspdecrypt_name()
     beside = default_payload().parent / exe
     if beside.is_file():
         return beside
@@ -51,8 +63,27 @@ def find_pspdecrypt(given: Path | None) -> Path:
                          f"then put {exe} next to the patcher or pass --pspdecrypt PATH") from None
 
 
+def default_output(iso: Path, lang: str, fmt: str) -> Path:
+    """<iso name>-<lang>.<fmt> next to the ISO (the extension follows the format)."""
+    return iso.with_name(f"{iso.stem}-{lang}.{fmt}")
+
+
 def _self_cmd() -> list[str]:
     return [sys.executable] if getattr(sys, "frozen", False) else [sys.executable, "-m", "boku4"]
+
+
+def _stream(cmd: list[str], env: dict | None, log) -> int:
+    """Run a child process, sending each line of its stdout+stderr to `log` (UTF-8). No console window flashes
+    when the parent is a windowed exe."""
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0
+    p = subprocess.Popen(cmd, env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                         text=True, encoding="utf-8", errors="replace", creationflags=flags)
+    assert p.stdout is not None
+    for line in p.stdout:
+        line = line.rstrip()
+        if line:
+            log(line)
+    return p.wait()
 
 
 def _assets(payload: Path, dest: Path, lang: str, translation: Path | None, log) -> None:
@@ -92,6 +123,15 @@ def run(iso: Path, out: Path, lang: str = "en", translation: Path | None = None,
     if fmt == "chd" and not shutil.which("chdman"):
         raise SystemExit("patch: CHD needs chdman (from MAME tools) on the PATH; use --format iso or cso")
     payload = payload or default_payload()
+    if not iso.is_file():
+        raise SystemExit(f"patch: ISO not found: {iso}")
+    if translation is not None and not translation.exists():
+        raise SystemExit(f"patch: custom translation not found: {translation}")
+    if not (payload / "manifest.json").is_file():
+        raise SystemExit(f"patch: payload folder not found or incomplete: {payload} "
+                         "(the 'payload' folder must sit next to the patcher)")
+    if pspdecrypt is not None and not pspdecrypt.is_file():
+        raise SystemExit(f"patch: pspdecrypt not found: {pspdecrypt}")
     manifest = json.loads((payload / "manifest.json").read_text(encoding="utf-8"))
     for rel, digest in manifest["files"].items():
         if not (payload / rel).is_file() or build.sha256_file(payload / rel) != digest:
@@ -112,10 +152,11 @@ def run(iso: Path, out: Path, lang: str = "en", translation: Path | None = None,
             f"[disc]\niso = {json.dumps(str(iso.resolve()))}\n[tools]\npspdecrypt = {json.dumps(str(tool.resolve()))}\n",
             encoding="utf-8")
         built = work / "home" / "build" / f"boku4-{lang}.iso"
-        env = {**os.environ, "BOKU4_HOME": str(work / "home"), "BOKU4_ASSETS": str(work / "assets")}
-        r = subprocess.run(_self_cmd() + ["_patch-stage", str(iso.resolve()), str(built), lang,
-                                          str((payload / "eboot.patch.json").resolve())], env=env)
-        if r.returncode != 0:
+        env = {**os.environ, "BOKU4_HOME": str(work / "home"), "BOKU4_ASSETS": str(work / "assets"),
+               "PYTHONIOENCODING": "utf-8", "PYTHONUTF8": "1", "PYTHONUNBUFFERED": "1"}
+        rc = _stream(_self_cmd() + ["_patch-stage", str(iso.resolve()), str(built), lang,
+                                    str((payload / "eboot.patch.json").resolve())], env, log)
+        if rc != 0:
             log("patch: the build stage failed")
             return 1
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -126,8 +167,7 @@ def run(iso: Path, out: Path, lang: str = "en", translation: Path | None = None,
 
             cso.write(built, out, log=log)
         else:
-            r = subprocess.run(["chdman", "createdvd", "-f", "-i", str(built), "-o", str(out)])
-            if r.returncode != 0:
+            if _stream(["chdman", "createdvd", "-f", "-i", str(built), "-o", str(out)], None, log) != 0:
                 log("patch: chdman failed")
                 return 1
         log(f"patch: wrote {out} ({time.monotonic() - t0:.0f}s)")

@@ -11,7 +11,7 @@ B05000:004:01	Sayuri	Oh, you mean Mayumi.
 B05000:004:02	Pettan	Hey, Pop, back then Postal Beard // said a b-baby was on the way... // could that maybe be... about you two, Pop?
 # NOTE callback: the baby misunderstanding (C03000:004:01); Sayuri leaves (C01000:005:00)
 B05000:004:03	Mr. Yoshida	H-hey! Don't say stupid things! // I'm so sorry. // Y-you, that's way too rude, even for you.
-# NOTE moushiwake nai is said to Sayuri, the rest to Pettan
+# NOTE the apology ("I'm terribly sorry") is said to Sayuri, the rest to Pettan
 B05000:004:04	Sayuri	...But what were Mayumi and the others // talking about, I wonder?
 B05000:004:05	Pettan	Then what's the baby about?
 B05000:004:06	Mr. Yoshida	Haven't the faintest idea.
@@ -23,7 +23,7 @@ B05200:008:13	Boku	Me too.
 B05200:009:11	Boku	Hey, mister, the stuff you sell in this shop... // where do you buy it?
 B05200:009:12	Mr. Yoshida	A supplier comes by and leaves it here.
 B05200:009:13	Boku	Leaves it? // Huh, so it's stuff somebody left behind...
-# JOKE oite iku (drop off) heard as leaving something behind by mistake; "leaves it" / "left behind" carries the same double meaning
+# JOKE "drop off" heard as leaving something behind by mistake; "leaves it" / "left behind" carries the same double meaning
 B05200:010:11	Boku	Hey, mister, this shop's croquettes... // who eats the most of them?
 B05200:010:12	Mr. Yoshida	...Me, I guess?
 B05200:011:11	Boku	Hey, mister, how long has this shop been open?

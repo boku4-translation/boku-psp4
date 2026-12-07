@@ -109,7 +109,7 @@ D08001:014:00	Boku	Hey, why are the storehouse doors open?
 D08001:014:01	Mayumi	We're letting some air in so mold doesn't grow.
 # NOTE callback: D08000:005:01 "let some air in"
 D08001:014:02	Boku	Burglars will get in too.
-# JOKE kaze o ireru (let the wind in) / dorobou mo hairu (thieves get in too): the same verb "get in", kept
+# JOKE "let the wind in" / "thieves get in too": the same verb "get in", kept
 D08001:015:00	Mayumi	Have you seen Sayuri lately? // She's a little odd too, you know...
 D08001:016:00	Boku	I'm looking for the suigun maps.
 D08001:016:01	Mayumi	Oh, they're at it again.
@@ -146,7 +146,7 @@ E01201:000:23	Boku	Don't I get any say in this?
 E01201:000:24	The Girls	Nope!
 E01201:000:26	Taiyo	Okay, we'll go first! // Once you get to the field at the very back of the forest, head down toward the sea. // At the end, we all meet up around here again. // But first, the cheer!
 E01201:000:27	Everyone	Let's go!
-# NOTE ei ei oo before setting off = "Let's go!" (D-015.2); the closing cheers after the bug sumo contests (C08001:016:27, C08003:016:27) stay "Hip, hip, hooray!"
+# NOTE the cheer before setting off = "Let's go!" (D-015.2); the closing cheers after the bug sumo contests (C08001:016:27, C08003:016:27) stay "Hip, hip, hooray!"
 E01201:000:28	Boku	Should we get going too?
 E01201:000:30	Boku	I kinda feel all down now... // I worked so hard on that bridge, too...
 E01201:000:31	Kimiko	I see... But let's keep going anyway! // I know, why don't we run and pass the two ahead of us?
@@ -159,7 +159,7 @@ E06200:000:01	Boku	Then don't go off by yourself!
 E06200:000:02	Kimiko	You just have to come faster, that's all! // Hey, is the field Taiyo talked about that way, I wonder...
 E06200:000:03	Kimiko	It's pitch dark.
 E06200:000:04	Boku	Yeah. The moon's hidden behind the hill here, so we can't see it. // Last year, when the TV show Everyone, Assemble! went pitch dark in a power cut, // I wondered why my house didn't lose power too.
-# NOTE zenin shuugou, the variety show "Everyone, assemble!" (glossary); callback: the parody at the reunion (A03112:006:01)
+# NOTE the variety show call "Everyone, assemble!" (glossary); callback: the parody at the reunion (A03112:006:01)
 E06200:000:05	Kimiko	I wondered that too.
 E06200:000:06	Boku	Huh, same as me...
 E06200:000:07	Kimiko	...Hey, when you can see this many stars in the sky, // doesn't it feel kind of scary?

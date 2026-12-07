@@ -19,6 +19,7 @@ boku-psp4/
                     translation.py (translation/<lang>/ files, `tl-init`, `build --lang`) - docs/translation-format.md
                     tim2.py (PIM2/TIM2 codec), textures.py (`textures`: overlays) - research/textures.md, docs/texture-format.md
                     lint.py (`lint`), reader.py (`render`, `reader`), states.py (`states`: warp savestates), sweep.py (`sweep`) - research/harness.md
+                    payload.py, patcher.py, cso.py, tldata.py, edits.py, readedit.py (S15); gui.py, release.py, frozen_main.py (S16) - docs/payload-format.md
   asm/            armips patches (our bytes only): main.asm (entry), macros.asm, hello.asm, vwf.asm, shade.asm, pagetime.asm, numbers.asm, choice.asm, nameentry.asm, ebtext.asm, menus.asm, qixmenu.asm, shopmenu.asm, bubbles.asm, guides.asm, ctrl.asm, sumo.asm, prompts.asm, purse.asm, catch.asm, pencil.asm, subs.asm
   translation/     glyphs.tsv (glyph table, the only CJK file: D-006); layout.toml (textbox metrics);
                     en/ translation TSVs: dayNN.tsv, any.tsv, sys-<code>.tsv, status.tsv, locked.tsv (ids and our English only);
@@ -29,7 +30,9 @@ boku-psp4/
   research/       reverse-engineering notes
   tools/          dev helpers (none yet; the PPSSPP harness is src/boku4/ppsspp.py)
   tests/          pytest; rules in .claude/rules/tests.md
-  docs/           contributor docs (translation-format.md, adding-a-language.md, testing-learnings.md)
+  docs/           contributor docs (translation-format.md, adding-a-language.md, contributing-translation.md,
+                    payload-format.md, texture-format.md, testing-learnings.md) and README-player.md (the release README)
+  packaging/      PyInstaller spec for the patcher (S16); .github/workflows/release.yml (after publishing)
   .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
@@ -111,6 +114,9 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Patcher (S15): `boku4 patch ISO [--format iso,cso,chd] [--translation DIR-or-edits-file] [--keep]` checks the ISO, makes a temporary workspace (`BOKU4_HOME`, `BOKU4_ASSETS`), runs import, extract, base ELF and the language build from the payload in a child process (`_patch-stage`), then writes ISO, CSO (`cso.py`, our CISO v1 writer) or CHD (`chdman createdvd`, if found) | done: original ISO to English ISO in 13 min; it boots to English dialogue in PPSSPP (`smoke`) | S15 |
 | Edits files and the editable reader (S15): `boku4 apply-edits FILE` (`edits.py`, TSV `id old new`, stale rows are conflicts, applied rows go back to `drafted`); `boku4 reader --edit` serves the reader on 127.0.0.1 with an Edit box per row, live preview and that row's lint (`readedit.py`, Host-checked, JSON posts only), save and "Export my changes" (docs/translation-format.md) | done: preview 0.6 s; a save/export/apply round trip tested | S15 |
 | Movie credit captions (S15, D-041): `credit` cues in `translation/movie-cues.tsv` and `Credit` rows in `movies.tsv` (role and names, given name first) for every burned-in staff credit in mv01 (27) and mv03 (162); drawn at 80 % on fixed lines up from the bottom, at most 4 at once (`subtitles.credit_slots`, lint), speech lifted above them; the mv03 roll's captions wait for a free line (D-041.4). Credit lines wrap at 550 font px (`subtitles.words`, shared with lint). The movie pack grew to 482 KB, so the EBOOT free space is now 640 KB (`eboot.FREE_SIZE`, research/eboot.md) | drafted (Opus-TL); names checked against the MobyGames credits of the game (2026-12-07): 136 readings confirmed, 26 changed to MobyGames' reading (`# NOTE`), two misreads fixed (Tomoyo Harada, Shawn Layden); 9 readings MobyGames gives only in kanji stay `# UNSURE`. Seen in PPSSPP (`movie-sheets --movies mv01,mv03`): mv01 cards stacked in reading order, the mv03 roll on at most 4 fixed lines under the lyrics; captions can cross the burned-in Japanese names at the bottom corners of mv01, and the line spacing varies by a pixel or two (lines are cropped to their ink) | S15 |
+| Patcher window and release (S16): `boku4 gui` (`gui.py`, tkinter: ISO, output, ISO/CSO/CHD, language, custom translation folder or edits file, pspdecrypt path, log); the patcher streams its build stage's output to the log; `boku4 release` writes the payload, audits it, builds `packaging/boku4-patcher.spec` (PyInstaller, onedir: `boku4-patcher.exe` window, `boku4-patch.exe` command line; `frozen_main.py` never shows a traceback dialog) and zips `release/boku4-patch-<ver>-windows.zip` with `payload/`, `README.txt` (docs/README-player.md), the licences and `third_party/` notices, never pspdecrypt (D-042.1). `.github/workflows/release.yml` (macOS beta, Linux) runs only after publishing | done on Windows: the frozen exe and the dev patcher give the same ISO; Linux needs WSL2 (D-003) | S16 |
+| Romaji out of translator comments (D-042.2): `lint` warns on two or more lowercase romaji words in a row in a comment (`lint.romaji_problems`); 222 comment lines rewritten as English descriptions | done: 0 warnings | S16 |
+| Contributor guide `docs/contributing-translation.md` (import, `reader --edit`, export, patch with an edits file); `movie-sheets` counts credit captions as drawn speech-band ink | done | S16 |
 | All other verbs | stubs ("not implemented (Sxx)") | S05–S16 |
 
 ## Build
@@ -168,7 +174,7 @@ uv run boku4 build --null --text my.tsv # replace texts (TSV with id and text co
 | numpy (Python; the patcher needs it) | 2.5.5 | BSD-3 | font, texture and subtitle images; the payload audit's fingerprints |
 | chdman (MAME tools, optional, from the PATH) | any | GPL-2.0+ / BSD-3 | `boku4 patch --format chd` (`chdman createdvd`) |
 
-A frozen patcher (S16) bundles Python (PSF License), numpy and Pillow: their notices go into the release next to `LICENSE` (MIT, our code) and `LICENSE-CC-BY-SA-4.0` (our font, translation and drawings), which the payload already carries. pspdecrypt never ships: the player supplies it (D-042.1).
+A frozen patcher (S16, PyInstaller 6.22, built in a throwaway `uv run --with pyinstaller` environment, never a project dependency) bundles Python (PSF License), numpy, Pillow, Tcl/Tk and the PyInstaller bootloader (GPL with its bundling exception); `boku4 release` copies their licence files into `third_party/`: their notices go into the release next to `LICENSE` (MIT, our code) and `LICENSE-CC-BY-SA-4.0` (our font, translation and drawings), which the payload already carries. pspdecrypt never ships: the player supplies it (D-042.1).
 
 Fonts (committed, `font/overlay/`, from the google/fonts repository): Nunito, Dosis, Knewave, Patrick Hand, all SIL OFL 1.1.
 

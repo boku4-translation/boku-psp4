@@ -59,6 +59,8 @@ A line starting with `#` belongs to the row above it:
 - `# JOKE` the line's humour depends on wording: what the joke is in the Japanese and how the English keeps it (D-010)
 - `# DASH` why this row keeps an em or en dash: speech cut off where an ellipsis would read wrongly (D-014); without it lint warns
 
+Comments describe the Japanese in English and never quote it, in romaji either (D-042.2): "the pun on the fish's name", not the line itself. One romaji word the note explains may stay; names are capitalised. Lint warns on two or more lowercase romaji words in a row (`lint.romaji_problems`).
+
 ## Status
 `undrafted` → `drafted` → `reviewed` → `checked` → `rendered` → `finalized`. Batch tools skip rows at `reviewed` or later unless given `--force`. Tag before any batch run.
 

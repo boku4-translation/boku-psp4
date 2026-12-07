@@ -3,7 +3,7 @@ MTCH:001:000		Past
 MTCH:001:001		Match Record
 MTCH:001:003		S
 MTCH:001:005		Wins by Kind
-# NOTE mushi shurui-betsu shouritsu: win rate by kind of bug.
+# NOTE literally win rate by kind of bug.
 MTCH:001:006		0%
 # UNSURE wari is a tenth (3 wari = 30%); assumed the game draws a single digit before it, so "0%" makes "30%". If a second digit and bu (hundredths) follow, this breaks.
 MTCH:001:007		D

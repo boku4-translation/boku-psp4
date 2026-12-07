@@ -4,7 +4,7 @@ KEIK:001:000		Sparring Partner
 KEIK:001:001		Sparring Team
 KEIK:001:003		Use this team?
 KEIK:001:006		Lead
-# NOTE 006-010: the five team-match positions (senpou, jihou, chuuken, fukushou, taishou).
+# NOTE 006-010: the five team-match positions (the kendo and judo team order: first, second, middle, vice-captain, captain).
 KEIK:001:007		Second
 KEIK:001:008		Middle
 KEIK:001:009		Vice-Captain

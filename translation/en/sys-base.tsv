@@ -106,13 +106,13 @@ BASE:005:079		Watermelon
 BASE:005:080		Strawberry 
 BASE:005:081		Tomato 
 BASE:005:082		Good-Beats-Evil 
-# NOTE kanzen choaku: reward good, punish evil.
+# NOTE a four-character idiom: reward good, punish evil.
 BASE:005:083		One-Hit KO 
-# NOTE ichigeki hissatsu: one blow, certain kill.
+# NOTE a four-character idiom: one blow, certain kill.
 BASE:005:084		Lightning 
-# NOTE denkou sekka: lightning-fast.
+# NOTE a four-character idiom (lightning and sparks): lightning-fast.
 BASE:005:085		Good-Deed 
-# NOTE ichinichi ichizen: one good deed a day.
+# NOTE a four-character idiom: one good deed a day.
 BASE:005:086		Wobbly 
 BASE:005:087		Chewy 
 BASE:005:088		Fluffy 
@@ -263,7 +263,7 @@ BASE:013:038		Stamina Recovery
 BASE:013:040		Footing Boost
 BASE:013:041		Counter
 BASE:013:042		Horn Cross Armlock
-# NOTE tsuno-hishigi juji-gatame: horn-crushing cross armlock.
+# NOTE literally horn-crushing cross armlock (the judo armlock name).
 BASE:013:043		Defense Up
 BASE:013:044		Lift Out
 # NOTE tsuridashi, the sumo frontal lift-out.
@@ -290,7 +290,7 @@ BASE:013:067		Horn Pinch
 BASE:013:072		Big Defense Up
 BASE:013:073		Neck Throw
 BASE:013:074		Giant Spin Cradle
-# NOTE dai-kaiten ebi-gatame: big spinning "shrimp hold".
+# NOTE literally big spinning "shrimp hold".
 BASE:013:078		Brainbuster
 BASE:013:079		Parry
 BASE:013:082		Palm Thrust Throw
@@ -298,7 +298,7 @@ BASE:013:083		Down Together
 # NOTE michizure: taking the other one down with you.
 BASE:013:084		Horn Hang
 BASE:013:087		Horn Slash
-# NOTE tsuno ichimonji: horn straight-line strike.
+# NOTE literally horn straight-line strike.
 BASE:013:088		Shoulder Throw
 # NOTE ippon-seoi, the judo shoulder throw.
 BASE:013:089		Umbrella Spin
@@ -350,7 +350,7 @@ BASE:013:139		Homing Kick
 BASE:013:141		Triple Spin Kick
 BASE:013:142		Vacuum Flying Knee
 BASE:013:143		Healing Dance: Basic
-# NOTE the four healing-dance grades are ume, take, matsu, tokujou (plum, bamboo, pine, premium: the Japanese menu ranks); English menu grades Basic, Deluxe, Premium, Supreme.
+# NOTE the four healing-dance grades are plum, bamboo, pine, premium (the Japanese menu ranks); English menu grades Basic, Deluxe, Premium, Supreme.
 BASE:013:144		Headbutt
 BASE:013:146		Mini Belly Drive
 BASE:013:147		Heave-Ho
@@ -361,7 +361,7 @@ BASE:013:150		Hip Thrust
 BASE:013:152		Belly Push
 BASE:013:153		Back Bomber
 BASE:013:154		Pathfinder Throw
-# JOKE michi-oshie nage, "show-the-way throw"; michi-oshie (way-shower) is the folk name of the tiger beetle, which flies ahead of you on a path.
+# JOKE literally "show-the-way throw"; the way-shower is the folk name of the tiger beetle, which flies ahead of you on a path.
 BASE:013:155		Jab-Jab Push
 BASE:013:156		Healing Dance: Supreme
 BASE:013:159		One-Two Headbutt
@@ -388,7 +388,7 @@ BASE:013:185		Open-Hand Slap
 BASE:013:186		Sickle Guillotine
 BASE:013:187		Pull-In
 BASE:013:188		Sickle Squats
-# NOTE kama kusshin: sickle knee-bends.
+# NOTE literally sickle knee-bends.
 BASE:013:189		Lever Throw
 BASE:013:190		Sickle Cross Chop
 BASE:013:191		Sickle Tractor
@@ -476,9 +476,9 @@ BASE:015:015		Cap'n Gang
 BASE:015:016		The Deathstars
 BASE:015:017		Pettan Fleet
 BASE:015:018		Longhorn Samurai
-# NOTE kamikiri shinsengumi: the Shinsengumi, the famous samurai police corps.
+# NOTE the longhorn-beetle word plus the Shinsengumi, the famous samurai police corps.
 BASE:015:019		Squeaky Division
-# JOKE kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out".
+# JOKE the name opens with kirikiri, the squeak of a longhorn beetle and "working flat out".
 BASE:015:020		Tiny Tots Crew
 BASE:015:021		Workout Crew
 BASE:015:022		Go-For-It Crew
@@ -490,7 +490,7 @@ BASE:015:025		Saw Stag Go
 BASE:015:026		Storehouse Imps
 # NOTE kurabokko: a storehouse spirit of folklore, a cousin of the zashiki-warashi.
 BASE:015:027		Floppy Pals
-# NOTE honyan nakama: honyan is a soft, limp, cutesy word.
+# NOTE "honyan friends": honyan is a soft, limp, cutesy word.
 BASE:015:028		Spare
 BASE:022:003		Giras
 # NOTE child 22: preset bug names (the kids' bugs and the opponents'). Giras: a monster name (Ultra Seven).
@@ -518,7 +518,7 @@ BASE:022:046		Galvion
 BASE:022:047		Gobarian
 BASE:022:048		Sky Kabuto
 BASE:022:049		Sun King Louie-Louie
-# NOTE taiyou-ou rui-rui: Louis XIV, the Sun King, doubled.
+# NOTE "Sun King Louis-Louis": Louis XIV, the Sun King, doubled.
 BASE:022:050		Amiba
 # NOTE 050-054: Fist of the North Star characters.
 BASE:022:051		Jagi
@@ -534,7 +534,7 @@ BASE:022:060		Kierkegaard
 BASE:022:061		Longhorn's Ambition
 # NOTE usuba no yabou: parody of the game Nobunaga's Ambition.
 BASE:022:062		Two-Gun Stripes
-# NOTE shirosuji nichou-kenjuu: "white-stripe two-gun".
+# NOTE literally "white-stripe two-gun".
 BASE:022:063		Andropov
 BASE:022:064		Gorbachev
 BASE:022:065		Agape
@@ -546,7 +546,7 @@ BASE:022:069		Agamemnon
 BASE:022:070		Calico Watson
 # NOTE parody of the Calico Cat Holmes mystery novels.
 BASE:022:071		For Real?
-# NOTE honma kaina: Kansai "for real?"; pairs with 073 sou kaina, "is that so?".
+# NOTE Kansai "for real?"; pairs with 073, "is that so?".
 BASE:022:072		Cosmo Hoshimaru
 # NOTE the Expo '85 mascot.
 BASE:022:073		Is That So?
@@ -557,11 +557,11 @@ BASE:022:076		Bass
 BASE:022:077		Joyner
 BASE:022:078		Carl
 BASE:022:079		Go, Gen!
-# NOTE ganbare gen-san: "hang in there, Gen".
+# NOTE literally "hang in there, Gen".
 BASE:022:080		Miyammoth
 # NOTE miyama + mammoth.
 BASE:022:081		I Reckon So Too
-# NOTE washi mo sou omou: an old man's "I think so too".
+# NOTE an old man's "I think so too".
 BASE:022:082		Natsume Soseki
 # NOTE 082-086: people and pictures on the 1980s banknotes and coins.
 BASE:022:083		Nitobe Inazo
@@ -587,9 +587,9 @@ BASE:022:098		Super Saw
 BASE:022:099		Kabu Jumbo
 BASE:022:100		God Ookuwa Z
 BASE:022:101		Starving Mantis
-# NOTE harapeko kamakiri: "starving mantis" (harapeko echoes harabiro).
+# NOTE literally "starving mantis" (its "starving" word echoes harabiro).
 BASE:022:102		Dark Trapper
-# NOTE kurayami shikakeshi: "trap-setter of the dark".
+# NOTE literally "trap-setter of the dark".
 BASE:022:103		Hanmyoban
 # NOTE hanmyou (tiger beetle) + myouban (alum) word play.
 BASE:022:104		Hiratam

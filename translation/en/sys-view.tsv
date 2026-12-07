@@ -2,13 +2,13 @@ id	speaker	text
 VIEW:001:000		Stamina
 # NOTE 000-004: the bug's stats on the status screen (the training-gym parameters).
 VIEW:001:001		Push
-# NOTE osu chikara: pushing power.
+# NOTE literally pushing power.
 VIEW:001:002		Footing
 # NOTE funbari: digging in, holding your ground.
 VIEW:001:003		Think Speed
-# NOTE shikou sokudo: thinking speed.
+# NOTE literally thinking speed.
 VIEW:001:004		Move Rate
-# NOTE wazadashi kaisuu: how often it uses moves.
+# NOTE literally how often it uses moves.
 VIEW:001:005		Nature:
 # NOTE seishitsu: temperament (008-012), changed by dojo bouts (C08000:146).
 VIEW:001:007		Moves Learned
@@ -62,7 +62,7 @@ VIEW:002:272		Grab Lv1
 VIEW:002:276		Counter Lv1: Damage
 VIEW:002:285		Grab Lv4
 VIEW:002:290		Counter Lv2: Thr/Grab/Push
-# NOTE nage tsukami oshi: throw, grab, push.
+# NOTE literally throw, grab, push.
 # NOTE long: 198 px; VIEW was widened to 208 px for it.
 VIEW:002:294		Counter Lv3: Dodge
 VIEW:002:319		Weaken (Footing)

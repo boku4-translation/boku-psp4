@@ -10,7 +10,7 @@ A03101:005:05	Taiyo	She's a bad example for us kids, huh.
 A03101:005:06	Uncle	Alright, dig in, everybody. Let's eat!
 A03101:005:07	Everyone	Let's eeeat!
 A03200:015:00	Grandma	Namu Amida... namu Amida... // Namu a-thousand-yen-da... namu a-hundred-yen-da... // Gimme-more-da... you-get-none-da...
-# JOKE the nembutsu chant (nanmaida) slides into money counting: sen-mai-da, hyaku-mai-da (a thousand, a hundred bills), "give me more, I won't give you any". English keeps the chant rhythm and turns it into yen. The obon version (A03013:014:07) must start the same way
+# JOKE the Buddhist prayer chant slides into money counting ("a thousand bills, a hundred bills"), "give me more, I won't give you any". English keeps the chant rhythm and turns it into yen. The obon version (A03013:014:07) must start the same way
 A03200:015:02	Grandma	Well now. Thank you for helping with the prayers every night! // Here, some pocket money!
 A03200:015:03		Grandma gave me 50 yen!
 A03200:015:04	Boku	Th-thanks, Grandma!
@@ -90,7 +90,7 @@ A04000:012:02	Manga Big Sis	So I had no choice but to go back to sleep.
 A04200:020:00	Uncle	Aah, that was a good bath. Yep, summer's gotta be like this.
 A04200:020:01	Boku	Uncle, what kind of work do you do?
 A04200:020:02	Uncle	Huh? Me? I build space battleships.
-# JOKE uchuu senkan, a nod to Space Battleship Yamato; the real answer (ships) follows. Literal English keeps it
+# JOKE "space battleship", a nod to Space Battleship Yamato; the real answer (ships) follows. Literal English keeps it
 A04200:020:03	Boku	What's that?
 A04200:020:04	Uncle	Gahaha. Ships, at the shipyard. // Oh, I know. If you're interested, come here every night. // I'll tell you about my work, a little at a time.
 A04200:020:05	Uncle	If you're interested, come here every night. // I'll tell you about my work, a little at a time.
@@ -161,7 +161,7 @@ A06200:011:02	Aunt	Aren't they? // I thought once Noa got into art college in Os
 A06200:011:03	Boku	Aunt, were you just eating ice cream?
 A06200:011:04	Aunt	Huh? Your imagination, your imagination.
 A07200:020:00	Grandma	Come on now, off to bed, off to bed. // Get plenty of sleep, and play lots tomorrow. // If you stay up too late, you won't make it to the morning radio exercises.
-# NOTE rajio taisou: "morning radio exercises" is the in-line gloss (glossary)
+# NOTE radio exercises: "morning radio exercises" is the in-line gloss (glossary)
 A07200:021:00	Grandma	I bet you're getting homesick by now, // missing your mom.
 A07200:021:01	Boku	Homesick... so you don't miss your dad?
 A07200:022:00	Grandma	It gets really quiet here at night, doesn't it.
@@ -412,7 +412,7 @@ B03000:018:203	Mame	The forest behind the school is called Kocchi Forest. // Loo
 B03000:018:204	Mame	The Star Field... where could that be?
 B03000:018:205	Mame	Some people might go on a date there at night, they say... // Maybe Mame will sneak over too.
 B03000:018:206	Mame	I recommend the secret Secret Base!
-# JOKE hiMITSU no himitsu kichi, "the secret secret base": the doubled word is the joke; English doubles it the same way
+# JOKE "the SECRET secret base" (odd stress on the first "secret"): the doubled word is the joke; English doubles it the same way
 B03000:018:207	Mame	What will happen on that bridge, I wonder?
 B03000:018:208	Mame	It's the bus stop where you first got off the bus. // Looks like something's hidden there.
 B03000:018:209	Mame	Looks like you'd better check that little boat carefully. // Like around the suspicious basket... maybe?
@@ -429,7 +429,7 @@ B03000:018:217	Mame	On the far side of Acchi Island's forest, there's a big shri
 B03000:018:218	Mame	Looks like something's lying at the bottom of Acchi Island's pond.
 B03000:018:219	Mame	Think hard about how you could open that door...
 B03000:018:220	Mame	Everyone, assemble by Tonari Island's cabbage field!
-# NOTE zenin shuugou, the TV-show call "Everyone, assemble!" (glossary; A03112:006:01)
+# NOTE the TV-show call "Everyone, assemble!" (glossary; A03112:006:01)
 B03000:018:221	Mame	Wow, there's a tree like that? Did you know?
 B03000:018:222	Mame	You can see really far from up there. It's a super great spot. // I recommend it!
 B03000:018:223	Mame	It's a little scary around the old castle, // but be brave and go for it!
@@ -677,7 +677,7 @@ H06000:000:02	Mystery Old Guy	Yo!
 H06000:000:03	Boku	Yo!
 H06000:000:04	Mystery Old Guy	Who're you, kid?
 H06000:000:05	Boku	Old man, who're YOU, kid?
-# JOKE omae dare da bouzu / ossan koso dare da bouzu: Boku throws the line back word for word, calling the old man "kid". English keeps the parroted "kid" and adds the address so it reads as cheek
+# JOKE the old man asks "Who are you, kid?"; Boku throws the line back word for word ("Mister, who are YOU, kid?"), calling the old man "kid". English keeps the parroted "kid" and adds the address so it reads as cheek
 H06000:000:06	Aunt	He's a relative of ours. Can you say hello properly?
 H06000:000:07	Boku	Old man, are you Seventy-Five?
 H06000:000:08	Seventy-Five	That's right, a sailor! // See that pretty island across the harbor...

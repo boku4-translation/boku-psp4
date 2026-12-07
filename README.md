@@ -17,4 +17,6 @@ The patcher checks your ISO, applies the translation and writes a new ISO or CSO
 
 *Boku no Natsuyasumi* is a trademark of its owners. This project is not affiliated with or endorsed by them.
 
-Developers: see [TECHNICAL.md](TECHNICAL.md).
+- Players: install guide in [docs/README-player.md](docs/README-player.md) (shipped as `README.txt` in the release).
+- Translators: change the English and play your version: [docs/contributing-translation.md](docs/contributing-translation.md).
+- Developers: see [TECHNICAL.md](TECHNICAL.md).

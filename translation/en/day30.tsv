@@ -41,13 +41,13 @@ A03200:021:06	Aunt	Wow, you worked that hard on it? // That's amazing!
 A03200:021:07	Boku	I won the diamond medal!
 A03200:021:08	Aunt	Really? That's so amazing, Boku. // I got to be there for a historic moment. // I'm so happy!
 A03200:021:09	Aunt	Keep at anything and it makes you strong, you know.
-# NOTE keizoku wa chikara nari, "persistence is strength", said plainly; callback: Aunt's "write in your picture diary right away" (A03200:025:00)
+# NOTE the proverb "persistence is strength", said plainly; callback: Aunt's "write in your picture diary right away" (A03200:025:00)
 A04200:009:00	Uncle	Boku, how far did you get with your bug collecting this summer?
 A04200:009:02	Uncle	I see. That's too bad.
 A04200:009:04	Uncle	Ooh, you worked hard!
 A04200:009:06	Uncle	Wow, that's something. I see you in a new light!
 A04200:009:08	Uncle	What! That makes you a regular insect professor! // You did it, Boku!
-# NOTE konchuu hakase, "insect professor": the same words in the insect ending (I40001:000:00); the diary's "Professor Bug-Bug" (DIAC:792)
+# NOTE "insect professor": the same words in the insect ending (I40001:000:00); the diary's "Professor Bug-Bug" (DIAC:792)
 A04200:009:09	Uncle	Well, whatever you do, trying hard is what counts most.
 A07200:000:00	Grandma	Boku, how many empty bottles did you pick up this summer?
 A07200:000:02	Grandma	I see. You'll have to try a little harder.
@@ -77,7 +77,7 @@ B05200:000:00	Seventy-Five	So today's the day I say goodbye to that brat, huh. /
 # NOTE farewell, played straight under the insults (bible tone notes)
 B05200:000:01	Boku	Huh? I'm right in front of you.
 B05200:000:02	Seventy-Five	What a truly infuriating brat! // You gave me a scare.
-# NOTE stock line "What an infuriating brat!" (glossary, D-009.8), with "truly" (D-017, Q27) and no "Boy," as C05000:005:02 (hontou ni, no sore ni shite mo); callback: his first "Yo, brat!" (C05000:001:00)
+# NOTE stock line "What an infuriating brat!" (glossary, D-009.8), with "truly" (D-017, Q27) and no "Boy," as C05000:005:02 (this line has "truly" where that one has "even so"); callback: his first "Yo, brat!" (C05000:001:00)
 B05200:000:03	Seventy-Five	Still... how infuriating.
 B05200:001:09	Sayuri	Are you going home tomorrow, maybe?
 B05200:001:11	Mr. Yoshida	Aww, you're going home? // We've known each other a long time, so that's sad. // Take care of yourself, and study hard.

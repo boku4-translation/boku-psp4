@@ -74,7 +74,7 @@ B13203:002:01	Taiyo	Honored Father says whenever you want to go home, just go on
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
 B13203:003:00	Taiyo	Fwaah, so sleepy. // Catch a lot, Boku?
 B13203:003:01		Plenty{n}Loads{n}Just a few
-# NOTE choice: three options, order kept (shikkari, bacchiri, choppiri)
+# NOTE choice: three options, order kept (three rhyming adverbs: firmly, perfectly, a tiny bit)
 B13203:003:02	Taiyo	Huh, really? Didn't expect that.
 B17200:000:00	Uncle	Okay, here you are. // Then, off to the breakwater!
 B17200:000:01	Everyone	Yeah!
@@ -122,7 +122,7 @@ C08000:018:09	Tomoko	Why are there grave visits in the middle of August, I wonde
 C08000:018:10	Boku	Isn't it 'cause it'd be cold if you did it in January?
 C08000:019:09	Tomoko	Why are there so many scary-story shows on TV in the middle of August, I wonder?
 C08000:019:10	Boku	Ghost stories? Like the stories of a building? Upstairs, downstairs?
-# JOKE kaidan (ghost story) heard as kaidan (stairs); Tomoko answers that he has badly missed a step (fumihazushite iru). English: Boku hears ghost "stories" as the stories of a building ("Upstairs, downstairs?"), and her "missed a step" keeps the stairs (J1, D-017)
+# JOKE kaidan (ghost story) heard as its homophone meaning "stairs"; Tomoko answers that he has badly "missed a step". English: Boku hears ghost "stories" as the stories of a building ("Upstairs, downstairs?"), and her "missed a step" keeps the stairs (J1, D-017)
 # NOTE longer than the Japanese: "Upstairs, downstairs?" is the substitute pun's own setup for Tomoko's "missed a step" (D-009.13), not added content
 C08000:019:11	Tomoko	You've missed quite a few steps there, though.
 C08000:020:09	Tomoko	Where you live, Boku, is there a big park nearby or anything?
@@ -171,7 +171,7 @@ C08000:076:00	Pettan	Looks like you're starting to get this secret base's bylaws
 C08000:095:00	Taiyo	This sofa is my VIP seat. Nice, huh?
 C08000:096:00	Taiyo	To practice bug sumo, you always need a partner. // So the more friends you've got, the easier it is to raise your bugs.
 C08000:097:00	Taiyo	What you need to raise sumo bugs is love, plain and simple. // Like they say, you get good at what you love!
-# NOTE suki koso mono no jouzu nare, the proverb; English says it plainly
+# NOTE the proverb "you get good at what you love"; English says it plainly
 C08000:098:00	Taiyo	I guess sumo bugs really do have to be raised with care... // I've only just figured that out lately.
 C08000:099:00	Taiyo	By the middle of summer vacation, the bugs get pretty worn out, so you gotta watch it.
 C08000:100:00	Taiyo	Obon's so busy you can't pay the bugs much attention, // so they get a little out of sorts.

@@ -7,7 +7,7 @@ NENT:002:004		Is this okay?
 NENT:002:005		Carry over your results from your last game?
 # NOTE literally "carry over the contents from the previous play's results?"; when it is asked is not seen yet.
 NENT:002:008		Àéñ
-# NOTE tab labels: Japanese 8 = katakana, 9 = hiragana. Our page 1 (the hiragana page) holds the plain letters, page 2 (katakana) the accented ones (D-007.3).
+# NOTE tab labels: Japanese 8 = katakana, 9 = hiragana. Our page 1 (for the hiragana tab) holds the plain letters, page 2 (katakana) the accented ones (D-007.3).
 NENT:002:009		ABC
 NENT:002:010		Back
 NENT:002:011		123456789

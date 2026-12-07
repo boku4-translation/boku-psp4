@@ -23,7 +23,7 @@ C05000:015:03	Boku	Isn't that 'cause I came?
 C05000:015:04	Seventy-Five	Huh, could that be it?
 C05000:015:05	Boku	Old man, get more of a grip.
 A03000:020:00	Boku	Oh yeah, when are my Father and Mother going back home?
-# NOTE Boku's stiff chichi, haha (D-009.2), as A03106:006:05
+# NOTE Boku's stiff "father, mother" (D-009.2), as A03106:006:05
 A03000:020:01	Father	Today.
 A03000:020:03	Sis	I'm going too.
 A03000:020:04	Mother	Do you want to come home with us too?
@@ -44,12 +44,12 @@ A03012:005:08	Aunt	Come to think of it, a ship's whistle was sounding during the
 A03012:005:09	Uncle	He lost his parents and his relatives too, in August, the year the war ended.
 A03012:005:10	Kimiko	Who was sounding the whistle?
 A03012:005:11	Uncle	The fellow at Shiomachi Pier.
-# NOTE shiomachi sanbashi sa: Uncle names the skipper by his pier, as at A03007:005:00 (glossary, Shiomachi Pier)
+# NOTE Uncle names the skipper by his pier ("the Shiomachi Pier one"), as at A03007:005:00 (glossary, Shiomachi Pier)
 A03012:005:12	Boku	Seventy-Five?
 A03012:005:13	Uncle	Yeah, that's right.
 A03200:027:00	Aunt	When I was a kid, it was so much fun // when the relatives all got together like this.
 A03200:028:00	Aunt	Boku, your dad and mom went home ahead of you, // but aren't you lonely?
-# NOTE Aunt says otousan, okaasan, "your dad and mom", as A03106:006:04
+# NOTE Aunt says the plain family words, "your dad and mom", as A03106:006:04
 A04200:008:00	Grandma	Maybe I ate a bit too much dinner...
 A04200:010:00	Boku	Hey, how many suigun maps were there altogether?
 A04200:010:01	Uncle	Five. // This is important, so don't you forget it.
@@ -91,7 +91,7 @@ B03000:013:02	Mame	...
 B03000:014:00	Mame	I played rock-paper-scissors with a crab just now.
 B03000:014:01	Boku	How'd it go?
 B03000:014:02	Mame	Scissors and scissors, a tie... // but that it was the result of a serious match... // I could never, ever say that.
-# JOKE a crab can only throw scissors (its claws); kuchi ga sakete mo ienai (I wouldn't say it even if my mouth were torn) is "I could never, ever say that", word-identical at B03000:015:02
+# JOKE a crab can only throw scissors (its claws); the idiom "I wouldn't say it even if my mouth were torn" is "I could never, ever say that", word-identical at B03000:015:02
 B03000:015:01	Boku	Did you win?
 B03000:015:02	Mame	...That I threw paper against a crab and lost... // I could never, ever say that.
 B03000:016:00	Mame	Aww, if I stay somewhere like this for long, // I'll get sunburned.

@@ -14,7 +14,7 @@ CTRL:039:008		Circle: Talk, swing bug net,
 CTRL:039:009		examine, use,
 CTRL:039:010		skip voice
 CTRL:039:011		Cross: Run, swim, voice back on
-# NOTE "onsei fukkatsu": turns the voice clips back on (after Circle skipped them); 'voice back on' covers both replaying and re-enabling
+# NOTE literally "voice revival": turns the voice clips back on (after Circle skipped them); 'voice back on' covers both replaying and re-enabling
 CTRL:039:012		Square: Open sub-screen
 CTRL:039:013		{G:033}
 # NOTE a down arrow, kept as the game's own glyph cell.

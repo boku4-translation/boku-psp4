@@ -2,7 +2,7 @@ id	speaker	text
 A03110:005:00	Taiyo	Looks like the lady at Yoshida's came back.
 # NOTE callback: Pettan's "I really do want her to come back" (C01000:002:00, bible Callbacks)
 A03110:005:01	Aunt	Oh, really? // Hey, you! You just went all starry-eyed!
-# NOTE hana no shita ga nobiru ("the space under your nose stretches"), the idiom for a man going soft over a woman; said plainly
+# NOTE the idiom "the space under your nose stretches", for a man going soft over a woman; said plainly
 A03110:005:02	Uncle	Wh-wh-wh-whoa, what's gotten into her all of a sudden?
 A03200:042:02	Uncle	It's nearly the end of the month, huh. // How about some night fishing again // before Boku and Kimiko go home? // Taiyo, you're coming, right?
 # NOTE callback: the Day 11 invitation (A03200:044:02-09), same shape (bible Callbacks)
@@ -13,7 +13,7 @@ A03200:042:06	Uncle	Sure, sure, that's quite all right. // So, Boku, are you com
 # NOTE second sentence word-identical to A03200:044:06 (day11); Boku-chan as "Boku", a plain invitation (D-009.4)
 A03200:042:07	Uncle	Now, now, you're coming anyway, right? // You'll get to see a lovely, lovely moon on the way there and back.
 A03200:042:08	Uncle	There we go, one hooked!
-# JOKE hai, iccho tsureta, "there, one caught": Uncle talks as if he had reeled Boku in like a fish; "one hooked" keeps it
+# JOKE "there, caught one" (with a counter word used for fish): Uncle talks as if he had reeled Boku in like a fish; "one hooked" keeps it
 A03200:042:09	Uncle	Okay, this time we won't meet up on the way. // Straight to the breakwater. // Tonight at the breakwater, another big catch, guaranteed!
 # NOTE callback: Day 11's "first, wait for me in front of the post office" (A03200:044:09)
 A05200:007:00	Manga Big Sis	How long are you staying here, pardner?
@@ -24,7 +24,7 @@ A05200:007:03	Boku	How long are you staying here, Big Sis?
 A05200:007:04	Manga Big Sis	Till my summer vacation's over.
 B05000:000:09	Sayuri	Maybe I'll start frying the croquettes...
 B05000:000:10	Mr. Yoshida	Well, well, allow me to observe your skills.
-# NOTE o-tenami haiken itashimashou, mock-polite teasing; callback: her failed croquettes (B05000:008:10)
+# NOTE mock-polite teasing ("let me humbly view your skills"); callback: her failed croquettes (B05000:008:10)
 B05000:000:11	Sayuri	Oh, you're mean.
 B05000:001:09	Sayuri	Nobody's surprised to see me here anymore, huh.
 B05000:001:10	Mr. Yoshida	I'm still surprised, though.
@@ -47,7 +47,7 @@ B05000:002:11	Mr. Yoshida	Huh? What's gotten into those two?
 B05000:002:12	Both	Thanks, come again!
 # NOTE stock sign-off (glossary), as B05000:032:13; futari, "Both" (glossary), here Sayuri and Mr. Yoshida together
 C01000:000:00	Pettan	While we're at it, let's all take a souvenir photo.
-# NOTE kinen shashin, "souvenir photo", as the item ITEM:028:027; callback: the photo is taken (C08004:000:06)
+# NOTE "souvenir photo", as the item ITEM:028:027; callback: the photo is taken (C08004:000:06)
 C01000:000:01	Junior	Big brother, you like that tank top that much, huh.
 C01000:000:02	Pettan	Huh? Don't talk nonsense. // Well, it's a new tank top and all, and Boku and the others are still here, so...
 C01000:000:03	Pettan	Well, it's a new tank top and all, // and Boku and the others are still here, so...

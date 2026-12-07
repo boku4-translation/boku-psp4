@@ -3,7 +3,7 @@ C05000:003:00	Seventy-Five	I hear there's a bug sumo contest again today. // Two
 # NOTE hub line for the singles day (Day 26); the Day 25 line is C05000:004:00
 C05000:003:01	Boku	Heh! I can't tell you, old man.
 C05000:003:02	Seventy-Five	Argh, how infuriating.
-# NOTE hara tatsu, "infuriating", as the stock line (glossary) and Taiyo's B17000:002:13
+# NOTE the verb for "infuriating", as the stock line (glossary) and Taiyo's B17000:002:13
 C05000:004:00	Seventy-Five	I hear today's the bug sumo contest. // Well, no way you'll get a good result, though.
 C05000:004:01	Boku	Hmph! You don't even know how good I am...
 A03000:018:02	Taiyo	Listen, today's the team contest at the sumo tournament, got it?

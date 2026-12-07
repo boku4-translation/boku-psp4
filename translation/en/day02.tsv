@@ -158,15 +158,15 @@ B17000:002:10	Taiyo	Ugh, totally busted. // Ahaha! There's no way that's true! /
 B17000:002:11	Taiyo	The islands around here are close together, // so if you're a good swimmer, you can swim to the next island and go ashore. // Well, there are a few tricks to it.
 B17000:002:12	Boku	There's no way anybody can swim all the way to the next island.
 B17000:002:13	Taiyo	Argh, how infuriating! If I say you can, you can.
-# NOTE hara tatsu, the same word as the skipper's stock "What an infuriating brat!" (glossary); kept as "infuriating"
+# NOTE the verb for "infuriating", the same word as the skipper's stock "What an infuriating brat!" (glossary); kept as "infuriating"
 B17000:002:14	Boku	No way.
 B17000:002:15	Taiyo	Can too!
 B17000:002:16	Boku	No waaay!
 B17000:002:17		Our rivalry grew and grew...
 B17000:002:18	Taiyo	Fine, whatever! // Listen, you, mess with me too much and you'll be sailing into the Age of Great Regrets!
-# JOKE daikoukai jidai, "the Age of Great Voyages" (the Age of Discovery), with koukai (voyage) swapped for its homophone koukai (regret). English keeps the sailing frame so "the Age of Great Regrets" echoes the history-book name
+# JOKE the Japanese name of "the Age of Great Voyages" (the Age of Discovery), with koukai (voyage) swapped for its homophone meaning "regret". English keeps the sailing frame so "the Age of Great Regrets" echoes the history-book name
 B17000:002:19	Boku	You're the scaredy-cat, scaredy-caterpillar! A crybaby stung by a...
-# JOKE yowamushi kemushi, the rhyming kids' taunt (weakling, caterpillar), kept as scaredy-cat / scaredy-caterpillar; then the proverb nakittsura ni hachi (a bee on a crying face: one trouble on top of another), finished by the choice B17000:002:20
+# JOKE the rhyming kids' taunt (weakling, caterpillar), kept as scaredy-cat / scaredy-caterpillar; then the proverb "a bee on a crying face" (one trouble on top of another), finished by the choice B17000:002:20
 B17000:002:20		A!{n}Bee!{n}Bee Gees!
 # NOTE choice (preset 14): three options, order kept; the replies are :21 (What's that?), :22 (not scared of a bee), :23 (impressed)
 # JOKE the Japanese options are nana (seven), hachi (eight, also "bee", the proverb's answer) and Ukkari Hachibei (a bumbling sidekick in the period drama Mito Komon, a silly stretch of hachi). English keeps the run-up (A before B), the real answer (Bee) and a silly stretch of it (the Bee Gees, period-right for 1985)
@@ -175,7 +175,7 @@ B17000:002:22	Taiyo	Heh, I'm not scared!
 B17000:002:23	Taiyo	Oh, not bad!
 B17000:015:00	Postal Beard	I heard about you from my Tomoko. // Be good friends with her, okay?
 B17000:016:00	Postal Beard	Ahh, busy, busy again today. // It's not "raining cats and dogs", and it's not "pearls before swine"... // ...Huh? What's the saying for when you're busy?
-# JOKE he reaches for neko no te mo karitai (so busy you'd borrow a cat's paws) and lands on other animal sayings, neko ni koban (gold coins to a cat) and buta ni shinju (pearls before swine). English: wrong animal sayings, the right one (busy as a bee) never comes. Callback: his proverb mix-ups (B17000:014:00)
+# JOKE he reaches for the saying "so busy you'd borrow a cat's paws" and lands on other animal sayings, "gold coins to a cat" and "pearls before swine". English: wrong animal sayings, the right one (busy as a bee) never comes. Callback: his proverb mix-ups (B17000:014:00)
 B17000:017:00	Boku	Is post office work hard?
 B17000:017:01	Postal Beard	Yes, I can't even take New Year's off.
 B17000:018:00	Postal Beard	I hear you're looking for the suigun maps? // Then there might be a hint inside our storehouse. // Oh, keep what I just said a secret from your uncle, okay?
@@ -196,7 +196,7 @@ B17000:020:08	Boku	Nope, I didn't say anything!
 D02000:000:00		It was written Aoike Island, but it was Acchi Island...
 # JOKE the sign's kanji read Aoike-jima ("blue pond island") while everyone says Acchi-jima (glossary, Aoike Island); English keeps both names
 D02000:000:01	Boku	S, A, F, E, T, Y... F, I, R, S, T... // ...what does that say again?
-# JOKE anzen daiichi (Safety First): Boku reads the four kanji one by one and can't say the word; English spells the letters. Payoff D02000:001:04 and :09
+# JOKE "Safety First" (four kanji): Boku reads the four kanji one by one and can't say the word; English spells the letters. Payoff D02000:001:04 and :09
 D02000:000:02	Boku	What's this?
 D02000:000:03	Boku	Once you're in the sea, there doesn't seem to be anywhere to climb back out.
 D02000:000:04		From that field, past the tin roof of the old shipyard, // I could see all the way to around Ogo Station across the sea, // and a pleasant summer wind rustled through the sunlight.

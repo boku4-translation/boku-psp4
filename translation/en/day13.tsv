@@ -84,7 +84,7 @@ A05001:003:03	Sis	Waaah! // Big brother said something mean!
 # NOTE uwaan, "Waaah!" (glossary)
 A05001:003:04	Kimiko	Why would you say that, // when she's such a cute little sister?
 A05001:003:05	Sis	Boo-hoo, boo-hoo! // When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
-# NOTE ihihi, "ee-hee-hee", the same spelling every time (glossary); callback: Aunt's spanking threat (A03000:038:11)
+# NOTE the evil laugh "ee-hee-hee", the same spelling every time (glossary); callback: Aunt's spanking threat (A03000:038:11)
 A05001:003:06	Sis	When we get back home, you're getting the spanking punishment. // Ee-hee-hee.
 A05001:004:00	Sis	Big brother and I fight like cats and dogs.
 # NOTE ken'en no naka (dog and monkey): the English idiom with the same meaning
@@ -97,7 +97,7 @@ A05001:004:06	Sis	When we get home, I'll throw out all your toys for you. // Ee-
 B24001:001:00	Uncle	And how you feel when you hit the drum matters too. // If your heart isn't straight, the sound won't come out straight. // Stand up straight and keep the rhythm steady with both hands.
 B24001:001:01	Uncle	Stand up straight and keep the rhythm steady with both hands.
 B24001:002:00	Uncle	Listen, Boku. With the drum, you don't keep the rhythm going don, don, don. // In your head, you go don-to, don-to, don-to, // and you hit it while keeping that rhythm.
-# NOTE rhythm words as the glossary: "don, don, don" / "don-to, don-to" (bible Callbacks, :01 the same)
+# NOTE rhythm words as the glossary gives them (the even beat, then the paired beat) (bible Callbacks, :01 the same)
 B24001:002:01	Uncle	Don-to, don-to, don-to, got it?
 B24001:003:00	Kimiko	Come on, let's hurry and do it, Boku.
 B24001:003:01	Kimiko	I thought you'd be a little better than that.
@@ -117,6 +117,6 @@ B24001:009:01	Taiyo	Heh, that's how it's done!
 B24001:012:00		Practice the drum?{n}(Note: it goes up to verse three,{n}so it's pretty long.)
 # NOTE prompt rows kept as in the Japanese (three rows); the Japanese long-dash brackets around the note become parentheses (D-014)
 B24001:012:01	Taiyo	Tch, you're still just a baby chick. // Cheep cheep.
-# NOTE hiyoko-chan, piyopiyo, "a baby chick, cheep cheep" (glossary)
+# NOTE the taunt "a baby chick, cheep cheep" (glossary)
 B24001:012:02	Taiyo	Oh, not bad! You're good!
 B24001:012:03	Taiyo	Whoa, you're good! // Well, you're still no match for me.

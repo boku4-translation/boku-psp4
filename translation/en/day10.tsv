@@ -7,7 +7,7 @@ A03000:023:06	Taiyo	Oh right, you don't come by the base much, so you don't know
 A03000:023:07		That day's bug sumo preliminary // was a secret from the grown-ups...
 # NOTE callback: everyone knew anyway (A03000:022:02-07)
 A03000:023:08		Ding-dong-ding-dong! An announcement from the tournament office. // Today's contest is a preliminary, so everyone can get a taste of a team contest. // To enter, you need at least five sumo bugs. // Anyone who hasn't collected five bugs that can do sumo yet... // or anyone thinking, hmm, maybe that means me... // hurry to the Spirit Tree and gather some bugs! // If you sadly still don't have five or more, // go to the hill behind the elementary school and catch some tiger beetles! // Tiger beetles stroll along without a care near the creek, on the path to the broken bridge. // Please note: this announcement has nothing to do with anyone who goes, "I'm not entering today's contest!" // Want to hear the announcement again?
-# NOTE pinpon panpon, "ding-dong-ding-dong" (glossary); the wave dashes framing the office's name become a plain sentence; hanmyou, "tiger beetle" (glossary)
+# NOTE the PA chime, "ding-dong-ding-dong" (glossary); the wave dashes framing the office's name become a plain sentence; "tiger beetle" (glossary)
 A03008:012:00	Aunt	Oh, by the way, Boku, and Kimiko too, // have you ridden the boat yet?
 A03008:012:01	Boku	I haven't.
 A03008:012:03	Aunt	Then why not try it? You can buy a ticket book at the shop next door.
@@ -27,7 +27,7 @@ A03107:006:03	Uncle	Dummy, kids don't need to hold back!
 A03107:006:04	Aunt	Around here, anything from the sea is dirt cheap, after all.
 A03107:006:05	Uncle	Dummy, don't tell the kids that!
 A03107:006:06	Grandma	Don't go saying dummy in front of the kids. // There's nothing to hold back about. It's your favorite, isn't it?
-# NOTE first sentence word-identical to A03200:062:05 (the same Japanese bakabaka tte iu na)
+# NOTE first sentence word-identical to A03200:062:05 (the same Japanese, "don't keep calling me stupid")
 A03200:029:00	Aunt	Maybe I'll do fish for tomorrow morning after all...
 A03200:030:00	Aunt	Lately it looks like someone's been messing with the toolbox. // Boku, do you know anything?
 # NOTE callback: Boku borrows the hammer or screwdriver from the red toolbox (A11000:003)
@@ -38,7 +38,7 @@ A03200:033:00	Aunt	Boku, have you been brushing your teeth properly lately? // I
 A07200:011:00	Grandma	Huh? This book... // I've lost track of how far I read. // Oh, dear me...
 A07200:012:00	Grandma	These days, compared with the old days, // we don't run short of water in summer so often. // Back then, every summer, never mind the fields, // we didn't even have enough water for the kitchen. It was a real trial...
 A07200:013:00	Grandma	Compared with the old days, there are a lot fewer mosquitoes now, aren't there. // I wonder if it's the pesticides they use in the rice paddies and fields that are to blame, after all...
-# NOTE yappari ... ikenai n darou ka: Grandma's quiet worry, as her water-shortage line A07200:012:00
+# NOTE "I wonder if it just won't do after all": Grandma's quiet worry, as her water-shortage line A07200:012:00
 A07200:014:00	Grandma	Do you know what a zashiki-warashi is? // In a tatami room that should have been empty, // there's a child standing there before you know it.
 # NOTE Grandma's full explanation; the short gloss came first (A03000:025:08). Keep the mystery (bible 4.2)
 A07200:014:01	Boku	You mean like me just now?

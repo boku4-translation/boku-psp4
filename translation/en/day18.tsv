@@ -19,7 +19,7 @@ B03000:019:00	Kimiko	I got top-secret info from Pettan! // Mr. Yoshida used to b
 # NOTE tanteidan as the glossary's "Kocchi Island Boy (and Girl) Detectives" (A01200:000:02, G03000:014:00), so it reads as the same gang; page breaks as the Japanese (two)
 B03000:020:00	Kimiko	I got top-secret info from Junior! // He wet the bed again last night.
 B03000:021:00	Kimiko	I got top-secret info from Mame! // Princess Tomoko can do as many as 20 push-ups.
-# NOTE nijukkai mo: the mo (as many as) is the point of the gossip
+# NOTE "as many as twenty times": the "as many as" is the point of the gossip
 B03000:022:00	Kimiko	I got top-secret info from Princess Tomoko! // Taiyo was a crybaby until he started elementary school.
 B03000:023:00	Kimiko	The girls on this island are all so cheerful and nice.
 B03000:024:00	Kimiko	Obon is over and everyone went home, // so it's a little lonely. // That's why we sit together like this as much as we can.
@@ -35,7 +35,7 @@ B03100:022:02	Kimiko	Muscles. // Huh? Did I say something weird again?
 # JOKE the pause makes "that thing" sound rude, then it is only muscles; her running "Did I say something weird?" (bible 2)
 B03100:023:00	Kimiko	To tell the truth, when I was little, // I was always catching colds and running fevers... // They call it having a delegate constitution.
 B03100:023:01	Boku	...Don't you mean a delicate constitution?
-# JOKE she says kyoujaku taishitsu (a "strong-weak" constitution) for kyojaku taishitsu (a frail one), a one-sound slip; English slip: delegate / delicate, and Boku corrects it the same way (D-009.13)
+# JOKE she says a "strong-weak" constitution for a frail one (the two words differ by one sound), a one-sound slip; English slip: delegate / delicate, and Boku corrects it the same way (D-009.13)
 B03100:024:00	Kimiko	To tell the truth, before I came here, I hated summer. // In the city, everywhere you go has air conditioning, so it's cold, isn't it.
 B03100:025:00	Kimiko	To tell the truth, before I came here, I was scared of the sea. // After I saw the movie Jaws, I got too scared to even get in the bath, // so I took my baths with my mother.
 # NOTE 1985 reference kept (bible tone notes); she says the same at B10200:014:00

@@ -3,7 +3,7 @@ C05000:019:00	Seventy-Five	I hear you cheated in the race? // Honestly, what an 
 # NOTE the race is Day 7; this hub line follows it. "the race" / "cheated in the race" / "lost the race to Kimiko" are the stock wordings for every race reaction (DIAC:115, 116)
 C05000:019:01	Boku	...
 C05000:019:02	Seventy-Five	I hear you lost the race to Kimiko? // Honestly, what an awful kid.
-# JOKE the skipper gives the same verdict (hidoi yatsu) whichever way the race went; the tail is word-identical to :00
+# JOKE the skipper gives the same verdict ("what a rotten guy") whichever way the race went; the tail is word-identical to :00
 C05000:020:00	Seventy-Five	Working hard at safe sailing again today.
 C05000:020:01	Boku	Keep it up like that, old man. I'm counting on you!
 C05000:021:00	Seventy-Five	Have you met Sayuri, who's visiting Acchi Island? // That lady's a real beauty!
@@ -34,7 +34,7 @@ A03006:006:07	Taiyo	The monster.
 A03006:006:08	Grandma	I can't picture that.
 A03006:006:09	Taiyo	Big Sis has gotten pretty since she went to Osaka and learned makeup, huh.
 A03006:006:10	Uncle	Hmph. Fine feathers make fine birds, huh.
-# NOTE mago ni mo ishou (even a packhorse driver looks fine in good clothes): the English proverb with the same meaning
+# NOTE the proverb "even a packhorse driver looks fine in good clothes": the English proverb with the same meaning
 A03006:006:11	Grandma	That's my line.
 # JOKE Grandma claims the proverb as hers to say (the old lady's job); kept literal
 A03107:007:00	Grandma	This year makes 40 years since the end of the war, doesn't it.
@@ -162,7 +162,7 @@ B21200:016:06	Seventy-Five	My place is about as big as yours, // but I'm always 
 B21200:016:07	Boku	Why are you alone?
 B21200:016:08	Seventy-Five	'Cause I haven't got a soul in the world, that's why.
 B21200:016:09	Boku	A sole? Like the fish?
-# JOKE tengai kodoku (all alone in the world) misheard as tenpura moudoku (tempura, deadly poison), a food mix-up; English: "not a soul" heard as the fish sole (tongue sole is one of the game's fish)
+# JOKE the idiom "all alone in the world" misheard as the near-sound "tempura, deadly poison", a food mix-up; English: "not a soul" heard as the fish sole (tongue sole is one of the game's fish)
 B21200:016:10	Seventy-Five	Alone means alone. // Oh, have you played the 50-yen game at the shop?
 B21200:016:11	Seventy-Five	I see. It's fun. I like it.
 B21200:016:13	Boku	Hmm, maybe he's already asleep?
@@ -171,7 +171,7 @@ C02000:000:01	Taiyo	Pretty much. // Though don't go hitting me with English like
 C02000:000:02	Kimiko	...A person who plays sports?
 C02000:000:03	Taiyo	That makes no sense.
 C02000:000:04	Taiyo	...Oh. A person who plays sports, huh.
-# JOKE supootsuman is an English loanword; Taiyo demands the native word undou senshu and then doesn't get that either. English keeps the loanword frame literally; the native word becomes a plain description
+# JOKE "sportsman" is an English loanword; Taiyo demands the native word for "athlete" and then doesn't get that either. English keeps the loanword frame literally; the native word becomes a plain description
 C05000:023:00	Seventy-Five	You doing okay, brat?
 # NOTE as C05000:028:00
 C05000:023:01	Boku	So-so, old man.
@@ -198,7 +198,7 @@ C08000:054:00	Junior	My big brother's been telling everyone // he's raising a se
 C08000:055:00	Junior	The trick to bug sumo? // I guess it's making a scary face during the match? // My big brother always does.
 C08000:056:00	Junior	The team contest is hard, but... // ...yeah, it's hard.
 C08000:077:00	Pettan	"Team contest preliminary" is a half-baked name, // but in the end we couldn't think of a better one.
-# NOTE yobi taikai, "the preliminary" (glossary)
+# NOTE "the preliminary" (glossary)
 C08000:078:00	Pettan	"Team contest preliminary" sure is a half-baked name. // We're now taking suggestions for a cool name!
 C08000:079:00	Pettan	I'm raising a secret weapon. // Huh? It was a secret, and I went and said it.
 C08000:080:00	Pettan	We're in special training right now.

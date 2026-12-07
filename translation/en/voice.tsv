@@ -17,7 +17,7 @@ VOX:320004_04		Bugs just won't do what you tell them...
 VOX:320005_03		Huh?
 # NOTE novelist epilogue (I40004), after "isn't there an interesting idea lying around somewhere" (I40004:000:02)
 VOX:320005_04		Hey! Found a 500-yen coin!
-# JOKE ochite nai ka ("lying around", I40004:000:02): he wished for an idea lying around and finds a dropped coin instead. The box line just before sets it up; the subtitle stays as plain as the Japanese ("500-en dama mikke!", found a 500-yen coin)
+# JOKE "isn't one lying around" (I40004:000:02): he wished for an idea lying around and finds a dropped coin instead. The box line just before sets it up; the subtitle stays as plain as the Japanese ("found a 500-yen coin")
 VOX:320006_04		You again?
 # NOTE bottles epilogue (I40005): the one who shouted "Thief!" (I40005:000:02) recognises grown-up Boku; speaker unnamed
 VOX:320007_08		But my fishing skills are one thing I'm sure of.
@@ -28,7 +28,7 @@ VOX:320010_03		We sure ended up with a lot of them, though.
 # NOTE salaryman epilogue (I40009), after "So many that even I'm a little surprised..." (the kids)
 # UNSURE speaker: may be grown-up Boku's narration or his wife; dekichatta can hint "more than planned"
 VOX:320011_02		...nothing is left.
-# NOTE reclaimed-coast epilogue (I40010): the voice ends the sentence the box leaves hanging (I40010:000:01 "...nanihitotsu" + "nokotte inai")
+# NOTE reclaimed-coast epilogue (I40010): the voice ends the sentence the box leaves hanging (I40010:000:01 ends "...not a single" and the voice adds "thing remains")
 # VOICE our English box already says "nothing at all remains to call back the old days..."; kept anyway, since D-038.2 subtitles every spoken day-32 ending clip (review s14-r1: owner question)
 VOX:320012_03	Woman	Skipping work again today? Boku, that's enough!
 # NOTE city-worker epilogue (I40011), a woman scolding grown-up Boku after his sigh (I40011:000:01); "Woman" as the day-32 crowd label. Boku-kun, honorific dropped
@@ -73,7 +73,7 @@ VOX:003521_46	Junior	Huh? I won the whole thing? No way!
 VOX:003521_50	Junior	Wow! Boku, you're really strong!
 VOX:003521_52	Taiyo	Your bugs are still weak. You'd better train them up more.
 # UNSURE speaker: this clip is in all four opponent banks (taiyo, taro, jiro, mei); King Ookuwa X and the hermit crab are Taiyo's bugs (C08000:116, BASE:022:097), so labelled Taiyo
-# UNSURE Whisper's middle part ("tsuyosa wo yowai ni kaete") is garbled; kept only the clear advice: still weak, train them
+# UNSURE Whisper's middle part (something like "turn strength into weakness") is garbled; kept only the clear advice: still weak, train them
 VOX:003521_53	Taiyo	You'd better think a bit more about your match lineup.
 # UNSURE speaker: this clip is in all four opponent banks (taiyo, taro, jiro, mei); King Ookuwa X and the hermit crab are Taiyo's bugs (C08000:116, BASE:022:097), so labelled Taiyo
 VOX:003521_57	Junior	It's Hiratan!
@@ -85,7 +85,7 @@ VOX:003522_00	Taiyo	Here I go! Hermit crab!
 # UNSURE speaker: this clip is in all four opponent banks (taiyo, taro, jiro, mei); King Ookuwa X and the hermit crab are Taiyo's bugs (C08000:116, BASE:022:097), so labelled Taiyo
 VOX:003522_04	Taiyo	That hard shell's what wins it, after all!
 # UNSURE speaker: this clip is in all four opponent banks (taiyo, taro, jiro, mei); King Ookuwa X and the hermit crab are Taiyo's bugs (C08000:116, BASE:022:097), so labelled Taiyo
-# NOTE Whisper's "katai kara" read as katai kara (hard shell), cf. Mame's "That hard shell... no insect can break it" (C08000:115:02)
+# NOTE Whisper's phrase (hard + kara, "because" or "shell") read as "hard shell", cf. Mame's "That hard shell... no insect can break it" (C08000:115:02)
 VOX:003522_05	Taiyo	This much is a piece of cake!
 # UNSURE speaker: this clip is in all four opponent banks (taiyo, taro, jiro, mei); King Ookuwa X and the hermit crab are Taiyo's bugs (C08000:116, BASE:022:097), so labelled Taiyo
 VOX:003522_06	Taiyo	Now I'm warming up!
@@ -115,7 +115,7 @@ VOX:003541_13		Not bad!
 VOX:003541_14		I'm gonna lose!
 VOX:003541_15		Come on! Come on!
 VOX:003541_16		Yes!
-# NOTE yatta ze, same English as D01000:001:00
+# NOTE "we did it", same English as D01000:001:00
 VOX:003541_17		Naturally.
 # NOTE same words as C08001:016:05
 VOX:003541_18		Wow! I won!
@@ -141,7 +141,7 @@ VOX:003541_34		Hee hee, I got it!
 VOX:003541_35		Wait, do I get to keep it?
 VOX:003541_36		Aww, it got taken.
 VOX:003541_37		You're just holding it for me!
-# NOTE azuketoku ze, "I'm leaving it with you": a loser's bravado
+# NOTE "I'm leaving it with you": a loser's bravado
 VOX:003541_38		I don't wanna give it up.
 VOX:003541_39		Nnnngh... you dummy!
 # UNSURE a long groan, then Whisper heard "bakaaa" (dummy) and a stray Cyrillic word; kept the groan and "dummy"
@@ -202,7 +202,7 @@ VOX:003523_52		Overarm Throw!
 VOX:003523_28		Blast Charge!
 VOX:003523_37		Super Blast Charge!
 VOX:003523_01		Palm Thrust!
-# UNSURE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). Voices 2-5 are the four bug-sumo opponents (each shares its "new move" clip with taiyo/taro/jiro/mei.sgd); this voice 1 (musi000-018) shares no clip with a named bank, so it is unnamed: an eager kid (sugoi!, ...da ne, kore, ...da yo ne?), maybe Boku or Tomoko
+# UNSURE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). Voices 2-5 are the four bug-sumo opponents (each shares its "new move" clip with taiyo/taro/jiro/mei.sgd); this voice 1 (musi000-018) shares no clip with a named bank, so it is unnamed: an eager kid ("amazing!", soft "...isn't it", "this", "...right?"), maybe Boku or Tomoko
 VOX:003523_58		Horn Throw!
 VOX:003523_60		Pincer Topple!
 VOX:003524_47		Drill Block! Amazing!
@@ -257,7 +257,7 @@ VOX:003523_81		Horn Bridge!
 # NOTE Whisper heard "sunoburijji"; it is "Horn Bridge" (this clip slot calls Horn Bridge in all five musi voice banks)
 VOX:003524_26		Stamina Recovery!
 VOX:003523_85		O-Octopus Hold!
-# NOTE a stammer: "ma, manji-gatame!"
+# NOTE a stammer on the first syllable of the move name
 VOX:003524_35		This is Big Defense Up, right?
 # NOTE Whisper misheard the move; it is "Big Defense Up" (this clip slot calls Big Defense Up in all five musi voice banks)
 VOX:003523_65		Neck Throw!
@@ -274,9 +274,9 @@ VOX:003523_27		Hip Attack!
 VOX:003523_64		Pull Down!
 VOX:003523_29		Prima Donna!
 VOX:003524_18		Trampoline Escape! There it is!
-# NOTE Whisper heard "nigeteta"; read as "nige deta" (there it is)
+# NOTE Whisper heard a phrase meaning "was running away"; read as the near-sound "there it is"
 VOX:003524_22		Dazzle Dance: Mini! There it is!
-# NOTE Whisper heard "mai shou deta"; the strip's sho (mini) plus deta (there it is)
+# NOTE Whisper heard "dance" plus a garbled word and "there it is"; the strip's "mini" plus "there it is"
 VOX:003523_82		Trampoline Trip!
 VOX:003524_38		This is Weak-Knee Dance, right?
 VOX:003524_21		Dazzle Dance!
@@ -327,7 +327,7 @@ VOX:003523_30		Rocket Headbutt!
 # NOTE Whisper heard "rokettozukkii"; it is "Rocket Headbutt" (this clip slot calls Rocket Headbutt in all five musi voice banks)
 VOX:003524_17		Dodge! There it is!
 VOX:003523_62		Pathfinder Throw? What's that?
-# UNSURE Whisper heard "michi-oshie-nage tte nani?" (what's a Pathfinder Throw?); kept the question
+# UNSURE Whisper heard "what's a Pathfinder Throw?"; kept the question
 VOX:003524_25		Healing Dance: Supreme!
 # NOTE Whisper misheard the move; it is "Healing Dance: Supreme" (this clip slot calls Healing Dance: Supreme in all five musi voice banks)
 VOX:003523_00		Sickle Jab!
@@ -335,7 +335,7 @@ VOX:003523_61		Toss!
 VOX:003523_74		Vacuum Line Slash!
 # NOTE Whisper misheard the move; it is "Vacuum Line Slash" (this clip slot calls Vacuum Line Slash in all five musi voice banks)
 VOX:003523_08		Open-Hand Slap?
-# NOTE Whisper heard "harite na no?" (a surprised question)
+# NOTE Whisper heard a surprised question ("a slap?")
 VOX:003523_12		Sickle Guillotine!
 VOX:003523_86		Pull-In!
 VOX:003523_59		Lever Throw!
@@ -360,13 +360,13 @@ VOX:003523_33		Amazing! Shell Throw!
 VOX:003524_31		Hole-Up Heal!
 VOX:003523_10		Ah! Flaming Top!
 VOX:003520_44	Taiyo	Go!
-# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi100-118) is Taiyo: its clip 003521_08 is the same sound as taiyo.sgd 003521_08, and the style fits (...da ze!, ike ike!, kore ga ...da ze!)
+# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi100-118) is Taiyo: its clip 003521_08 is the same sound as taiyo.sgd 003521_08, and the style fits (rough boyish endings, "go, go!", "this is the ...!")
 # UNSURE Whisper heard "iku!" (going!); took it as a short "ike!" (go!) cheer
 VOX:003520_48	Taiyo	All right, good!
 VOX:003520_52	Taiyo	Ahh, hang in there!
 VOX:003520_56	Taiyo	Dig in right there!
 VOX:003520_60	Taiyo	There, that's it!
-# UNSURE Whisper heard "oze, soko da!"; read as "hore, soko da!" (there, that's it!)
+# UNSURE Whisper heard a garbled first word plus "right there!"; read as "there, that's it!"
 VOX:003520_64	Taiyo	Huh? What?
 VOX:003521_08	Taiyo	It's a new move!
 VOX:003522_01	Taiyo	It's a hermit crab fight!
@@ -408,7 +408,7 @@ VOX:003526_59	Taiyo	Oh! Giant Swing Block!
 VOX:003526_24	Taiyo	Super Edge Flip!
 VOX:003525_55	Taiyo	Scoop Throw!
 VOX:003526_33	Taiyo	Mini Power Charge, huh!
-# NOTE Whisper heard "kojikara dame ka"; it is "kojikara-tame ka" (Mini Power Charge)
+# NOTE Whisper heard a near-sound ("small power, no good?"); it is the move name Mini Power Charge
 VOX:003525_51	Taiyo	Back Throw!
 VOX:003525_22	Taiyo	Tornado Uppercut!
 VOX:003525_54	Taiyo	Yes! Vacuum Throw!
@@ -461,7 +461,7 @@ VOX:003526_57	Taiyo	Cross Counter!
 VOX:003525_88	Taiyo	Super Bite! Go!
 VOX:003525_26	Taiyo	That's Double Spin Kick for you!
 VOX:003525_45	Taiyo	Eight-Hit Punch!
-# NOTE Whisper heard "boku, hachiren panjii"; the leading boku looks like an artefact; left it out
+# NOTE Whisper heard "boku" before the move name (Eight-Hit Punch); the leading boku looks like an artefact; left it out
 VOX:003525_41	Taiyo	Karate Chop!
 VOX:003525_46	Taiyo	Meteor Kick!
 VOX:003525_07	Taiyo	Roundhouse Kick!
@@ -522,12 +522,12 @@ VOX:003525_33	Taiyo	That's Shell Throw for you!
 VOX:003526_31	Taiyo	Hole-Up Heal!
 VOX:003525_10	Taiyo	Oh? Flaming Top!
 VOX:003520_45	Pettan	Get him!
-# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi200-218) is Pettan: its clip 003521_09 is the same sound as taro.sgd 003521_09, and the style fits (...da na, korezo ...!, ...ka yo!, Kansai-ish ...yan as in taro.sgd 003520_21)
+# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi200-218) is Pettan: its clip 003521_09 is the same sound as taro.sgd 003521_09, and the style fits (gruff endings, "this is the ...!", "...is it!", and the Kansai-ish sentence ending as in taro.sgd 003520_21)
 VOX:003520_49	Pettan	{empty}
 # VOICE chuckle, no words (D-038.1)
 VOX:003520_53	Pettan	Hey!
 VOX:003520_57	Pettan	Come on, go! Come on!
-# UNSURE Whisper heard "kora ero yo kora"; read as "hora ike yo hora" (come on, go, come on!)
+# UNSURE Whisper heard a garbled call; read as "come on, go, come on!"
 VOX:003520_61	Pettan	All right, go!
 VOX:003520_65	Pettan	Hup!
 # NOTE "ei!": an effort shout, kept as a word since it is one (D-038.1)
@@ -564,7 +564,7 @@ VOX:003527_03	Pettan	Swallow Counter!
 VOX:003528_23	Pettan	True Edge Flip!
 # NOTE Whisper heard "shinguchari"; it is "True Edge Flip" (this clip slot calls True Edge Flip in all five musi voice banks)
 VOX:003527_21	Pettan	Heh, Giant Swing Attack!
-# NOTE Whisper heard "hihi raisarinatakku"; it is "Giant Swing Attack" (this clip slot calls Giant Swing Attack in all five musi voice banks)
+# NOTE Whisper heard a garbled name; it is "Giant Swing Attack" (this clip slot calls Giant Swing Attack in all five musi voice banks)
 VOX:003528_59	Pettan	Giant Swing Block, huh!
 VOX:003528_24	Pettan	Super Edge Flip!
 VOX:003527_55	Pettan	Scoop Throw!
@@ -684,7 +684,7 @@ VOX:003527_33	Pettan	Hmph, Shell Throw? No way!
 VOX:003528_31	Pettan	Hole-Up Heal!
 VOX:003527_10	Pettan	Flaming Top!
 VOX:003520_46	Junior	Do your best!
-# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi300-318) is Junior: its clip 003521_10 is the same sound as jiro.sgd 003521_10, and the style fits (...ga deta!, ...de nageta!, ...gacchiri, ...da yo)
+# NOTE speaker: the musi* banks are five voices calling the same set (same clip slot = same move in every voice). This voice (musi300-318) is Junior: its clip 003521_10 is the same sound as jiro.sgd 003521_10, and the style fits ("... came out!", "... threw it!", "... solid", "... you know")
 VOX:003520_50	Junior	You can do it!
 # NOTE "ikesou!": "looks like it can win!"
 VOX:003520_54	Junior	Aww, it's gonna lose...
@@ -818,7 +818,7 @@ VOX:003529_61	Junior	Toss!
 # NOTE Whisper misheard the move; it is "Toss" (this clip slot calls Toss in all five musi voice banks)
 VOX:003529_74	Junior	Vacuum Line Slash!
 VOX:003529_08	Junior	Open-Hand Slap!
-# UNSURE Whisper heard "mou, harite"; the first word may be a garbled "ou" (oh!); left it out
+# UNSURE Whisper heard a word before "slap"; the first word may be a garbled "oh!"; left it out
 VOX:003529_12	Junior	S-Sickle Guillotine! There it is!
 # NOTE a stammer before the move, as Whisper heard it
 VOX:003529_86	Junior	Pull-In!
@@ -869,7 +869,7 @@ VOX:003531_79	Mame	Horn Hang!
 VOX:003531_19	Mame	Ankle Sweep!
 VOX:003531_63	Mame	Mountain Storm! There it goes!
 VOX:003531_35	Mame	Self Bomber! I love it!
-# UNSURE Whisper heard "jibun bomber daisuki!" (I love Self Bomber!); the tail could be misheard (her other calls end in da wa, yo ne, itta); kept as heard
+# UNSURE Whisper heard "I love Self Bomber!"; the tail could be misheard (her other calls end in girlish sentence endings); kept as heard
 VOX:003531_04	Mame	Forehead Flick, maybe?
 VOX:003531_53	Mame	Spin Throw! There it goes!
 VOX:003532_19	Mame	Tandem Edge Flip!
@@ -925,7 +925,7 @@ VOX:003531_64	Mame	Pull Down!
 VOX:003531_29	Mame	Prima Donna!
 VOX:003532_18	Mame	Trampoline Escape!
 VOX:003532_22	Mame	Dazzle Dance: Mini!
-# UNSURE Whisper heard "genwaku no mai chiisai hou" (the small one); taken as the strip name Dazzle Dance: Mini (BASE:013:106), sho misheard
+# UNSURE Whisper heard "Dazzle Dance, the small one"; taken as the strip name Dazzle Dance: Mini (BASE:013:106), the "mini" misheard
 VOX:003531_82	Mame	Trampoline Trip!
 VOX:003532_38	Mame	Weak-Knee Dance!
 VOX:003532_21	Mame	Dazzle Dance!
@@ -954,7 +954,7 @@ VOX:003531_75	Mame	Full-Body Bite!
 VOX:003531_17	Mame	Triple Spin Kick!
 VOX:003531_48	Mame	Vacuum Flying Knee!
 VOX:003531_09	Mame	Headbutt!
-# UNSURE Whisper heard "tsutsuki desou"; the move is Headbutt (zutsuki) by clip slot; the tail may be deta (there it is) or desou (it is coming); kept the bare move
+# UNSURE Whisper heard a near-sound of the move; the move is Headbutt (zutsuki) by clip slot; the tail may be "there it is" or "it is coming"; kept the bare move
 VOX:003532_28	Mame	Healing Dance: Basic!
 VOX:003531_31	Mame	One-Two Headbutt!
 VOX:003531_06	Mame	Hip Thrust!
@@ -1008,7 +1008,7 @@ VOX:003520_72	Taiyo	Yes! I won!
 VOX:003520_76	Taiyo	I lost!
 VOX:003520_80	Taiyo	Rats! I lost!
 VOX:003520_88	Taiyo	{empty}
-# VOICE a smug laugh (fu fu fu), no words (D-038.1)
+# VOICE a smug laugh, no words (D-038.1)
 VOX:003521_04	Taiyo	Oh, it leveled up!
 VOX:003521_12	Taiyo	Then I'll swap you for that one.
 VOX:003521_16	Taiyo	All right, round one. Ready for this?
@@ -1027,7 +1027,7 @@ VOX:003521_54	Taiyo	Super Kabuton, go!
 VOX:003520_01	Pettan	I'll take you on.
 # NOTE bank taro.sgd = Pettan: Taro is the usual name for a first son (Pettan is Yoshida's elder son, Junior's brother = jiro.sgd), his bug Deadly Shitomeya (003521_55, C08000:119), his hee-hee laugh, Kansai-ish "yan" (003520_21)
 VOX:003520_13	Pettan	This one first.
-# UNSURE Whisper heard "mada kore da" (still this); took it as "mazu wa kore da" (this one first), the pick-a-bug slot
+# UNSURE Whisper heard "still this"; took it as "this one first", the pick-a-bug slot
 VOX:003520_25	Pettan	Hmph, that's all your bug's got?
 VOX:003520_29	Pettan	Bring out a stronger-looking bug, why don't ya.
 VOX:003520_33	Pettan	That bug's not bad.
@@ -1036,7 +1036,7 @@ VOX:003520_41	Pettan	Now that's a strong-looking bug.
 VOX:003520_69	Pettan	{empty}
 # VOICE a snicker (hihi), no words (D-038.1)
 VOX:003520_73	Pettan	{empty}
-# VOICE a snickering laugh (ku ku ku), no words (D-038.1)
+# VOICE a snickering laugh, no words (D-038.1)
 VOX:003520_77	Pettan	Yeah!
 VOX:003521_05	Pettan	Leveled up, huh.
 VOX:003521_13	Pettan	Yeah, I'll swap with you.
@@ -1049,6 +1049,6 @@ VOX:003521_37	Pettan	Hmph, I won, of course.
 VOX:003521_41	Pettan	Lost, huh.
 VOX:003521_45	Pettan	Hee hee hee, well, naturally.
 VOX:003521_49	Pettan	I'll let you have this one.
-# NOTE hana wo motaseru, to let someone have the glory
+# NOTE the idiom "let someone hold the flowers": to let someone have the glory
 VOX:003521_55	Pettan	Deadly Shitomeya! Go!
 # NOTE bug name as BASE:022:037 (match 0.62)

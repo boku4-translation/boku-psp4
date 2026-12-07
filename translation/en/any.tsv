@@ -30,7 +30,7 @@ A01200:004:00	Uncle	I hear you cheated to beat Kimiko? // Win by any means neces
 A01200:004:01	Uncle	Is it true you lost the race to Kimiko? // How pathetic.
 A01200:005:00	Uncle	This summer, trips overseas are all the rage? // I cross over the sea to work every day, // so every day's an overseas trip for me.
 # NOTE placement: any day, the evening paper
-# JOKE kaigai ryokou (a trip overseas, literally "across the sea"): he commutes by boat to Acchi Island. English "overseas" keeps it
+# JOKE the Japanese for "a trip overseas" literally says "across the sea": he commutes by boat to Acchi Island. English "overseas" keeps it
 A01200:006:00	Uncle	Let's see... stock prices surging? // ...What's a stock price?
 # NOTE placement: any day, the evening paper (1985, the run-up to the bubble)
 A01200:007:00	Uncle	Hmm, so this summer makes 40 years since the end of the war...
@@ -504,7 +504,7 @@ B05200:033:03	Junior	Totally. Boku, you really let us down.
 B05200:034:00	Pettan	Well, the kiddo doing well at the contest // just means he was what they call a garden hose.
 # NOTE kiddo kept for Boku-chan: Pettan's backhanded put-down of Boku's win (D-009.4)
 # NOTE placement: the evening of the team contest (Day 25), Yoshida's; :03 "Tomorrow's the singles contest"
-# JOKE Pettan says biniiru hoosu (a vinyl garden hose) for daaku hoosu (a dark horse), and Junior corrects him (:01); English hose / horse is the same slip
+# JOKE Pettan says "vinyl garden hose" for "dark horse" (the two loanwords sound nearly alike), and Junior corrects him (:01); English hose / horse is the same slip
 B05200:034:01	Junior	Big brother, don't you mean a dark horse?
 B05200:034:02	Pettan	Tch, he's all talk!
 B05200:034:03	Junior	Tomorrow's the singles contest, so don't forget, okay?
@@ -645,7 +645,7 @@ B12001:007:00	Uncle	This place is right near our house, // so we can visit the g
 B12001:008:00	Kimiko	I like graves. There's lots of green, // and they're interesting, aren't they?
 # NOTE placement: Day 14, the grave visit, or any day after Kimiko arrives
 B13002:000:00	Uncle	A little way offshore from here there are yellowtail fish-farm rafts. // Swim out and take a look. It's quite a sight.
-# NOTE placement: any day off, Uncle fishing on the breakwater (as B13002:002); hamachi youshoku ikada (glossary)
+# NOTE placement: any day off, Uncle fishing on the breakwater (as B13002:002); the yellowtail fish-farm rafts (glossary)
 B13002:001:00	Uncle	The hardest thing about fishing // is tricking a timid fish into getting hooked. // In that sense, the most fun of all has to be chinu, I'd say. // That's black sea bream.
 # NOTE placement: as B13002:000:00. Callback: "Chinu means black sea bream. They're smart fellows" (B13002:002:01)
 B15000:000:00		I got the Rubber-Monster Small Carrier!
@@ -658,12 +658,12 @@ B18000:003:00	Sis	I don't like this kind of thing. // For a grave visit, I'd rea
 # NOTE placement: Day 14, on the way to the grave visit (A03013:014)
 B18000:003:01	Boku	Huh? You actually said something normal for once.
 B18000:003:02	Sis	But big brother, you won't get any of my lunch. // Ee-hee-hee-hee-hee.
-# NOTE ihihi, "ee-hee-hee" (glossary), stretched as the Japanese; bible Callbacks A05001:003:05
+# NOTE the sister's evil laugh, "ee-hee-hee" (glossary), stretched as the Japanese; bible Callbacks A05001:003:05
 B18000:004:00	Taiyo	Whoa, you're going the wrong way!
 # NOTE placement: Day 2, the island tour (B08000:009, B17000:002), when Boku strays
 B19000:001:00		Someone swept off and left a broom behind here...
 # NOTE placement: any day, the school playground (B19000, the race finish)
-# JOKE houki sareta houki ga houchi: houki (abandoned) and houki (broom) are the same sound, then houchi (left lying). English: "swept off" (left in a hurry) on a broom
+# JOKE three near-sounding words: houki (abandoned) and houki (broom) are the same sound, then a third near-homophone meaning "left lying". English: "swept off" (left in a hurry) on a broom
 B20000:022:00		I got the first old map!
 # NOTE placement: the map spots, any day; :00-04 by how many maps are found, as Uncle's countdown (A03200:056:05-09)
 B20000:022:01		I got the second old map!
@@ -734,7 +734,7 @@ B25000:007:00		~Chapter Five~ // When Michio timidly reached into the hollow, //
 B25000:008:00		~Final Chapter~ Some time after that, // the zelkova was cut down and turned into lumber. // It became the material for the backstop fence built on the school field. // Michio's friends all say the same thing: // The green of this fence is the color of Michio's cap. Michio's been gone ever since that day. // ~The End~
 # NOTE placement: the school backstop. Callback: Kimiko's "Could it be true?" (B25000:002:00)
 B25201:005:01	Grandma	Listen. In this dance, there's a part // where you clap three times, cha-cha, cha-CHAN! // If you start from that third clap, you'll dance it just fine. // The spot behind Grandma's empty, and it's lonely, // so will you dance with me?
-# NOTE placement: the bon dance, Day 14 or 15; cha-cha-n-ga-chan, "cha-cha, cha-CHAN" (glossary)
+# NOTE placement: the bon dance, Day 14 or 15; the three-clap dance rhythm is "cha-cha, cha-CHAN" (glossary)
 B25201:005:02	Grandma	Well, now... That's awfully cold of you...
 B25201:007:00	Aunt	Tonight, no being shy, Boku, you dance too!
 # NOTE placement: the bon dance; :00 Day 14, :01-02 Day 15 after the drum showdown
@@ -1013,7 +1013,7 @@ C08000:164:05	Taiyo	And on that note, // Boku's Rubber-Monster sumo // has gotte
 C08000:164:06	Pettan	If we teach him any more, we'll have one more rival!
 C08000:164:08	Boku	Thank you for everything!
 C08000:165:00	Taiyo	Listen, in For Keeps mode, if you lose twice, // the losing Rubber-Monster gets taken by your opponent, // so watch out for that!
-# NOTE placement: any day after the base is found, the secret base; rea mon-keshi, "rare Rubber-Monsters" (glossary). Callback: Pettan's "it'd be too sad if somebody took your strong rare Rubber-Monster" (B20000:013:01)
+# NOTE placement: any day after the base is found, the secret base; "rare Rubber-Monsters" (glossary). Callback: Pettan's "it'd be too sad if somebody took your strong rare Rubber-Monster" (B20000:013:01)
 C08000:165:01	Pettan	Only go all out in For Keeps mode // when a Rubber-Monster you really want shows up.
 C08000:165:02	Pettan	Oh, and also, there are rare Rubber-Monsters. // There's only one of each in the whole prefecture: precious, deluxe stuff. With the other ones, // there are lots of the same one, and different colors too.
 C08000:165:03	Junior	Basically, they're worth different amounts.
@@ -1074,7 +1074,7 @@ C08001:016:24	Mame	I'll never forget this day as long as I live!
 C08001:016:26	Taiyo	And so, I declare closed the 1st Bug Sumo Team Contest Preliminary, // hosted by the Shiomachi Pier Under-the-Bridge Base!
 # NOTE tournament title formula, mirroring the opening C08001:014:00 ("And now, I declare open the 1st Bug Sumo Team Contest Preliminary, hosted by the Shiomachi Pier Under-the-Bridge Base!"), bible Callbacks
 C08001:016:27	Everyone	Hip, hip, hooray!
-# NOTE ei ei oo closing the contest: "Hip, hip, hooray!" (D-015.2; the send-off cheer E01201:000:27 is "Let's go!")
+# NOTE the cheer closing the contest: "Hip, hip, hooray!" (D-015.2; the send-off cheer E01201:000:27 is "Let's go!")
 C08002:006:09	Tomoko	I wonder if the bugs understand it's a bug sumo contest? // They don't, do they.
 # NOTE placement: Day 25, the team contest at the base
 C08002:010:00	Junior	It's finally time! // ...is what big brother's been saying over and over since this morning, and he's so noisy.
@@ -1110,7 +1110,7 @@ C08003:013:00	Taiyo	The singles contest is pretty amazing too!
 C08003:016:26	Taiyo	And so, our summer vacation tradition! // The 7th Bug Sumo Singles Contest Main Tournament, hosted by the Shiomachi Pier Under-the-Bridge Base, // is hereby over!
 # NOTE placement: Day 26, the end of the singles contest (C08003:014). Title formula mirroring C08003:014:00; "is hereby over" as E11200:000:09
 C08003:016:27	Everyone	Hip, hip, hip, hip, hooray!
-# NOTE ei, ei, ei, ei, oo: the cheer as E01201:000:27 with the extra calls kept; the answer to Taiyo's "Ready, set..." (C08003:014:08)
+# NOTE the cheer as E01201:000:27 with the extra calls kept (four calls before the closing shout); the answer to Taiyo's "Ready, set..." (C08003:014:08)
 C10000:019:06		There's a big blue basket. This place seems kind of suspicious, but...
 # NOTE placement: any day, the little boat at Shiomachi Pier (Mame's "around the suspicious basket", B03000:018:209); the map on the boat (A03200:060:02). "This place seems kind of suspicious, but..." as B20000:022:06
 D01000:002:00		There's a lot of white rope. It's so heavy, I can't move it at all...
@@ -1127,7 +1127,7 @@ D03000:001:00		~~ CAUTION ~~ A water main that comes across the seabed is buried
 D03000:002:00		Now I can climb up here from the sea!
 # NOTE placement: Acchi Island Port, once a rope hangs down the quay (A03102:011:04)
 D04000:000:00	Sayuri	From tonight, I'm going over there. // ...I'm barging in as his wife.
-# NOTE placement: Day 27, the field above the shipyard (after A03000:016:20-26); oshikake nyoubou, "barging in as his wife" (glossary). Callback: "My name's still Hashimoto, you know" (B05000:058:23), bible Callbacks; she becomes the night clerk (B05200:002-004)
+# NOTE placement: Day 27, the field above the shipyard (after A03000:016:20-26); "barging in as his wife" (glossary). Callback: "My name's still Hashimoto, you know" (B05000:058:23), bible Callbacks; she becomes the night clerk (B05200:002-004)
 D04000:000:01	Boku	Everybody'll be surprised.
 D04000:000:02	Sayuri	I bet they will.
 D04000:000:03	Boku	They'll be happy.
@@ -1163,9 +1163,9 @@ D08000:004:00	Mayumi	Hello. Have you seen Tomoko lately? // She's quite a beauty
 # NOTE placement: any day, the Shiroyas' garden, with Postal Beard
 D08000:004:01	Postal Beard	Now, now. Even if your child is a beauty, // you shouldn't brag about it // quite so openly.
 D08000:016:01	White Dog	...
-# NOTE placement: any day, the Shiroyas' garden: Vivian (D08000:011:00); label shiroi inu, "White Dog", as Ultra's "Dog" before his name (B10000:026:01). The clever dog that fails arithmetic (bible 2)
+# NOTE placement: any day, the Shiroyas' garden: Vivian (D08000:011:00); the label literally says "White Dog", as Ultra's "Dog" before his name (B10000:026:01). The clever dog that fails arithmetic (bible 2)
 D08000:016:02	Boku	What about your tail?
-# UNSURE shippo wa?, read as Boku asking for a tail wag, a trick after the repeated lines (not in the pack) before it
+# UNSURE Boku's "What about the tail?", read as Boku asking for a tail wag, a trick after the repeated lines (not in the pack) before it
 D08000:016:04	Boku	Just as I thought, you're smart... // Okay, here's a question. What's five times three minus fourteen?
 D08000:016:05	White Dog	Grrr, woof! Woof woof! Woof woof!
 # JOKE the answer is one, so one bark would do; she barks five times
@@ -1192,7 +1192,7 @@ D08001:022:00	Uncle	This whole affair is just plain embarrassing.
 D10000:000:00		Pretty orange flowers are blooming...
 # NOTE placement: any day, Acchi Island
 D11000:000:04		There's a beat-up car. It's full of cobwebs inside...
-# NOTE placement: any day, the Junk Car on Acchi Island (glossary onboro kuruma)
+# NOTE placement: any day, the Junk Car on Acchi Island (glossary: the Junk Car)
 D11000:002:00		What's here, I wonder? // ...Nothing at all.
 # NOTE placement: any day, by the Junk Car
 D12000:000:00		Even when I look into the pond, the water's so cloudy I can't see anything...

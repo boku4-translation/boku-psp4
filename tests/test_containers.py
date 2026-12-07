@@ -131,3 +131,15 @@ def test_cso_round_trip_stores_incompressible_blocks_and_is_deterministic(tmp_pa
     assert cso.read(a) == iso.read_bytes() and a.read_bytes() == b.read_bytes()
     index = __import__("struct").unpack_from("<6I", a.read_bytes(), cso.HEADER)
     assert index[3] & cso.PLAIN and not index[0] & cso.PLAIN and a.stat().st_size < iso.stat().st_size
+
+
+def test_patcher_missing_iso_is_a_friendly_exit_and_default_output(tmp_path):
+    # Catches: a missing ISO crashing patcher.run with a FileNotFoundError traceback (a dialog in the windowed
+    # exe), and the GUI/CLI default output path not following the format.
+    import pytest
+
+    from boku4 import patcher
+
+    with pytest.raises(SystemExit, match="ISO not found"):
+        patcher.run(tmp_path / "nope.iso", tmp_path / "o.iso", payload=tmp_path)
+    assert patcher.default_output(tmp_path / "Game.iso", "en", "cso") == tmp_path / "Game-en.cso"

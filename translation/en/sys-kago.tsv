@@ -10,7 +10,7 @@ KAGO:002:006		Your bug cage and Jumbo
 KAGO:002:007		are both full.
 KAGO:002:008		Pocket it for now
 KAGO:002:009		Clear the observation box
-# NOTE kansatsu-bako ni okarete iru mushi o shuunou shite: put away the bug sitting in the observation box.
+# NOTE literally: put away the bug sitting in the observation box.
 # NOTE 009-011 one message; 010-011 also follow MSUM:004:045 (shared rows).
 KAGO:002:010		first, and then
 KAGO:002:011		try again.

@@ -16,7 +16,7 @@ A03000:028:04	Boku	I don't think that was a mistake.
 A03000:028:05	Manga Big Sis	Big Sis is going to return a book to the elementary school today. // Wanna come along, pardner? // We could take a walk while we're at it.
 A03000:028:06	Boku	Yeah! How come you're returning a book to the elementary school?
 A03000:028:07	Manga Big Sis	A little before summer break, I borrowed a book from my old homeroom teacher. // Okay, I'm heading out now, so let's meet at the elementary-school playground.
-# NOTE callback: "before summer break" turns out to be seven years ago (B24000:000:01); tannin datta, "who was my homeroom teacher", is the hint
+# NOTE callback: "before summer break" turns out to be seven years ago (B24000:000:01); the phrase "who was my homeroom teacher" is the hint
 A03000:028:09		And so I ended up going for a walk with Manga Big Sis. // The meeting place was the elementary-school playground.
 A03004:005:00	Aunt	Taiyo, isn't it your turn to do the children's drum at this year's bon dance?
 A03004:005:01	Taiyo	Yep.
@@ -67,7 +67,7 @@ B24000:000:04	Manga Big Sis	This mikan orchard over here belongs to the captain 
 # NOTE senchou-san, "the captain" (the skipper, Seventy-Five), as Mame says (B03000:018:210)
 B24000:000:05	Boku	Wherever you go on this island, you can see the sea, huh.
 B24000:000:06	Manga Big Sis	Well, duh. Elementary, my dear biscuit.
-# JOKE atarimae yan, biscuit: Noa garbles the old stock pun atarimae da no kurakkaa ("obvious" + Maeda's Crackers, a snack brand), swapping in a biscuit. English garbles the stock line for "obvious", "Elementary, my dear Watson", with a snack in Watson's place (J1, D-017)
+# JOKE Noa garbles the old stock pun for "obvious" (the word for "obvious" run into Maeda's Crackers, a snack brand), swapping in a biscuit. English garbles the stock line for "obvious", "Elementary, my dear Watson", with a snack in Watson's place (J1, D-017)
 B24000:000:08	Manga Big Sis	Oh, have you been to the sea on the back side of the island?
 B24000:000:10	Manga Big Sis	Kocchi Forest, the Far Beach... // Wanna go take a look? It's a short walk!
 B29000:000:00	Boku	What's this place?
@@ -120,7 +120,7 @@ C08000:082:00	Pettan	Well, nice to meetcha! // Not that we welcome you one bit!
 C08000:104:00	Taiyo	When we play here, fishermen come by sometimes. // If they leave trash behind, I give 'em a real hard stare.
 C08000:105:00	Taiyo	This sofa's great, right? Somebody threw it out, so we brought it here.
 C08000:106:00	Taiyo	I knew it, you're kinda acting all big-city, aren't you?
-# NOTE yappari, "I knew it"; tokaikko buru is an accusation of city-kid airs, which Boku denies (:01)
+# NOTE "I knew it"; the next phrase is an accusation of city-kid airs, which Boku denies (:01)
 C08000:106:01	Boku	No I'm nooot...
 C08000:107:00	Taiyo	You being in this base feels kinda weird, just like I thought. // Well, I'll probably get used to it eventually.
 C08000:108:00	Taiyo	Listen, on the islands around here, // there aren't many kinds of beetles left that are good for bug sumo... // So whatever you catch, // the important thing is to raise it carefully, for a long time.
@@ -152,7 +152,7 @@ C08005:001:23	Taiyo	The princess doesn't do bug sumo or Rubber-Monster matches.
 # NOTE callback: she can't touch bugs (C08000:027:00)
 C08005:001:24	Boku	Rubber-Monster matches?
 C08005:001:25	Taiyo	Yeah, monster erasers, Rubber-Monsters. We make 'em fight in the ring.
-# NOTE the Japanese says the full name monsutaa keshigomu here; English names both halves (D-009.12)
+# NOTE the Japanese says the full name ("monster eraser") here; English names both halves (D-009.12)
 C08005:001:26	Boku	You do bug sumo too?
 C08005:001:27	Taiyo	Yeah, stag beetles and longhorn beetles. // We make 'em battle it out hard in the same ring as the Rubber-Monsters! // Bug sumo is mostly about the matches, // but you can also make your bugs stronger, slow and steady, at the dojo. // This base has training gear too, so it's a blast! // There's a crazy-huge tournament on the 25th, at the end of the month.
 # NOTE callback: preliminary on the 10th, main on the 25th (C08000:114:05)

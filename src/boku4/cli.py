@@ -7,9 +7,7 @@ import sys
 from pathlib import Path
 
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
-STUBS: dict[str, tuple[str, str]] = {
-    "release": ("S16", "package a release zip"),
-}
+STUBS: dict[str, tuple[str, str]] = {}
 
 
 def _stub(sprint: str):
@@ -43,10 +41,22 @@ def _patch(args: argparse.Namespace) -> int:
     from boku4 import patcher
 
     iso = Path(args.iso)
-    out = Path(args.out) if args.out else iso.with_name(f"{iso.stem}-{args.lang}.{args.format}")
+    out = Path(args.out) if args.out else patcher.default_output(iso, args.lang, args.format)
     return patcher.run(iso, out, args.lang, Path(args.translation) if args.translation else None, args.format,
                        Path(args.payload) if args.payload else None,
                        Path(args.pspdecrypt) if args.pspdecrypt else None, args.keep)
+
+
+def _gui(args: argparse.Namespace) -> int:
+    from boku4 import gui
+
+    return gui.main()
+
+
+def _release(args: argparse.Namespace) -> int:
+    from boku4 import release
+
+    return release.run(skip_build=args.skip_build)
 
 
 def _patch_stage(args: argparse.Namespace) -> int:
@@ -443,6 +453,13 @@ def build_parser() -> argparse.ArgumentParser:
     pt.add_argument("--pspdecrypt", help="path to pspdecrypt")
     pt.add_argument("--keep", action="store_true", help="keep the temporary workspace (debugging)")
     pt.set_defaults(func=_patch)
+
+    g = sub.add_parser("gui", help="the patcher's window (tkinter)")
+    g.set_defaults(func=_gui)
+
+    rl = sub.add_parser("release", help="build the frozen patcher (PyInstaller) and package release/boku4-patch-<v>-windows.zip")
+    rl.add_argument("--skip-build", action="store_true", help="reuse build/dist and build/payload as they are")
+    rl.set_defaults(func=_release)
 
     ps = sub.add_parser("_patch-stage")      # internal: the patcher's build stage, in its workspace
     ps.add_argument("iso")

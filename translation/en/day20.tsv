@@ -43,7 +43,7 @@ A07200:007:00	Grandma	Grandma's room is a little way off from the other rooms, /
 A07200:008:00	Grandma	Grandma's room is a little way off from the other rooms, // so when autumn comes near and it gets quiet around here, I can hear the insects singing. // Well? Aren't you jealous...
 # NOTE first sentence word-identical to A07200:007:00; the sad story and the enviable one share one frame
 A07200:009:00	Grandma	"On a long autumn night... what does my neighbor do, I wonder..." // It's still summer, but the moon at night, at least, // already has a touch of autumn about it...
-# NOTE Grandma mixes "aki no yonaga" (the long autumn nights) into Basho's haiku "aki fukaki, tonari wa nani o suru hito zo" (deep autumn: my neighbor, what does he do?); kept as a quoted verse. Same verse word-identical at A07200:010:00
+# NOTE Grandma mixes "the long autumn nights" into Basho's haiku "deep autumn: my neighbor, what does he do?"; kept as a quoted verse. Same verse word-identical at A07200:010:00
 A07200:010:00	Grandma	"On a long autumn night... what does my neighbor do, I wonder..." // So, Boku, what were you doing?
 A07200:010:01	Boku	I was thinking, "But it's not autumn yet!"
 # JOKE Boku answers the poem's "what does the neighbor do?" literally, with a tsukkomi on the season; kept
@@ -135,7 +135,7 @@ F08000:000:06		I worked up my nerve and opened the lid of the old sweets tin. //
 F08000:000:07		Inside was nothing but old toys: menko slap cards, beigoma spinning tops and the like. // Children had probably collected them sometime in the late fifties or early sixties.
 # NOTE Showa sanjuu-nendai (the Showa 30s, 1955-64) as "the late fifties or early sixties", in words so no year is added; fits the 1959 message in the castle (G03000:014:00); menko and beigoma glossed once (glossary). Callback: Aunt calls them filthy, Uncle is offended (A03106:005:03)
 F08000:000:08	Taiyo	It's awesome treasure, but... // is this stuff actually awesome?
-# JOKE sugee otakara dakedo... kore tte sugee no ka na: Taiyo calls it amazing, then doubts it; kept
+# JOKE Taiyo calls it an amazing treasure, then doubts it ("but is this actually amazing?"); kept
 F08000:000:09	Junior	It's super mysterious, but it's mysterious, huh.
 # JOKE Junior's empty echo of his brother's "awesome, but is it awesome?"; kept as a tautology
 F08000:000:10	Mame	What is it, I wonder...
@@ -183,7 +183,7 @@ F24000:000:20	Tomoko	Yes!
 F24000:000:21	Boku	Wh-what's with these people?
 # NOTE callback: Taiyo's "What's with these people?" (A03000:024:10), same words (bible Callbacks)
 F24000:000:22	Junior	Yeah! If you got lost, we'd be at a loss!
-# JOKE sounan shitara, sou nan da yo, "if you get stranded (sounan), that's how it is (sou nan da)", a sound pun. English: lost / at a loss, a pun doing the same job
+# JOKE "if you get stranded, that's how it is": the word for stranded, sounan, sounds the same as the phrase for "that's how it is", a sound pun. English: lost / at a loss, a pun doing the same job
 F24000:000:23	Mame	It'd be a big deal, you know.
 F24000:000:24	Taiyo	And so... // heh! Everybody really is the best crew ever!
 F24000:000:27	Taiyo	Okay, let's all go into the castle! // Join the power and heart of seven!
@@ -208,7 +208,7 @@ G03000:015:10	Pettan	Looks like we made a shortcut, so we don't have to go throu
 G03000:015:11	Junior	Isn't that alone a big success for today?
 G03000:015:12	Boku	All that's left is...
 G03000:015:13		Go home and sleep{n}Come what may{n}Find the key
-# NOTE choice: three options, order kept; each finishes "All that's left is..." (:12). The middle one is the proverb ato wa no to nare yama to nare (after this, let it turn to field or mountain: come what may)
+# NOTE choice: three options, order kept; each finishes "All that's left is..." (:12). The middle one is the proverb "after this, let it turn to field or mountain" (come what may)
 G03000:015:14	Boku	...right?
 # NOTE branches from the bytecode (S11: M_G03000 event 15, op 0x05 on var 0xB4 after the 0x24 choice): options 1-2 (Go home and sleep, Come what may) show :14-:16, option 3 (Find the key) shows :17-:19; both then :20. So :16 is Kimiko agreeing that he is an idiot, and :17 is Boku's tag on "Find the key"
 G03000:015:15	Taiyo	Are you an idiot or what?

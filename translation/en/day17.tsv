@@ -4,7 +4,7 @@ A03000:038:03	Kimiko	Everybody secretly calls her Pretty Lady.
 # NOTE Bijin-chan, as C03000:004:06 (glossary)
 # NOTE Bijin-chan = "Pretty Lady" (D-015.1)
 A03000:038:04	Aunt	Well, I do declare, I find myself just a little vexed...
-# JOKE Aunt slips into stiff, ladylike speech (watakushi, mairimashita wa) to sound miffed; kept as mock-posh English
+# JOKE Aunt slips into stiff, ladylike speech (a posh word for "I", a formal "I'm beaten") to sound miffed; kept as mock-posh English
 A03000:038:06	Aunt	Because Sayuri is the same age as me!
 A03000:038:07	Uncle	Oh, you mean Hashimoto, the one who changed schools.
 A03000:038:08	Kimiko	M-Most Honored Mother, you're quite a beauty too!
@@ -22,7 +22,7 @@ A03005:010:04	Taiyo	Maybe they just forgot to open it.
 A03005:010:05	Uncle	Banging on it with a hammer won't open it, huh. // Then the only way is to take the screws out with a screwdriver.
 # NOTE callback: Boku turns the screws (F05000:001:04-07); tonkachi "hammer", doraibaa "screwdriver" (glossary)
 A03005:010:06	Grandma	What mischief are you all plotting together?
-# NOTE akuji no soudan, "plotting mischief", as Aunt's A03000:018:03; minna de as "together"
+# NOTE "plotting mischief", as Aunt's A03000:018:03; "all of us" as "together"
 A03005:010:07	Kimiko	This house is a little scary sometimes.
 A03005:010:08	Aunt	Come to think of it, where's our screwdriver?
 A03005:010:09	Uncle	Huh? In the toolbox. Same place as the hammer.

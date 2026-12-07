@@ -48,6 +48,48 @@ EVENT_SURFACES = {"map dialogue": "map ids", "system events": "SYS14 ids"}
 ADDED_RATIO = 5.0        # English chars per Japanese cell above which a line is flagged
 ADDED_MIN_CHARS = 60
 DASHES = re.compile("[\u2014\u2013]")   # em and en dash (D-014)
+# D-042.2: translator comments must not quote the Japanese in romaji. A romaji word: Hepburn syllables only,
+# lowercase (capitalised words are names), not a word of the language's own text. Hyphenated = one word.
+_SYL = (r"(?:kk|ss|tt|pp|cch)?(?:[kgsztdnhbpmyrwfjv]?y?(?:aa|ii|uu|ee|oo|ou|ei|a|i|u|e|o)|shi|chi|tsu"
+        r"|sh[aueo]|ch[aueo]|j[aueo]|n(?![aiueoy]))")
+_ROMAJI = re.compile(rf"(?:{_SYL})+")
+_WORD = re.compile(r"[A-Za-z]+(?:-[A-Za-z]+)*|[^A-Za-z\s]+")
+ROMAJI_RUN = 2           # this many romaji words in a row (commas and quotes between them) is a quote
+
+
+def romaji_runs(comment: str, vocab: set[str]) -> list[str]:
+    """Runs of ROMAJI_RUN or more romaji words in one comment (D-042.2)."""
+    def is_romaji(t: str) -> bool:
+        return (t.islower() and len(t) >= 2 and t not in vocab
+                and all(_ROMAJI.fullmatch(part) for part in t.split("-")))
+    runs, cur = [], []
+    for t in _WORD.findall(comment) + ["."]:
+        if t[0].isalpha() and is_romaji(t):
+            cur.append(t)
+        elif t[0].isalpha() or not re.fullmatch(r"[,'\"]+", t):   # an English word or a stop ends a run
+            if len(cur) >= ROMAJI_RUN:
+                runs.append(" ".join(cur))
+            cur = []
+    return runs
+
+
+def romaji_problems(lang: str) -> list[str]:
+    """`file:line: ...` for every comment line holding a romaji run (D-042.2). The vocabulary is every word
+    of the language's own text columns."""
+    files = translation.text_files(lang)
+    vocab: set[str] = set()
+    for p in files:
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if not line.startswith("#"):
+                vocab.update(w.lower() for w in re.findall(r"[A-Za-z]+", line.partition("\t")[2]))
+    out = []
+    for p in files:
+        for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), start=1):
+            if line.startswith("#") and (runs := romaji_runs(line[1:], vocab)):
+                out.append(f"{p.name}:{n}: romaji in a comment (D-042.2): describe it in English ({runs[0]!r})")
+    return out
+
+
 EXTRA_PAGES = 2          # English pages allowed beyond the Japanese page count before a warning
 
 
@@ -257,6 +299,8 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
         if i not in seen:
             rep.err(f"locked.tsv: {i} has no row")
     check_joke_names(lang, rows, rep)
+    for m in romaji_problems(lang):
+        rep.warn(m)
     stats["groups"] = len(ja.members)
     return stats
 
@@ -388,7 +432,8 @@ def stats_lines(lang: str) -> list[str]:
     return ["status: " + ", ".join(f"{s} {by_status[s]}" for s in translation.STATUSES),
             f"dash rows: {len(dashed)} with an em or en dash, {len(undashed)} without `# DASH`",
             "comments (rows): " + ", ".join(f"{k} {kinds[k]}" for k in ("UNSURE", "JOKE", "DASH", "NOTE")),
-            f"joke-name locks: {len(jn)} terms, {len(jrows)} rows"]
+            f"joke-name locks: {len(jn)} terms, {len(jrows)} rows",
+            f"romaji comment lines (D-042.2): {len(romaji_problems(lang))}"]
 
 
 def run(lang: str, verbose: bool = False, show_stats: bool = False) -> int:

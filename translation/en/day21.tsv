@@ -4,7 +4,7 @@ A03000:035:02	Aunt	You know how the Shiroyas are donating the things in their st
 A03000:035:03	Uncle	You mean they'll be taken away soon?
 A03000:035:04	Aunt	Yeah.
 A03000:035:05	Kimiko	A donation... that's an animal that lives out on the grasslands, isn't it?
-# JOKE Kimiko takes kizou (donation) for an animal (zou is "elephant"); Aunt offers kapibara, Taiyo turns it into hara hetta (I'm hungry). English: "donation" heard as a beast, Aunt offers the sound-alike "donkey", Taiyo "could eat a horse" (:07). Bible tone notes list kizou/capybara
+# JOKE Kimiko takes kizou (donation) for an animal (zou is "elephant"); Aunt offers capybara, Taiyo turns its end into "I'm hungry" (hara, belly). English: "donation" heard as a beast, Aunt offers the sound-alike "donkey", Taiyo "could eat a horse" (:07). Bible tone notes list kizou/capybara
 A03000:035:06	Aunt	Aren't you thinking of a donkey?
 A03000:035:07	Taiyo	Honored Mother, never mind donkeys. I could eat a horse.
 # NOTE ruled D-015.4 (Q20) Taiyo's and Noa's mock-samurai chichiue/hahaue; following the recommendation "Honored Father / Honored Mother"
@@ -19,7 +19,7 @@ A03106:011:05	Boku	So what about before?
 A03106:011:06	Taiyo	Heh, there wasn't any.
 # JOKE Taiyo's friendship only started today; kept
 A03106:011:07	Uncle	Still, I could run hard just fine. // Guess my youth's not ready for the scrap heap yet!
-# JOKE sutete mono ja nee ("not something to throw away": not bad yet); Aunt takes the "throw away" literally (:08). English: "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" keeps the same word for both
+# JOKE "not something to throw away" (not bad yet); Aunt takes the "throw away" literally (:08). English: "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" keeps the same word for both
 # NOTE callback: Uncle's run to the storehouse (D06000:001:02, :19); the diary DIAC:166, 476
 A03106:011:08	Aunt	Nobody's throwing you on any scrap heap. // You're precious to us.
 A03106:011:09	Uncle	Oh, really?
@@ -108,6 +108,6 @@ G07000:000:29	Mayumi	See? I told you. That was the key that drains the pond.
 # NOTE callback: "why does this key have such a funny name?" (D06000:001:13); the key's name stays literal (glossary)
 G07000:000:30	Boku	...I see.
 G07000:000:31	Taiyo	It does exactly what its name says!
-# JOKE namae no manma ja nee ka, "it's just what its name says": the drain key literally drained the pond; kept
+# JOKE "isn't it just what its name says": the drain key literally drained the pond; kept
 G07000:000:33	Taiyo	Well, you hurry on home too.
 G07000:000:34	Kimiko	Bye.

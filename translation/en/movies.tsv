@@ -15,7 +15,7 @@ MOV:mv01:11	Boku	My relatives are coming to get me at the bullet train station.
 MOV:mv01:12	Boku	I'm staying there the whole summer vacation.
 MOV:mv01:13	Stranger	I see.
 MOV:mv01:14	Stranger	Bet you can't wait, huh?
-# NOTE kitaido takamaru na, "your expectations must be rising"
+# NOTE literally "your expectations must be rising"
 MOV:mv01:15	Boku	What nice weather...
 # UNSURE speaker: tenki ii naa could be Boku or the stranger; no text names it
 MOV:mv01:16	Narrator	It was the first of August.
@@ -25,9 +25,9 @@ MOV:mv01:18	Song	Smile, with the tears still in your eyes
 MOV:mv01:19	Song	Pulling the red leather jacket close
 MOV:mv01:20	Song	I'll give you my bandana of love
 MOV:mv01:21	Song	Holding you tight in the rain, yeah
-# NOTE heard "dakishimete sou" here and "dakishimeru sensou" in mv03:12 (same line); read as dakishimete + a sung "yeah" (owner listened: approved, D-040.3)
+# NOTE heard here as "hold me" plus a stray syllable, and in mv03:12 (same line) as "hug war"; read as "hold me" plus a sung "yeah" (owner listened: approved, D-040.3)
 MOV:mv01:22	Song	Sparkling, on the edge, like it's nothing
-# NOTE heard "ki ni iranai sarigenaku" here but "kirakira girigiri sarigenaku" in mv03:13 (same chorus line); took the mv03 hearing. sarigenaku (casually, like it's nothing) is the song's hook: always "like it's nothing" (owner listened: approved, D-040.3)
+# NOTE heard here as "I don't like it" before the hook word, but in mv03:13 (same chorus line) as "sparkling, right on the edge" before it; took the mv03 hearing. sarigenaku (casually, like it's nothing) is the song's hook: always "like it's nothing" (owner listened: approved, D-040.3)
 MOV:mv01:23	Song	That's the way I do things
 MOV:mv01:24	Song	Sparkling, on the edge, like it's nothing
 # NOTE same chorus line as mv01:22 (owner listened: approved, D-040.3)
@@ -35,7 +35,7 @@ MOV:mv01:25	Song	Like it's nothing, I just live my life
 MOV:mv01:26	Stranger	Hey, kid.
 MOV:mv01:27	Boku	What?
 MOV:mv01:28	Stranger	You said the Inland Sea, right? Should you really be sleeping?
-# UNSURE Whisper heard "nantoka kaette itteta kedo"; read as "Seto Naikai tte itteta kedo" ("you said the Inland Sea, but"), matching mv01:04
+# UNSURE Whisper heard a garbled phrase ("somehow ... went home, you said, but"); read as "you said the Inland Sea, but" (the Seto Inland Sea), matching mv01:04
 MOV:mv01:29	Boku	Why?
 MOV:mv01:30	Stranger	Because look, it's the sea!
 MOV:mv01:31	Sign	Shiomachi Pier bus stop, for Ogo Station
@@ -78,9 +78,9 @@ MOV:mv01:62	Credit	Seventy-Five: Dankan
 MOV:mv01:63	Credit	Mr. Yoshida: Shigeru Chiba
 # NOTE the credit reads "Yoshida Shouten" (Yoshida's shop), his label in the game
 MOV:mv01:64	Credit	Director, Script & Scene Design: Kaz Ayabe
-# NOTE one credit line with three roles (kantoku, kyakuhon, bamen sekkei) and one name; kept as one cue. "Kaz Ayabe" is how Ayabe Kazu writes his name in Latin letters
+# NOTE one credit line with three roles (director, screenplay, scene design) and one name; kept as one cue. "Kaz Ayabe" is how Ayabe Kazu writes his name in Latin letters
 MOV:mv01:65	Credit	Production & Copyright: Sony Computer Entertainment Inc.
-# NOTE seisaku / chosaku; the company is written in katakana (kabushiki gaisha), given in its English name
+# NOTE the headings "Production / Copyright"; the company is written in katakana (with "Co., Ltd."), given in its English name
 MOV:mv01:66	Credit	Game Design: Kaz Ayabe
 # NOTE the card stays up to the end of the movie (last shot 203 s)
 MOV:mv01:67	Credit	Sub Game Design: Akihiko Sato
@@ -90,7 +90,7 @@ MOV:mv03:00	Sign	Shiomachi Pier bus stop, for Ogo Station
 MOV:mv03:01		{empty}
 # VOICE giggle, no words (D-038)
 MOV:mv03:02		{empty}
-# VOICE laughing breaths (hi, fu, fu), no words (D-038)
+# VOICE laughing breaths, no words (D-038)
 MOV:mv03:03		{empty}
 # VOICE long shout, no words (D-038)
 MOV:mv03:04		Go for it! Go for it! Go for it!
@@ -105,7 +105,7 @@ MOV:mv03:10	Song	Pulling the red leather jacket close
 MOV:mv03:11	Song	I'll give you my bandana of love
 # NOTE heard "banbana", the same line as mv01:20 ("bandana")
 MOV:mv03:12	Song	Holding you tight in the rain, yeah
-# NOTE heard "dakishimeru sensou" ("hug war"), a mishearing of the mv01:21 line; same English (owner listened: approved, D-040.3)
+# NOTE heard as "hug war", a mishearing of the mv01:21 line; same English (owner listened: approved, D-040.3)
 MOV:mv03:13	Song	Sparkling, on the edge, like it's nothing
 # NOTE chorus line: see mv01:22 (owner listened: approved, D-040.3)
 MOV:mv03:14	Song	That's the way I do things
@@ -115,25 +115,25 @@ MOV:mv03:17	Song	I want you baby, I need you baby, I want you baby, let's go
 # NOTE sung in English: kept as sung (D-037.1)
 MOV:mv03:18	Song	I want you baby, I need you baby, I want you baby, let's go
 MOV:mv03:19	Song	Holding tight, as far as it goes, past loneliness and meetings, go on, the real you...
-# NOTE garbled: "shimete iku dokomademo kodoku deai koete yuke honto omae wo"; shimete may be kimete, honto = honto no; best reading of the meaning (owner listened: approved, D-040.3)
+# NOTE garbled line (roughly: tighten, go anywhere, past loneliness and meetings, truly you); the first verb may be "decide", and "truly" may be the adjective "true"; best reading of the meaning (owner listened: approved, D-040.3)
 MOV:mv03:20	Song	You, all sparkling, like it's nothing, that's how the two of us love
-# NOTE heard "kinkin na kimi" here and "kirikiri na kimi" in mv03:39/41 (same line); took it as kirakira na kimi, echoing the chorus kirakira. futari no koi no yarikata = "the way we two love" (owner listened: approved, D-040.3)
+# NOTE heard here as a nonsense word before "you" and in mv03:39/41 (same line) as "creaking you"; took it as "sparkling you", echoing the chorus's "sparkling". The following phrase = "the way we two love" (owner listened: approved, D-040.3)
 MOV:mv03:21	Song	You being you, like it's nothing, like it's nothing, I just live my life
-# NOTE "kimi ga kimi ni" is unclear (maybe kimi wa kimi ni, "you as you"); the tail matches the chorus (owner listened: approved, D-040.3)
+# NOTE the "you ... to you" phrase is unclear (maybe "you as you"); the tail matches the chorus (owner listened: approved, D-040.3)
 MOV:mv03:22	Song	Love is glancing back and playing games
-# NOTE heard "furinuki kutsukake" (makes no sense); took it as furimuki kakehiki (glancing back, playing games), which sounds alike (owner listened: approved, D-040.3)
+# NOTE heard a word pair that makes no sense; took it as the sound-alike pair "glancing back, playing games" (owner listened: approved, D-040.3)
 MOV:mv03:23	Song	I'd bet my life on you, but act like I don't care
 MOV:mv03:24	Song	You look so sweet when you've been crying
 MOV:mv03:25	Song	'Cause I'll always be right here
 MOV:mv03:26	Song	In the burning wind, someone crying out for me
-# NOTE "moeru kaze ni ore wo sakebu hito": may be misheard; literal "in the burning wind, a person shouting me" (owner listened: approved, D-040.3)
+# NOTE the line may be misheard; literal "in the burning wind, a person shouting me" (owner listened: approved, D-040.3)
 MOV:mv03:27	Song	Blazing, on the edge, like it's nothing
-# NOTE heard "girigiragiri sani ga naku" ("sani cries"); took it as giragira girigiri sarigenaku, the second-verse chorus (cf. mv03:13) (owner listened: approved, D-040.3)
+# NOTE heard a nonsense line ending "... cries"; took it as the second-verse chorus ("glaring, right on the edge, like it's nothing", cf. mv03:13) (owner listened: approved, D-040.3)
 MOV:mv03:28	Song	That's the way I do things
 MOV:mv03:29	Song	Blazing, on the edge, like it's nothing
 # NOTE same as mv03:27 (owner listened: approved, D-040.3)
 MOV:mv03:30	Song	Like it's nothing, I just live my life
-# NOTE heard "sani ga naku ikiru dake sa"; read as sarigenaku ikiru dake sa (mv03:16) (owner listened: approved, D-040.3)
+# NOTE heard the hook word broken up, ending "... cries, just living"; read as "just living like it's nothing" (mv03:16) (owner listened: approved, D-040.3)
 MOV:mv03:31	Song	I want you baby
 # NOTE sung in English (D-037.1)
 MOV:mv03:32	Song	I need you baby
@@ -141,12 +141,12 @@ MOV:mv03:33	Song	I want you baby, let's go!
 MOV:mv03:34	Song	I want you baby, I need you baby
 MOV:mv03:35	Song	I want you baby, let's go!
 MOV:mv03:36	Song	Loving you, in love, all the way
-# NOTE "suki de koi ni dokomademo" may be misheard; parallels the dokomademo of mv03:19 (owner listened: approved, D-040.3)
+# NOTE the line ("in love, anywhere") may be misheard; parallels the "anywhere" of mv03:19 (owner listened: approved, D-040.3)
 MOV:mv03:37	Song	This love I chose, I just can't let go
 MOV:mv03:38	Song	of you
-# NOTE 37-38 are one sentence: kimeta ai wa hanasenai hodo omae wo
+# NOTE 37-38 are one sentence ("the love I chose, so much that I won't let you go")
 MOV:mv03:39	Song	You, all sparkling, like it's nothing
-# NOTE heard "kirikiri na kimi"; same line as mv03:20 (owner listened: approved, D-040.3)
+# NOTE heard as "creaking you"; same line as mv03:20 (owner listened: approved, D-040.3)
 MOV:mv03:40	Song	That's how the two of us love
 MOV:mv03:41	Song	You, all sparkling, like it's nothing
 MOV:mv03:42	Song	Like it's nothing, I just live my life
@@ -183,7 +183,7 @@ MOV:mv03:82	Credit	Sayuri: Tomoyo Harada
 MOV:mv03:83	Credit	Seventy-Five: Dankan
 # NOTE the credit reads "75-gou"
 MOV:mv03:84	Credit	Radio Voices (1/3): Akira Kawashima (Kirin), Maiko Sadahira
-# NOTE "rajio onsei (a-i-u-e-o order)": the names are listed in Japanese syllabary order; Kirin is his comedy duo
+# NOTE the heading "Radio Voices (Japanese syllabary order)": the names are listed in Japanese syllabary order; Kirin is his comedy duo
 MOV:mv03:85	Credit	Radio Voices (2/3): Sahel Rosa, Sanbyoshi
 # NOTE Sanbyoshi is a comedy trio
 MOV:mv03:86	Credit	Radio Voices (3/3): BB Goro, Erina Matsui
@@ -197,7 +197,7 @@ MOV:mv03:91	Credit	Character Modeling & Animation (3/3): Yohei Morishita, Megumi
 # NOTE reading of Megumi Nakagami as MobyGames credits it (we had read Emi Nakagami)
 MOV:mv03:92	Credit	Modeling Support: Miki Asaga
 MOV:mv03:93	Credit	Background Art: KUSANAGI
-# NOTE section heading "haikei bijutsu"; the studio is written Kusanagi in kanji with KUSANAGI after it
+# NOTE the section heading "Background Art"; the studio is written Kusanagi in kanji with KUSANAGI after it
 MOV:mv03:94	Credit	Art Director: Kazuo Ogura (KUSANAGI)
 MOV:mv03:95	Credit	Art Settings: Asako Kumura, Nobuhito Sue (KUSANAGI)
 MOV:mv03:96	Credit	Layout & Key Drawings: Kaz Ayabe
@@ -212,9 +212,9 @@ MOV:mv03:102	Credit	Background Digital Process: Millennium Kitchen
 MOV:mv03:103	Credit	2D Paint & Edit: Yoshinori Bando, Shunsuke Honma, Keiko Suganuma
 MOV:mv03:104	Credit	System Graphics: Asako Kumura, Millennium Kitchen
 MOV:mv03:105	Credit	Picture Diary Graphics & Rubber-Monster Design: Mitsuhiro Kumamoto
-# NOTE "enikki gurafikku & monsutaa keshigomu dezain"; Rubber-Monster as in the glossary (mon-keshi)
+# NOTE the heading "Picture-Diary Graphics & Rubber-Monster Design"; Rubber-Monster as in the glossary
 MOV:mv03:106	Credit	Sub Screens: Miki Asaga
-# NOTE "sabu gamen"
+# NOTE the heading "Sub-Screen"
 MOV:mv03:107	Credit	Program: AQURIA
 # NOTE section heading "puroguramu" with the company under it
 MOV:mv03:108	Credit	Technical Director: Tetsuo Tsuboi
@@ -231,7 +231,7 @@ MOV:mv03:115	Credit	Underwater 3D Modeling (3/3): Nao Soda
 MOV:mv03:116	Credit	Event Script (1/2): Kaz Ayabe (Millennium Kitchen)
 MOV:mv03:117	Credit	Event Script (2/2): Takeshi Kimura, Mizuki Morikawa (AQURIA)
 MOV:mv03:118	Credit	Rubber-Monster Sumo Production Support: Bit Step
-# NOTE "mon-keshi zumou seisaku kyouryoku"; the company is written in katakana (bitto suteppu), a Latin spelling is not shown
+# NOTE the heading "Rubber-Monster Sumo Production Cooperation"; the company is written in katakana (read as Bit Step), a Latin spelling is not shown
 MOV:mv03:119	Credit	Programmer: Kenichi Hamada
 MOV:mv03:120	Credit	Designers: Miki Nagase, Kaori Tateishi
 # NOTE reading of Miki Nagase as MobyGames credits it (we had read Hiroki Nagase)
@@ -263,7 +263,7 @@ MOV:mv03:137	Credit	Performance (2/2): Tomonori Taguchi, Toru Abe (OLIVE SUNDAY)
 MOV:mv03:138	Credit	Recording & Mix Engineer: Kentaro Ino
 MOV:mv03:139	Credit	Recording Studio: Village Studio
 MOV:mv03:140	Credit	Music Director: Seiichi Negi (Fill-in Co., Ltd.)
-# NOTE the company is written in katakana (kabushiki gaisha firuin)
+# NOTE the company is written in katakana (Fill-in Co., Ltd.)
 MOV:mv03:141	Credit	Music Producer: Tomonobu Kikuchi (Sony Music Publishing (Japan) Inc.)
 # NOTE reading of Tomonobu Kikuchi as MobyGames credits it (we had read Tomoatsu Kikuchi)
 MOV:mv03:142	Credit	Insert Song: "Mizugi to Nami to Timing" (Swimsuits, Waves and Timing)
@@ -283,7 +283,7 @@ MOV:mv03:153	Credit	Recording & Mix Engineer: Toshiyuki Hamauchi
 MOV:mv03:154	Credit	Recording Studio: studio oahu
 MOV:mv03:155	Credit	Product Coordination: Yuichi Suzuki (studio oahu)
 MOV:mv03:156	Credit	Bon Dance Song: "Kyushu Tanko Bushi" (Kyushu Coal Miners' Song)
-# NOTE "bon odori kyoku"
+# NOTE the heading "Bon Dance Song"
 MOV:mv03:157	Credit	Vocals: Momoko Obuchi
 # UNSURE reading of Oobuchi Momoko
 MOV:mv03:158	Credit	Lyrics & Music: Fukuoka Prefecture folk song
@@ -291,23 +291,23 @@ MOV:mv03:158	Credit	Lyrics & Music: Fukuoka Prefecture folk song
 MOV:mv03:159	Credit	Arrangement: Tetsuo Yamazaki
 MOV:mv03:160	Credit	Music Director: Seiichi Negi (Fill-in Co., Ltd.)
 MOV:mv03:161	Credit	Radio Writer: Yuka Katsuki
-# NOTE under the section heading "rajio bangumi" (radio program), which has no names of its own; "rajio kousei"
+# NOTE under the section heading "Radio Program", which has no names of its own; the heading "Radio Script"
 MOV:mv03:162	Credit	Radio Director: Takahiro Kanamori
 MOV:mv03:163	Credit	Voice Recording Director: Toshio Sato (T's Music Co., Ltd.)
-# NOTE under the section heading "boisu" (voice); "rokuon enshutsu"; the company is written in katakana (tiizu myuujikku)
+# NOTE under the section heading "Voice"; the heading "Recording Direction"; the company is written in katakana (T's Music)
 MOV:mv03:164	Credit	Casting Coordination: Kazuhiro Terasawa (T's Music Co., Ltd.)
 MOV:mv03:165	Credit	Recording Engineers (1/3): Hiroyasu Yamashita, Tatsuhiro Amano
 MOV:mv03:166	Credit	Recording Engineers (2/3): Shinichi Enomoto (Hiro Sound Technique)
-# NOTE the company is written in katakana (hiro saundo tekunikku)
+# NOTE the company is written in katakana (Hiro Sound Technique)
 # NOTE reading of Enomoto Shinichi as MobyGames credits it (the first kanji of the given name is blurred on screen)
 MOV:mv03:167	Credit	Recording Engineers (3/3): Takayuki Kamae (Exa International)
-# NOTE the company is written in katakana (kabushiki gaisha ekusa intaanashonaru)
+# NOTE the company is written in katakana (Exa International Co., Ltd.)
 MOV:mv03:168	Credit	Assistant Engineers: Shinobu Nemoto, Tomoko Suzuki (Exa International)
 # NOTE reading of Tomoko Suzuki as MobyGames credits it (we had read Seiko Suzuki)
 MOV:mv03:169	Credit	Recording Studio: Exa International Co., Ltd.
-# NOTE "shuuroku sutajio"
+# NOTE the heading "Recording Studio"
 MOV:mv03:170	Credit	Lead Sound Designer: Noburo Masuda
-# NOTE under the section heading "onkyou seisaku" (sound production), which has no names of its own
+# NOTE under the section heading "Sound Production", which has no names of its own
 # NOTE reading of Noburo Masuda as MobyGames credits it (we had read Nobuo Masuda)
 MOV:mv03:171	Credit	Sound Designers (1/2): Makoto Yamaguchi, Tsutomu Fuzawa
 # NOTE reading of Tsutomu Fuzawa as MobyGames credits it (we had read Tsutomu Nunozawa)
@@ -321,7 +321,7 @@ MOV:mv03:178	Credit	Game Design Support: Osamu Sakai
 # UNSURE reading of Sakai Osamu
 MOV:mv03:179	Credit	Director (Millennium Kitchen): Noriko Miyasaka
 MOV:mv03:180	Credit	Script & Scene Setup: Kaz Ayabe
-# NOTE "kyakuhon / bamen settei"
+# NOTE the heading "Screenplay / Scene Setting"
 MOV:mv03:181	Credit	Package Coordination (1/3): Hironori Komiya, Yasuko Nii
 # NOTE reading of Yasuko Nii as MobyGames credits it (we had read Yasuko Arai)
 MOV:mv03:182	Credit	Package Coordination (2/3): Sei Kokubu
@@ -357,7 +357,7 @@ MOV:mv03:198	Credit	PlayStation Store (1/2): Yoshichika Koike, Katsuhiro Miki
 # NOTE written "PlayStation(R)Store"
 MOV:mv03:199	Credit	PlayStation Store (2/2): Kiyomi Funatsu, Ayaka Koike
 MOV:mv03:200	Credit	Special Thanks (1/8): Kumiko Tsukamoto, Michiyuki Kamei (both TAITO)
-# NOTE the company is written in katakana (kabushiki gaisha taitoo); TAITO as in its Latin copyright line later in the roll
+# NOTE the company is written in katakana (Taito Co., Ltd.); TAITO as in its Latin copyright line later in the roll
 MOV:mv03:201	Credit	Special Thanks (2/8): Masayuki Mizuno, Takanobu Furukawa, Asami Eto
 MOV:mv03:202	Credit	Special Thanks (3/8): Hitoshi Ishikawa, Reiko Ishida, Tetsugoro Ihara
 MOV:mv03:203	Credit	Special Thanks (4/8): Seiya Rachi, Hisao Wada, Mizuki Tsuda
@@ -367,18 +367,18 @@ MOV:mv03:206	Credit	Special Thanks (7/8): Tadao Mizuno (Bit Step)
 MOV:mv03:207	Credit	Special Thanks (8/8): Daihei Tashiro
 # NOTE given name written in hiragana (daihei)
 MOV:mv03:208	Credit	Reference Photos: Yoshio Arakawa (RGG)
-# NOTE "shiryou shashin teikyou" (reference photos provided by)
+# NOTE the heading "Reference Photos Provided By"
 MOV:mv03:209	Credit	Cooperation: Fontworks Inc.
-# NOTE "kyouryoku"; the company is written in katakana (fontowaakusu kabushiki gaisha)
+# NOTE the heading "Cooperation"; the company is written in katakana (Fontworks Co., Ltd.)
 MOV:mv03:210	Credit	Arcade Game License: TAITO Corporation
-# NOTE "aakeedo geemu kyodaku kyouryoku" (arcade game license cooperation)
+# NOTE the heading "Arcade Game License Cooperation"
 MOV:mv03:211	Credit	"QIX" is a registered trademark of TAITO Corporation.
 # NOTE the Japanese notice line; the Latin line under it, (C)TAITO CORPORATION 1981, 2009 ALL RIGHTS RESERVED., needs no caption
 MOV:mv03:212	Credit	Arcade Game License (1/2): Yasuo Tsumori, Toshiyuki Hayashi (TAITO)
 # NOTE three names, each with (TAITO Corporation), under the arcade game license block
 MOV:mv03:213	Credit	Arcade Game License (2/2): Isao Oyama (TAITO)
 MOV:mv03:214	Credit	Production Cooperation (1/3): Johnny's Publishing Inc.
-# NOTE "seisaku kyouryoku (a-i-u-e-o order)"; the companies are written in Japanese, given in their English names
+# NOTE the heading "Production Cooperation (Japanese syllabary order)"; the companies are written in Japanese, given in their English names
 MOV:mv03:215	Credit	Production Cooperation (2/3): Central Japan Railway Company
 MOV:mv03:216	Credit	Production Cooperation (3/3): Toyota Motor Corporation
 MOV:mv03:217	Credit	Associate Producers: Satoru Miyaki, Mitsuo Amano

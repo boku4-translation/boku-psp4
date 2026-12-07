@@ -104,7 +104,7 @@ DIAC:088:000		I met Uncle at the shipyard.{n}{color}"Safety First"{/color}
 DIAC:089:000		I met Sayuri, who makes pudding for goats.
 # JOKE Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks)
 DIAC:091:000		The flower's name is Fishy Crow TV.
-# JOKE Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black
+# JOKE Boku garbles the flower Sayuri names (D13000:000:08) as 'black-and-white TV'; English garbles it by sound, kuro = crow/black
 DIAC:092:000		Walking with Sayuri was fun.
 DIAC:093:000		I met the man from the post office.
 DIAC:094:000		I met Mayumi.
@@ -368,7 +368,7 @@ DIAC:355:000		The conger eel I caught became jumbo tempura.
 DIAC:356:000		The horse-face filefish I caught became horse-face stew.
 # JOKE umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010)
 DIAC:357:000		I got Rubber-Monster Collection (Rare) 01, Brightman!
-# NOTE the Japanese varies between the full name, monsutaa keshigomu, and the short mon-keshi; both are Rubber-Monster
+# NOTE the Japanese varies between the full name ("monster eraser") and the short mon-keshi; both are Rubber-Monster
 DIAC:358:000		Rubber-Monster Collection (Rare) 02: Mokumoku-jii.
 DIAC:359:000		Rubber-Monster Collection (Rare) 04: Cable Master.
 DIAC:360:000		I got Rubber-Monster Collection (Rare) 05, High Speed Linear.
@@ -415,7 +415,7 @@ DIAC:401:000		The flower's name is fushiguro sennou.
 DIAC:402:000		I walked around Acchi Island with Sayuri. It was so much fun.
 DIAC:403:000		I met the man from the post office. I named him Postal Beard.
 DIAC:404:000		I met Mayumi. Sayuri came too.
-# NOTE oneesan mo kita: the 'big sister' is Sayuri, whom Boku calls oneesan (D09002:001:06) and who joins this scene (D08000:015:09); the poem caption DIAC:714 has the two women
+# NOTE "big sister came too": the 'big sister' is Sayuri, whom Boku calls oneesan (D09002:001:06) and who joins this scene (D08000:015:09); the poem caption DIAC:714 has the two women
 DIAC:405:000		I found a suigun map. This is a map of the area near Uncle's house on Kocchi Island.
 DIAC:406:000		I found a suigun map. This is a map of the area near Shiomachi Pier.
 DIAC:407:000		I found a suigun map. This is a map of the Acchi Island area.
@@ -695,7 +695,7 @@ DIAC:707:000		I landed on Acchi Island. Right away, I took over the whole island
 DIAC:708:000		At the shipyard, I taught Uncle how to read kanji.
 DIAC:709:000		I hear there are goats on the island. If I can't find the map, a goat must have eaten it.
 DIAC:711:000		The flower's name is Wild Boar Stampede.
-# NOTE inoshishi bakusou-chuu, 'a wild boar on a rampage': another garbled name, kept for meaning
+# NOTE 'a wild boar on a rampage': another garbled name, kept for meaning
 DIAC:712:000		Sun shining bright, the two of us walking, step by step, all over the island.
 DIAC:713:000		I met the man from the post office. I gave him a secret name, so now he's my minion for sure.
 DIAC:714:000		There were two ladies. Which one should I marry?
@@ -815,7 +815,7 @@ DIAC:831:000		I lost at the singles contest. Too bad, so sad.
 DIAC:832:000		In Rubber-Monster sumo, just sneak a breath on them and knock them over.
 DIAC:833:000		In the sea? Just like Jet Cider bottle caps.
 DIAC:834:000		There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen.
-# JOKE rea mon-keshi shortened to remon, 'lemon'
+# JOKE "rare Rubber-Monster" shortened to remon, 'lemon'
 DIAC:835:000		I finished my Rubber-Monster lessons. Now winning is a piece of cake.
 DIAC:836:000		A legendary Rubber-Monster? It'll be mine in no time.
 DIAC:837:000		The bridge is all fixed. It looks beautiful from every side.

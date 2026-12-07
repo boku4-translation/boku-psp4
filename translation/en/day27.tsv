@@ -9,7 +9,7 @@ A03000:016:06	Kimiko	That's Tomoko's house, isn't it.
 A03000:016:07	Boku	Uncle, can I come along?
 A03000:016:08	Uncle	Sure. Let's take the boat over together.
 A03000:016:09	Uncle	Listen, today of all days, you behave yourself. // And don't you go breaking your rope, got it?
-# NOTE said to Ultra, who answers (A03000:016:10): tsuna kiru na, "don't break your rope"; the dog got loose (B10200:007:02) and fathered Vivian's puppies, which is why Uncle is off to apologise (S11: not addressed to Boku)
+# NOTE said to Ultra, who answers (A03000:016:10): "don't break your rope"; the dog got loose (B10200:007:02) and fathered Vivian's puppies, which is why Uncle is off to apologise (S11: not addressed to Boku)
 A03000:016:12	Uncle	...So, anyway, I'm truly very sorry.
 # NOTE callback: "I'd better go over and settle things properly" (A03200:048:04)
 A03000:016:13	Mayumi	Oh no, not at all. We're the ones who should...
@@ -28,7 +28,7 @@ A03000:016:20	Sayuri	Hmm, so that's what it was.
 # NOTE callback: she is back (C01000:002:00, A03110:005:00)
 A03000:016:21	Boku	What's in that paper bag?
 A03000:016:22	Sayuri	New tank tops!
-# NOTE ranningu shatsu, the sleeveless undershirt kids wore as a top in 1985: "tank top" (new glossary row); callback: the Yoshida brothers' new tops (B05200:032:00, B05000:002:06)
+# NOTE "running shirt", the sleeveless undershirt kids wore as a top in 1985: "tank top" (new glossary row); callback: the Yoshida brothers' new tops (B05200:032:00, B05000:002:06)
 A03000:016:23	Boku	Who's going to wear them?
 A03000:016:24	Sayuri	Who do you think?
 A03000:016:25	Sayuri	I love this field... // Liking a field doesn't need a reason.
@@ -65,7 +65,7 @@ B05100:003:01	Junior	That's the first goal, to start with.
 B05100:004:00	Pettan	When we grow up, we're gonna open lots of Yoshida's.
 B05100:004:01	Junior	Pop runs the main store, // and big brother and me each run a branch. Super cool, right?
 B05100:063:00	Tomoko	Still, Boku... // how did you ever figure out that the key in our storehouse was the key to the cave under the old castle? // My father was v-e-r-y surprised.
-# NOTE ka, na, ri spelled out for stress; v-e-r-y keeps it
+# NOTE the word's three syllables spelled out for stress; v-e-r-y keeps it
 B05100:064:00	Tomoko	What should I be when I grow up, I wonder... // I still can't think of anything... // Everyone's so good at thinking up their futures. // I'm impressed...
 B05100:065:00	Tomoko	I can't think at all of what I should be when I grow up, so... // um... // Boku, will you take responsibility and marry me?
 # NOTE callback: "maybe I'll take a good long look at your face" (C08000:007:09, bible Callbacks)
@@ -120,7 +120,7 @@ C02000:002:00	Tomoko	Everyone says the sunsets here are pretty, // but I like th
 # NOTE wataame / watagashi, two names for cotton candy (her father's is the older one); English cotton candy / candy floss does the same
 C02000:003:00	Tomoko	I kind of like it up on the bridge... // A nice breeze blows, // and sometimes the tide even carries the smell // of the far, far open ocean...
 C08000:008:09	Tomoko	I start junior high next year... // and they say in junior high you don't have to go to the morning radio exercises over summer vacation! // Super lucky!
-# NOTE rajio taisou, "morning radio exercises" (glossary)
+# NOTE "morning radio exercises" (glossary)
 C08000:009:09	Tomoko	In a few more days, my elementary-school summer vacations will be over. // It's kind of sad...
 # NOTE serious (bible tone notes): the end of her childhood
 C08000:009:10	Boku	But there's still summer vacation in junior high.
@@ -158,4 +158,4 @@ C08000:111:11	Taiyo	Oh, here she comes.
 C08000:111:12	Mame	Huh? What's up, everyone? // What's wrong, Princess Tomoko?
 C08000:111:13	Tomoko	Mm-mm, it's nothing. // Never mind, never mind.
 C08000:111:15	Taiyo	...And so, we're all fired up again today! // Everyone, to your posts!
-# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); to iu wake de ... kiai wa bacchiri, "And so, ... we're all fired up", the frame of C08000:110:07 and C08004:000:22. C08000:112:05 differs in the Japanese (tte tokoro de ... kiai wa juubun), so its English differs
+# NOTE catchphrase "Everyone, to your posts!" (glossary, D-009.8); the "and so ... we're all fired up" frame, as C08000:110:07 and C08004:000:22. C08000:112:05 differs in the Japanese (the "plenty of spirit" frame), so its English differs

@@ -11,7 +11,7 @@ C05000:002:00	Seventy-Five	Yo, brat. Hope that photo from earlier came out nice.
 # NOTE callback: the last frame of the film (C08004:000:19, bible Callbacks)
 C05000:002:01	Boku	Nobody was counting on your skills, old man.
 C05000:002:02	Seventy-Five	Ugh, here it comes. There it is... // ...How infuriating!
-# NOTE hara tatsu, "infuriating", the stock word (glossary)
+# NOTE the verb for "infuriating", the stock word (glossary)
 A03000:015:02	Manga Big Sis	Well, I'd better get going.
 A03000:015:03	Taiyo	Big Sis, you never once ate a meal with us // all summer vacation, huh.
 # NOTE callback: "That one doesn't eat with us" (A03101:005:04, bible Callbacks)
@@ -38,7 +38,7 @@ C08000:031:00	Mame	Sometimes, even when someone takes my photo, // I'm not in it
 # NOTE a zashiki-warashi clue, kept ambiguous (bible 4.2)
 C08000:031:01	Boku	...?
 C08000:035:00	Junior	Boku, you really let 'em have it just now. // When it counts, you come through!
-# NOTE yaru toki wa yaru, "when it counts, you come through", as Taiyo's B23100:001:00
+# NOTE "when it counts, you come through", as Taiyo's B23100:001:00
 C08000:036:00	Junior	I love being in photos.
 C08000:059:00	Pettan	In the end, right up to the last, I never figured out // what kind of guy Boku really is. // A real mystery, that one.
 C08000:060:00	Pettan	It's been ages since I had my picture taken.

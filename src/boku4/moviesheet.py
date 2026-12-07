@@ -147,10 +147,12 @@ def check(out: Path, shots: list[tuple[int, float]], cues: list) -> list[str]:
             continue
         got_ink = ink(out / f"{sec:03d}.png")
         kinds = {c.kind for c in cues if c.start <= at < c.end}
+        # a credit caption is drawn in the speech band with the speech colours (D-041): its ink is not "extra"
+        drawn = kinds | ({"speech"} if "credit" in kinds else set())
         for kind, got in got_ink.items():
             if kind in kinds and got < NONE:
                 bad.append(f"{at:.2f}s {kind} missing (ink {got})")
-            elif kind not in kinds and got >= SHOWN:
+            elif kind not in drawn and got >= SHOWN:
                 bad.append(f"{at:.2f}s {kind} extra (ink {got})")
     return bad
 
