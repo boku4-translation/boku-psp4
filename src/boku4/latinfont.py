@@ -16,7 +16,7 @@ import numpy as np
 from boku4 import config, font
 from boku4.containers import Ofs3
 
-FONT_DIR = config.REPO / "font"
+FONT_DIR = config.ASSETS / "font"
 LATIN = FONT_DIR / "latin.txt"
 COMPOSE = FONT_DIR / "compose.tsv"
 CHARMAP = FONT_DIR / "charmap.tsv"
@@ -295,7 +295,7 @@ def build_twins(cm: dict[str, int], usage: np.ndarray, glyphs: dict[str, Glyph],
     if len(ascii_) > len(cand):
         raise ValueError(f"not enough free cells for plain ASCII twins ({len(ascii_)} > {len(cand)})")
     freq: dict[str, int] = {}
-    for f in sorted((config.REPO / "translation" / "en").glob("sys-*.tsv")):
+    for f in sorted((config.ASSETS / "translation" / "en").glob("sys-*.tsv")):
         for ch in f.read_text(encoding="utf-8"):
             freq[ch] = freq.get(ch, 0) + 1
     rest = sorted((ch for ch in inked if ord(ch) >= 0x7F and freq.get(ch)), key=lambda ch: (-freq[ch], ch))

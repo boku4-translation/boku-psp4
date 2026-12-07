@@ -101,7 +101,8 @@ def run(name: str | None, steps: list[str], state: Path | None, iso: Path | None
     exe = config.ppsspp()
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=state)
     try:
-        time.sleep(2.5)
+        from boku4 import states
+        states.load_state(exe, proc, dbg, state)
         for p in pokes:
             chain, off, data = parse_poke(p)
             dbg.write(resolve(dbg.read_u32, chain, off), data)

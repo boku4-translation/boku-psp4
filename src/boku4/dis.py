@@ -11,11 +11,16 @@ from pathlib import Path
 
 from boku4 import config, prx
 
-BASE_ELF = config.REPO / "work" / "eboot" / "base.elf"
+BASE_ELF = config.WORK / "eboot" / "base.elf"
 
 
 def _image(path: Path = BASE_ELF) -> tuple[bytes, int, int]:
-    p = prx.Prx.parse(path.read_bytes())
+    return image_of(path.read_bytes())
+
+
+def image_of(elf: bytes) -> tuple[bytes, int, int]:
+    """(memory, lowest vaddr, end) of a static ELF's loaded segments."""
+    p = prx.Prx.parse(elf)
     lo = min(s.vaddr for s in p.loads)
     hi = max(s.vaddr + s.filesz for s in p.loads)
     mem = bytearray(hi - lo)

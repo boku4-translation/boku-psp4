@@ -36,6 +36,14 @@
 .include "asm/subs.asm"
 .include "asm/vox.asm"
 
+; The translation area (docs/payload-format.md): everything made from the translation (EBOOT strings,
+; name slots, the subtitle packs) is written by Python after the code record is applied
+; (src/boku4/tldata.py), so this code never changes with the translation. Header: u32 movie pack,
+; u32 voice pack (absolute addresses, 0 = none), then the data, up to FREE_END.
+.align 16
+tl_area:
+.notice "TL_AREA " + tohex(tl_area, 8)
+
 .if org() > FREE_END
   .error "free space overflow: grow FREE_SIZE in src/boku4/eboot.py"
 .endif

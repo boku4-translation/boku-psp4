@@ -4,12 +4,14 @@
       -> pspdecrypt (separate GPL program)        -> decrypted PRX
       -> prx.to_static(MAIN_BASE, FREE_SIZE)      -> base ELF (relocated, + free space)
       -> armips asm/main.asm                      -> patched ELF (dev only)
-      -> make_record(base, patched)               -> patch record: our bytes + copy ops
-      -> apply_record(base, record)               -> the EBOOT.BIN we ship in the ISO
+      -> make_record(base, patched)               -> patch record: our code bytes + copy ops
+      -> apply_record(base, record)               -> our code in the EBOOT
+      -> tldata.apply(..., record tl_area)        -> + the translation data: the EBOOT.BIN in the ISO
 
 The record never holds original bytes: words the patch leaves alone are not in it,
 and original instructions our code re-runs (displaced by a hook) are "copy" ops
-that the patcher fills from the user's own base. See research/eboot.md.
+that the patcher fills from the user's own base. See research/eboot.md. The record holds no
+translation data (docs/payload-format.md): the patcher applies it with `from_record` and no armips.
 """
 
 from __future__ import annotations
@@ -26,8 +28,9 @@ from boku4 import config, prx
 EBOOT_PATH = "PSP_GAME/SYSDIR/EBOOT.BIN"
 DECRYPTED_SHA256 = "e799dfc22eabb9aa5d66ad76a161bb398e7cd95738496af1baecac8735264275"
 FREE_SIZE = 0x40000  # our code and data, after the original bss (research/eboot.md); 256 KB since S14 (the movie subtitles' pixels)
-RECORD_FORMAT = "boku4-eboot-patch/1"
+RECORD_FORMAT = "boku4-eboot-patch/2"     # /2 (S15): code only, plus the translation area tl_area..tl_end
 _COPY = re.compile(r"COPYORIG ([0-9A-F]{8}) ([0-9A-F]{8}) ([0-9A-F]{4})")
+_TL_AREA = re.compile(r"TL_AREA ([0-9A-F]{8})")
 
 
 def sha256(b: bytes) -> str:
@@ -84,8 +87,9 @@ class Copy:
 
 
 def assemble(armips: Path, main_asm: Path, base_path: Path, out_path: Path, layout: Layout,
-             cwd: Path) -> list[Copy]:
-    """Run armips on `main_asm` against `base_path`; returns the copy-from-original ranges."""
+             cwd: Path) -> tuple[list[Copy], int]:
+    """Run armips on `main_asm` against `base_path`; returns the copy-from-original ranges and the
+    translation area's start (`tl_area`)."""
     cmd = [str(armips), str(main_asm),
            "-strequ", "BASE_ELF", base_path.as_posix(), "-strequ", "OUT_ELF", out_path.as_posix(),
            "-definelabel", "HEADERSIZE", hex(layout.headersize),
@@ -95,10 +99,13 @@ def assemble(armips: Path, main_asm: Path, base_path: Path, out_path: Path, layo
     r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError(f"armips failed:\n{r.stdout}{r.stderr}")
-    return [Copy(int(a, 16), int(s, 16), int(n, 16)) for a, s, n in _COPY.findall(r.stdout)]
+    area = _TL_AREA.search(r.stdout)
+    if area is None:
+        raise RuntimeError("armips gave no TL_AREA notice (asm/main.asm)")
+    return [Copy(int(a, 16), int(s, 16), int(n, 16)) for a, s, n in _COPY.findall(r.stdout)], int(area.group(1), 16)
 
 
-def make_record(base: bytes, patched: bytes, copies: list[Copy], layout: Layout) -> dict:
+def make_record(base: bytes, patched: bytes, copies: list[Copy], layout: Layout, tl_area: int) -> dict:
     """Patch record: the words that differ from the base, minus the copy ranges."""
     if len(base) != len(patched):
         raise ValueError("armips changed the file size; grow FREE_SIZE instead")
@@ -122,6 +129,7 @@ def make_record(base: bytes, patched: bytes, copies: list[Copy], layout: Layout)
     return {"format": RECORD_FORMAT, "decrypted_sha256": DECRYPTED_SHA256,
             "load_base": f"{prx.MAIN_BASE:08x}", "free_size": FREE_SIZE,
             "headersize": f"{layout.headersize:08x}",
+            "tl_area": f"{tl_area:08x}", "tl_end": f"{layout.free_end:08x}",
             "ops": ops, "result_sha256": sha256(patched)}
 
 
@@ -143,20 +151,37 @@ def apply_record(base: bytes, record: dict) -> bytes:
     return bytes(out)
 
 
+def apply_tl(code: bytes, record: dict, data) -> bytes:
+    """The code-patched EBOOT with the translation data (boku4.tldata.TlData or None) written in."""
+    from boku4 import tldata
+
+    if data is None:
+        return code
+    return tldata.apply(code, int(record["headersize"], 16), int(record["tl_area"], 16),
+                        int(record["tl_end"], 16), data)
+
+
+def from_record(encrypted: bytes, pspdecrypt: Path, record: dict, workdir: Path) -> tuple[bytes, bytes]:
+    """The patcher's path (no armips): (static base, code-patched EBOOT) from the user's EBOOT and a record."""
+    base, _ = make_base(decrypt(encrypted, pspdecrypt, workdir))
+    return base, apply_record(base, record)
+
+
 def build(encrypted: bytes, tools: dict[str, Path], repo: Path, workdir: Path,
-          record_out: Path, log=print) -> bytes:
-    """Full dev pipeline. Returns the patched EBOOT (applied from the record)."""
+          record_out: Path, log=print) -> tuple[bytes, bytes, dict]:
+    """Full dev pipeline. Returns (static base, code-patched EBOOT applied from the record, record)."""
     dec = decrypt(encrypted, tools["pspdecrypt"], workdir)
     base, layout = make_base(dec)
     base_path, out_path = workdir / "base.elf", workdir / "patched.elf"
     base_path.write_bytes(base)
-    copies = assemble(tools["armips"], repo / "asm" / "main.asm", base_path.resolve(),
-                      out_path.resolve(), layout, repo)
+    copies, tl_area = assemble(tools["armips"], repo / "asm" / "main.asm", base_path.resolve(),
+                               out_path.resolve(), layout, repo)
     patched = out_path.read_bytes()
-    record = make_record(base, patched, copies, layout)
+    record = make_record(base, patched, copies, layout, tl_area)
     record_out.parent.mkdir(parents=True, exist_ok=True)
     record_out.write_text(json.dumps(record, indent=1) + "\n", encoding="utf-8")
     ours = sum(len(o["data"]) // 2 for o in record["ops"] if "data" in o)
     log(f"eboot: {len(record['ops'])} ops ({ours} bytes ours, {sum(c.size for c in copies)} "
-        f"copied from the original), free space {layout.free_start:#x}-{layout.free_end:#x}")
-    return apply_record(base, record)
+        f"copied from the original), free space {layout.free_start:#x}-{layout.free_end:#x}, "
+        f"translation area from {tl_area:#x} ({layout.free_end - tl_area} bytes)")
+    return base, apply_record(base, record), record

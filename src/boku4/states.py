@@ -105,8 +105,14 @@ def _slot(exe: Path) -> Path:
     return exe.parent / "memstick" / "PSP" / "PPSSPP_STATE"
 
 
-def load_state(exe: Path, proc, dbg: ppsspp.Debugger, src: Path, settle: float = 3.0) -> None:
-    """Load `src` in the running emulator: copy it into slot 0 and use File > Load state."""
+LOAD_MARK = 0x08800000      # user RAM below the EBOOT (0x08804000): zero in every state, never touched
+MARK = 0xB0C4B0C4
+
+
+def load_state(exe: Path, proc, dbg: ppsspp.Debugger, src: Path, settle: float = 0.3) -> None:
+    """Load `src` in the running emulator: copy it into slot 0 and use File > Load state. Done when
+    a marker written to LOAD_MARK is gone (the state's RAM replaced it: about 0.1 s), then `settle`
+    seconds for a frame to draw."""
     import ctypes
 
     slot = next(iter(sorted(_slot(exe).glob("*_0.ppst"))), None) or _slot(exe) / "UCJS10095_1.02_0.ppst"
@@ -115,9 +121,12 @@ def load_state(exe: Path, proc, dbg: ppsspp.Debugger, src: Path, settle: float =
     cmd = ppsspp.menu_command(hwnd, "load state")
     if cmd is None:
         raise ppsspp.DebuggerError("no File > Load state menu item")
+    dbg.write_u32(LOAD_MARK, MARK)
     user32 = ctypes.WinDLL("user32")
     user32.PostMessageW.argtypes = [ctypes.c_void_p, ctypes.c_uint, ctypes.c_size_t, ctypes.c_ssize_t]
     user32.PostMessageW(hwnd, 0x111, cmd, 0)
+    if not ppsspp.wait_until(lambda: dbg.read_u32(LOAD_MARK) != MARK, 15.0, 0.05):
+        raise ppsspp.DebuggerError(f"the state {src.name} did not load")
     time.sleep(settle)
 
 
@@ -132,25 +141,27 @@ def live(cap: ppsspp.Capture) -> bool:
 
 
 def make_base(iso: Path, log=print, timeout: float = 420.0) -> int:
-    """Play through the opening to free control and save BASE."""
+    """Play through the opening to free control and save BASE. Starts from the build's cached
+    first-dialogue state (`smoke.launch_at_dialogue`). The opening ends about 109 s after the first
+    dialogue when circle is tapped every 0.2 s, and its longest gap without text is about 11 s
+    (S15), so 15 s without text after at least 90 s means free control in Boku's room."""
     exe = config.ppsspp()
-    proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port())
+    proc, dbg, first = smoke.launch_at_dialogue(iso, log=log)
     try:
-        if smoke.to_first_dialogue(dbg, 150) is None:
+        if first is None:
             log("states: no first dialogue")
             return 1
         t0 = last_text = time.monotonic()
         while time.monotonic() - t0 < timeout:
             if smoke.current_string(dbg) is not None:
                 last_text = time.monotonic()
-            elif time.monotonic() - t0 > 100 and time.monotonic() - last_text > 30:
-                break           # the opening is over: no text for 30 s
-            dbg.press("circle", 4)
-            time.sleep(0.7)
+            elif time.monotonic() - t0 > 90 and time.monotonic() - last_text > 15:
+                break           # the opening is over
+            dbg.tap("circle")
+            time.sleep(0.2)
         else:
             log("states: the opening did not end")
             return 1
-        time.sleep(3)
         base_path(iso).parent.mkdir(parents=True, exist_ok=True)
         for old in base_path(iso).parent.glob("day*.*"):
             old.unlink()            # day states warped from an older base are stale too
@@ -194,7 +205,6 @@ def make_days(iso: Path, days, log=print) -> int:
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=BASE)
     bad = 0
     try:
-        time.sleep(3)
         for d in days:
             load_state(exe, proc, dbg, BASE)
             moved = warp(dbg, proc, d)
@@ -226,7 +236,6 @@ def check(iso: Path, days, log=print) -> int:
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=day_path(days[0], iso))
     bad = 0
     try:
-        time.sleep(3)
         for d in days:
             load_state(exe, proc, dbg, day_path(d, iso))
             got = dbg.read(_gs(dbg) + DAY, 1)[0]
@@ -313,7 +322,7 @@ def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = N
     exe = config.ppsspp()
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(), state=base_path(iso))
     try:
-        time.sleep(3)
+        load_state(exe, proc, dbg, base_path(iso))
         gs = _gs(dbg)
         dbg.write(gs + DAY, bytes([day, 7, 0]))
         dbg.write(PERIOD, bytes([1]))

@@ -43,7 +43,8 @@ def _leaves(b: bytes):
                         yield leaf
 
 
-def run(src_iso: Path, disc: Path, verify_iso: bool = True, log=print) -> int:
+def run(src_iso: Path, disc: Path, verify_iso: bool = True, log=print, fingerprints: bool = True) -> int:
+    """`fingerprints`: also index every block for `audit --staged` (the patcher skips it)."""
     t0 = time.monotonic()
     if verify_iso:
         digest = sha256_file(src_iso)
@@ -83,18 +84,19 @@ def run(src_iso: Path, disc: Path, verify_iso: bool = True, log=print) -> int:
                 continue
             data = image.read_file(e)
             store(f"iso/{e.path}", data)
-            fp.add(data)
+            if fingerprints:
+                fp.add(data)
         index = dfi.DfiIndex(image.read_file(image.find(IDX_PATH)))
         base = image.find(IMG_PATH).lba * iso.SECTOR
         for f in index.files:
             data = dfi.read_member(image.f, f, base) if f.size else b""
             store(f"cdimg/{f.path}", data)
-            for leaf in _leaves(data):
+            for leaf in _leaves(data) if fingerprints else ():
                 fp.add(leaf)
 
     disc.mkdir(parents=True, exist_ok=True)
     manifest_path.write_text("\n".join(rows) + "\n", encoding="utf-8")
-    n = fp.save(disc / "fingerprints.npy")
+    n = fp.save(disc / "fingerprints.npy") if fingerprints else 0
     log(f"import: {len(rows)} files ({written} written, {verified} verified), "
         f"{n} fingerprints, {time.monotonic() - t0:.0f}s")
     return 0

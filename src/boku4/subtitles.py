@@ -18,7 +18,7 @@ from pathlib import Path
 
 from boku4 import config
 
-CUES = config.REPO / "translation" / "movie-cues.tsv"
+CUES = config.ASSETS / "translation" / "movie-cues.tsv"
 SOURCE = config.WORK / "voice" / "ja.tsv"
 VOX, MOV = "VOX", "MOV"
 KINDS = {VOX: "voice", MOV: "movie"}       # Japanese.day value -> translation file voice.tsv / movies.tsv
@@ -88,7 +88,7 @@ def write_source(log=print) -> int:
                       encoding="utf-8", newline="\n")
     n_vox = sum(r[1] == "voice" for r in rows)
     log(f"subtitles: {n_vox} voice clips with words, {len(rows) - n_vox} movie cues -> "
-        f"{SOURCE.relative_to(config.REPO)}")
+        f"{SOURCE}")
     missing = [r[0] for r in rows if r[1] == "movie" and not r[3]]
     if missing:
         log(f"  {len(missing)} cues with no transcript (run `boku4 whisper --timed`?): {', '.join(missing[:5])}")
@@ -114,7 +114,6 @@ def extend(text: dict, group: dict, members: dict, order: list, day: dict) -> No
 # blends the cues whose time span holds the frame's pts into the frame (research/surfaces.md "Movies").
 # Our bytes only: our font's pixels and our English.
 
-BIN = config.BUILD / "subs" / "subs.bin"
 PTS = 90000                     # PSMF timestamps tick at 90 kHz
 SCREEN_W, SCREEN_H = 480, 272
 BOTTOM = 8                      # px between a speech cue's last row and the screen's lower edge
@@ -122,7 +121,7 @@ TOP = 8                         # lyric and sign cues sit at the top (fansub sty
 FILL = {"speech": (255, 255, 255), "lyric": (255, 236, 150)}   # lyrics: warm yellow, apart from speech
 # Movie table order (0x08AA6110, 11 records): mv01, mv03, mv02_1..5, then mv01 four more times.
 TABLE = ["mv01", "mv03", "mv02_1", "mv02_2", "mv02_3", "mv02_4", "mv02_5", "mv01", "mv01", "mv01", "mv01"]
-CUE_SIZE = 24                   # u32 start, u32 end, u16 x, y, w, h, u32 data, u32 palette (offsets from BIN start)
+CUE_SIZE = 24                   # u32 start, u32 end, u16 x, y, w, h, u32 data, u32 palette (offsets from the pack's start)
 LEVELS = 4                      # alpha and fill levels each: a pixel is one nibble (alpha * 4 + fill)
 
 
@@ -241,11 +240,10 @@ def pack(lang: str, log=print) -> bytes | None:
                                 data_at + len(blobs), pal_at["lyric" if cue.kind == "lyric" else "speech"])
             blobs += blob + bytes(-len(blob) % 4)
     out = table + b"".join(pal.values()) + recs + blobs
-    log(f"movie subtitles: {sum(len(v) for v in per.values())} cues, {len(out)} bytes -> {BIN.relative_to(config.REPO)}")
+    log(f"movie subtitles: {sum(len(v) for v in per.values())} cues, {len(out)} bytes")
     return out
 
 
-VOX_BIN = config.BUILD / "subs" / "vox.bin"
 VOX_REC = 16                    # u32 clip key, u32 length in microseconds, u32 cells offset, u16 x, u16 0
 VOX_Y = 216                     # top of the line's 16 px cells: above the minigames' bottom guides
 
@@ -323,24 +321,5 @@ def vox_pack(lang: str, log=print) -> bytes | None:
     head = 4 + VOX_REC * len(recs)
     out = struct.pack("<I", len(recs)) + b"".join(
         struct.pack("<IIIHH", k, us, head + off, x, 0) for k, us, off, x in recs) + texts
-    log(f"voice subtitles: {len(recs)} clips, {len(at)} lines, {len(out)} bytes -> {VOX_BIN.relative_to(config.REPO)}")
+    log(f"voice subtitles: {len(recs)} clips, {len(at)} lines, {len(out)} bytes")
     return out
-
-
-def write_bin(lang: str | None, log=print) -> int:
-    """Write build/subs/subs.bin (movies) and vox.bin (voice clips) for `lang` (None or nothing
-    translated: remove them). Returns the movie data's size."""
-    BIN.unlink(missing_ok=True)
-    VOX_BIN.unlink(missing_ok=True)
-    if not lang:
-        return 0
-    vox = vox_pack(lang, log)
-    if vox:
-        VOX_BIN.parent.mkdir(parents=True, exist_ok=True)
-        VOX_BIN.write_bytes(vox)
-    data = pack(lang, log)
-    if not data:
-        return 0
-    BIN.parent.mkdir(parents=True, exist_ok=True)
-    BIN.write_bytes(data)
-    return len(data)

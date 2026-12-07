@@ -22,7 +22,7 @@ from pathlib import Path
 
 from boku4 import config, ebtext, subtitles, systext, textcodec, vwf
 
-ROOT = config.REPO / "translation"
+ROOT = config.ASSETS / "translation"
 HEADER = "id\tspeaker\ttext"
 STATUSES = ("undrafted", "drafted", "reviewed", "checked", "rendered", "finalized")
 COMMENT_KINDS = ("NOTE", "UNSURE", "VOICE", "EFFECT", "JOKE", "DASH")
@@ -501,7 +501,7 @@ def split_overrides(rows: list[Row], ja: Japanese) -> tuple[dict[str, Row], dict
 def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
                     log=print) -> dict[str, str]:
     """{text id: notation} for every id a translated row covers (and, with fill="id", the rest)."""
-    rows = [r for r in load(lang) if r.text or r.speaker]
+    rows = [r for r in load(lang) if (r.text or r.speaker) and not subtitles.is_sub(r.id)]   # subtitles: the S14 overlay, not game text
     fills = [r for r in rows if r.id not in ja.group and r.id in systext.blank_slots()]   # empty children (D-030)
     for r in rows:
         if r.id not in ja.group and r not in fills:
@@ -551,7 +551,6 @@ def texts_for_build(lang: str, ja: Japanese, layout: Layout, fill: str = "none",
 
 # ---------------------------------------------------------------- name entry (D-007.3)
 
-NAME_SLOTS = config.REPO / "build" / "nameentry" / "slots.asm"   # included by asm/nameentry.asm
 NAME_PTRS, NAME_TABLE_END = 0x08AC0658, 0x08AB272C   # 200 pointers (key index -> UTF-8 slot); the slots end here
 _KEY_ROWS = (11, 12) + tuple(range(13, 49))
 
@@ -599,8 +598,9 @@ def name_slots(lang: str, charmap: dict[str, int]) -> list[bytes] | None:
     return slots
 
 
-def name_slots_asm(slots: list[bytes], ptrs: list[int]) -> str:
-    """armips source writing each key index's text where the game's pointer for that index points.
+def name_slot_writes(slots: list[bytes], ptrs: list[int]) -> list[tuple[int, bytes]]:
+    """(vaddr, bytes) writing each key index's text where the game's pointer for that index points
+    (translation data: boku4.tldata).
 
     Several indices share a slot (the blanks), so a shared slot must get the same text from all of them.
     A slot's room runs to the next slot (the last one to NAME_TABLE_END); text + NUL must fit."""
@@ -615,14 +615,15 @@ def name_slots_asm(slots: list[bytes], ptrs: list[int]) -> str:
         b = by_addr[a]
         if len(b) + 1 > room:
             raise ValueError(f"slot {a:08X}: {b!r} needs {len(b) + 1} bytes, room {room}")
-        out.append(f".org 0x{a:08X}\n    .byte " + ", ".join(f"0x{x:02X}" for x in b.ljust(room, b"\0")))
-    return "\n".join(out) + "\n"
+        out.append((a, b.ljust(room, b"\0")))
+    return out
 
 
-def name_ptrs() -> list[int]:
-    """The game's 200 key-index pointers, read from the decrypted EBOOT (work/eboot/base.elf)."""
+def name_ptrs(img=None) -> list[int]:
+    """The game's 200 key-index pointers, read from the decrypted EBOOT (`img`, a boku4.dis image;
+    default work/eboot/base.elf)."""
     import struct
 
     from boku4 import dis
-    mem, lo, _ = dis._image()
+    mem, lo, _ = img or dis._image()
     return list(struct.unpack_from("<200I", mem, NAME_PTRS - lo))

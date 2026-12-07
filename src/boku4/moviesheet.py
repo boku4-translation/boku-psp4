@@ -41,14 +41,13 @@ def _stepping(dbg: ppsspp.Debugger) -> bool:
 
 
 def _wait_break(dbg: ppsspp.Debugger, timeout: float, press: bool) -> bool:
-    t0, k = time.monotonic(), 0
+    t0 = time.monotonic()
     while time.monotonic() - t0 < timeout:
         time.sleep(0.25)
         if _stepping(dbg):
             return True
-        k += 1
-        if press and k % 10 == 0:
-            dbg.press("circle", 6)
+        if press:                     # tap through the title and new game (S15: was every 2.5 s)
+            dbg.tap("circle")
     return False
 
 
@@ -59,7 +58,6 @@ def capture(iso: Path, movie: str, out: Path, log=print, watch: bool = False) ->
     proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port())
     shots: list[tuple[int, float]] = []
     try:
-        time.sleep(2)
         dbg.call("cpu.breakpoint.add", address=PLAYER, enabled=True)
         if not _wait_break(dbg, 240, press=True):
             raise SystemExit(f"movie-sheets: the movie player was not reached ({movie})")

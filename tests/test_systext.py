@@ -99,7 +99,7 @@ def test_ebtext_lint_rejects_overlong_text_and_reordered_format_specifiers():
     assert E.check_row(yn, "", "Yes No", [1, 2, 3, 0, 4, 5]) != []
 
 
-def test_ebtext_asm_pads_to_the_next_string_so_no_japanese_tail_stays():
+def test_ebtext_pads_to_the_next_string_and_moved_strings_go_to_the_translation_area():
     # Catches: a shorter English string leaving the rest of the Japanese string after our NUL, and a budget
     # that ignores the NUL padding up to the next string's start.
     lo = 0x1000
@@ -109,7 +109,6 @@ def test_ebtext_asm_pads_to_the_next_string_so_no_japanese_tail_stays():
     it = E.Item("EBOT:001:000", lo, "utf8", 14)
     (addr, unit, data), = E.patches({it.id: it}, {it.id: "Ab{n}c"}, lambda t: [])
     assert (addr, unit, data) == (lo, "byte", b"Ab\nc" + bytes(11))
-    assert ".byte 0x41,0x62,0x0A,0x63" in E.asm_text([(addr, unit, data)])
     with pytest.raises(ValueError):
         E.patches({it.id: it}, {it.id: "x" * 15}, lambda t: [])
     # Catches: a moved string (the beetle names) written over the Japanese bytes instead of free space,
@@ -117,6 +116,12 @@ def test_ebtext_asm_pads_to_the_next_string_so_no_japanese_tail_stays():
     mv = E.Item("EBOT:001:001", lo, "utf8", 39, 0x2000)
     (pa, unit, data), = E.patches({mv.id: mv}, {mv.id: "Rhinoceros Beetle"}, lambda t: [])
     assert (pa, unit, data) == (0x2000, "moved", b"Rhinoceros Beetle\0")
-    asm = E.asm_text([(pa, unit, data)])
-    assert asm.index("ebtext_s0:") < asm.index("ebtext_end:") < asm.index(".org 0x00002000\n.word ebtext_s0")
-    assert ".org 0x00001000" not in asm
+    from boku4 import tldata
+
+    area = 0x3000
+    w = dict(tldata.writes(tldata.TlData(moved=[(pa, data)], vox=b"V" * 5), area, area + 0x40))
+    assert w[area + tldata.HEADER] == b"Rhinoceros Beetle\0" and w[0x2000] == (area + 8).to_bytes(4, "little")
+    assert w[area] == bytes(4) + (area + 28).to_bytes(4, "little") and lo not in w   # no movie pack; voice at +28
+    # Catches: translation data running past the free space into whatever follows it.
+    with pytest.raises(ValueError, match="overflow"):
+        tldata.writes(tldata.TlData(vox=b"V" * 0x40), area, area + 0x40)

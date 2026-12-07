@@ -71,25 +71,32 @@ def sha256_file(p: Path) -> str:
     return h.hexdigest()
 
 
-def patched_eboot(image: iso.IsoImage, log=print) -> bytes:
-    from boku4 import eboot
+def patched_eboot(image: iso.IsoImage, log=print, tl=None, record: dict | None = None) -> bytes:
+    """Our EBOOT: the code record (assembled with armips, or `record` as the patcher has it), then the
+    translation data `tl(base image) -> tldata.TlData` (None: none)."""
+    from boku4 import dis, eboot
 
-    tools = {"pspdecrypt": config.path("tools", "pspdecrypt"), "armips": config.path("tools", "armips")}
-    return eboot.build(image.read_file(image.find(eboot.EBOOT_PATH)), tools, config.REPO,
-                       config.WORK / "eboot", config.BUILD / "eboot.patch.json", log)
+    enc = image.read_file(image.find(eboot.EBOOT_PATH))
+    if record is None:
+        tools = {"pspdecrypt": config.path("tools", "pspdecrypt"), "armips": config.path("tools", "armips")}
+        base, code, record = eboot.build(enc, tools, config.REPO, config.WORK / "eboot",
+                                         config.BUILD / "eboot.patch.json", log)
+    else:
+        base, code = eboot.from_record(enc, config.path("tools", "pspdecrypt"), record, config.WORK / "eboot")
+    return eboot.apply_tl(code, record, tl(dis.image_of(base)) if tl else None)
 
 
 def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
           texts: dict[str, str] | None = None, with_font: bool = False, textures_lang: str | None = None,
-          log=print) -> str:
-    """Build `out_iso` from `src_iso`; returns its SHA-256."""
+          log=print, tl=None, record: dict | None = None) -> str:
+    """Build `out_iso` from `src_iso`; returns its SHA-256. `tl` and `record`: see `patched_eboot`."""
     t0 = time.monotonic()
     out_iso.parent.mkdir(parents=True, exist_ok=True)
     img_tmp = out_iso.with_suffix(".cdimg0.tmp")
     with iso.IsoImage.open(src_iso) as image:
         extra: dict[str, bytes] = {}
         if with_eboot:
-            extra["PSP_GAME/SYSDIR/EBOOT.BIN"] = patched_eboot(image, log)
+            extra["PSP_GAME/SYSDIR/EBOOT.BIN"] = patched_eboot(image, log, tl, record)
         index = dfi.DfiIndex(image.read_file(image.find(IDX_PATH)))
         img_base = image.find(IMG_PATH).lba * iso.SECTOR
 

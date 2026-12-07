@@ -95,33 +95,13 @@ def _build(args: argparse.Namespace) -> int:
         lang_texts = translation.texts_for_build(args.lang, translation.Japanese.load(),
                                                  translation.Layout.load(args.lang), fill=args.fill)
         texts = {**lang_texts, **(texts or {})}
-        from boku4 import ebtext, extract
+    tl = None
+    if args.lang:       # EBOOT strings, name slots, subtitle packs: written after the code record (boku4.tldata)
+        from boku4 import extract, tldata
 
-        from boku4 import subtitles
-
-        subtitles.write_bin(args.lang)
-        n_eb = ebtext.write_asm(texts, extract.codec().encode)
-        if n_eb:
-            print(f"EBOOT text: {n_eb} strings -> {ebtext.ASM}")
-        slots = translation.name_slots(args.lang, latinfont.load_charmap())
-        translation.NAME_SLOTS.unlink(missing_ok=True)
-        if slots is not None:
-            translation.NAME_SLOTS.parent.mkdir(parents=True, exist_ok=True)
-            translation.NAME_SLOTS.write_text(translation.name_slots_asm(slots, translation.name_ptrs()),
-                                              encoding="utf-8", newline="\n")
-            print("name entry: save-title slots from the NENT key rows")
-    elif args.eboot:
-        from boku4 import translation
-
-        from boku4 import ebtext
-
-        translation.NAME_SLOTS.unlink(missing_ok=True)      # a build without a language keeps the game's table
-        ebtext.ASM.unlink(missing_ok=True)                  # and the game's EBOOT strings
-        from boku4 import subtitles
-
-        subtitles.write_bin(None)                           # and no movie subtitles
+        tl = lambda img: tldata.make(args.lang, texts, extract.codec().encode, img)   # noqa: E731
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
-                         with_font=args.font, textures_lang=args.lang)
+                         with_font=args.font, textures_lang=args.lang, tl=tl)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
@@ -231,7 +211,7 @@ def _smoke(args: argparse.Namespace) -> int:
 
     iso = Path(args.iso) if args.iso else config.iso()
     return smoke.run(iso, Path(args.out), args.timeout, args.verbose,
-                     Path(args.save_state) if args.save_state else None, args.advance)
+                     Path(args.save_state) if args.save_state else None, args.advance, args.fresh)
 
 
 def _vwf_check(args: argparse.Namespace) -> int:
@@ -396,7 +376,9 @@ def build_parser() -> argparse.ArgumentParser:
     sm.add_argument("--advance", type=int, default=0,
                     help="then press on through N more strings, capturing each (<out>-N.png/.txt)")
     sm.add_argument("--save-state", help="also save a PPSSPP savestate at the dialogue to this path")
-    sm.add_argument("-v", "--verbose", action="store_true", help="log the message pointer every 0.5 s")
+    sm.add_argument("--fresh", action="store_true",
+                    help="play the new-game path even when this build's first-dialogue state is cached")
+    sm.add_argument("-v", "--verbose", action="store_true", help="log the message object every 3 s")
     sm.set_defaults(func=_smoke)
 
     vc = sub.add_parser("vwf-check", help="calibration gate: font/calibration.txt in PPSSPP vs the vwf mirror, pixel for pixel")

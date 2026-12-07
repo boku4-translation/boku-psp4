@@ -21,7 +21,7 @@ CELL = 16
 PER_ROW = 32
 PER_PAGE = PER_ROW * PER_ROW
 FONT_PATH = Path("cdimg/font/def_font.bin")
-TABLE = config.REPO / "translation" / "glyphs.tsv"
+TABLE = config.ASSETS / "translation" / "glyphs.tsv"
 
 
 def load_table(path: Path = TABLE) -> dict[int, tuple[str, str]]:

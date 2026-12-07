@@ -6,14 +6,12 @@
 ; ABGR, 512 px a row) as a texture. We hook that success path: before the game draws the frame,
 ; subs_draw blends every cue whose [start, end) holds displaypts (90 kHz) into the buffer.
 ; The movie is the player index in 0x08ADE3B4 (MovieProc; the table at 0x08AA6110 has 11 records).
-; Cue data: build/subs/subs.bin from `build --lang` (subtitles.pack): 11 x (u32 first cue, u32
-; count), two 16-entry palettes, 24-byte cue records, then RLE pixel streams (format in
-; src/boku4/subtitles.py `rle`). A build without the file leaves the player alone.
+; Cue data: the movie pack (subtitles.pack), found through the tl_area header (docs/payload-format.md):
+; 11 x (u32 first cue, u32 count), two 16-entry palettes, 24-byte cue records, then RLE pixel streams
+; (format in src/boku4/subtitles.py `rle`). With no pack (header word 0) the player is left alone.
 ; The buffer is the decoder's: each new frame overwrites it, so a frame is drawn on once (the pts
 ; of the last frame drawn is kept, so a repeated GetVideoData of the same frame is skipped).
 ; Research: research/surfaces.md "Movies".
-
-.if fileexists("build/subs/subs.bin")
 
 SUBS_HOOK       equ 0x089283E8   ; lw v1, 0(s0) / lw v0, 0x28(v1) on GetVideoData success
 SUBS_MOVIE_IDX  equ 0x08ADE3B4   ; MovieProc's movie index (record of the table 0x08AA6110)
@@ -48,7 +46,10 @@ subs_draw:
     sw      s4, 4(t1)
     lui     t1, 0x4000
     or      s4, s4, t1              ; uncached
-    la      s7, subs_data
+    la      s7, tl_area
+    lw      s7, 0(s7)               ; the movie pack (tl_area header word 0; 0 = none)
+    beqz    s7, @@out
+    nop
     sll     t0, t0, 3
     addu    t0, s7, t0
     lw      s1, 0(t0)
@@ -162,9 +163,6 @@ subs_blit:
 .align 4
 subs_last:
     .word 0xFFFFFFFF, 0
-subs_data:
-    .incbin "build/subs/subs.bin"
-.align 4
 subs_end:
 
 .org SUBS_HOOK
@@ -172,4 +170,3 @@ subs_end:
     nop
 
 .org subs_end
-.endif

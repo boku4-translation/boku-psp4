@@ -7,10 +7,14 @@ import tomllib
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-LOCAL_TOML = REPO / "local.toml"
-DISC = REPO / "disc"
-WORK = REPO / "work"
-BUILD = REPO / "build"
+# The patcher (boku4.patcher) runs the build in a temporary workspace: BOKU4_HOME holds its disc/, work/,
+# build/ and local.toml; BOKU4_ASSETS holds our data (translation/, font/, textures/) from the payload.
+HOME = Path(os.environ["BOKU4_HOME"]) if os.environ.get("BOKU4_HOME") else REPO
+ASSETS = Path(os.environ["BOKU4_ASSETS"]) if os.environ.get("BOKU4_ASSETS") else REPO
+LOCAL_TOML = HOME / "local.toml"
+DISC = HOME / "disc"
+WORK = HOME / "work"
+BUILD = HOME / "build"
 
 
 class ConfigError(RuntimeError):

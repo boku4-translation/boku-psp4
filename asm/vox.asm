@@ -6,15 +6,13 @@
 ; when >= 2); the library's bank objects are 0x1A8 bytes from *0x08ADECAC (valid when +0x0C bit 0
 ; is set), with the NAME chunk at +0x3C (entries of u32 type << 16 | index, u32 name pointer from
 ; +8, offset from the bank file at +0x14), its count at +0x40. We find the name of the played index, turn `DDDDDD_NN` into
-; DDDDDD * 100 + NN and look it up in our table (build/subs/vox.bin from `build --lang`,
-; subtitles.vox_pack); a hit becomes the current line with the clip's length and the start time.
+; DDDDDD * 100 + NN and look it up in our table (the voice pack, `subtitles.vox_pack`,
+; found through the tl_area header: docs/payload-format.md); a hit becomes the current line with the clip's length and the start time.
 ; Draw: the text task's frame loop (0x088E78F0) draws the text layers through 0x088E5454 once a
 ; frame; we hook that call and first add the current line through the game's line draw 0x088E6904
 ; (the menus' horizontal text: our VWF and the outlined look), centred, until the clip's length
 ; has passed. One line at a time: a newer clip replaces it.
 ; Research: research/surfaces.md "Voice" ("Play paths").
-
-.if fileexists("build/subs/vox.bin")
 
 ; VOX_PLAY: addiu sp, sp, -0x20 / sll v0, t0, 2
 VOX_PLAY        equ 0x08907894
@@ -113,7 +111,10 @@ vox_find:
     lbu     t2, 0(t7)
     bnez    t2, @@out                ; longer than 9
     nop
-    la      t3, vox_data
+    la      t3, tl_area
+    lw      t3, 4(t3)                ; the voice pack (tl_area header word 1; 0 = none)
+    beqz    t3, @@out
+    nop
     lw      t4, 0(t3)                ; count
     addiu   t5, t3, 4
 @@look:
@@ -165,7 +166,8 @@ voxs_frame:
     beqz    a0, @@done
     nop
     li      a1, VOX_LAYER
-    la      a2, vox_data
+    la      a2, tl_area
+    lw      a2, 4(a2)
     lw      t0, 8(s0)
     addu    a2, a2, t0
     move    a3, zero
@@ -200,9 +202,6 @@ voxs_frame:
 .align 4
 vox_cur:
     .word 0, 0                       ; current record, start time (us)
-vox_data:
-    .incbin "build/subs/vox.bin"
-.align 4
 vox_end:
 
 .org VOX_PLAY
@@ -213,4 +212,3 @@ vox_end:
     jal     voxs_frame
 
 .org vox_end
-.endif

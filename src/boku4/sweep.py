@@ -75,7 +75,7 @@ def sweep_day(exe: Path, proc, dbg, iso: Path, day: int, out: Path, log=print) -
         log(f"day {day}: no dialogue reached")
         (out / f"day{day:02d}-none.png").write_bytes(ppsspp.capture_window(proc.pid).png())
         return False
-    time.sleep(2.5)                 # let the text finish typing
+    smoke.wait_typed(dbg, 2.5)      # let the text finish typing
     (out / f"day{day:02d}.png").write_bytes(ppsspp.capture_window(proc.pid).png())
     try:
         text = ascii(smoke._decode(dbg, ptr)[:70])
@@ -142,7 +142,6 @@ def run(iso: Path | None, days_spec: str | None, out: Path | None, log=print) ->
         try:
             proc, dbg = ppsspp.launch(exe, iso.resolve(), config.debugger_port(),
                                       state=states.day_path(d, iso))
-            time.sleep(3)
             (hit if sweep_day(exe, proc, dbg, iso, d, out, log) else miss).append(d)
         except Exception as e:
             log(f"day {d}: error {type(e).__name__} {e}")

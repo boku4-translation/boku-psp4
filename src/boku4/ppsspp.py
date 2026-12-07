@@ -103,6 +103,22 @@ class WebSocket:
         self.sock.close()
 
 
+def wait_until(pred, timeout: float, every: float = 0.1, between=None):
+    """Poll `pred()` until it returns something truthy; that value, or None after `timeout` seconds.
+    `between()` runs after each miss (for example a button tap). Replaces fixed sleeps: the harness
+    goes on as soon as RAM shows the state it waits for (S15 harness speed-up)."""
+    end = time.monotonic() + timeout
+    while True:
+        got = pred()
+        if got:
+            return got
+        if time.monotonic() >= end:
+            return None
+        if between is not None:
+            between()
+        time.sleep(every)
+
+
 class Debugger:
     def __init__(self, port: int = DEFAULT_PORT, host: str = "127.0.0.1", timeout: float = 10.0):
         self.ws = WebSocket(host, port, "/debugger", timeout)
@@ -151,6 +167,11 @@ class Debugger:
     def press(self, button: str, frames: int = 4) -> None:
         """Press and release one button; the press lasts `frames` frames."""
         self.call("input.buttons.press", button=button, duration=frames)
+
+    def tap(self, button: str, frames: int = 2) -> None:
+        """Press one button without waiting for the reply (fast menu mashing; `press` waits for
+        the press to end). The reply is skipped by the next `call`."""
+        self.send("input.buttons.press", button=button, duration=frames)
 
     def hold(self, buttons: dict[str, bool]) -> None:
         self.call("input.buttons.send", buttons=buttons)
@@ -334,7 +355,9 @@ def write_harness_ini(path: Path, port: int, backend: str = "3 (VULKAN)",
         "RemoteDebuggerLocal = True\n"
         f"RemoteISOPort = {port}\n"
         "CheckForNewVersion = False\n"
-        "FirstRun = False\n" + gen +
+        "FirstRun = False\n"
+        "NotificationPos = -1\n"      # no "State loaded" notice in captures (S15: loads now take 0.1 s, not 3)
+        + gen +
         "[Graphics]\n"
         f"GraphicsBackend = {backend}\n" + extra,
         encoding="utf-8",

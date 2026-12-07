@@ -56,3 +56,15 @@ def test_key_mappings_join_the_existing_section_when_controls_ini_has_a_bom(tmp_
     ppsspp.ensure_state_keys(c, {"Screenshot": "1-140"})
     lines = c.read_text(encoding="utf-8-sig").splitlines()
     assert lines.count("[ControlMapping]") == 1 and "Circle = 1-52" in lines and "Screenshot = 1-140" in lines
+
+
+def test_wait_until_gives_up_at_its_timeout_and_runs_between_on_each_miss():
+    # Catches: a harness wait that never ends (no timeout) or that skips the tap between polls,
+    # which would leave the new-game path stuck on the title screen.
+    from boku4 import ppsspp
+
+    taps = []
+    assert ppsspp.wait_until(lambda: None, 0.2, 0.05, lambda: taps.append(1)) is None
+    assert 2 <= len(taps) <= 6
+    n = iter([0, 0, 7])
+    assert ppsspp.wait_until(lambda: next(n), 1.0, 0.01) == 7

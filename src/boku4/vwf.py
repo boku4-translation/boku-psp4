@@ -21,8 +21,8 @@ from boku4 import config
 
 END, NEWLINE, PAGE = 0x8000, 0x8001, 0x8002
 COLOUR_ON, COLOUR_OFF = 0x8008, 0x8009
-WIDTHS = config.REPO / "build" / "font" / "widths.bin"
-LAYOUT = config.REPO / "translation" / "layout.toml"
+WIDTHS = config.BUILD / "font" / "widths.bin"
+LAYOUT = config.ASSETS / "translation" / "layout.toml"
 
 
 @dataclass(frozen=True)

@@ -27,8 +27,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 from boku4 import config, tim2
 from boku4 import containers as C
 
-ROOT = config.REPO / "textures"
-FONTS = config.REPO / "font" / "overlay"
+ROOT = config.ASSETS / "textures"
+FONTS = config.ASSETS / "font" / "overlay"
 OUT = config.WORK / "textures"
 SS = 8                    # supersampling of the text layer
 MODES = ("overlay", "replace", "skip")

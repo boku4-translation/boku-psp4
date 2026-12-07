@@ -9,15 +9,21 @@ What the test harness can do and the game facts it relies on. Code: `src/boku4/p
 | Buttons | `input.buttons.press` {button, duration in frames}, `input.buttons.send` {buttons: {name: bool}} | Names: cross circle square triangle up down left right start select ltrigger rtrigger |
 | Walking | `input.analog.send` {x, y, stick: "left"} (`Debugger.analog`) | The field walks with the **stick only**; the d-pad just turns Boku (S07) |
 | Savestate save | **No WebSocket event.** Post WM_COMMAND for the menu item File > Save state (id 40034 in 1.20.4, looked up by its text) to the main window, wait for `memstick/PSP/PPSSPP_STATE/UCJS10095_1.02_0.ppst`, copy it. The old F2 hotkey stopped working when PPSSPP rewrote `controls.ini` without the Save State mapping (S07); `launch` now puts F2/F4 back, and the menu command needs neither focus nor a key map | `ppsspp.save_state`. Windows only, and the window must exist (not minimized) |
-| Savestate load | Command line `--state=<path>` at launch; in a running emulator copy the file into slot 0 and post File > Load state (40035) | `ppsspp.launch(..., state=)`, `states.load_state`. The game is at the saved point about 0.5 s after the debugger connects |
+| Savestate load | Command line `--state=<path>` at launch; in a running emulator copy the file into slot 0 and post File > Load state (40035) | `ppsspp.launch(..., state=)`, `states.load_state`. A load lands about 0.1 s after the post: `load_state` writes a marker to `0x08800000` (user RAM below the EBOOT, zero in every state) and waits until the state's RAM replaces it (S15) |
 | Screenshot | Win32 PrintWindow of the client area | `gpu.buffer.screenshot` fails while paused (S01) |
 
 Savestates hold game memory, so they live in `work/states/` only.
 
 ## Path to the first dialogue (new game)
-- Circle every 2.5 s goes through the title, "new game", name entry (the default name is accepted as typed) and the confirm box.
-- From the 13th press on, alternate START and circle: START skips the opening movie, which circle does not.
-- The first field scene (bus stop) opens with a dialogue at about 55 s from launch.
+- Circle goes through the title, "new game", name entry (the default name is accepted as typed) and the confirm box; START skips the opening movie, which circle does not.
+- S15: `smoke.to_first_dialogue` taps (`Debugger.tap`, no wait for the reply) circle every 0.15 s and START every sixth tap, polling RAM between taps (`ppsspp.wait_until`). The first dialogue is up 13 s after the debugger connects (it was 45 s with a press every 2.5 s and START only after 30 s).
+- New-game cache: the first run on a build saves `work/states/newgame/<ISO sha256>.ppst` at the first dialogue; `smoke`, `states --base` and probes start from it on that build (`smoke.launch_at_dialogue`, `smoke --fresh` plays the path). The key is the ISO's hash because a state holds that build's code and text.
+- The opening, tapping circle every 0.2 s from the first dialogue, ends with free control in Boku's room after about 109 s; its longest gap with no dialogue is about 11 s, so `states` takes 15 s without text (after at least 90 s) as the end.
+
+## Speed (S15)
+- **No unthrottle.** PPSSPP 1.20.4 has no debugger event or menu item for the speed limit; its hotkeys (`Fast-forward`, `SpeedToggle`, `Alt speed 1` with `FrameRate = 0`) read the keyboard through Raw Input, so keys posted to the window (WM_KEYDOWN, Post or Send) do nothing (vblanks stay at 60/s in `gpu.stats.get`). Real keystrokes (SendInput) would need the window in the foreground, so the harness does not use them.
+- `NotificationPos = -1` in the harness ini hides PPSSPP's notices ("State loaded" showed in captures once loads stopped waiting 3 s).
+- Measured on `build/boku4-en.iso`: `smoke` 48 s before, 22 s on a fresh build (13 s path plus hashing the ISO and saving the cache), 11 s with the cache and two extra strings. `states --base` (all 31 days) 530 s. A `sweep` day is mostly walking until someone talks (44 s for day 2), so it barely changed.
 
 ## Dialogue detection (RAM)
 - `0x08ADC584` (static global in EBOOT bss, vaddr) points to the message object.

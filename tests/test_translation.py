@@ -195,8 +195,8 @@ def test_key_rows_keep_the_japanese_gaps_and_the_save_title_slots_count_ten_per_
     assert slot[20:30] == [c.encode() for c in rows[13] + rows[14]]          # line 1: left then right block
     assert slot[50:60] == [c.encode() for c in rows[19]] + [b"K", b"L", b"M", b"", b""]   # gaps drop, blanks at the end
     # the game reads index n through its own pointer (blanks share a slot), not at table + 4n
-    asm = translation.name_slots_asm([b"A", b"", b""], [0x08AB2434, 0x08AB2438, 0x08AB2438])
-    assert ".org 0x08AB2434\n    .byte 0x41, 0x00, 0x00, 0x00" in asm and asm.count(".org") == 2
+    writes = translation.name_slot_writes([b"A", b"", b""], [0x08AB2434, 0x08AB2438, 0x08AB2438])
+    assert writes[0] == (0x08AB2434, b"A\0\0\0") and len(writes) == 2
 
 
 def test_override_in_an_earlier_file_does_not_take_the_shared_group():

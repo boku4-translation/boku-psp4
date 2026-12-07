@@ -65,7 +65,7 @@ def test_patch_record_holds_only_changed_words_and_copy_ops():
     patched[0x100:0x108] = base[0x40:0x48]             # displaced code, copied
     patched[0x108:0x10C] = b"\x33\x33\x33\x33"
     copies = [eboot.Copy(hs + 0x100, hs + 0x40, 8)]
-    rec = eboot.make_record(base, bytes(patched), copies, layout)
+    rec = eboot.make_record(base, bytes(patched), copies, layout, layout.free_end)
 
     assert eboot.apply_record(base, rec) == bytes(patched)
     data_ops = [o for o in rec["ops"] if "data" in o]
