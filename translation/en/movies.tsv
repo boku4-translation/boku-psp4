@@ -55,7 +55,7 @@ MOV:mv01:48	Credit	Music: Akiko Ukai (Hanon)
 # NOTE the company is written in katakana (hanon); a Latin spelling is not shown
 MOV:mv01:49	Credit	Sound: Noburo Masuda (SCE)
 # NOTE reading of Noburo Masuda as MobyGames credits it (we had read Nobuo Masuda)
-# UNSURE Noburo is not a usual Japanese given name: likely a MobyGames typo for Nobuo (our first reading) or Noboru; check the kanji on the card (S17 REV)
+# NOTE S17: the card's given name is nobu + rou, read Noburou, so MobyGames' Noburo is right (Nobuo would be written with a different second kanji)
 MOV:mv01:50	Credit	Program (1/2): Tetsuo Tsuboi, Akihisa Amano (AQURIA)
 # NOTE the card shows AQURIA above the four names; split for length
 MOV:mv01:51	Credit	Program (2/2): Yasuyuki Ozaki, Masahiro Tanaka (AQURIA)
@@ -310,7 +310,7 @@ MOV:mv03:169	Credit	Recording Studio: Exa International Co., Ltd.
 MOV:mv03:170	Credit	Lead Sound Designer: Noburo Masuda
 # NOTE under the section heading "Sound Production", which has no names of its own
 # NOTE reading of Noburo Masuda as MobyGames credits it (we had read Nobuo Masuda)
-# UNSURE Noburo is not a usual Japanese given name: likely a MobyGames typo for Nobuo (our first reading) or Noboru; check the kanji on the card (S17 REV)
+# NOTE S17: the card's given name is nobu + rou, read Noburou, so MobyGames' Noburo is right (Nobuo would be written with a different second kanji)
 MOV:mv03:171	Credit	Sound Designers (1/2): Makoto Yamaguchi, Tsutomu Fuzawa
 # NOTE reading of Tsutomu Fuzawa as MobyGames credits it (we had read Tsutomu Nunozawa)
 MOV:mv03:172	Credit	Sound Designers (2/2): Tomohiro Imura, Masahiro Fuji
