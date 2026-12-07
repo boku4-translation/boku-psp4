@@ -24,6 +24,6 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | T3 | M3 | Test trim | todo |
 | S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | done (parts 1-9: decode, Whisper, subtitle rows, movie overlay, voice clip subtitles, per-second movie sheets, owner watch D-040; the bug-sumo bout check is carried to S17) |
 | S15 | M5 Patcher | Patcher core, payload audit (starts with the harness speed-up, owner ruling 2026-12-03); also the movie credit captions (D-041) and the payload legal review (D-042) | done |
-| S16 | M5 | GUI, packaging, release candidate; romaji quotes out of the translator comments (D-042.2); owner review page for the credit readings; README on getting pspdecrypt (D-042.1) | todo |
+| S16 | M5 | GUI, packaging, release candidate; romaji quotes out of the translator comments (D-042.2); README on getting pspdecrypt (D-042.1) | todo |
 | T4 | M5 | Test trim | todo |
 | S17 | M6 QA | Final QA, legal audit, sign-off. Claude reaches the unseen screens (D-028.5) and a bug-sumo bout with a VOX subtitle (carried from S14) in the emulator, each time-boxed with offline evidence as the fallback; the owner reviews screenshots only, no play-through | todo |

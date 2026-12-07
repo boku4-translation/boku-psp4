@@ -47,46 +47,31 @@ MOV:mv01:42	Credit	Planning & Production: Millennium Kitchen
 MOV:mv01:43	Credit	Character Design: Mineko Ueda
 MOV:mv01:44	Credit	Art: Kazuo Ogura (KUSANAGI)
 # NOTE hard cut between the character design card and this card at 82 s; the cues touch but do not overlap
-# UNSURE reading of Ogura Kazuo
 MOV:mv01:45	Credit	Settings: Asako Kumura, Mitsuhiro Kumamoto
-# UNSURE reading of Kumura Asako
-# UNSURE reading of Kumamoto Mitsuhiro
 MOV:mv01:46	Credit	Character Modeling: Tetsutaro Kurosawa
-# UNSURE reading of Kurosawa Tetsutarou
-MOV:mv01:47	Credit	3D Graphics: Yuichi Yamamoto, Yohei Morishita
-# UNSURE reading of Yamamoto Yuuichi
-# UNSURE reading of Morishita Youhei
+MOV:mv01:47	Credit	3D Graphics: Hirokazu Yamamoto, Yohei Morishita
+# NOTE reading of Hirokazu Yamamoto as MobyGames credits it (we had read Yuichi Yamamoto)
 MOV:mv01:48	Credit	Music: Akiko Ukai (Hanon)
 # NOTE the company is written in katakana (hanon); a Latin spelling is not shown
-# UNSURE reading of Ukai Akiko
-MOV:mv01:49	Credit	Sound: Nobuo Masuda (SCE)
-# UNSURE reading of Masuda Nobuo
+MOV:mv01:49	Credit	Sound: Noburo Masuda (SCE)
+# NOTE reading of Noburo Masuda as MobyGames credits it (we had read Nobuo Masuda)
 MOV:mv01:50	Credit	Program (1/2): Tetsuo Tsuboi, Akihisa Amano (AQURIA)
 # NOTE the card shows AQURIA above the four names; split for length
-# UNSURE reading of Tsuboi Tetsuo
-# UNSURE reading of Amano Akihisa
 MOV:mv01:51	Credit	Program (2/2): Yasuyuki Ozaki, Masahiro Tanaka (AQURIA)
-# UNSURE reading of Ozaki Yasuyuki
-# UNSURE reading of Tanaka Masahiro
 MOV:mv01:52	Credit	Event Script: Takeshi Kimura (AQURIA)
-# UNSURE reading of Kimura Takeshi
-MOV:mv01:53	Credit	Movie: Jin Shimamori, Tsutomu Rikukawa (Dynamo Pictures)
-# UNSURE reading of Shimamori Jin
-# UNSURE reading of Rikukawa Tsutomu
+MOV:mv01:53	Credit	Movie: Hitoshi Shimamori, Rei Rikukawa (Dynamo Pictures)
+# NOTE reading of Hitoshi Shimamori as MobyGames credits it (we had read Jin Shimamori)
+# NOTE reading of Rei Rikukawa as MobyGames credits it (we had read Tsutomu Rikukawa)
 MOV:mv01:54	Credit	Underwater Graphics: AQURIA
 # NOTE the card shows AQURIA above the four names: the company on its own line, the names split in two for length
 MOV:mv01:55	Credit	Underwater Graphics (1/2): Naoko Matsuda, Etsuko Kachi
-# UNSURE reading of Matsuda Naoko
-# UNSURE reading of Kachi Etsuko
 MOV:mv01:56	Credit	Underwater Graphics (2/2): Hiroshi Yoshida, Mikako Uchida
-# UNSURE reading of Yoshida Hiroshi
-# UNSURE reading of Uchida Mikako
 MOV:mv01:57	Credit	Boku: Akiko Yajima
 # NOTE the card is headed "koe no shutsuen" (voice cast); one cue per character, character names as in the glossary
 MOV:mv01:58	Credit	Taiyo: Mayumi Tanaka
 MOV:mv01:59	Credit	Kimiko: Yoko Honda
 MOV:mv01:60	Credit	Manga Big Sis: Mitsuki Tanimura
-MOV:mv01:61	Credit	Sayuri Hashimoto: Chise Harada
+MOV:mv01:61	Credit	Sayuri Hashimoto: Tomoyo Harada
 # NOTE the credit gives her full name (Hashimoto Sayuri), so the caption keeps both
 MOV:mv01:62	Credit	Seventy-Five: Dankan
 # NOTE the credit reads "75-gou" (No. 75), the skipper's name in the glossary
@@ -99,7 +84,6 @@ MOV:mv01:65	Credit	Production & Copyright: Sony Computer Entertainment Inc.
 MOV:mv01:66	Credit	Game Design: Kaz Ayabe
 # NOTE the card stays up to the end of the movie (last shot 203 s)
 MOV:mv01:67	Credit	Sub Game Design: Akihiko Sato
-# UNSURE reading of Satou Akihiko
 MOV:mv03:00	Sign	Shiomachi Pier bus stop, for Ogo Station
 # NOTE sign caption (D-040.1): the bus stop sign in the establishing shot reads Nakaseto Chuo Bus / Shiomachi Pier / for Ogo Station (timetable below); names as in the glossary
 # UNSURE the Ogo reading (glossary)
@@ -176,7 +160,6 @@ MOV:mv03:65	Credit	Aunt: Mika Doi
 MOV:mv03:66	Credit	Taiyo: Mayumi Tanaka
 MOV:mv03:67	Credit	Manga Big Sis: Mitsuki Tanimura
 MOV:mv03:68	Credit	Grandma: Yoshie Yamamoto
-# UNSURE reading of Yamamoto Yoshie
 MOV:mv03:69	Credit	Kimiko: Yoko Honda
 MOV:mv03:70	Credit	Pettan: Hiroki Shimowada
 MOV:mv03:71	Credit	Junior: Kiyomi Asai
@@ -196,12 +179,11 @@ MOV:mv03:79	Credit	Postal Beard: Masaki Terasoma
 MOV:mv03:80	Credit	Mayumi: Tsurumatsu Matsukuma
 MOV:mv03:81	Credit	Mr. Yoshida: Shigeru Chiba
 # NOTE the credit reads "Yoshida Shouten", his label in the game
-MOV:mv03:82	Credit	Sayuri: Chise Harada
+MOV:mv03:82	Credit	Sayuri: Tomoyo Harada
 MOV:mv03:83	Credit	Seventy-Five: Dankan
 # NOTE the credit reads "75-gou"
 MOV:mv03:84	Credit	Radio Voices (1/3): Akira Kawashima (Kirin), Maiko Sadahira
 # NOTE "rajio onsei (a-i-u-e-o order)": the names are listed in Japanese syllabary order; Kirin is his comedy duo
-# UNSURE reading of Sadahira Maiko
 MOV:mv03:85	Credit	Radio Voices (2/3): Sahel Rosa, Sanbyoshi
 # NOTE Sanbyoshi is a comedy trio
 MOV:mv03:86	Credit	Radio Voices (3/3): BB Goro, Erina Matsui
@@ -209,149 +191,97 @@ MOV:mv03:87	Credit	Narration: Yuya Uchida
 MOV:mv03:88	Credit	Characters: Millennium Kitchen
 # NOTE section heading "kyarakutaa" with the company under it
 MOV:mv03:89	Credit	Character Modeling & Animation (1/3): Tetsutaro Kurosawa
-# UNSURE reading of Kurosawa Tetsutarou
-MOV:mv03:90	Credit	Character Modeling & Animation (2/3): Yuichi Yamamoto
-# UNSURE reading of Yamamoto Yuuichi
-MOV:mv03:91	Credit	Character Modeling & Animation (3/3): Yohei Morishita, Emi Nakagami
-# UNSURE reading of Morishita Youhei
-# UNSURE reading of Nakagami Emi
+MOV:mv03:90	Credit	Character Modeling & Animation (2/3): Hirokazu Yamamoto
+# NOTE reading of Hirokazu Yamamoto as MobyGames credits it (we had read Yuichi Yamamoto)
+MOV:mv03:91	Credit	Character Modeling & Animation (3/3): Yohei Morishita, Megumi Nakagami
+# NOTE reading of Megumi Nakagami as MobyGames credits it (we had read Emi Nakagami)
 MOV:mv03:92	Credit	Modeling Support: Miki Asaga
-# UNSURE reading of Asaga Miki
 MOV:mv03:93	Credit	Background Art: KUSANAGI
 # NOTE section heading "haikei bijutsu"; the studio is written Kusanagi in kanji with KUSANAGI after it
 MOV:mv03:94	Credit	Art Director: Kazuo Ogura (KUSANAGI)
-# UNSURE reading of Ogura Kazuo
 MOV:mv03:95	Credit	Art Settings: Asako Kumura, Nobuhito Sue (KUSANAGI)
-# UNSURE reading of Kumura Asako
-# UNSURE reading of Sue Nobuhito
 MOV:mv03:96	Credit	Layout & Key Drawings: Kaz Ayabe
 # NOTE "reiauto / genga"
 MOV:mv03:97	Credit	Background Coloring: KUSANAGI, Saho Yamane, Kazuo Ogura
-# UNSURE reading of Yamane Saho
-# UNSURE reading of Ogura Kazuo
-MOV:mv03:98	Credit	Background Support (1/2): Sadahiko Tanaka, Yasutaka Kondo
-# UNSURE reading of Tanaka Sadahiko
-# UNSURE reading of Kondou Yasutaka
+MOV:mv03:98	Credit	Background Support (1/2): Sadahiko Tanaka, Yasuhiro Kondo
+# NOTE reading of Yasuhiro Kondo as MobyGames credits it (we had read Yasutaka Kondo)
 MOV:mv03:99	Credit	Background Support (2/2): Kazuyuki Hashimoto
-# UNSURE reading of Hashimoto Kazuyuki
 MOV:mv03:100	Credit	Background Scanning: Hiroaki Hirata (KUSANAGI)
-# UNSURE reading of Hirata Hiroaki
 MOV:mv03:101	Credit	Background Production Management: Yoji Nakaza (KUSANAGI)
-# UNSURE reading of Nakaza Youji
 MOV:mv03:102	Credit	Background Digital Process: Millennium Kitchen
 MOV:mv03:103	Credit	2D Paint & Edit: Yoshinori Bando, Shunsuke Honma, Keiko Suganuma
-# UNSURE reading of Bandou Yoshinori
-# UNSURE reading of Honma Shunsuke
-# UNSURE reading of Suganuma Keiko
 MOV:mv03:104	Credit	System Graphics: Asako Kumura, Millennium Kitchen
-# UNSURE reading of Kumura Asako
 MOV:mv03:105	Credit	Picture Diary Graphics & Rubber-Monster Design: Mitsuhiro Kumamoto
 # NOTE "enikki gurafikku & monsutaa keshigomu dezain"; Rubber-Monster as in the glossary (mon-keshi)
-# UNSURE reading of Kumamoto Mitsuhiro
 MOV:mv03:106	Credit	Sub Screens: Miki Asaga
 # NOTE "sabu gamen"
-# UNSURE reading of Asaga Miki
 MOV:mv03:107	Credit	Program: AQURIA
 # NOTE section heading "puroguramu" with the company under it
 MOV:mv03:108	Credit	Technical Director: Tetsuo Tsuboi
-# UNSURE reading of Tsuboi Tetsuo
 MOV:mv03:109	Credit	Programmers (1/2): Akihisa Amano, Yasuyuki Ozaki, Masahiro Tanaka
-# UNSURE reading of Amano Akihisa
-# UNSURE reading of Ozaki Yasuyuki
-# UNSURE reading of Tanaka Masahiro
-MOV:mv03:110	Credit	Programmers (2/2): Nagamasa Aoyama, Hirotaka Oshima, Norio Makinoshima
-# UNSURE reading of Aoyama Nagamasa
-# UNSURE reading of Ooshima Hirotaka
-# UNSURE reading of Makinoshima Norio
-MOV:mv03:111	Credit	Production Management: Mitsunori Takahashi
-# UNSURE reading of Takahashi Mitsunori
+MOV:mv03:110	Credit	Programmers (2/2): Eisho Aoyama, Hirotaka Oshima, Norio Makinoshima
+# NOTE reading of Eisho Aoyama as MobyGames credits it (we had read Nagamasa Aoyama)
+MOV:mv03:111	Credit	Production Management: Koki Takahashi
+# NOTE reading of Koki Takahashi as MobyGames credits it (we had read Mitsunori Takahashi)
 MOV:mv03:112	Credit	Underwater 3D Modeling: AQURIA
 # NOTE section heading with the company under it
 MOV:mv03:113	Credit	Underwater 3D Modeling (1/3): Naoko Matsuda, Etsuko Kachi
-# UNSURE reading of Matsuda Naoko
-# UNSURE reading of Kachi Etsuko
 MOV:mv03:114	Credit	Underwater 3D Modeling (2/3): Hiroshi Yoshida, Mikako Uchida
-# UNSURE reading of Yoshida Hiroshi
-# UNSURE reading of Uchida Mikako
 MOV:mv03:115	Credit	Underwater 3D Modeling (3/3): Nao Soda
-# UNSURE reading of Souda Nao
 MOV:mv03:116	Credit	Event Script (1/2): Kaz Ayabe (Millennium Kitchen)
 MOV:mv03:117	Credit	Event Script (2/2): Takeshi Kimura, Mizuki Morikawa (AQURIA)
-# UNSURE reading of Kimura Takeshi
-# UNSURE reading of Morikawa Mizuki
 MOV:mv03:118	Credit	Rubber-Monster Sumo Production Support: Bit Step
 # NOTE "mon-keshi zumou seisaku kyouryoku"; the company is written in katakana (bitto suteppu), a Latin spelling is not shown
 MOV:mv03:119	Credit	Programmer: Kenichi Hamada
-# UNSURE reading of Hamada Ken'ichi
-MOV:mv03:120	Credit	Designers: Hiroki Nagase, Kaori Tateishi
-# UNSURE reading of Nagase Hiroki
-# UNSURE reading of Tateishi Kaori
+MOV:mv03:120	Credit	Designers: Miki Nagase, Kaori Tateishi
+# NOTE reading of Miki Nagase as MobyGames credits it (we had read Hiroki Nagase)
 MOV:mv03:121	Credit	CG Movie: Dynamo Pictures
-MOV:mv03:122	Credit	Producer: Jin Shimamori
-# UNSURE reading of Shimamori Jin
-MOV:mv03:123	Credit	Director: Tsutomu Rikukawa
-# UNSURE reading of Rikukawa Tsutomu
+MOV:mv03:122	Credit	Producer: Hitoshi Shimamori
+# NOTE reading of Hitoshi Shimamori as MobyGames credits it (we had read Jin Shimamori)
+MOV:mv03:123	Credit	Director: Rei Rikukawa
+# NOTE reading of Rei Rikukawa as MobyGames credits it (we had read Tsutomu Rikukawa)
 MOV:mv03:124	Credit	Designers (1/2): Takatsugu Nagai, Takashi Saito, Kiyoshi Akimoto
-# UNSURE reading of Nagai Takatsugu
-# UNSURE reading of Saitou Takashi
-# UNSURE reading of Akimoto Kiyoshi
 MOV:mv03:125	Credit	Designers (2/2): Yosuke Sakai, Masaru Matsuse
-# UNSURE reading of Sakai Yousuke
-# UNSURE reading of Matsuse Masaru
-MOV:mv03:126	Credit	Technical Advisor: Akihisa Watanabe
-# UNSURE reading of Watanabe Akihisa
+MOV:mv03:126	Credit	Technical Advisor: Akihisa Watabe
+# NOTE reading of Akihisa Watabe as MobyGames credits it (we had read Akihisa Watanabe)
 MOV:mv03:127	Credit	Storyboard & Direction: Kaz Ayabe (Millennium Kitchen)
 # NOTE "Millennium Kitchen" stands above the role "e-konte / enshutsu" inside the CG movie section
 MOV:mv03:128	Credit	Music Director, Composition & Arrangement: Akiko Ukai
 # NOTE under the section heading "ongaku" (music), which has no names of its own
-# UNSURE reading of Ukai Akiko
 MOV:mv03:129	Credit	Production Management: Shuichi Ukai
-# UNSURE reading of Ukai Shuuichi
 MOV:mv03:130	Credit	Recording & Mixing: Hanon
 # NOTE the company is written in katakana (hanon)
 MOV:mv03:131	Credit	Theme Song: "Gingiragin ni Sarigenaku" (Sparkling, Like It's Nothing)
 # NOTE the song title in romaji with a short gloss; gloss follows the lyric cues ("Sparkling ... like it's nothing")
 MOV:mv03:132	Credit	Vocals: Yukimi (Yukimi AMP)
-# UNSURE reading: the singer is written in hiragana (yukimi), then in brackets the kanji for Yukimi followed by Latin AMP; read as Yukimi AMP
+# NOTE the singer is written in hiragana (yukimi), then in brackets Yukimi AMP; MobyGames credits it the same way
 MOV:mv03:133	Credit	Lyrics: Ayumi Date
 MOV:mv03:134	Credit	Composition: Kyohei Tsutsumi
 MOV:mv03:135	Credit	Arrangement: OLIVE SUNDAY
 MOV:mv03:136	Credit	Performance (1/2): Masanori Mine, Yasushi Shinonaga
-# UNSURE reading of Mine Masanori
-# UNSURE reading of Shinonaga Yasushi
 MOV:mv03:137	Credit	Performance (2/2): Tomonori Taguchi, Toru Abe (OLIVE SUNDAY)
-# UNSURE reading of Taguchi Tomonori
-# UNSURE reading of Abe Tooru
 MOV:mv03:138	Credit	Recording & Mix Engineer: Kentaro Ino
-# UNSURE reading of Ino Kentarou
 MOV:mv03:139	Credit	Recording Studio: Village Studio
 MOV:mv03:140	Credit	Music Director: Seiichi Negi (Fill-in Co., Ltd.)
 # NOTE the company is written in katakana (kabushiki gaisha firuin)
-# UNSURE reading of Negi Seiichi
-MOV:mv03:141	Credit	Music Producer: Tomoatsu Kikuchi (Sony Music Publishing (Japan) Inc.)
-# UNSURE reading of Kikuchi Tomoatsu
+MOV:mv03:141	Credit	Music Producer: Tomonobu Kikuchi (Sony Music Publishing (Japan) Inc.)
+# NOTE reading of Tomonobu Kikuchi as MobyGames credits it (we had read Tomoatsu Kikuchi)
 MOV:mv03:142	Credit	Insert Song: "Mizugi to Nami to Timing" (Swimsuits, Waves and Timing)
-MOV:mv03:143	Credit	Vocals & Lyrics: Haruka
-# UNSURE reading of (single name) Haruka
+MOV:mv03:143	Credit	Vocals & Lyrics: Yohka
+# NOTE reading of Yohka as MobyGames credits it (we had read Haruka)
 MOV:mv03:144	Credit	Composition & Arrangement: Isamu Tomita
-# UNSURE reading of Tomita Isamu
 MOV:mv03:145	Credit	Insert Song: "Sayonara Smile" (Goodbye Smile)
 MOV:mv03:146	Credit	Vocals: Tomonobu Kikuchi
 # NOTE written in katakana, surname first (Kikuchi Tomonobu)
 MOV:mv03:147	Credit	Lyrics: NAPPO
 MOV:mv03:148	Credit	Composition & Arrangement: Isamu Tomita
-# UNSURE reading of Tomita Isamu
 MOV:mv03:149	Credit	Insert Song: "Koi no Buruburu Saizensen" (Love's Trembling Front Line)
 MOV:mv03:150	Credit	Vocals: Daisuke Miki
-# UNSURE reading of Miki Daisuke
 MOV:mv03:151	Credit	Lyrics: NAPPO
 MOV:mv03:152	Credit	Composition & Arrangement: Isamu Tomita
-# UNSURE reading of Tomita Isamu
 MOV:mv03:153	Credit	Recording & Mix Engineer: Toshiyuki Hamauchi
-# UNSURE reading of Hamauchi Toshiyuki
 MOV:mv03:154	Credit	Recording Studio: studio oahu
 MOV:mv03:155	Credit	Product Coordination: Yuichi Suzuki (studio oahu)
-# UNSURE reading of Suzuki Yuuichi
 MOV:mv03:156	Credit	Bon Dance Song: "Kyushu Tanko Bushi" (Kyushu Coal Miners' Song)
 # NOTE "bon odori kyoku"
 MOV:mv03:157	Credit	Vocals: Momoko Obuchi
@@ -359,145 +289,85 @@ MOV:mv03:157	Credit	Vocals: Momoko Obuchi
 MOV:mv03:158	Credit	Lyrics & Music: Fukuoka Prefecture folk song
 # NOTE "Fukuoka-ken min'you" (traditional)
 MOV:mv03:159	Credit	Arrangement: Tetsuo Yamazaki
-# UNSURE reading of Yamazaki Tetsuo
 MOV:mv03:160	Credit	Music Director: Seiichi Negi (Fill-in Co., Ltd.)
-# UNSURE reading of Negi Seiichi
 MOV:mv03:161	Credit	Radio Writer: Yuka Katsuki
 # NOTE under the section heading "rajio bangumi" (radio program), which has no names of its own; "rajio kousei"
-# UNSURE reading of Katsuki Yuka
 MOV:mv03:162	Credit	Radio Director: Takahiro Kanamori
-# UNSURE reading of Kanamori Takahiro
 MOV:mv03:163	Credit	Voice Recording Director: Toshio Sato (T's Music Co., Ltd.)
 # NOTE under the section heading "boisu" (voice); "rokuon enshutsu"; the company is written in katakana (tiizu myuujikku)
-# UNSURE reading of Satou Toshio
 MOV:mv03:164	Credit	Casting Coordination: Kazuhiro Terasawa (T's Music Co., Ltd.)
-# UNSURE reading of Terasawa Kazuhiro
 MOV:mv03:165	Credit	Recording Engineers (1/3): Hiroyasu Yamashita, Tatsuhiro Amano
-# UNSURE reading of Yamashita Hiroyasu
-# UNSURE reading of Amano Tatsuhiro
 MOV:mv03:166	Credit	Recording Engineers (2/3): Shinichi Enomoto (Hiro Sound Technique)
 # NOTE the company is written in katakana (hiro saundo tekunikku)
-# UNSURE reading of Enomoto Shin'ichi (the first kanji of the given name is blurred: maki or shin)
+# NOTE reading of Enomoto Shinichi as MobyGames credits it (the first kanji of the given name is blurred on screen)
 MOV:mv03:167	Credit	Recording Engineers (3/3): Takayuki Kamae (Exa International)
 # NOTE the company is written in katakana (kabushiki gaisha ekusa intaanashonaru)
-# UNSURE reading of Kamae Takayuki
-# UNSURE reading of company spelling Exa International
-MOV:mv03:168	Credit	Assistant Engineers: Shinobu Nemoto, Seiko Suzuki (Exa International)
-# UNSURE reading of Nemoto Shinobu
-# UNSURE reading of Suzuki Seiko
+MOV:mv03:168	Credit	Assistant Engineers: Shinobu Nemoto, Tomoko Suzuki (Exa International)
+# NOTE reading of Tomoko Suzuki as MobyGames credits it (we had read Seiko Suzuki)
 MOV:mv03:169	Credit	Recording Studio: Exa International Co., Ltd.
 # NOTE "shuuroku sutajio"
-MOV:mv03:170	Credit	Lead Sound Designer: Nobuo Masuda
+MOV:mv03:170	Credit	Lead Sound Designer: Noburo Masuda
 # NOTE under the section heading "onkyou seisaku" (sound production), which has no names of its own
-# UNSURE reading of Masuda Nobuo
-MOV:mv03:171	Credit	Sound Designers (1/2): Makoto Yamaguchi, Tsutomu Nunozawa
-# UNSURE reading of Yamaguchi Makoto
-# UNSURE reading of Nunozawa Tsutomu
+# NOTE reading of Noburo Masuda as MobyGames credits it (we had read Nobuo Masuda)
+MOV:mv03:171	Credit	Sound Designers (1/2): Makoto Yamaguchi, Tsutomu Fuzawa
+# NOTE reading of Tsutomu Fuzawa as MobyGames credits it (we had read Tsutomu Nunozawa)
 MOV:mv03:172	Credit	Sound Designers (2/2): Tomohiro Imura, Masahiro Fuji
-# UNSURE reading of Imura Tomohiro
-# UNSURE reading of Fuji Masahiro
 MOV:mv03:173	Credit	Sound Library Team: JAPAN Studio
 MOV:mv03:174	Credit	Sound Library Team (1/2): Isamu Terasaka, Mitsuteru Furukawa
-# UNSURE reading of Terasaka Isamu
-# UNSURE reading of Furukawa Mitsuteru
 MOV:mv03:175	Credit	Sound Library Team (2/2): Junichi Komori
-# UNSURE reading of Komori Jun'ichi
 MOV:mv03:176	Credit	Sound Producer: Shinpei Yamaguchi
-# UNSURE reading of Yamaguchi Shinpei
 MOV:mv03:177	Credit	Sub Game Design: Akihiko Sato
-# UNSURE reading of Satou Akihiko
 MOV:mv03:178	Credit	Game Design Support: Osamu Sakai
 # UNSURE reading of Sakai Osamu
 MOV:mv03:179	Credit	Director (Millennium Kitchen): Noriko Miyasaka
-# UNSURE reading of Miyasaka Noriko
 MOV:mv03:180	Credit	Script & Scene Setup: Kaz Ayabe
 # NOTE "kyakuhon / bamen settei"
-MOV:mv03:181	Credit	Package Coordination (1/3): Hironori Komiya, Yasuko Arai
-# UNSURE reading of Komiya Hironori
-# UNSURE reading of Arai Yasuko
-MOV:mv03:182	Credit	Package Coordination (2/3): Satoshi Kokubun
-# UNSURE reading of Kokubun Satoshi
+MOV:mv03:181	Credit	Package Coordination (1/3): Hironori Komiya, Yasuko Nii
+# NOTE reading of Yasuko Nii as MobyGames credits it (we had read Yasuko Arai)
+MOV:mv03:182	Credit	Package Coordination (2/3): Sei Kokubu
+# NOTE reading of Sei Kokubu as MobyGames credits it (we had read Satoshi Kokubun)
 MOV:mv03:183	Credit	Package Coordination (3/3): Kenji Suganuma, Koji Kinuwaki (SMC)
-# NOTE (SMC) stands under the last name; it may apply to the whole group
-# UNSURE reading of Suganuma Kenji
-# UNSURE reading of Kinuwaki Kouji
+# NOTE (SMC) stands under the last name; MobyGames credits both Kinuwaki and Suganuma to SMC, as this caption reads
 MOV:mv03:184	Credit	Software Manual Writing: Kenichiro Yasuhara (Toyotamaya)
 # NOTE the company is written in kanji (toyotamaya)
-# UNSURE reading of Yasuhara Ken'ichirou
-# UNSURE reading of company Toyotamaya
-MOV:mv03:185	Credit	Package Design: Satoshi Kokubun
-# UNSURE reading of Kokubun Satoshi
+MOV:mv03:185	Credit	Package Design: Sei Kokubu
+# NOTE reading of Sei Kokubu as MobyGames credits it (we had read Satoshi Kokubun)
 MOV:mv03:186	Credit	QA Management: Koji Takano
-# UNSURE reading of Takano Kouji
-MOV:mv03:187	Credit	QA Staff (1/3): Nobuhide Kon, Kotoe Nakabachi, Kumiko Katagiri
-# UNSURE reading of Kon Nobuhide
-# UNSURE reading of Nakabachi Kotoe
-# UNSURE reading of Katagiri Kumiko
-MOV:mv03:188	Credit	QA Staff (2/3): Ryota Suda, Hiroshi Yamada, Kenji Murata
-# UNSURE reading of Suda Ryouta
+MOV:mv03:187	Credit	QA Staff (1/3): Nobuhide Kon, Kotoe Chubachi, Kumiko Katagiri
+# NOTE reading of Kotoe Chubachi as MobyGames credits it (we had read Kotoe Nakabachi)
+MOV:mv03:188	Credit	QA Staff (2/3): Ryota Suda, Hiroshi Yamada, Satoshi Murata
 # UNSURE reading of Yamada Hiroshi
-# UNSURE reading of Murata Kenji
+# NOTE reading of Satoshi Murata as MobyGames credits it (we had read Kenji Murata)
 MOV:mv03:189	Credit	QA Staff (3/3): Toshio Taki, Masafumi Yajima, Masatsugu Shindo
 # UNSURE reading of Taki Toshio
-# UNSURE reading of Yajima Masafumi
 # UNSURE reading of Shindou Masatsugu
 MOV:mv03:190	Credit	Tech Staff: Masato Imai
 # NOTE written "Tec sutaffu"
 # UNSURE reading of Imai Masato
 MOV:mv03:191	Credit	Product Management (1/2): Hiroyo Furukuni, Masahiko Iwata
-# UNSURE reading of Furukuni Hiroyo
-# UNSURE reading of Iwata Masahiko
+# UNSURE reading of Furukuni Hiroyo (MobyGames has Yasuyo Furukini, likely a typo for Furukuni; the given name is unsure in both)
 MOV:mv03:192	Credit	Product Management (2/2): Hiromi Chigira, Sayaka Ando
-# UNSURE reading of Chigira Hiromi
 MOV:mv03:193	Credit	Promotion: Kazuhiro Noya, Taku Nishijima, Hiroyoshi Beppu
-# UNSURE reading of Noya Kazuhiro
-# UNSURE reading of Nishijima Taku
-# UNSURE reading of Beppu Hiroyoshi
 MOV:mv03:194	Credit	Sales Promotion: Koichiro Onda
-# UNSURE reading of Onda Kouichirou
 MOV:mv03:195	Credit	Merchandising: Satoshi Satake, Tomoko Inoue, Kyoko Kato
-# UNSURE reading of Satake Satoshi
-# UNSURE reading of Inoue Tomoko
-# UNSURE reading of Katou Kyouko
-MOV:mv03:196	Credit	Official Website Production (1/2): Tsukasa Komuro, Yasuharu Inamasu
-# UNSURE reading of Komuro Tsukasa
-# UNSURE reading of Inamasu Yasuharu
+MOV:mv03:196	Credit	Official Website Production (1/2): Satoshi Komuro, Yasuharu Inamasu
+# NOTE reading of Satoshi Komuro as MobyGames credits it (we had read Tsukasa Komuro)
 MOV:mv03:197	Credit	Official Website Production (2/2): Yayoi Hashimoto
-# UNSURE reading of Hashimoto Yayoi
 MOV:mv03:198	Credit	PlayStation Store (1/2): Yoshichika Koike, Katsuhiro Miki
 # NOTE written "PlayStation(R)Store"
-# UNSURE reading of Koike Yoshichika
-# UNSURE reading of Miki Katsuhiro
 MOV:mv03:199	Credit	PlayStation Store (2/2): Kiyomi Funatsu, Ayaka Koike
-# UNSURE reading of Funatsu Kiyomi
 MOV:mv03:200	Credit	Special Thanks (1/8): Kumiko Tsukamoto, Michiyuki Kamei (both TAITO)
 # NOTE the company is written in katakana (kabushiki gaisha taitoo); TAITO as in its Latin copyright line later in the roll
-# UNSURE reading of Tsukamoto Kumiko
-# UNSURE reading of Kamei Michiyuki
 MOV:mv03:201	Credit	Special Thanks (2/8): Masayuki Mizuno, Takanobu Furukawa, Asami Eto
-# UNSURE reading of Mizuno Masayuki
-# UNSURE reading of Furukawa Takanobu
-# UNSURE reading of Etou Asami
 MOV:mv03:202	Credit	Special Thanks (3/8): Hitoshi Ishikawa, Reiko Ishida, Tetsugoro Ihara
-# UNSURE reading of Ishikawa Hitoshi
-# UNSURE reading of Ishida Reiko
-# UNSURE reading of Ihara Tetsugorou
 MOV:mv03:203	Credit	Special Thanks (4/8): Seiya Rachi, Hisao Wada, Mizuki Tsuda
-# UNSURE reading of Rachi Seiya
-# UNSURE reading of Wada Hisao
-# UNSURE reading of Tsuda Mizuki
 MOV:mv03:204	Credit	Special Thanks (5/8): Takashi Aoki, Tatsuro Nakamura
-# UNSURE reading of Aoki Takashi
-# UNSURE reading of Nakamura Tatsurou
 MOV:mv03:205	Credit	Special Thanks (6/8): Miki Shinagawa (Polyphony Digital Inc.)
-# UNSURE reading of Shinagawa Miki
 MOV:mv03:206	Credit	Special Thanks (7/8): Tadao Mizuno (Bit Step)
-# UNSURE reading of Mizuno Tadao
 MOV:mv03:207	Credit	Special Thanks (8/8): Daihei Tashiro
 # NOTE given name written in hiragana (daihei)
 MOV:mv03:208	Credit	Reference Photos: Yoshio Arakawa (RGG)
 # NOTE "shiryou shashin teikyou" (reference photos provided by)
-# UNSURE reading of Arakawa Yoshio
 MOV:mv03:209	Credit	Cooperation: Fontworks Inc.
 # NOTE "kyouryoku"; the company is written in katakana (fontowaakusu kabushiki gaisha)
 MOV:mv03:210	Credit	Arcade Game License: TAITO Corporation
@@ -506,25 +376,19 @@ MOV:mv03:211	Credit	"QIX" is a registered trademark of TAITO Corporation.
 # NOTE the Japanese notice line; the Latin line under it, (C)TAITO CORPORATION 1981, 2009 ALL RIGHTS RESERVED., needs no caption
 MOV:mv03:212	Credit	Arcade Game License (1/2): Yasuo Tsumori, Toshiyuki Hayashi (TAITO)
 # NOTE three names, each with (TAITO Corporation), under the arcade game license block
-# UNSURE reading of Tsumori Yasuo
-# UNSURE reading of Hayashi Toshiyuki
 MOV:mv03:213	Credit	Arcade Game License (2/2): Isao Oyama (TAITO)
-# UNSURE reading of Ooyama Isao
 MOV:mv03:214	Credit	Production Cooperation (1/3): Johnny's Publishing Inc.
 # NOTE "seisaku kyouryoku (a-i-u-e-o order)"; the companies are written in Japanese, given in their English names
 MOV:mv03:215	Credit	Production Cooperation (2/3): Central Japan Railway Company
 MOV:mv03:216	Credit	Production Cooperation (3/3): Toyota Motor Corporation
-MOV:mv03:217	Credit	Associate Producers: Akira Miyaki, Mitsuo Amano
-# UNSURE reading of Miyaki Akira
+MOV:mv03:217	Credit	Associate Producers: Satoru Miyaki, Mitsuo Amano
+# NOTE reading of Satoru Miyaki as MobyGames credits it (we had read Akira Miyaki)
 # UNSURE reading of Amano Mitsuo
 MOV:mv03:218	Credit	Producer: Makoto Isomine
-# UNSURE reading of Isomine Makoto
 MOV:mv03:219	Credit	Executive Producer: Takahiro Kaneko
-# UNSURE reading of Kaneko Takahiro
 MOV:mv03:220	Credit	Supervisors (1/2): Shuhei Yoshida, Yasuhide Kobayashi
-# UNSURE reading of Kobayashi Yasuhide
-MOV:mv03:221	Credit	Supervisors (2/2): Sean Layden, Masayoshi Sasaki
-# NOTE Sean Layden is written in katakana
-# UNSURE reading of Sasaki Masayoshi
+MOV:mv03:221	Credit	Supervisors (2/2): Shawn Layden, Seigi Sasaki
+# NOTE Shawn Layden is written in katakana
+# NOTE reading of Seigi Sasaki as MobyGames credits it (we had read Masayoshi Sasaki)
 MOV:mv03:222	Credit	Planning & Production: Millennium Kitchen
 # NOTE the last line of the roll; it scrolls off the top
