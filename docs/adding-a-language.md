@@ -41,10 +41,14 @@ Read the translation charter in `CLAUDE.md` (style, fit rule, effects) before yo
 uv run boku4 smoke build/boku4-de.iso --advance 3
 uv run boku4 states               # once: warp savestates for every day (work/states/)
 ```
-Load a `work/states/dayNN.ppst` in PPSSPP to jump to that day (research/harness.md, "Warp states").
+Load a `work/states/<iso-stem>/dayNN.ppst` in PPSSPP to jump to that day (research/harness.md, "Warp states").
 
-## What is not language-ready yet
-Menus, diaries, minigames and the name-entry keyboard (S08) and textures (S12-S13) get their own translation files later. `lint` lists each surface and whether it has files yet.
+## What a new language needs besides the dialogue
+The day files hold the map dialogue. The rest of the game's text has its own files, and `lint` lists each surface and whether your language has files for it yet:
+- **System text:** `translation/<lang>/sys-*.tsv`, one file per surface (menus, diaries, minigames, the name-entry keyboard, EBOOT strings). `tl-init` makes the stubs.
+- **Voice and movie subtitles:** `voice.tsv` and `movies.tsv` (rows for each voiced clip and movie cue; format in [translation-format.md](translation-format.md)).
+- **Textures:** specs in `textures/<lang>/*.toml` and your own PNGs ([texture-format.md](texture-format.md)). A language without specs keeps the Japanese pictures.
+- **Fonts:** `font/latin.txt` for glyphs past what it covers (step 3), and a brush font that has your letters for the vertical strips: Knewave stops at Latin-1.
 
 ## Never commit
 Nothing from `work/`, `build/` or `disc/`: they hold the game's text, pixels and memory. The pre-commit audit (`boku4 audit --staged`) checks this.

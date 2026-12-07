@@ -202,23 +202,6 @@ class Debugger:
             if self.call("cpu.status").get("stepping"):
                 raise
 
-    def screenshot_png(self) -> bytes:
-        """PNG of the current output frame. Pauses the CPU briefly if it is running."""
-        # cpu.stepping / cpu.resume reply only with a broadcast event (no ticket).
-        paused_here = False
-        if not self.call("cpu.status").get("stepping"):
-            self.send("cpu.stepping")
-            self.wait_event("cpu.stepping")
-            paused_here = True
-        try:
-            msg = self.call("gpu.buffer.screenshot", type="uri")
-        finally:
-            if paused_here:
-                self.send("cpu.resume")
-                self.wait_event("cpu.resume")
-        uri = msg["uri"]
-        return base64.b64decode(uri.split(",", 1)[1])
-
     def close(self) -> None:
         self.ws.close()
 

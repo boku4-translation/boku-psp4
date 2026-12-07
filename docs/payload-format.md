@@ -1,4 +1,4 @@
-# Payload format (S15)
+# Payload format
 
 The payload is everything the patcher ships besides its own code. It holds **only our work**: our translation, our font, our texture specs and drawings, the OFL overlay fonts, and a patch record for the EBOOT made of our bytes plus "copy from original" ops. Everything that comes from the game is read from the player's own ISO at patch time.
 
@@ -16,16 +16,18 @@ payload/
 ```
 `manifest.json`:
 ```json
-{"format": "boku4-payload/1", "version": "0.1.0",
+{"format": "boku4-payload/1", "version": "<release version>",
  "iso_sha256": "<UCJS-10095 v1.02>", "eboot_decrypted_sha256": "<...>",
  "langs": ["en"], "files": {"translation/en/day01.tsv": "<sha256>", "...": "..."}}
 ```
 `boku4 payload` writes it from the repo and `boku4 audit payload` checks it (no copied run of 63 bytes or more and no pixel block that matches the disc, EBOOT included; no CJK outside the allowlist, every file listed with the right hash).
 
 ## The EBOOT: code record plus translation data
-Before S15 armips assembled the translation into the EBOOT (EBOOT strings, name-entry slots and the subtitle packs were generated `.asm`/`.bin` files), so a changed translation needed armips. Now:
+The EBOOT is built from two parts:
 
-- **Code record** (`eboot.patch.json`, format `boku4-eboot-patch/2`): armips assembles `asm/main.asm`, which no longer includes anything made from the translation. The record holds our code bytes and copy ops (as in format 1), plus `tl_area`: the first and one-past-last vaddr of the free space after our code.
+- **Code record** (`eboot.patch.json`, format `boku4-eboot-patch/2`): armips assembles `asm/main.asm`, which includes nothing made from the translation. The record holds our code bytes and copy ops, plus `tl_area`: the first and one-past-last vaddr of the free space after our code.
+  - Ops: `{"at", "data"}` holds only words that differ from the base, one op per run of changed words. `{"at", "copy_from", "size"}` re-uses original instructions that a hook displaced (the `copyorig` macro in `asm/macros.asm`); the patcher fills these from the user's own base, so no original bytes are in the record.
+  - Header changes and relocation are not ops: they are a deterministic transform of the user's decrypted EBOOT (`to_static`, research/eboot.md).
 - **Translation data** (`src/boku4/tldata.py`, made by Python from the TSVs at build and patch time):
   - fixed-address writes: the EBOOT strings written in place (save dialogs, Yes/No), the beetle-name pointer table `0x08AA7384`, the name-entry save-title slots;
   - the translation area at `tl_area`: a header (`u32 subs`, `u32 vox`: absolute addresses of the movie and voice subtitle packs, 0 = none), then the beetle names, `subs.bin` and `vox.bin`. `asm/subs.asm` and `asm/vox.asm` read their pack through the header and draw nothing when it is 0.

@@ -1,6 +1,7 @@
 # Text surfaces of UCJS-10095 v1.02 (S05). Findings in research/surfaces.md. No game text here.
 # kind: glyph = u16 cells (translation/glyphs.tsv); img = texture; sjis/utf8 = byte strings. path_in/path_out: have = code exists; known = format understood, code to write; unknown = needs RE.
 # unique = distinct strings (glyph text) or images with Japanese (img). sprint = where the work lands.
+# Rows are kept current. `boku4 lint` reads the text rows (kind glyph/utf8/sjis); the sprint column is where the work landed.
 surface	location	kind	unique	path_in	path_out	sprint	notes
 map dialogue	map_gz/M_*.bin.gz[1]	glyph	3869	have (extract)	have (build --text; splice)	S07	22,373 texts; 0x8002 N = page time in 1/60 s (research/renderer.md)
 system events	system/sysdata.bin[14][0..9]	glyph	78	have (extract, map SYS14)	have (build --text / --lang; extract.patch_sysdata)	S07	112 texts, 30 shared with map text
@@ -18,12 +19,12 @@ AQ quiz	sound/aq/AQ00..81.sgd (block after audio, PSTE footer)	glyph	331	have (s
 EBOOT glyph Yes/No	EBOOT vaddr 0x08AC1B68	glyph	1	have (boku4.ebtext EBOT:002)	have (in place: asm/ebtext.asm, 7 words)	S08	done in S08
 EBOOT save dialog strings	EBOOT vaddr 0x08AB2378-0x08AB2938, beetle names via ptr table vaddr 0x08AA7384	utf8	25	have (boku4.ebtext EBOT:000, EBOT:001)	have (in place: asm/ebtext.asm, budgets from the gaps)	S08	drawn by the firmware font: ASCII works; 6 save strings + 19 beetle names
 qix SJIS strings	subgame/bn4qix.prx .rodata	sjis	31	known	none (never shown)	S08	never shown: the wrapped arcade framework's own menu text (button mapping, sort orders, per-stage difficulty); the 50-yen game shows only QIXP/QIXM and textures (S08 part 12, PPSSPP)
-title	title/title.bin.gzx[0..1], title/demo_tex.pm2	img	3	known (PIM2)	known (PIM2 codec to write)	S12	keep logo, add subtitle line (D-001.5)
-menu and HUD textures	system/sysdata.bin PIM2 children, submenu_*, saveload, nameentry, medal, memories, make_favorite, lupe	img	38	known	known (codec to write; BUV sprite tables)	S12	must tier
-diary textures	system/diary_img/*.tm2.arn (+ same image in diary_n.bin or diary_dfi.bin)	img	80	known (TIM2 8bpp, linear)	known; each image stored twice	S13	14 hint memos must; 31 day headers + ~35 captions should; ~420 plain could/none
-fish dish cards	system/fish_food/ffd*.pm2.gzx	img	29	partial (palette not solved)	known after palette	S13	should
-minigame textures	musi/*.pm2 and UI atlases, kesigomu/ksumo2tx_sys.bin, k*tex.bin, qix_manual.bin[0], qix.bin[0]	img	~68	known	unknown for vertical brush captions (sprite rects)	S12-S13	sumo UI must; move strips and qix manual should; eraser decals could
-map and 3D sea textures	map_gz/M_*[6], 3dmap_gz/W*.arc	img	~79	known	known; sizes fixed, time-of-day variants each need the edit	S13	signage; should
+title	title/title.bin.gzx[0..1], title/demo_tex.pm2	img	3	have (textures; textures/en/*.toml)	have (textures; textures/en/*.toml)	S12	logo kept, English subtitle line (D-001.5); scope D-032..D-036
+menu and HUD textures	system/sysdata.bin PIM2 children, submenu_*, saveload, nameentry, medal, memories, make_favorite, lupe	img	38	have (textures; textures/en/*.toml)	have (textures; textures/en/*.toml); BUV sprite tables	S12	scope D-032..D-036
+diary textures	system/diary_img/*.tm2.arn (+ same image in diary_n.bin or diary_dfi.bin)	img	80	have (textures; textures/en/*.toml)	have (textures; textures/en/*.toml); both copies replaced	S13	scope D-028, D-032..D-036
+fish dish cards	system/fish_food/ffd*.pm2.gzx	img	29	have (textures; textures/en/*.toml); palette solved	have (textures; textures/en/*.toml)	S13	scope D-032..D-036
+minigame textures	musi/*.pm2 and UI atlases, kesigomu/ksumo2tx_sys.bin, k*tex.bin, qix_manual.bin[0], qix.bin[0]	img	~68	have (textures; textures/en/*.toml)	have (textures; textures/en/*.toml); vertical captions D-020.2	S12-S13	scope D-032..D-036
+map and 3D sea textures	map_gz/M_*[6], 3dmap_gz/W*.arc	img	~79	have (textures; textures/en/*.toml)	have (textures; textures/en/*.toml); every time-of-day variant	S13	scope D-032..D-036
 XMB art	PSP_GAME/PIC0.PNG, ICON0.PNG	img	2	have (PNG)	have (ISO rewrite)	S13	should
-movies	movie/mv01.pmf, mv03.pmf	img	2	known (H.264 in PMF; no audio track)	overlay hook planned (S14); credits stay burned in unless re-encoded	S14	staff credits, title card, signs; mv02_1..5 no text
+movies	movie/mv01.pmf, mv03.pmf	img	2	have (PMF; audio track decoded by boku4 voice)	have (subtitles and credit captions drawn over the video, D-037, D-041; burned-in Japanese stays, D-007.4)	S14	staff credits, title card, signs; mv02_1..5 no text
 voice	sound/voice/EV*.sgd	audio	9941	known (clip id DDDDDD_NN on each voiced text)	n/a (subtitles via text)	S14	9,821 clips found by name

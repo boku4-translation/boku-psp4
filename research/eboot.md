@@ -1,4 +1,4 @@
-# EBOOT (S02)
+# EBOOT
 
 Findings about `PSP_GAME/SYSDIR/EBOOT.BIN` and how we patch it. Code: `src/boku4/prx.py` (ELF/PRX), `src/boku4/eboot.py` (pipeline), `asm/` (our patches). Addresses below are **virtual addresses at the load base 0x08804000** unless marked "rel" (relative to the module, as in the PRX's own vaddrs) or "file".
 
@@ -19,7 +19,7 @@ Findings about `PSP_GAME/SYSDIR/EBOOT.BIN` and how we patch it. Code: `src/boku4
 
 - File offset = rel vaddr + 0xC0 for both loadable segments.
 - The program header table ends at file 0x94 and segment 0 starts at file 0xC0, so the gap has room for exactly one more header.
-- Module info is at rel 0x26167C (the first header's `p_paddr` holds its file offset, which is the PSP convention). The module exports five libraries: the standard module parameters, plus large function and variable tables that the minigame PRXs presumably import (to confirm in S05). There is no newlib heap-size export.
+- Module info is at rel 0x26167C (the first header's `p_paddr` holds its file offset, which is the PSP convention). The module exports five libraries: the standard module parameters, plus large function and variable tables that the minigame PRXs presumably import (not checked). There is no newlib heap-size export.
 
 ### Relocations
 - Entries are 8 bytes: `r_offset`, then `r_info` = type | ofs_base << 8 | addr_base << 16.
@@ -36,7 +36,7 @@ Findings about `PSP_GAME/SYSDIR/EBOOT.BIN` and how we patch it. Code: `src/boku4
 We convert the module to a **static ELF (`ET_EXEC`) at 0x08804000**: `prx.to_static(MAIN_BASE, FREE_SIZE)`.
 1. Apply every relocation at 0x08804000, and make every vaddr absolute.
 2. Drop the relocation segment and the section headers.
-3. Segment 1's bss becomes file bytes (zeros), and `FREE_SIZE` (0x20000 = 128 KB; 0x40000 = 256 KB since S14, for the movie subtitles' pixels; 0xA0000 = 640 KB since S15, for the movie credit captions) more zero bytes follow it, starting at 0x08AEEC70 (end of bss, 16-aligned). Our code and data go there.
+3. Segment 1's bss becomes file bytes (zeros), and `FREE_SIZE` (0xA0000 = 640 KB, grown as the movie subtitle and credit-caption pixels needed it) more zero bytes follow it, starting at 0x08AEEC70 (end of bss, 16-aligned). Our code and data go there.
 4. File offset = vaddr - 0x08803F40 for every segment (`HEADERSIZE`), so one armips `.open` covers the whole file.
 
 Why this one:
@@ -46,19 +46,16 @@ Why this one:
 Rejected alternatives:
 - **A new PT_LOAD in the spare header slot, or segment 1 extended, kept as a PRX.** Every hook outside an existing `jal` and every reference from our code would need new relocation entries. We would also have to drop section headers or add a `.rel` section, because PPSSPP prefers section relocations when sections exist. This is workable, for example by assembling twice at two bases and diffing to find the relocation sites, but it isn't needed while the base is fixed.
 
-Checked in PPSSPP: the plain PRX, the static ELF and the static ELF with 256 KB of free space all boot to the title. With free space, `hle.module.list` shows the larger module at 0x08804000.
+Checked in PPSSPP: the plain PRX, the static ELF and the static ELF with free space all boot to the title. With free space, `hle.module.list` shows the larger module at 0x08804000.
 
 **Open risks**
 - Real hardware (CFW) loading a static main module at 0x08804000 is untested; our test target is PPSSPP (D-001.9). If a real-hardware path is ever needed, use the PRX alternative above.
-- Memory headroom: the free space comes out of user memory the game might expect to be free. 128 KB has been fine up to the title; the full sweeps in S07 and S17 will show whether it holds. Grow it only when needed.
+- Memory headroom: the free space comes out of user memory the game might expect to be free. The current size (640 KB) has been fine through the menu sweeps. Grow it only when needed.
 
 ## Patch records (what ships)
-- `boku4 build --eboot` assembles `asm/main.asm` against the base ELF and writes `build/eboot.patch.json` (`boku4-eboot-patch/1`). It then applies that record to the base to make the EBOOT that goes into the ISO. armips' own output is only used to derive the record, and `apply_record` must reproduce it exactly (`result_sha256`).
-- Ops:
-  - `{"at", "data"}` holds only words that differ from the base, one op per run of changed words.
-  - `{"at", "copy_from", "size"}` re-uses original instructions that a hook displaced (the `copyorig` macro in `asm/macros.asm`). The patcher fills these from the user's own base, so no original bytes are in the record.
-- Header changes and relocation are not ops: they are a deterministic transform of the user's decrypted EBOOT (`to_static`).
-- Words in the free space that we leave as zero (for example `nop`) equal the base and are not in the record.
+`boku4 build --eboot` assembles `asm/main.asm` against the base ELF and writes `build/eboot.patch.json`, then applies that record to the base to make the EBOOT that goes into the ISO. armips' own output is only used to derive the record, and `apply_record` must reproduce it exactly (`result_sha256`). The record format (`boku4-eboot-patch/2`), its ops and the translation area are described in [docs/payload-format.md](../docs/payload-format.md).
+
+Header changes and relocation are not ops: they are a deterministic transform of the user's decrypted EBOOT (`to_static`). Words in the free space that we leave as zero (for example `nop`) equal the base and are not in the record.
 
 ## Boot flow (first map of the code)
 - **Procs.** A table of 26 named "procs" (scenes) sits at 0x08ABEFC8: 12-byte entries, a name pointer plus two slots filled at runtime. Names include SysDataLoad, ProcMenu, BumperMain, MovieProc, TitleMain, MapMain, the submenus, DayStart/DayEnd, SaveGame/LoadGame and the minigames.
@@ -67,7 +64,7 @@ Checked in PPSSPP: the plain PRX, the static ELF and the static ELF with 256 KB 
   - It makes four calls (0x088A8464 to 0x088A8480). The first is setup the title needs; the other three show the logos.
   - It then calls `set_next_proc("InitialStart")`, followed at once by `"TitleMain"`.
   - Unpatched, the title appears about 12 s after launch.
-- **Debug leftovers.** The EBOOT also holds strings for a settings file (`/work/bn4.ini`), file and bone selectors, and a NOW/LAST/NEXT proc display. These may help the S03 harness and S07 warp states. Not explored yet.
+- **Debug leftovers.** The EBOOT also holds strings for a settings file (`/work/bn4.ini`), file and bone selectors, and a NOW/LAST/NEXT proc display. The harness and warp states use some of them; the rest is not explored.
 
 ## Hello patch (`asm/hello.asm`)
 - **What it does.**

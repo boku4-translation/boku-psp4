@@ -17,3 +17,16 @@ CLAUDE.local.md
 __pycache__/
 *.egg-info/
 .pytest_cache/
+# Archives, tool caches, editor and OS junk
+*.zip
+*.7z
+dist/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*.log

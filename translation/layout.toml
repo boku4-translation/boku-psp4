@@ -29,7 +29,7 @@ line_pitch = 18           # 16 px cell + 2
 max_width = 448           # px per row: x 16..464, 16 px margins
 lines_per_page = 3        # rows 196, 214, 232 (bottom 248); a 4th row would end at 266
 fixed_advance = 18        # cells that are not ours (left-over Japanese) keep 16 + 2
-speaker_format = "{speaker}: {text}"   # how a row's speaker column is shown (docs/translation-format.md; V1 may change it)
+speaker_format = "{speaker}: {text}"   # how a row's speaker column is shown (docs/translation-format.md; a later release may change it)
 
 # Choice lists (S08, asm/choice.asm): horizontal rows in a 320 px box from x 80; rows start at x 112
 # (room for the hand cursor), so a row may be 280 px with an 8 px margin. Rows never wrap.

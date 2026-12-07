@@ -3,12 +3,18 @@
 iso = "../References/your-dump.iso"   # UCJS-10095 v1.02; doctor checks the SHA-256
 
 [tools]
-ppsspp = "../_private/tools/ppsspp-1.20.4/PPSSPPWindows64.exe"
-armips = "../_private/tools/armips-0.11.0/armips.exe"
+# PPSSPP emulator: from the official PPSSPP project site (tested with 1.20.4)
+ppsspp = "C:/tools/ppsspp/PPSSPPWindows64.exe"
+# armips assembler: from the armips project on GitHub (tested with 0.11.0)
+armips = "C:/tools/armips/armips.exe"
+# 7-Zip: from the official 7-Zip site
 sevenzip = "C:/Program Files/7-Zip/7z.exe"
-pspdecrypt = "../_private/tools/pspdecrypt-1.0/pspdecrypt.exe"
-vgmstream = "../_private/tools/vgmstream-r2168/vgmstream-cli.exe"
-whisper_models = "../_private/tools/whisper-models"   # Whisper weights (S14), outside the repo
+# pspdecrypt: from the pspdecrypt project on GitHub (GPL; run as a separate program)
+pspdecrypt = "C:/tools/pspdecrypt/pspdecrypt.exe"
+# vgmstream-cli: from the vgmstream project on GitHub
+vgmstream = "C:/tools/vgmstream/vgmstream-cli.exe"
+# Whisper model weights (S14), a folder outside the repo; from the Whisper project
+whisper_models = "C:/tools/whisper-models"
 
 [ppsspp]
 debugger_port = 45333   # must equal RemoteISOPort in the PPSSPP ini

@@ -50,7 +50,7 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
 - Small Latin glyphs with only the engine shadow were hard to read on bright scenes and small screens. The owner compared mock-ups (shadow, outline, band, bold, a grey-level redraw) and picked bold + outline with softened edges.
 - `boku4 font --inject` rewrites both palettes of `sysdata.bin[3]` as 11 white alpha steps (the game's own ramp, resampled) and 4 black steps (alpha 0x40/0x80/0xC0/0xFF), and remaps every Japanese texel to the nearest white step. Our glyphs are shifted 1 px right in their cells, made bold (the added column at 65%, never closing a 1 px gap), and outlined: black 0xFF on edges, 0x80 at corners. Advance = drawn width + 2. Code: `latinfont.outlined`, `latinfont.inject_dialogue`.
 - The outline is clipped where a glyph touches the cell's top or bottom row (54 accented capitals, 42 descenders).
-- `widths.bin` is shared by every horizontal text item, so plain glyphs in `def_font.bin` (menus) also get the +2 advance until S12 decides the menu style.
+- `widths.bin` is shared by every horizontal text item, so plain glyphs in `def_font.bin` (menus) would also get the +2 advance. Dark text on light panels avoids this with plain twins (D-013.1, next section).
 
 ## Plain twins for dark text (S08 part 7)
 - Menus draw from the same dialogue font (`sysdata.bin[3]`, pages 0-1) with the item colour multiplying the white texels. In a dark colour on a light panel (eraser bios, names) our bold fill turns black and merges with the baked black outline: a blob (owner, 2026-11-26: "skip bold ... no internal shading, just anti-aliasing").
@@ -62,18 +62,18 @@ How the EBOOT lays out and draws glyph text, and how `asm/vwf.asm` changes it. A
 - Many menus draw a text twice: black with alpha 0xC0 at (+1, +1), then the real colour. Black is dark text, so it drew our plain twins, and the pool draws the twins' page after the light glyphs' page: the shadow lay over the white text (the eraser-sumo names, "Small Carrier", were unreadable; seen in PPSSPP).
 - `vwf_shadow` (`asm/vwf.asm`): an item whose colour is exactly black with alpha 0xC0 counts as light text, so the shadow uses the same glyphs, page and advances as the text above it and stays under it. The shadow is kept (D-008.1); dark text on light panels keeps its twins (D-013.1).
 
-## Horizontal shade (`asm/shade.asm`)
-- Both shade styles jump to our method instead (the `j` at `0x088E4950` and `0x088E4958`). It draws the object's colour as a full-width band from y 188 to the screen bottom, with a 20 px soft edge above it, using the game's own helpers. The game still decides when the shade is drawn.
-
-## Dev notes
-- **Live RAM patches on a savestate need the interpreter.** Code written through the debugger is ignored by PPSSPP's JIT where a block is already compiled. Run with `[CPU] CPUCore = 0`. Code in our free space can't be tested this way at all: in a savestate made on the original EBOOT that memory belongs to the heap. Boot a built ISO instead (`smoke`, about 60 s).
-- With 128 KB of free space, map data loads 0x20000 higher than on the original (the heap starts after our module), for example the first dialogue at 0x08F608CC.
-
-## Dialogue shade
+## Horizontal shade (`asm/shade.asm`, D-008.2)
 The dark band at the right edge in dialogue scenes is drawn by the dialogue system, not by the scene picture. Found with a PPSSPP GE frame dump (`gpu.record.dump`) and a write breakpoint on the display list (2026-11-25).
 - **Dispatch `0x088E4928`** (called from the message loop at `0x088E7960` every frame, a0 = msg obj+0x10): nothing when the object is off (+0x22 = 0); style +0x21 = 1 jumps to `0x088E42E8` (right edge), = 2 to `0x088E40F0` (left edge, sprite from 0 to 0x30 + 16n). Object: +0x04 GE context, +0x08..+0x0B colour RGBA (black, alpha 0x99 in the opening scene), +0x20 a count `n`. (The word `0x08A8128C` also holds `0x088E42E8`, but it is not how the method is reached.)
 - **Geometry**, untextured, through mode, s16 positions: a sprite from x0 = `0x1B0 - 16*n` to 480, y 0 to 272, in the colour; then two triangles from x0 - 24 to x0 whose left vertices have alpha 0x01 (a 24 px soft edge). With n = 1, x0 = 416.
 - **Palettes:** each dialogue font page (`sysdata.bin[3]`, PIM2 0 and 1) has its own 16-entry CLUT, and the game uses it as stored: recolouring entry 15 of page 0 and page 1 recoloured exactly the Latin cells on each page in PPSSPP. So glyph cells can carry dark texels (an outline) at no sprite cost.
+
+Our replacement:
+- Both shade styles jump to our method instead (the `j` at `0x088E4950` and `0x088E4958`). It draws the object's colour as a full-width band from y 188 to the screen bottom, with a 20 px soft edge above it, using the game's own helpers. The game still decides when the shade is drawn.
+
+## Dev notes
+- **Live RAM patches on a savestate need the interpreter.** Code written through the debugger is ignored by PPSSPP's JIT where a block is already compiled. Run with `[CPU] CPUCore = 0`. Code in our free space can't be tested this way at all: in a savestate made on the original EBOOT that memory belongs to the heap. Boot a built ISO instead (`smoke`, about 60 s).
+- With our free space (640 KB, research/eboot.md), map data loads higher than on the original, because the heap starts after our module. Addresses read from RAM on the original build (for example the first dialogue at 0x08F408CC) do not hold on ours: measure them again on the build you test.
 
 ## Page timing (S07)
 Found statically (`boku4 dis`) and checked by polling the message object in PPSSPP (no input, then a press every 3 s), 2026-11-26.
@@ -94,13 +94,14 @@ A glyph sprite covers its whole 16x16 cell. When the GPU samples past the edge, 
 - **Between our own cells** the same happens vertically: a plain twin under one whose ink reaches the shared edge got a dash (S12: "j" over "p" in red diary text). `latinfont._stack_clear` places the twins so that never happens (test in tests/test_font.py).
 - **Left:** our own cells that sit above or below each other still meet where accented capitals use row 0 (ÀÁÂ... under another of ours) or descenders use row 15 (_|µ¸Çç...). These are rare characters; a charmap pass that keeps them off stacked cells would close it.
 
-## Typewriter (S07, for V1)
+## Typewriter
 - Timed messages appear all at once (+0x3C = 0). In manual mode the page is revealed by the state machine `0x088E7134`, with a 6-byte entry per state in the table at `0x08AC1B84` (state 1 normal, state 2 after a press): cells per step, ticks between steps, and extra pauses after cell 0x012, after 0x8001 and after cells 0x001-0x002.
-- State 1 reveals one cell a tick (30 cells a second), so a full English page takes about 6 s; state 2 reveals two a tick. English pacing (characters per second rather than per cell) is a V1 item.
+- State 1 reveals one cell a tick (30 cells a second), so a full English page takes about 6 s; state 2 reveals two a tick. English pacing (characters per second rather than per cell) is a later-release item.
 
 ## Open
 - The sprite pool size (English pages carry about 3x more glyphs than Japanese ones).
-- What sets the shade's count `n` (+0x20), and whether any dialogue is shown without the shade.
+
+The shade is settled by D-008.2: the band appears exactly when the game shows its shade, whatever sets `n` (+0x20).
 
 ## Menu text (S08)
 Seen in PPSSPP on the English build (the diary's help box, `DIAL:002`):

@@ -37,7 +37,7 @@ There is no tested build for macOS or Linux yet. Both can run the patcher from t
 
 ## Licences
 - Code: MIT (`LICENSE`). Translation, font, drawings and documentation: CC BY-SA 4.0 (`LICENSE-CC-BY-SA-4.0`).
-- Bundled software (Python, numpy, Pillow, Tcl/Tk and others): see `third_party/`.
+- Bundled software (Python, numpy, Pillow, Tcl/Tk and others): see `third_party/` in the release zip.
 - pspdecrypt is a separate program under GPLv3 that you download yourself; the patcher only runs it.
 
 *Boku no Natsuyasumi* is a trademark of its owners. This project is not affiliated with or endorsed by them.

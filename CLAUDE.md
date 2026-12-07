@@ -7,7 +7,7 @@ Fan translation and patcher for *Boku no Natsuyasumi 4* (PSP, UCJS-10095 v1.02).
 ### 1. Legal rule: ask before every `git add`
 Ask: **"Does this file contain the original game's bytes, pixels or text?"** If yes or unsure, it stays out of git.
 - Original data lives only in gitignored `disc/`, `work/` and `build/`. We commit only our own work: code, our translation, our font, our drawings, and patch records that hold only our bytes plus "copy from original" ops.
-- **No Japanese text is committed.** Japanese is joined in at runtime from the user's local import (reader, lint, render). The only possible exception is the glyph table, which needs an owner ruling (S03) and an entry in `audit-cjk-allow.txt`.
+- **No Japanese text is committed.** Japanese is joined in at runtime from the user's local import (reader, lint, render). The one exception is the glyph table: the owner granted it (D-006) and it is listed in `audit-cjk-allow.txt`.
 - GPL and unlicensed repos and tools may be **read** for understanding, but never copied, translated line by line or vendored. GPL tools (for example pspdecrypt, GPLv3) run only as **separate programs** through subprocess. Check each tool's license before depending on it, and record it in TECHNICAL.md.
 - The pre-commit hook runs `uv run boku4 audit --staged`. Never bypass it with `--no-verify`. If it rejects something, fix the file or ask the owner.
 

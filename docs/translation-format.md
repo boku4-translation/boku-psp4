@@ -22,7 +22,7 @@ H06000:000:00	Mom	Here we are! It's a long way from the city, isn't it?
 # NOTE "Mom" for okaa-san throughout.
 ```
 - **id** is `map:event:pair` (research/event-bytecode.md). Identical Japanese lines share one row: the row's id picks the group, and its English goes to every text in the group (22,373 texts, 3,869 groups). To give one occurrence different English, add another row with that occurrence's id: it overrides only that id.
-- **speaker** is the English name, or empty (narration, Boku's thoughts, signs). The build writes `speaker_format` from `translation/layout.toml` (`{speaker}: {text}` for now; V1 may change it), so the text column never repeats the name.
+- **speaker** is the English name, or empty (narration, Boku's thoughts, signs). The build writes `speaker_format` from `translation/layout.toml` (`{speaker}: {text}` for now; a later release may change it), so the text column never repeats the name.
 - **text** is the English line. Tabs and line ends are not allowed inside it.
 
 ## Inside the text
@@ -63,6 +63,7 @@ Comments describe the Japanese in English and never quote it, in romaji either (
 
 ## Status
 `undrafted` → `drafted` → `reviewed` → `checked` → `rendered` → `finalized`. Batch tools skip rows at `reviewed` or later unless given `--force`. Tag before any batch run.
+`uv run boku4 status [--lang L]` prints the status counts per file; `status --set STATUS TARGET...` sets a status on TSV paths or row ids (`--force` also changes rows at `reviewed` or later).
 
 ## Building
 ```

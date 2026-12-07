@@ -39,7 +39,6 @@ u32 offset[k]               relative to the event start; 0 = absent
 | 0x1B | 1 | show the next text in sequence. Usually right after 0x10 (5 words, which looks like speaker/animation setup) |
 | 0x18 | 1 | end of script |
 | 0x1D | 2 | a mode flag, set to 1 before dialogue and to 0 after (seen around text) |
-
 | 0x24 | 3 | **choice list** (S08): u8 preset, u8 0, u8 pair, u8 flag. 250 calls, 24 distinct texts (none also used as plain dialogue; none in `sysdata.bin[14]`) |
 
 - In 2,932 of the 3,184 events with text, the count of 0x11 plus 0x1B equals the count of texts. The rest branch.
@@ -68,7 +67,7 @@ Found from the script interpreter's handler table at `0x08ABF94C` (virtual addre
 | 0x8007, 0x800A | runtime number fields (112 and 56 uses, all unvoiced, in two C05000 events: "tickets left: N"); see research/text-effects.md |
 
 - The speaker name is part of the string: `name`, an opening bracket (0x017), the line, a closing bracket (0x018). Thoughts use parentheses (0x019/0x01A).
-- **Cells 0x627-0x76F are used** (9,705 words, 228 cells: common kanji such as the yen sign and shop names), but they are blank in `font/def_font.bin`. A second font, `system/sysdata.bin[3]` (two 512x512 4bpp pages, 1,904 drawn cells), covers them. glyphs.tsv does not cover them yet, and they are **not free** for our Latin font. S05/S06 must settle which font the dialogue box draws from.
+- **Cells 0x627-0x76F are used** (9,705 words, 228 cells: common kanji such as the yen sign and shop names), but they are blank in `font/def_font.bin`. A second font, `system/sysdata.bin[3]` (two 512x512 4bpp pages, 1,904 drawn cells), covers them. glyphs.tsv covers them (cells 0x000-0x770), and they are **not free** for our Latin font unless the charmap picks them (research/glyphs.md, "Our Latin cells"). The dialogue box draws from `sysdata.bin[3]`.
 
 ## Text table (`boku4 extract`)
 - `work/text/ja.tsv` (game text: never committed). Columns: `id` (`map:event:pair`, e.g. `H06000:000:00`), `hash` (content hash of the body for dedup), `voice`, `text`.
@@ -84,4 +83,4 @@ Found from the script interpreter's handler table at `0x08ABF94C` (virtual addre
 - **Null round-trip:** `boku4 extract --check` re-encodes all 22,373 texts from the TSV and splices them back. 471/471 slots are byte-identical. `build --null --text work/text/ja.tsv` gives the original ISO's SHA-256.
 - **Stress:** the same check grows every text by 1-40 random words. Re-parsing gives the new bodies, with code, voice IDs and terminators unchanged. Shrinking back gives the original parse.
 - **In game:** `H06000:000:00` (the first dialogue) grew by a third line (+12 words). `smoke --advance 3` shows it at `0x08F408CC` with the extra column drawn. The next three strings, now 24 bytes later in RAM, display correctly, and their RAM decode matches the table.
-- **Layout fact for S05/S06:** the vertical column does not wrap. A long column runs off the bottom of the screen.
+- **Layout fact:** the vertical column does not wrap. A long column runs off the bottom of the screen. English is laid out horizontally instead (research/renderer.md).

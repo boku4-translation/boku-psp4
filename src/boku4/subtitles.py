@@ -324,7 +324,6 @@ def pack(lang: str, log=print) -> bytes | None:
 
 
 VOX_REC = 16                    # u32 clip key, u32 length in microseconds, u32 cells offset, u16 x, u16 0
-VOX_Y = 216                     # top of the line's 16 px cells: above the minigames' bottom guides
 
 
 def clip_key(name: str) -> int | None:

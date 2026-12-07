@@ -1,6 +1,6 @@
 """`boku4 joke-review`: write work/joke-review.html, a local page for the owner to rule on joke findings.
 
-Input: translation/<lang>/review/j1-r*.tsv (id file inv kind verdict joke_ja current options recommend reason).
+Input: docs/archive/reviews/j1-r*.tsv (id file inv kind verdict joke_ja current options recommend reason).
 The Japanese is joined in at run time from work/text/ja.tsv, so the page stays in gitignored work/.
 """
 
@@ -157,7 +157,7 @@ def build_page(reviews: list[dict[str, str]], ja: dict[str, str], en_rows: dict[
 
 
 def run(lang: str = "en", reviews: str | None = None, extra: str | None = None, log=print) -> int:
-    pattern = reviews or str(translation.lang_dir(lang) / "review" / "j1-r*.tsv")
+    pattern = reviews or str(config.ASSETS / "docs" / "archive" / "reviews" / "j1-r*.tsv")
     recs = read_reviews(pattern)
     if not recs:
         log(f"no review rows match {pattern}")

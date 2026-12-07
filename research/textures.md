@@ -1,6 +1,6 @@
-# Textures (S12)
+# Textures
 
-Code: `src/boku4/tim2.py` (codec), `src/boku4/textures.py` (overlays). Triage and tiers: [surfaces.md](surfaces.md).
+Code: `src/boku4/tim2.py` (codec), `src/boku4/textures.py` (overlays). Which images get English: D-032 to D-036 in DECISIONS.md; the inventory is in [surfaces.md](surfaces.md).
 
 ## Picture files
 - One picture per PIM2 or TIM2 file: 16-byte file header, picture header at +0x10 (u32 total, CLUT size, image size; u16 header size, colours; u8 format, mip levels, CLUT type, image type; u16 width, height). Mip levels 0 and 1 both mean one level. Pixels follow the header, then the palettes.
@@ -40,7 +40,7 @@ The pictures of a map's child 10 (research/surfaces.md "Map menu lists") were no
 ## Diary images
 Each `diary_img/*.tm2.arn` is also a gzip member of `diary_n.bin` or `diary_dfi.bin`; the build finds the copy by its hash and replaces it too.
 
-## Fish dish cards (S13)
+## Fish dish cards
 `system/fish_food/ffd01..30.pm2.gzx` (no ffd17): one 256x128 8 bpp PIM2 each with a BUW table of 2 sprites: 0 = the bubble's tail (216, 0, 32x40, palette 0), 1 = the card (0, 0, 216x120), the dish name in its lower part. ffd01 has one palette; on the other 28 the card names **CLUT start 16, palette 1**. Their palette 0 is a byte copy of ffd01's (the same in all 28, a converter leftover), which is why the S05 thumbnails, decoded with palette 0, looked noisy. Picture rows 120-127 are unused.
 - **Code:** `0x088214E0` is the script command FishFood (a0: 0 load, 1 show, 2 wait). Load `0x0882A1B4`: the dish number is flag 0xDD (`0x08806498` reads flags: the byte at [`0x08AC5BDC`] + id + 0x9978), the path from `0x08AB15A4`, the object at `0x08AD6D9C` (texture handle at +0xC). Show starts a task (`0x088D1E74`, entry `0x0882A0C8`): it draws for 30 frames, opens the message (`0x0892C440`), waits for it, draws 60 more and sets flag 0xE3. Draw `0x0882A02C`: sprite 0 at (256, 120), sprite 1 at (220, 0) through `0x088F2C44`.
 - **PPSSPP (S13 part 3):** the loaded file in RAM keeps its BUW table and the draw goes by sprite, so the card draws with palette 1. Injecting load and show on the day-1 field state ran the task and the draw function, but nothing reached the screen there: **the card itself has not been seen in game** (needs a dinner after a catch).

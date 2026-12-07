@@ -13,7 +13,6 @@ Captures and the per-string PNGs hold game pixels: they stay in work/vwf-check/.
 
 from __future__ import annotations
 
-import struct
 import time
 from pathlib import Path
 
@@ -134,21 +133,6 @@ def frame(cap) -> np.ndarray:
     if (blocks.max(axis=(1, 3)) != blocks.min(axis=(1, 3))).any():
         raise RuntimeError("capture is filtered (blocks not solid): check ppsspp.NATIVE_1X")
     return np.ascontiguousarray(blocks[:, 0, :, 0])
-
-
-def text_item(dbg, ptr: int) -> int | None:
-    """The text item drawing string `ptr` (research/renderer.md: msg obj +0xC -> +8 -> +0x10 list)."""
-    from boku4 import smoke
-
-    obj = dbg.read_u32(smoke.MSG_OBJ)
-    ts = dbg.read_u32(dbg.read_u32(obj + 0xC) + 8)
-    it, n = dbg.read_u32(ts + 0x10), 0
-    while smoke.RAM_LO <= it < smoke.RAM_HI and n < 512:
-        b = dbg.read(it, 0x3C)
-        if int.from_bytes(b[8:12], "little") == ptr:
-            return it
-        it, n = int.from_bytes(b[4:8], "little"), n + 1
-    return None
 
 
 def read_words(dbg, ptr: int, limit: int = 1024) -> list[int]:

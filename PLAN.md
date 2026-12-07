@@ -26,5 +26,5 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | S15 | M5 Patcher | Patcher core, payload audit (starts with the harness speed-up, owner ruling 2026-12-03); also the movie credit captions (D-041) and the payload legal review (D-042) | done |
 | S16 | M5 | GUI, packaging, release candidate; romaji quotes out of the translator comments (D-042.2); README on getting pspdecrypt (D-042.1) | done (owner's patcher run D-043; Linux build waits for WSL2, D-003) |
 | T4 | M5 | Test trim | skipped (owner ruling 2026-12-02) |
-| C1 | M5 | Pre-publish cleanup: inventory, cleanup report, history plan, privacy pass (owner rules on the report) | todo |
+| C1 | M5 | Pre-publish cleanup: inventory, cleanup report, history plan, privacy pass (owner rules on the report) | done; report ruled (D-044), history kept and packed, 28 GB of local outputs pruned |
 | S17 | M6 QA | Final QA, legal audit, sign-off. Claude reaches the unseen screens (D-028.5) and a bug-sumo bout with a VOX subtitle (carried from S14) in the emulator, each time-boxed with offline evidence as the fallback; the owner reviews screenshots only, no play-through | todo |

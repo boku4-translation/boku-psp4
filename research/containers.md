@@ -1,4 +1,4 @@
-# Containers (S01)
+# Containers
 
 How UCJS-10095 v1.02 packs its data, from the bottom layer up. Findings are ours, from the imported disc. No disc bytes are quoted. Code: `src/boku4/iso.py`, `dfi.py`, `containers.py`, `build.py`.
 
@@ -72,14 +72,14 @@ Top-level member kinds: 1,392 raw, 948 gzip, 253 gzx, 568 bare OFS3. Fully unpac
 - **Quirks a writer must keep:**
   - Name strings may sit after the data *or* in gaps between children.
   - Gap and padding bytes are not always zero, so they are copied, never regenerated.
-  - Children may overlap. One archive, `system/sysdata.bin` member 1 > 2, has overlapping children, and the writer refuses to edit it. This matters if S08 needs that text.
+  - Children may overlap. One archive, `system/sysdata.bin` member 1 > 2, has overlapping children, and the writer refuses to edit it (no surface in use needs it).
 - **Writer (`Ofs3.rewrite`), a splice:**
   - Each replaced child is written in its old place.
   - When a child grows, everything after it moves back by the growth rounded up to the alignment.
   - Every pointer (child offsets, name offsets, `total`) is remapped through one `new_pos()` function, so pointers into gaps follow too.
   - With no change, the input comes back unchanged.
 
-## Verification (S01 gates)
+## Verification
 - **Null build:** `boku4 build --null` is byte-identical to the original ISO.
 - **Recompress build:** `boku4 build --recompress` recompresses 1,164 members, and all 33,861 leaves have identical content.
   - `boku4 emu` captures the title screen and matches the original's capture: mean luma distance 0.5. A capture before the title gives 175.

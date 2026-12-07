@@ -6,18 +6,6 @@ import argparse
 import sys
 from pathlib import Path
 
-# Verb -> sprint that implements it. Every recurring command becomes a verb here.
-STUBS: dict[str, tuple[str, str]] = {}
-
-
-def _stub(sprint: str):
-    def run(args: argparse.Namespace) -> int:
-        print(f"boku4 {args.verb}: not implemented ({sprint})", file=sys.stderr)
-        return 2
-
-    return run
-
-
 def _doctor(args: argparse.Namespace) -> int:
     from boku4 import doctor
 
@@ -374,7 +362,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     jr = sub.add_parser("joke-review", help="write work/joke-review.html: owner page to rule on joke findings (local only)")
     jr.add_argument("--lang", default="en")
-    jr.add_argument("--reviews", help="glob of review TSVs (default: translation/<lang>/review/j1-r*.tsv)")
+    jr.add_argument("--reviews", help="glob of review TSVs (default: docs/archive/reviews/j1-r*.tsv)")
     jr.add_argument("--extra", help="markdown file shown raw at the top as 'Other questions'")
     jr.set_defaults(func=lambda a: __import__("boku4.jokereview").jokereview.run(a.lang, a.reviews, a.extra))
 
@@ -513,10 +501,6 @@ def build_parser() -> argparse.ArgumentParser:
     ms.add_argument("--watch", action="store_true", help="only play the movies (no screenshots: smooth sound)")
     ms.set_defaults(func=_movie_sheets)
 
-    for verb, (sprint, helptext) in STUBS.items():
-        s = sub.add_parser(verb, help=f"{helptext} [{sprint}]")
-        s.add_argument("rest", nargs=argparse.REMAINDER)
-        s.set_defaults(func=_stub(sprint))
     return p
 
 

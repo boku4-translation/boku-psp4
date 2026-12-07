@@ -17,7 +17,6 @@ import numpy as np
 PIC = 0x10                # picture header, after the file header
 BUV_AT = 0x40
 SPRITE_TABLES = {b"BUV\x00": 12, b"BUW\x00": 14}     # tag -> record size; BUW's 2 extra bytes are kept as they are
-PSM_BPP = {4: 4, 5: 8}
 
 
 @dataclass(frozen=True)

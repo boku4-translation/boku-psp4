@@ -117,16 +117,6 @@ class IsoImage:
         self.f.seek(e.lba * SECTOR)
         return self.f.read(e.size)
 
-    def iter_file(self, e: Entry, chunk: int = 1 << 20) -> Iterator[bytes]:
-        self.f.seek(e.lba * SECTOR)
-        left = e.size
-        while left:
-            b = self.f.read(min(chunk, left))
-            if not b:
-                raise EOFError(e.path)
-            left -= len(b)
-            yield b
-
 
 def _put_both32(buf: bytearray, off: int, value: int) -> None:
     struct.pack_into("<I", buf, off, value)

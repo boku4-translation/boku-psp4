@@ -8,13 +8,8 @@ real text with the glyph table and spot mislabels from context.
 
 from __future__ import annotations
 
-import gzip
 import struct
 from collections.abc import Iterator
-from pathlib import Path
-
-from boku4 import config
-from boku4.containers import Ofs3
 
 END, NEWLINE, PAGE = 0x8000, 0x8001, 0x8002
 MAX_GLYPH = 0x624
@@ -33,15 +28,6 @@ def runs(slot: bytes, min_len: int = 4) -> Iterator[tuple[int, list[int]]]:
         if x == END and start is not None and i - start >= min_len:
             yield start * 2, list(w[start:i + 1])
         start = None
-
-
-def map_strings(disc: Path | None = None) -> Iterator[tuple[str, int, list[int]]]:
-    """(map name, offset in slot 1, values) for every map in map_gz/."""
-    for p in sorted(((disc or config.DISC) / "cdimg" / "map_gz").glob("M_*.bin.gz")):
-        o = Ofs3(gzip.decompress(p.read_bytes()))
-        if len(o.entries) > 1:
-            for off, vals in runs(o.child(1)):
-                yield p.name.removesuffix(".bin.gz"), off, vals
 
 
 def decode(vals: list[int], table: dict[int, str]) -> str:

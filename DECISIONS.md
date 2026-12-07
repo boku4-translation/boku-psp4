@@ -134,7 +134,7 @@ The owner played days 1, 4, 6, 9, 14, 20, 25 and 30 of the English build from th
 Correction (2026-11-29, D-017.5): the bug-net button hint in D-016.5 is glyph text (the HINT list in map child 10), not a texture. It was translated in S11 ("Press R to ready the bug net").
 
 ## D-017: J1 joke review and QUESTIONS.md batch 5 (locked, 2026-11-29)
-The owner read the J1 humour review (`boku4 joke-review`; review files `translation/en/review/j1-r1..r3.tsv`: 386 items, 15 flattened, none lost) and took every recommendation.
+The owner read the J1 humour review (`boku4 joke-review`; review files `docs/archive/reviews/j1-r1..r3.tsv`, moved there by D-044.5: 386 items, 15 flattened, none lost) and took every recommendation.
 
 | # | Topic | Ruling |
 |---|---|---|
@@ -357,3 +357,19 @@ The owner's M5 checkpoint (PLAN-overview, S16). The owner patched their own ISO 
 | D-043.2 | CSO from the window | Byte-identical to Claude's CSO from the same release; boots to English dialogue (`smoke`, 17 s). |
 | D-043.3 | Editable reader | Claude changed one line in `reader --edit` (H06000:000:00), exported the edits file, reverted the repo, and patched with the file through the release's `boku4-patch.exe --translation` (the same `patcher.run` call as the window's "Custom translation" field). The edited line shows in game, wrapped as the reader's preview showed it. The window's field itself was not clicked. |
 | D-043.4 | Version | The first release candidate is **0.9.0-rc1** (owner, 2026-12-07): `boku4.__version__` (payload manifest, zip name `boku4-patch-0.9.0-rc1-windows.zip`); the package version is its PEP 440 form `0.9.0rc1`. |
+
+## D-044: C1 pre-publish cleanup (owner, 2026-12-07)
+The owner accepted every recommendation of the C1 cleanup report (R1-R15; the report is local, in `work/cleanup-report.md`).
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-044.1 | History | Keep the full history. No filter-repo and no squash. A `git bundle` backup is made first, then `git gc --aggressive --prune=now` (the whole history packs to about 1.6 MB). |
+| D-044.2 | Public identity | Keep `boku4-tl <boku4-tl@users.noreply.github.com>` (already on every commit). No mailmap. The `Co-Authored-By: Claude` trailers stay. |
+| D-044.3 | Tags | The sprint tags (`pre-sNN`, `sNN-partN`, `sNN-done` and similar) stay local. Only `main` and release tags are published. |
+| D-044.4 | Dead code | The verified-dead symbols and the empty verb-stub scaffolding are deleted. `states.HOUR`/`MINUTE` stay as layout documentation. `tools/mutation_kills.py` and `glyphocr.py` stay (documented, reproducible). |
+| D-044.5 | Archive | Finished review files move from `translation/en/review/` to `docs/archive/reviews/` (`joke-review` reads them there). Answered questions move to `docs/archive/questions-answered.md`; `QUESTIONS.md` stays as an empty stub. `research/surfaces.tsv` stays where it is, because `lint` reads it; its stale texture and movie rows are brought up to date instead. |
+| D-044.6 | Docs | Stale forward-looking text and wrong numbers in `research/` and `docs/` are fixed; nothing is deleted. TECHNICAL.md gets a short glossary of the project's working terms (sprints, parts, tiers); "V1" becomes "a later release". |
+| D-044.7 | Root files | `.gitignore` additions, neutral paths in `local.example.toml`, stale lines fixed. The publishing guards (CLAUDE.md section 2, `.claude/settings.json` denies, `.githooks/pre-push`), README release wording, `release.yml`, CONTRIBUTING and a third-party notice wait for S17. |
+| D-044.8 | PNG metadata | The Photoshop XMP block is stripped from `textures/en/layers/*.png` (pixels unchanged). Older copies stay in history (D-044.1). |
+| D-044.9 | Local disk | Old ISOs and finished-sprint scratch in `build/` and `work/` are deleted (about 28 GB, including the optional voice wavs, movie sheets and orphaned state sets). The owner's PSDs in `work/s13/manual/` are copied to `_private/` first. |
+| D-044.10 | status.tsv | Stays as it is. |
