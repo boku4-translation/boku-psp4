@@ -16,23 +16,30 @@ from pathlib import Path
 
 from boku4 import config, ebtext, subtitles, systext, textcodec, translation, vwf
 
-SUB_MAX_PX = 440    # a subtitle row: the 480 px screen less 20 px each side (S14)
 SUB_MAX_ROWS = 2
 
 
 def subtitle_problems(r: "translation.Row", layout) -> list[str]:
-    """A subtitle is one cue on screen: no page breaks, at most two rows of SUB_MAX_PX in the dialogue
-    font. The speaker column is for translators only; the overlay draws just the text."""
+    """A subtitle is one cue on screen: no page breaks, at most two rows (a credit: one), wrapped as the
+    overlay wraps them (`subtitles.words`). The speaker column is for translators only; the overlay draws
+    just the text."""
     if translation.PAGE_SEP in r.text:
         return ["a subtitle has no pages: split it into two cues instead of ` // `"]
+    credit = r.id in _credit_ids()
     try:
-        words = layout.words(translation.Row(r.id, "", r.text, r.file, r.line))
+        words = subtitles.words(r.text, layout, credit)
     except ValueError as e:
         return [str(e)]
-    box = replace(layout.box, x=0, max_width=SUB_MAX_PX, lines_per_page=99)
+    max_px, max_rows = (subtitles.CREDIT_MAX_PX, 1) if credit else (layout.box.max_width, SUB_MAX_ROWS)
+    box = replace(layout.box, x=0, lines_per_page=99)
     placed = vwf.pages(words + [vwf.END], layout.widths, box)
     rows = len({y for page in placed for _, _, y in page})
-    return [f"{rows} rows: a subtitle takes at most {SUB_MAX_ROWS} rows of {SUB_MAX_PX} px"] if rows > SUB_MAX_ROWS else []
+    what = "a credit caption takes one row (D-041.2)" if credit else f"a subtitle takes at most {max_rows} rows"
+    return [f"{rows} rows: {what} of {max_px} px"] if rows > max_rows else []
+
+
+def _credit_ids() -> set[str]:
+    return {c.id for c in subtitles.cues() if c.kind == "credit"}
 
 SURFACES = config.REPO / "research" / "surfaces.tsv"
 TEXT_KINDS = ("glyph", "utf8", "sjis")
@@ -117,8 +124,11 @@ def _digits(s: str, kanji: bool = False) -> Counter:
     return Counter(found)
 
 
-def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, rep: Report) -> dict:
-    rows = translation.load(lang)
+def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, rep: Report,
+               rows: list[translation.Row] | None = None, only: set[str] | None = None) -> dict:
+    """Lint the rows (default: the language's files). `only`: check just these ids (the editable reader's
+    per-line lint), measured against `rows` as given, and skip the whole-file checks."""
+    rows = translation.load(lang) if rows is None else rows
     status = translation.load_status(lang)
     locked = translation.load_locked(lang)
     seen: set[str] = set()
@@ -132,6 +142,10 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
             rep.err(f"{w}: duplicate id")
             continue
         seen.add(r.id)
+        if only is not None and r.id not in only:
+            if r.id in ja.group:
+                defaults.setdefault(ja.group[r.id], r.id)
+            continue
         if r.id not in ja.group and r.id in systext.blank_slots():
             # an empty child the English fills (D-030): no Japanese to compare, so it must say why it exists
             if translation.load_status(lang).get(r.id) not in translation.STATUSES:
@@ -228,6 +242,11 @@ def check_rows(lang: str, ja: translation.Japanese, layout: translation.Layout, 
         extra = _digits(r.text) - _digits(jtext, kanji=True)
         if extra:
             rep.warn(f"{w}: numbers not in the Japanese: {' '.join(sorted(extra))}")
+    if only is not None:
+        names = Report()
+        check_joke_names(lang, rows, names)
+        rep.errors += [e for e in names.errors if any(f" {i}:" in e for i in only)]
+        return stats
     missing = [g for g in ja.members if g not in defaults]
     if missing:
         rep.err(f"{len(missing)} Japanese groups have no row (run `boku4 tl-init`)")
@@ -376,6 +395,8 @@ def run(lang: str, verbose: bool = False, show_stats: bool = False) -> int:
     ja = translation.Japanese.load()
     rep = Report()
     stats = check_rows(lang, ja, translation.Layout.load(lang), rep)
+    for m in subtitles.slot_problems(subtitles.cues()):
+        rep.err(f"movie-cues.tsv: {m}")
     surf = check_surfaces(ja, rep)
     for m in rep.errors:
         print(f"ERROR {m}")

@@ -9,7 +9,6 @@ from pathlib import Path
 # Verb -> sprint that implements it. Every recurring command becomes a verb here.
 STUBS: dict[str, tuple[str, str]] = {
     "release": ("S16", "package a release zip"),
-    "patch": ("S15", "player-facing patcher: ISO in, patched ISO/CSO/CHD out"),
 }
 
 
@@ -31,12 +30,47 @@ def _audit(args: argparse.Namespace) -> int:
     from boku4 import audit
 
     if args.target == "payload":
-        print("boku4 audit payload: not implemented (S15)", file=sys.stderr)
-        return 2
+        from boku4 import payload
+
+        return payload.run_check(Path(args.dir) if args.dir else payload.OUT)
     if not args.staged:
         print("boku4 audit: pass --staged (or the 'payload' target, S15)", file=sys.stderr)
         return 2
     return audit.run_staged()
+
+
+def _patch(args: argparse.Namespace) -> int:
+    from boku4 import patcher
+
+    iso = Path(args.iso)
+    out = Path(args.out) if args.out else iso.with_name(f"{iso.stem}-{args.lang}.{args.format}")
+    return patcher.run(iso, out, args.lang, Path(args.translation) if args.translation else None, args.format,
+                       Path(args.payload) if args.payload else None,
+                       Path(args.pspdecrypt) if args.pspdecrypt else None, args.keep)
+
+
+def _patch_stage(args: argparse.Namespace) -> int:
+    from boku4 import patcher
+
+    return patcher.stage(Path(args.iso), Path(args.out), args.lang, Path(args.record))
+
+
+def _apply_edits(args: argparse.Namespace) -> int:
+    from boku4 import edits, translation
+
+    rep = edits.apply(edits.read(Path(args.file)), translation.lang_dir(args.lang))
+    print(f"apply-edits: {rep.applied} applied, {rep.already} already in, {len(rep.conflicts)} conflicts")
+    for c in rep.conflicts:
+        print(f"  conflict: {c}")
+    return 1 if rep.conflicts else 0
+
+
+def _payload(args: argparse.Namespace) -> int:
+    from boku4 import payload
+
+    out = Path(args.out) if args.out else payload.OUT
+    payload.write(out, args.langs.split(","))
+    return payload.run_check(out)
 
 
 def _voice(args: argparse.Namespace) -> int:
@@ -89,19 +123,9 @@ def _build(args: argparse.Namespace) -> int:
 
         texts = extract.read_tsv(Path(args.text))
     if args.lang:
-        from boku4 import latinfont, translation
-
-        latinfont.run(do_inject=True, regen_charmap=False)
-        lang_texts = translation.texts_for_build(args.lang, translation.Japanese.load(),
-                                                 translation.Layout.load(args.lang), fill=args.fill)
-        texts = {**lang_texts, **(texts or {})}
-    tl = None
-    if args.lang:       # EBOOT strings, name slots, subtitle packs: written after the code record (boku4.tldata)
-        from boku4 import extract, tldata
-
-        tl = lambda img: tldata.make(args.lang, texts, extract.codec().encode, img)   # noqa: E731
+        return 0 if build.build_lang(src, out, args.lang, fill=args.fill, extra_texts=texts, level=args.level) else 1
     digest = build.build(src, out, args.mode, level=args.level, with_eboot=args.eboot, texts=texts,
-                         with_font=args.font, textures_lang=args.lang, tl=tl)
+                         with_font=args.font)
     if args.mode == "null" and not args.eboot and not args.text and not args.font:
         same = digest == importer.ISO_SHA256
         print(f"null build: {'byte-identical to the original' if same else 'DIFFERS from the original'}")
@@ -332,7 +356,11 @@ def build_parser() -> argparse.ArgumentParser:
     rd = sub.add_parser("reader",help="write work/reader/<lang>.html: Japanese and English side by side (local only)")
     rd.add_argument("--lang", default="en")
     rd.add_argument("--no-images", action="store_true", help="skip the rendered pages")
-    rd.set_defaults(func=lambda a: __import__("boku4.reader").reader.run_reader(a.lang, not a.no_images))
+    rd.add_argument("--edit", action="store_true",
+                    help="serve it on 127.0.0.1 with editable English, live preview and lint (saves to translation/)")
+    rd.add_argument("--port", type=int, default=8765)
+    rd.set_defaults(func=lambda a: (__import__("boku4.readedit").readedit.serve(a.lang, a.port, not a.no_images)
+                                    if a.edit else __import__("boku4.reader").reader.run_reader(a.lang, not a.no_images)))
 
     jr = sub.add_parser("joke-review", help="write work/joke-review.html: owner page to rule on joke findings (local only)")
     jr.add_argument("--lang", default="en")
@@ -402,7 +430,37 @@ def build_parser() -> argparse.ArgumentParser:
     a = sub.add_parser("audit", help="legal/size audit (pre-commit hook)")
     a.add_argument("target", nargs="?", choices=["payload"], help="payload audit (S15)")
     a.add_argument("--staged", action="store_true", help="audit the git index")
+    a.add_argument("--dir", help="payload folder for the payload audit (default build/payload)")
     a.set_defaults(func=_audit)
+
+    pt = sub.add_parser("patch", help="the player's patcher: original ISO in, English ISO/CSO/CHD out")
+    pt.add_argument("iso", help="your Boku no Natsuyasumi 4 ISO (UCJS-10095 v1.02)")
+    pt.add_argument("--out", help="output file (default: next to the ISO, <name>-<lang>.<format>)")
+    pt.add_argument("--format", default="iso", choices=["iso", "cso", "chd"], help="chd needs chdman on the PATH")
+    pt.add_argument("--lang", default="en")
+    pt.add_argument("--translation", help="a folder of translation TSVs, or an edits file, to use instead")
+    pt.add_argument("--payload", help="payload folder (default: next to the patcher, or build/payload)")
+    pt.add_argument("--pspdecrypt", help="path to pspdecrypt")
+    pt.add_argument("--keep", action="store_true", help="keep the temporary workspace (debugging)")
+    pt.set_defaults(func=_patch)
+
+    ps = sub.add_parser("_patch-stage")      # internal: the patcher's build stage, in its workspace
+    ps.add_argument("iso")
+    ps.add_argument("out")
+    ps.add_argument("lang")
+    ps.add_argument("record")
+    ps.set_defaults(func=_patch_stage)
+
+    ae = sub.add_parser("apply-edits", help="merge an edits file (id, old, new) into translation/<lang>/")
+    ae.add_argument("file")
+    ae.add_argument("--lang", default="en")
+    ae.set_defaults(func=_apply_edits)
+
+    pa = sub.add_parser("payload", help="write the patcher's payload (our files + the EBOOT code record) "
+                        "-> build/payload/ (docs/payload-format.md)")
+    pa.add_argument("--langs", default="en", help="comma list of translation/<lang> folders to ship")
+    pa.add_argument("--out", help="folder (default build/payload)")
+    pa.set_defaults(func=_payload)
 
     tx = sub.add_parser("textures", help="check the texture overlays of textures/<lang>/ against the disc import")
     tx.add_argument("--lang", default="en")

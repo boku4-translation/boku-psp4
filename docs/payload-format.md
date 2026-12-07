@@ -6,8 +6,11 @@ The payload is everything the patcher ships besides its own code. It holds **onl
 ```
 payload/
   manifest.json            format, version, source hashes, every file below with its SHA-256
+  LICENSE, LICENSE-CC-BY-SA-4.0   our code (MIT); our font, translation and drawings (CC BY-SA 4.0)
   eboot.patch.json         the code record (format boku4-eboot-patch/2; see below)
-  translation/             layout.toml, movie-cues.tsv, <lang>/*.tsv (our English, ids only, no Japanese)
+  translation/             layout.toml, movie-cues.tsv, glyphs.tsv (D-006), <lang>/*.tsv (our English, ids
+                           only, no Japanese; shipped without the `#` translator comments, which quote
+                           the Japanese in romaji)
   font/                    latin.txt, compose.tsv, charmap.tsv, twins.tsv, overlay/ (OFL fonts + licences)
   textures/<lang>/         texture specs (.toml) and our own PNGs
 ```
@@ -17,7 +20,7 @@ payload/
  "iso_sha256": "<UCJS-10095 v1.02>", "eboot_decrypted_sha256": "<...>",
  "langs": ["en"], "files": {"translation/en/day01.tsv": "<sha256>", "...": "..."}}
 ```
-`boku4 payload` writes it from the repo and `boku4 audit payload` checks it (no 64-byte runs or pixel blocks that match the disc, no CJK outside the allowlist, every file listed with the right hash).
+`boku4 payload` writes it from the repo and `boku4 audit payload` checks it (no copied run of 63 bytes or more and no pixel block that matches the disc, EBOOT included; no CJK outside the allowlist, every file listed with the right hash).
 
 ## The EBOOT: code record plus translation data
 Before S15 armips assembled the translation into the EBOOT (EBOOT strings, name-entry slots and the subtitle packs were generated `.asm`/`.bin` files), so a changed translation needed armips. Now:

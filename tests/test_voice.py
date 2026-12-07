@@ -94,3 +94,22 @@ def test_movie_sheets_play_the_movie_the_overlay_draws():
     for name, idx in moviesheet.MOVIES.items():
         assert subtitles.TABLE[idx] == name
     assert set(moviesheet.MOVIES) == set(subtitles.TABLE)
+
+
+def test_credit_lines_stack_at_the_bottom_and_lift_only_the_speech_they_overlap():
+    # Catches (D-041.2): a speech cue drawn over a credit caption, two credits of one card drawn on top of
+    # each other or in reverse reading order, or speech lifted while no credit is on screen; (D-041.4) a
+    # caption jumping to another line while it is up, or a fifth line at once passing lint.
+    import pytest
+    from boku4.subtitles import CREDIT_BOTTOM, CREDIT_GAP, SCREEN_H, BOTTOM, TOP, Cue, credit_slots, placements
+
+    items = [(Cue("a", 0, 5, "credit"), 100, 10), (Cue("b", 0, 5, "credit"), 100, 10),
+             (Cue("c", 2, 4, "speech"), 300, 30), (Cue("d", 6, 8, "speech"), 300, 30),
+             (Cue("e", 1, 3, "lyric"), 200, 20)]
+    a, b, c, d, e = placements(items)
+    assert b == SCREEN_H - CREDIT_BOTTOM - 10 and a == b - CREDIT_GAP - 10     # the first row on top
+    assert c == a - CREDIT_GAP - 30 and d == SCREEN_H - BOTTOM - 30 and e == TOP
+    roll = [Cue(f"r{k}", k, k + 3.5, "credit") for k in range(4)] + [Cue("r4", 3.5, 7, "credit")]
+    assert credit_slots(roll) == {0: 0, 1: 1, 2: 2, 3: 3, 4: 0}       # r4 takes the line r0 left, r1-r3 stay put
+    with pytest.raises(ValueError, match="more than 4"):
+        credit_slots(roll[:4] + [Cue("r4", 3.4, 7, "credit")])

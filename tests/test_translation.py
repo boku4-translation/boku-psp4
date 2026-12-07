@@ -342,3 +342,46 @@ def test_subtitle_rows_fit_two_rows_and_take_no_pages():
     assert "rows" in lint.subtitle_problems(long, layout)[0]
     paged = replace(ok, text="Where are you going? // The sea?")
     assert "no pages" in lint.subtitle_problems(paged, layout)[0]
+
+
+def test_apply_edits_changes_only_the_edited_row_and_refuses_a_stale_edit(tmp_path):
+    # Catches: an edits merge that rewrites other rows or drops comments/line endings, or one that
+    # silently overwrites a row someone changed since the edit was made (the conflict rule).
+    from boku4 import edits
+
+    body = "id\tspeaker\ttext\nA:0\tUncle\tHello.\n# NOTE keep me\nA:1\t\tBye.\n"
+    (tmp_path / "day01.tsv").write_text(body, encoding="utf-8", newline="\n")
+    (tmp_path / "status.tsv").write_text("id\tstatus\nA:0\trendered\nA:1\trendered\n", encoding="utf-8", newline="\n")
+    rep = edits.apply([edits.Edit("A:0", "Hello.", "Hi there."), edits.Edit("A:1", "Goodbye.", "See you."),
+                       edits.Edit("B:9", "x", "y")], tmp_path)
+    assert rep.applied == 1 and len(rep.conflicts) == 2
+    assert (tmp_path / "day01.tsv").read_text(encoding="utf-8") == body.replace("Hello.", "Hi there.")
+    assert (tmp_path / "status.tsv").read_text(encoding="utf-8") == "id\tstatus\nA:0\tdrafted\nA:1\trendered\n"
+
+
+def test_reader_edit_saves_one_row_asks_before_a_joke_row_and_exports_what_changed(tmp_path, monkeypatch):
+    # Catches: the editable reader (S15) rewriting other rows or keeping the old status on save, saving a
+    # `# JOKE` row without asking, or an export that `apply-edits` cannot replay on a fresh copy.
+    import shutil
+    from boku4 import edits, readedit
+
+    monkeypatch.setattr(translation, "ROOT", tmp_path / "t")
+    d = tmp_path / "t" / "en"
+    d.mkdir(parents=True)
+    body = "id\tspeaker\ttext\nA:0\tUncle\tHello.\nA:1\t\tBye.\n# JOKE a pun\n"
+    (d / "day01.tsv").write_text(body, encoding="utf-8", newline="\n")
+    (d / "status.tsv").write_text("id\tstatus\nA:0\treviewed\nA:1\treviewed\n", encoding="utf-8", newline="\n")
+    fresh = tmp_path / "fresh"
+    shutil.copytree(d, fresh)
+    ed = readedit.Editor.__new__(readedit.Editor)
+    ed.lang, ed.renderer = "en", None
+    ed.layout = type("L", (), {"fmt": "{speaker}: {text}"})()
+    ed.start = {r.id: r.text for r in translation.load("en")}
+    assert ed.save("A:0", "Hi there.")["status"] == "drafted"
+    assert "joke" in ed.save("A:1", "See ya.")["confirm"]
+    assert ed.save("A:1", "See ya.", confirmed=True)["changed"] == 2
+    assert (d / "day01.tsv").read_text(encoding="utf-8") == body.replace("Hello.", "Hi there.").replace("Bye.", "See ya.")
+    edits.write(tmp_path / "e.tsv", ed.changes())
+    rep = edits.apply(edits.read(tmp_path / "e.tsv"), fresh)
+    assert rep.applied == 2 and not rep.conflicts
+    assert (fresh / "day01.tsv").read_text(encoding="utf-8") == (d / "day01.tsv").read_text(encoding="utf-8")

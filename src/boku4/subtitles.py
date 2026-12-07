@@ -36,6 +36,7 @@ class Cue:
     start: float
     end: float
     kind: str           # speech | lyric (D-037.1: lyrics are styled apart) | sign (D-040.1: a burned-in sign)
+                        # | credit (D-041: a burned-in staff credit, one smaller line at the very bottom)
 
 
 def cues() -> list[Cue]:
@@ -81,8 +82,8 @@ def write_source(log=print) -> int:
         movie = cue.id.split(":")[1]
         segs = timed.get(f"{movie}.wav") or timed.get(f"{movie.split('_')[0]}_1.wav", [])
         text = " ".join(s["text"] for s in segs if abs(s["start"] - cue.start) < 0.05)
-        if cue.kind == "sign":
-            text = "(sign)"            # burned-in picture text, not speech: no transcript (D-040.1)
+        if cue.kind in ("sign", "credit"):
+            text = f"({cue.kind})"     # burned-in picture text, not speech: no transcript (D-040.1, D-041)
         rows.append((cue.id, "movie", f"{cue.end - cue.start:.2f}", text))
     SOURCE.write_text("id\tkind\tseconds\ttext\n" + "".join("\t".join(r) + "\n" for r in rows),
                       encoding="utf-8", newline="\n")
@@ -123,6 +124,11 @@ FILL = {"speech": (255, 255, 255), "lyric": (255, 236, 150)}   # lyrics: warm ye
 TABLE = ["mv01", "mv03", "mv02_1", "mv02_2", "mv02_3", "mv02_4", "mv02_5", "mv01", "mv01", "mv01", "mv01"]
 CUE_SIZE = 24                   # u32 start, u32 end, u16 x, y, w, h, u32 data, u32 palette (offsets from the pack's start)
 LEVELS = 4                      # alpha and fill levels each: a pixel is one nibble (alpha * 4 + fill)
+CREDIT_SCALE = 0.8              # credit lines are smaller than speech (D-041.2)
+CREDIT_BOTTOM = 4               # px under the lowest credit line
+CREDIT_GAP = 2                  # px between stacked credit lines, and above them to a lifted speech cue
+CREDIT_SLOTS = 4                # at most this many credit lines at once (D-041.4)
+CREDIT_MAX_PX = 550             # a credit line wraps here in font px: 440 px on screen after CREDIT_SCALE
 
 
 def _shift(a, dx: int, dy: int):
@@ -133,15 +139,23 @@ def _shift(a, dx: int, dy: int):
     return out
 
 
-def render(text: str, layout, glyphs) -> "tuple[np.ndarray, np.ndarray]":
+def words(text: str, layout, credit: bool = False) -> list[int]:
+    """A cue's text as wrapped words: speech and lyrics at the dialogue box width, a credit line at
+    CREDIT_MAX_PX (it is drawn smaller). `render` and `lint` both wrap through here."""
+    from boku4 import translation, vwf
+
+    box = replace(layout.box, max_width=CREDIT_MAX_PX) if credit else layout.box
+    return vwf.wrap(translation.cells(text, layout.charmap), layout.charmap[" "], layout.widths, box)
+
+
+def render(text: str, layout, glyphs, credit: bool = False) -> "tuple[np.ndarray, np.ndarray]":
     """One cue -> (alpha, fill) float maps in 0..1, rows centred, cropped to the ink plus the outline.
     The dialogue look (D-008.1): bold at 65%, a 1 px black outline, the engine's drop shadow at (+1, +1)."""
     import numpy as np
     from boku4 import translation, vwf
 
-    words = layout.words(translation.Row("sub", "", text, "", 0))
     box = replace(layout.box, x=0, y=0, max_width=10_000, lines_per_page=99)
-    placed = [p for page in vwf.pages(words + [vwf.END], layout.widths, box) for p in page]
+    placed = [p for page in vwf.pages(words(text, layout, credit) + [vwf.END], layout.widths, box) for p in page]
     back = {cell: ch for ch, cell in layout.charmap.items()}
     rows: dict[int, list[tuple[int, int]]] = {}
     for cell, x, y in placed:
@@ -168,6 +182,67 @@ def render(text: str, layout, glyphs) -> "tuple[np.ndarray, np.ndarray]":
     ys, xs = np.nonzero(alpha > 0.01)
     sl = (slice(ys.min(), ys.max() + 1), slice(xs.min(), xs.max() + 1))
     return alpha[sl], fill[sl]
+
+
+def shrink(alpha, fill, scale: float):
+    """Both maps resampled to `scale` (Lanczos), clipped to 0..1."""
+    import numpy as np
+    from PIL import Image
+
+    h, w = alpha.shape
+    size = (max(1, round(w * scale)), max(1, round(h * scale)))
+    a = np.asarray(Image.fromarray(alpha, "F").resize(size, Image.LANCZOS)).clip(0, 1)
+    # fill is only meaningful under ink: resample fill * alpha and divide again
+    fa = np.asarray(Image.fromarray(fill * alpha, "F").resize(size, Image.LANCZOS)).clip(0, 1)
+    f = np.divide(fa, a, out=np.zeros_like(a), where=a > 0.02).clip(0, 1)
+    return a.astype(np.float32), f.astype(np.float32)
+
+
+def credit_slots(cues: list["Cue"]) -> dict[int, int]:
+    """{index in `cues`: line} for the credit cues: line 0 is the lowest. A line is taken from a cue's start
+    to its end, so a caption never moves while it is up; the cues of one card (same start) fill the lines
+    in reverse file order, so the card reads top to bottom (D-041.2, D-041.4). Raises ValueError for a
+    cue that finds all CREDIT_SLOTS lines taken."""
+    slot: dict[int, int] = {}
+    for k in sorted((k for k, c in enumerate(cues) if c.kind == "credit"), key=lambda k: (cues[k].start, -k)):
+        taken = {slot[j] for j in slot if cues[j].end > cues[k].start}
+        free = [s for s in range(CREDIT_SLOTS) if s not in taken]
+        if not free:
+            raise ValueError(f"{cues[k].id}: more than {CREDIT_SLOTS} credit lines at once at "
+                             f"{cues[k].start:.2f}s (D-041.4): start it when a line frees up")
+        slot[k] = free[0]
+    return slot
+
+
+def slot_problems(cues: list["Cue"]) -> list[str]:
+    """`lint`: every movie's credit cues fit the CREDIT_SLOTS lines."""
+    out = []
+    for movie in sorted({c.id.split(":")[1] for c in cues}):
+        try:
+            credit_slots([c for c in cues if c.id.split(":")[1] == movie])
+        except ValueError as e:
+            out.append(str(e))
+    return out
+
+
+def placements(items: list[tuple["Cue", int, int]]) -> list[int]:
+    """The y of each (cue, width, height) of one movie: lyrics and signs at the top, credit lines on
+    fixed lines up from the bottom (`credit_slots`), speech at the bottom, lifted above the credit lines
+    that overlap it in time (D-041.2)."""
+    ys: list[int] = []
+    slots = credit_slots([c for c, _w, _h in items])
+    pitch = max((items[k][2] for k in slots), default=0) + CREDIT_GAP
+    credit_top = {k: SCREEN_H - CREDIT_BOTTOM - slots[k] * pitch - items[k][2] for k in slots}
+    for k, (cue, _w, h) in enumerate(items):
+        if cue.kind in ("lyric", "sign"):
+            ys.append(TOP)
+        elif cue.kind == "credit":
+            ys.append(credit_top[k])
+        else:
+            over = [credit_top[j] for j in credit_top
+                    if items[j][0].start < cue.end and cue.start < items[j][0].end]
+            ys.append(min(over) - CREDIT_GAP - h if over else SCREEN_H - BOTTOM - h)
+    return ys
 
 
 def palette(rgb: tuple[int, int, int]) -> bytes:
@@ -217,7 +292,10 @@ def pack(lang: str, log=print) -> bytes | None:
         r = rows.get(cue.id)
         if r is None or not r.text or r.text == translation.EMPTY:
             continue
-        per.setdefault(cue.id.split(":")[1], []).append((cue, *render(r.text, layout, glyphs)))
+        maps = render(r.text, layout, glyphs, cue.kind == "credit")
+        if cue.kind == "credit":
+            maps = shrink(*maps, CREDIT_SCALE)
+        per.setdefault(cue.id.split(":")[1], []).append((cue, *maps))
     if not per:
         return None
     pal = {k: palette(rgb) for k, rgb in FILL.items()}
@@ -231,10 +309,11 @@ def pack(lang: str, log=print) -> bytes | None:
     for m in TABLE:
         table += struct.pack("<II", first[m], len(per.get(m, [])))
     for m in names:
-        for cue, alpha, fill in per.get(m, []):
+        items = per.get(m, [])
+        ys = placements([(c, a.shape[1], a.shape[0]) for c, a, _ in items])
+        for (cue, alpha, fill), y in zip(items, ys):
             h, w = alpha.shape
             x = (SCREEN_W - w) // 2
-            y = TOP if cue.kind in ("lyric", "sign") else SCREEN_H - BOTTOM - h
             blob = rle(alpha, fill)
             recs += struct.pack("<IIHHHHII", round(cue.start * PTS), round(cue.end * PTS), x, y, w, h,
                                 data_at + len(blobs), pal_at["lyric" if cue.kind == "lyric" else "speech"])

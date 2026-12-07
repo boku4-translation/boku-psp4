@@ -86,6 +86,20 @@ def patched_eboot(image: iso.IsoImage, log=print, tl=None, record: dict | None =
     return eboot.apply_tl(code, record, tl(dis.image_of(base)) if tl else None)
 
 
+def build_lang(src_iso: Path, out_iso: Path, lang: str, fill: str = "none", extra_texts: dict | None = None,
+               level: int = 9, record: dict | None = None, log=print) -> str:
+    """A language build (`build --lang`, and the patcher with the payload's `record`): our EBOOT code
+    and translation data, our fonts, the translation and the textures over a null repack."""
+    from boku4 import extract, latinfont, tldata, translation
+
+    latinfont.run(do_inject=True, regen_charmap=False)
+    texts = translation.texts_for_build(lang, translation.Japanese.load(), translation.Layout.load(lang), fill=fill)
+    texts = {**texts, **(extra_texts or {})}
+    tl = lambda img: tldata.make(lang, texts, extract.codec().encode, img, log)   # noqa: E731
+    return build(src_iso, out_iso, "null", level=level, with_eboot=True, texts=texts, with_font=True,
+                 textures_lang=lang, log=log, tl=tl, record=record)
+
+
 def build(src_iso: Path, out_iso: Path, mode: str, level: int = 9, with_eboot: bool = False,
           texts: dict[str, str] | None = None, with_font: bool = False, textures_lang: str | None = None,
           log=print, tl=None, record: dict | None = None) -> str:

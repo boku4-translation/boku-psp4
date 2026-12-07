@@ -114,3 +114,20 @@ def test_dfi_nested_dirs_and_pack():
     for f in again.files:
         assert dfi.read_member(img, f) == content[f.path]
     assert len(img.getvalue()) == 48 * dfi.SECTOR
+
+
+def test_cso_round_trip_stores_incompressible_blocks_and_is_deterministic(tmp_path):
+    # Catches: a CSO whose index points one block off, a random (incompressible) block written as a
+    # deflate stream PPSSPP cannot read, or two patcher runs giving different files.
+    import os
+
+    from boku4 import cso
+
+    iso = tmp_path / "t.iso"
+    iso.write_bytes(bytes(2048 * 3) + os.urandom(2048) + b"boku" * 1024)
+    a, b = tmp_path / "a.cso", tmp_path / "b.cso"
+    cso.write(iso, a, jobs=1, log=lambda *_: None)
+    cso.write(iso, b, jobs=1, log=lambda *_: None)
+    assert cso.read(a) == iso.read_bytes() and a.read_bytes() == b.read_bytes()
+    index = __import__("struct").unpack_from("<6I", a.read_bytes(), cso.HEADER)
+    assert index[3] & cso.PLAIN and not index[0] & cso.PLAIN and a.stat().st_size < iso.stat().st_size

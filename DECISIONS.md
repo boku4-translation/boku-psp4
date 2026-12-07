@@ -337,3 +337,13 @@ The owner noticed the burned-in staff credits in the movies (for example "Charac
 | D-041.1 | Which credits | Every burned-in staff credit in mv01 and mv03 gets an English caption: the role and the names, as a `credit` cue timed to the credit on screen. |
 | D-041.2 | Placement | Credit captions sit at the very bottom, one smaller line. While a speech cue is up at the same time, the speech moves up above the credit line. |
 | D-041.3 | Names | Given name first ("Character Design: Mineko Ueda"). A reading Claude is not sure of gets `# UNSURE` for the owner's review. |
+| D-041.4 | Several at once (owner, 2026-12-07) | A card or the mv03 roll with several roles up: one line per role, stacked at the bottom in the card's reading order, **at most 4 lines at once**. In the mv03 roll (162 roles, up to 7 on screen) a role's caption waits for a free line, so every role still shows, each for at least about 3 s. A line keeps its height while it is up. |
+
+## D-042: Release legal points from the S15 payload review (locked, 2026-12-07)
+Opus-REV reviewed the player payload (`build/payload/`, S15): no game bytes, pixels or Japanese text beyond D-006 and the copy-from-original ops. The payload now ships the TSVs without their `#` comments and carries `LICENSE` and `LICENSE-CC-BY-SA-4.0`. Three points were the owner's:
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-042.1 | pspdecrypt | **The release never ships pspdecrypt.** Players get it themselves; the patcher takes `--pspdecrypt PATH` or a copy next to the patcher, and the README says where to get it. |
+| D-042.2 | Romaji in translator comments | The committed TSVs' comments must not quote the Japanese lines (romaji or song lyrics). **Before S17 they are rewritten as English descriptions** ("the pun on the fish's name"); a single word a note explains may stay. A lint check flags long romaji runs in comments. |
+| D-042.3 | Lyrics sung in English | The theme song's own English phrases ("I want you baby, I need you baby, let's go") stay word for word in the subtitles (D-037.1): short, generic, and heard anyway. |

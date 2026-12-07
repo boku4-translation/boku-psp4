@@ -114,14 +114,9 @@ vwf_shade:
     jal     @@vertex
     move    a3, s2
 @@done:
-    lw      ra, 0x14(sp)
-    lw      s4, 0x10(sp)
-    lw      s3, 0x0c(sp)
-    lw      s2, 0x08(sp)
-    lw      s1, 0x04(sp)
-    lw      s0, 0x00(sp)
-    j       SHADE_END
-    addiu   sp, sp, 0x20
+    ; lw ra/s4/s3/s2/s1/s0 from 0x14..0(sp), j SHADE_END, addiu sp, sp, 0x20: word for word the game's
+    ; own epilogue at 0x08846200 (same frame, same tail call), so it is a copy op, not our bytes (S15 payload audit)
+    copyorig 0x08846200, 0x20
 
 ; one 12-byte vertex at a0: colour a1, x a2, y a3, z 0; returns a0 + 12
 @@vertex:

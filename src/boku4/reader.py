@@ -5,6 +5,7 @@ render   every translated row's pages drawn by the layout mirror (vwf.draw, cali
          `--promote` moves rows at `checked` to `rendered`.
 reader   work/reader/<lang>.html: Japanese and English side by side in file order, with status,
          comments and the rendered pages. Local only: it holds game text and font pixels.
+         `--edit` serves the same page from 127.0.0.1 with editable English (boku4.readedit).
 """
 
 from __future__ import annotations
@@ -116,7 +117,16 @@ def _ja_html(note: str) -> str:
     return re.sub(r"\{p:(\d+)\}", r'<span class="pg">p \1</span>', s)
 
 
-def run_reader(lang: str, with_images: bool = True, log=print) -> int:
+def images_html(r: Renderer, row: translation.Row, ja: translation.Japanese) -> str:
+    try:
+        return "".join(f'<img src="data:image/png;base64,{base64.b64encode(png(p)).decode()}">'
+                       for p in r.pages(row, ja))
+    except ValueError as e:
+        return f'<div class="c err">{html.escape(str(e))}</div>'
+
+
+def page_html(lang: str, with_images: bool = True, edit: str = "") -> str:
+    """The reader page. `edit`: the editing script (readedit), which also marks each row with its raw text."""
     ja = translation.Japanese.load()
     status = translation.load_status(lang)
     rows = translation.load(lang)
@@ -135,22 +145,18 @@ def run_reader(lang: str, with_images: bool = True, log=print) -> int:
         voice = ja.voice.get(row.id, "")
         en = html.escape(translation.compose(row.speaker, row.text, r.layout.fmt if r else "{speaker}: {text}"))
         notes = "".join(f'<div class="c {k.lower()}"># {k} {html.escape(t)}</div>' for k, t in row.comments)
-        imgs = ""
-        if r and (row.text or row.speaker):
-            try:
-                imgs = "".join(f'<img src="data:image/png;base64,{base64.b64encode(png(p)).decode()}">'
-                               for p in r.pages(row, ja))
-            except ValueError as e:
-                imgs = f'<div class="c err">{html.escape(str(e))}</div>'
+        imgs = images_html(r, row, ja) if r and (row.text or row.speaker) else ""
         st = status.get(row.id, "?")
+        raw = f' data-id="{row.id}" data-text="{html.escape(row.text)}"' if edit else ""
         parts.append(
-            f'<tr data-st="{st}"><td class="id">{row.id}<br><small>{voice}{" x" + str(reps) if reps > 1 else ""}</small></td>'
+            f'<tr data-st="{st}"{raw}><td class="id">{row.id}<br><small>{voice}{" x" + str(reps) if reps > 1 else ""}</small></td>'
             f'<td class="ja">{_ja_html(ja.text.get(row.id, "(unknown id)"))}</td>'
-            f'<td class="en">{en or "<i>-</i>"}{notes}{imgs}</td><td class="st">{st}</td></tr>')
+            f'<td class="en"><div class="tx">{en or "<i>-</i>"}</div>{notes}<div class="im">{imgs}</div></td>'
+            f'<td class="st">{st}</td></tr>')
     parts.append("</tbody></table>")
     files = sorted({x.file for x in rows})
     nav = " ".join(f'<a href="#{f}">{f.removesuffix(".tsv")}</a>' for f in files)
-    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>Reader {lang}</title>
 <style>
 :root {{ --bg:#fff; --fg:#222; --mut:#777; --line:#ddd; --acc:#2a6; }}
@@ -165,6 +171,8 @@ th:nth-child(1) {{ width:9em; }} th:nth-child(4) {{ width:6em; }}
 .pg {{ display:inline-block; font-size:11px; color:var(--mut); border:1px solid var(--line); padding:0 3px; margin:0 3px; }}
 .c {{ color:var(--mut); font-size:12px; }} .c.unsure, .c.err {{ color:#c63; }}
 img {{ display:block; max-width:100%; image-rendering:pixelated; margin-top:4px; }}
+textarea {{ width:100%; font:inherit; background:var(--bg); color:var(--fg); }}
+.ed button {{ margin:2px 4px 2px 0; }} .pb {{ color:#c63; font-size:12px; }}
 </style></head><body><header><b>Reader: {lang}</b> &middot; local only, never commit &middot;
 <input id="q" placeholder="filter id or text"> <select id="s"><option value="">any status</option>
 {''.join(f'<option>{s}</option>' for s in translation.STATUSES)}</select><nav>{nav}</nav></header>
@@ -175,7 +183,12 @@ function f() {{ const t = q.value.toLowerCase(), st = s.value;
   for (const tr of document.querySelectorAll('tbody tr'))
     tr.hidden = (t && !tr.textContent.toLowerCase().includes(t)) || (st && tr.dataset.st !== st); }}
 q.oninput = f; s.onchange = f;
-</script></body></html>"""
+</script>{edit}</body></html>"""
+
+
+def run_reader(lang: str, with_images: bool = True, log=print) -> int:
+    page = page_html(lang, with_images)
+    rows = translation.load(lang)
     out = config.WORK / "reader" / f"{lang}.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
