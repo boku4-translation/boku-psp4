@@ -126,6 +126,7 @@ Gitignored: `disc/` (`boku4 import`: `iso/` and `cdimg/` file trees, `manifest.t
 | Romaji out of translator comments (D-042.2): `lint` warns on two or more lowercase romaji words in a row in a comment (`lint.romaji_problems`); 222 comment lines rewritten as English descriptions | done: 0 warnings | S16 |
 | Contributor guide `docs/contributing-translation.md` (import, `reader --edit`, export, patch with an edits file); `movie-sheets` counts credit captions as drawn speech-band ink | done | S16 |
 | Pre-publish cleanup (D-044): dead code removed, finished reviews and answered questions archived to docs/archive/, stale research wording fixed, PNG metadata stripped, history packed | done | C1 |
+| Final QA (S17): gates rerun on the English build (pytest, lint, extract --check, textures, render, payload audit, states --check), joke names and locks checked, git history legal audit clean (186 commits, 1324 blobs); `CONTRIBUTING.md` (legal rule, hooks) and `THIRD-PARTY-NOTICES.md` added; day sweep, Opus-REV, unseen screens and the owner gallery to follow | in progress (part 1) | S17 |
 
 ## Build
 Requirements: Python 3.12+ and [uv](https://docs.astral.sh/uv/).
