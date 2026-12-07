@@ -21,9 +21,10 @@ Task IDs and status. Sprint briefs are private; this table is the public summary
 | T2 | M2 | Test trim | done; cosmic-ray per-test kills (tools/mutation_kills.py): 5,593 of 7,856 covered mutants killed, 0 of 42 tests redundant, none deleted |
 | S12 | M3 Textures | Texture pipeline, menus, title | done (2026-12-02); unseen screens moved to S17 (D-028.5) |
 | S13 | M3 | Diaries, map textures, photos | done (diary, fish dish cards, map backgrounds, cutscene stills, 3D sea signs, PIC0; gallery approved, could tier skipped: D-036) |
-| T3 | M3 | Test trim | todo |
+| T3 | M3 | Test trim | skipped (owner ruling 2026-12-02) |
 | S14 | M4 Voice | Voice and movie subtitles (burned-in credits stay: D-007.4) | done (parts 1-9: decode, Whisper, subtitle rows, movie overlay, voice clip subtitles, per-second movie sheets, owner watch D-040; the bug-sumo bout check is carried to S17) |
 | S15 | M5 Patcher | Patcher core, payload audit (starts with the harness speed-up, owner ruling 2026-12-03); also the movie credit captions (D-041) and the payload legal review (D-042) | done |
-| S16 | M5 | GUI, packaging, release candidate; romaji quotes out of the translator comments (D-042.2); README on getting pspdecrypt (D-042.1) | done, waiting for the owner's patcher run |
-| T4 | M5 | Test trim | todo |
+| S16 | M5 | GUI, packaging, release candidate; romaji quotes out of the translator comments (D-042.2); README on getting pspdecrypt (D-042.1) | done (owner's patcher run D-043; Linux build waits for WSL2, D-003) |
+| T4 | M5 | Test trim | skipped (owner ruling 2026-12-02) |
+| C1 | M5 | Pre-publish cleanup: inventory, cleanup report, history plan, privacy pass (owner rules on the report) | todo |
 | S17 | M6 QA | Final QA, legal audit, sign-off. Claude reaches the unseen screens (D-028.5) and a bug-sumo bout with a VOX subtitle (carried from S14) in the emulator, each time-boxed with offline evidence as the fallback; the owner reviews screenshots only, no play-through | todo |
