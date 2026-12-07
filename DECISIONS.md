@@ -356,4 +356,4 @@ The owner's M5 checkpoint (PLAN-overview, S16). The owner patched their own ISO 
 | D-043.1 | ISO from the window | SHA-256 `697c926c...`, identical to the dev patcher and the command-line exe; boots to English dialogue (`smoke`, 18 s). |
 | D-043.2 | CSO from the window | Byte-identical to Claude's CSO from the same release; boots to English dialogue (`smoke`, 17 s). |
 | D-043.3 | Editable reader | Claude changed one line in `reader --edit` (H06000:000:00), exported the edits file, reverted the repo, and patched with the file through the release's `boku4-patch.exe --translation` (the same `patcher.run` call as the window's "Custom translation" field). The edited line shows in game, wrapped as the reader's preview showed it. The window's field itself was not clicked. |
-| D-043.4 | Version | Still 0.0.0 in the payload manifest: the owner picks the release version before S17. |
+| D-043.4 | Version | The first release candidate is **0.9.0-rc1** (owner, 2026-12-07): `boku4.__version__` (payload manifest, zip name `boku4-patch-0.9.0-rc1-windows.zip`); the package version is its PEP 440 form `0.9.0rc1`. |

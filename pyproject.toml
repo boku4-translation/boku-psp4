@@ -1,6 +1,6 @@
 [project]
 name = "boku4"
-version = "0.0.0"
+version = "0.9.0rc1"
 description = "Fan translation toolkit and patcher for Boku no Natsuyasumi 4 (PSP)"
 readme = "README.md"
 license = "MIT"
