@@ -8,6 +8,8 @@ The first public release. Everything below is new since the release candidate.
 ### Added
 - The pointing hand points right at the row in every list we turned from Japanese columns into English rows: script choices, the secret-base password, clothes and drum prompts, the shop choice and the coin picker.
 - The bug-sumo contest banners at the schoolyard (day and night) carry English.
+- The diary cover's name strip (name entry and the save screens) has small "Grade 4" and "Class" captions.
+- The tool board in the hallway by the storeroom ("Screwdriver / Hammer") is in English.
 - The beetle cage view shows "mm" in English, and its header (size, date, "Caught") fits on screen.
 
 ### Fixed

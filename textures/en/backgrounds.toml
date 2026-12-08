@@ -524,3 +524,92 @@ child = [6]
   text = [
     { text = "BUG SUMO\nCONTEST", at = [91, 12.5], font = "Dosis", size = 6.5, weight = 800, lead = 7, color = "cf5a2c", align = "center", stretch = 0.85, rotate = -40, outline = 1, outline_color = "ffe9a2f0" }
   ]
+
+# The tool board in the hallway by the storeroom (S17 part 6, D-045.3): "Screwdriver / Hammer" with a red arrow and
+# "Always put them back after use!", vertical, filling the whole board: English over it on a plate in the board's
+# colour (the atlas stores it dark; the game lights it), the arrow kept. Sprite 5 is the close-up, sprite 2 the far
+# view down the corridor (the same board 46 px right, 86 px down). A11100/A11200 are the other lights.
+
+[[texture]]
+file = "map_gz/M_A11000.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-a11000-tool-board-near"
+  sprite = 5
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (near view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [23.5, 47], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [9, 37, 38, 126], plate_color = "434541", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [23.5, 70], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [23.5, 93], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-a11000-tool-board-far"
+  sprite = 2
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (far view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [69.5, 133], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [55, 123, 84, 212], plate_color = "444646", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [69.5, 156], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [69.5, 179], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]
+
+[[texture]]
+file = "map_gz/M_A11100.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-a11100-tool-board-near"
+  sprite = 5
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (near view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [23.5, 47], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [9, 37, 38, 126], plate_color = "494947", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [23.5, 70], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [23.5, 93], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-a11100-tool-board-far"
+  sprite = 2
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (far view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [69.5, 133], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [55, 123, 84, 212], plate_color = "4d4c4a", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [69.5, 156], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [69.5, 179], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]
+
+[[texture]]
+file = "map_gz/M_A11200.bin.gz"
+child = [6]
+
+  [[texture.asset]]
+  id = "bg-a11200-tool-board-near"
+  sprite = 5
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (near view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [23.5, 47], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [9, 37, 38, 126], plate_color = "3c3c3a", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [23.5, 70], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [23.5, 93], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]
+
+  [[texture.asset]]
+  id = "bg-a11200-tool-board-far"
+  sprite = 2
+  light = 0.6
+  grime = 0.3
+  note = "The tool board (far view): English over the vertical Japanese, the red arrow kept (D-045.3)."
+  text = [
+    { text = "Screw-\ndriver", at = [69.5, 133], font = "Dosis", size = 8, weight = 800, lead = 8, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09", plate = [55, 123, 84, 212], plate_color = "3f3f3c", plate_radius = 1 },
+    { text = "Hammer", stretch = 0.85, at = [69.5, 156], font = "Dosis", size = 8, weight = 800, color = "0a0a09", align = "center", outline = 0.35, outline_color = "0a0a09" },
+    { text = "Always\nput them\nback\nafter use!", at = [69.5, 179], font = "Dosis", size = 6, weight = 700, lead = 7, color = "0a0a09", align = "center", outline = 0.1, outline_color = "0a0a09" }
+  ]

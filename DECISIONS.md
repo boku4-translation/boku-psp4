@@ -373,3 +373,13 @@ The owner accepted every recommendation of the C1 cleanup report (R1-R15; the re
 | D-044.8 | PNG metadata | The Photoshop XMP block is stripped from `textures/en/layers/*.png` (pixels unchanged). Older copies stay in history (D-044.1). |
 | D-044.9 | Local disk | Old ISOs and finished-sprint scratch in `build/` and `work/` are deleted (about 28 GB, including the optional voice wavs, movie sheets and orphaned state sets). The owner's PSDs in `work/s13/manual/` are copied to `_private/` first. |
 | D-044.10 | status.tsv | Stays as it is. |
+
+## D-045: S17 sign-off (owner, 2026-12-08)
+The owner read the S17 sign-off report (local, `work/s17/gallery/SIGNOFF.md`) and signed off on v1.0, with its two findings fixed as recommended.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-045.1 | Sign-off | v1.0 ships after F1 and F2 below. The screens still unseen ship on their evidence (the report's list); player reports fix them in a v1.0.x. |
+| D-045.2 | F1: the diary cover's class label | The name strip on the cover (name entry and the save/load screens) keeps its printed label; a small "Grade 4" and "Class" caption is added in the hand-drawn font, as on the cutscene stills (D-032). |
+| D-045.3 | F2: the A11000 sign | The "Screwdriver / Hammer" board gets an English overlay in the style of the C08 banners (English on the board, the arrow kept), in every lighting variant of the map. |
+| D-045.4 | Version | The release is v1.0.0. |

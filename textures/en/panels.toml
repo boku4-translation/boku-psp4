@@ -516,6 +516,9 @@ child = [1]
   style = "cover"
   text = [
     { text = "Picture Diary", at = [122, 113], size = 19 },
+    # D-045.2: the name strip's printed "4th year ... class" gets small captions above the kana, as on the stills
+    { text = "Grade 4", at = [109, 139.5], size = 8, color = "141414", outline = 0.3, outline_color = "141414" },
+    { text = "Class", at = [147, 142], size = 8, color = "141414", outline = 0.3, outline_color = "141414" },
   ]
 
 [[texture]]
@@ -540,6 +543,9 @@ child = [2]
   style = "cover"
   text = [
     { text = "Picture Diary", at = [80, 76] },
+    # D-045.2: the same captions on the save screen's smaller cover
+    { text = "Grade 4", at = [70, 90], size = 6.5, color = "141414", outline = 0.25, outline_color = "141414" },
+    { text = "Class", at = [96, 92], size = 6.5, color = "141414", outline = 0.25, outline_color = "141414" },
   ]
 
 [[texture]]
