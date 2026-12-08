@@ -307,9 +307,11 @@ def play(iso: Path | None, day: int, log=print) -> int:
 NEXT_MAP = 0x088390B4       # in 0x08839024 (room change): the next map's name, NUL-terminated, is at sp
 
 
-def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = None, log=print) -> int:
+def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = None, log=print,
+            night: bool = False, out: str | None = None) -> int:
     """`boku4 warp MAP`: walk out of the base state's room, with the next map's name replaced; saves
-    work/states/<iso-stem>/MAP.ppst and a capture. `var` pokes script variables ("E8=1", hex) first."""
+    work/states/<iso-stem>/MAP.ppst (or OUT.ppst) and a capture. `var` pokes script variables ("E8=1", hex)
+    first; `night` sets the period flag to 2 (night) instead of 1 (morning)."""
     iso = iso or config.BUILD / "boku4-en.iso"
     try:
         require_matching(iso)
@@ -325,7 +327,7 @@ def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = N
         load_state(exe, proc, dbg, base_path(iso))
         gs = _gs(dbg)
         dbg.write(gs + DAY, bytes([day, 7, 0]))
-        dbg.write(PERIOD, bytes([1]))
+        dbg.write(PERIOD, bytes([2 if night else 1]))
         for v in var or []:
             n, val = (int(x, 16) for x in v.split("="))
             dbg.write(gs + 0x9978 + n, bytes([val]))
@@ -351,7 +353,7 @@ def warp_to(iso: Path | None, name: str, day: int = 1, var: list[str] | None = N
             log("warp: the room change did not happen")
             return 1
         time.sleep(7)               # fade out, load, fade in
-        cap, dest = ppsspp.capture_window(proc.pid), set_dir(iso) / f"{name}.ppst"
+        cap, dest = ppsspp.capture_window(proc.pid), set_dir(iso) / f"{out or name}.ppst"
         dest.with_suffix(".png").write_bytes(cap.png())
         ppsspp.save_state(exe, proc, dest)
         log(f"warp: {name} on day {day} -> {dest}" + ("" if live(cap) else " (black picture)"))

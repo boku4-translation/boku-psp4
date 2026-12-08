@@ -333,7 +333,10 @@ def build_parser() -> argparse.ArgumentParser:
     wt.add_argument("--iso")
     wt.add_argument("--day", type=int, default=1)
     wt.add_argument("--var", action="append", metavar="N=V", help="poke a script variable first (hex, e.g. E8=1 = fishing rod)")
-    wt.set_defaults(func=lambda a: __import__("boku4.states").states.warp_to(Path(a.iso) if a.iso else None, a.map, a.day, a.var))
+    wt.add_argument("--night", action="store_true", help="period flag 2 (night lighting and night events)")
+    wt.add_argument("--out", help="state name (default: the map name)")
+    wt.set_defaults(func=lambda a: __import__("boku4.states").states.warp_to(Path(a.iso) if a.iso else None, a.map, a.day, a.var,
+                                                                          night=a.night, out=a.out))
 
     sw = sub.add_parser("sweep", help="load each day state, reach the first dialogue, write dayNN.png and a labelled sheet.png")
     sw.add_argument("--iso", help="ISO (default: build/boku4-en.iso); its state set (`boku4 states <iso>`) must match it")
