@@ -44,17 +44,45 @@ CH_PRESETS     equ 0x08AC1984
 
 CH_PITCH       equ 2            ; extra advance and extra line pitch: rows of 16 + 2, like the dialogue
 CH_ROW         equ 16 + CH_PITCH
-CH_BOX_X       equ 80
-CH_BOX_W       equ 320
-CH_TEXT_X      equ CH_BOX_X + 32   ; room for the hand left of the rows
+CH_BOX_X       equ 64           ; 16 px wider on the left than S08's for the right-pointing hand (S17)
+CH_BOX_W       equ 336
+CH_TEXT_X      equ 112          ; the rows' x as before; the hand (44 px) starts 4 px inside the box
 CH_BOX_BOTTOM  equ 180          ; above the dialogue band (y 188 on)
 CH_PAD         equ 12           ; box edge to the first row's top, and the last row's bottom
-CH_CUR_DX      equ 23           ; hand sprite: 24 x 37, tip near the bottom; tip just left of the row
-CH_CUR_DY      equ 30
+CH_CUR_DX      equ HAND_R_DX    ; the right-pointing hand (hand_right): tip just left of the row
+CH_CUR_DY      equ (-1)          ; its tip on the row's middle
 CH_Y_FIX       equ 5            ; measured in PPSSPP: rows draw 5 px lower than the y given (cap tops 9 px below)
 ; a prompt row (0x088E6A8C) draws 4 px lower again than an options row; in the three-prompt builder
 ; rows 0 and 1 another 4 and 2 px (measured in PPSSPP)
 CH_PROMPT_FIX  equ 4
+
+; hand_right (S17): the pointing hand for rows lists. Takes 0x088F9064's arguments (a0 = hand object, a1 = layer,
+; a3 = x, t0 = y; a2 is ignored) and draws the hand atlas's sprite 2, the right-pointing hand the title menu
+; uses (0x088AA130), instead of sprite 0, which points down (sprites 0-1 are 24 x 40, 2-4 are 40 x 24: 3 is the
+; pressed pink one, 4 points left). The game bobs the hand vertically (object +0x20, -5..+3 px; +0x1C stays 0);
+; this one bobs by the same amount towards the text: the two offsets are swapped, since 0x088F9064 adds them.
+; Callers place the hand's top-left: the tip is at its right edge, 5 px below the top (HAND_R_TIP_Y).
+; Used by every list we turned from columns into rows: the script choice (here), the password choice, the first
+; change of clothes and the drum dance (asm/prompts.asm), the shop (asm/shopmenu.asm); the coin picker draws its
+; own hand (asm/qixmenu.asm). The other ~115 callers of 0x088F9064 (53 jal, 68 tail j: `boku4 dis --xref` lists
+; only the jal) keep the down-pointing hand: their items are laid out side by side with the hand above one (the
+; cage view's Take Out / Back, for example), as in the Japanese; the title menu already draws sprite 2.
+HAND_DRAW      equ 0x088F9064
+HAND_R_SPRITE  equ 2
+HAND_R_W       equ 40
+HAND_R_TIP_Y   equ 5
+HAND_R_BOB     equ 3            ; the most the bob moves the tip towards the text
+; x = text x - HAND_R_DX puts the tip 1 px left of the text at the bob's furthest
+HAND_R_DX      equ (HAND_R_W + HAND_R_BOB + 1)   ; equ is textual: keep the brackets
+
+hand_right:
+    lw      t1, 0x1C(a0)
+    lw      t2, 0x20(a0)
+    subu    t1, t2, t1          ; the vertical bob minus the horizontal one
+    addu    a3, a3, t1
+    subu    t0, t0, t1
+    j       HAND_DRAW
+    addiu   a2, zero, HAND_R_SPRITE
 
 choice_cursor:                  ; v1 = choice object (the delay slot of the hook)
     lw      v0, 0x50(v1)        ; preset
@@ -95,6 +123,8 @@ choice_end:
 
 .org CH_CURSOR
     j       choice_cursor
+.org CH_CURSOR_TAIL + 0x20
+    j       hand_right          ; was j 0x088F9064
 .org CH_KEY_BACK
     andi    v0, a1, 0x30        ; up or right
 .org CH_KEY_NEXT

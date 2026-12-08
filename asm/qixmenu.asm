@@ -16,11 +16,95 @@
 
 QX_Q_X        equ 180            ; question rows: "coins will you use?" is 130 px, the box ends at 315
 QX_Q_Y        equ 30
-QX_OPT_X      equ 204            ; option rows, 49 px each
+QX_OPT_X      equ 216            ; option rows, 49 px each; the hand (44 px left of them) starts at the box (x 172)
 QX_OPT_Y      equ 100            ; below the question, so the hand (37 px tall) clears it
 QX_ROW        equ 18
-QX_CUR_DX     equ 23             ; hand sprite 24 x 37, tip near the bottom: just left of the row
-QX_CUR_DY     equ 26             ; the hand bobs about 8 px; this centres the bob on the row
+QX_CUR_DX     equ HAND_R_DX      ; the right-pointing hand (asm/choice.asm), tip just left of the row
+QX_CUR_DY     equ (-5)           ; its tip on the row's middle (the down hand's was at 26 + 36 below)
+
+; The right-pointing hand (S17). The picker draws its hand itself (0x0885D0A4 on): sprite 3 of its own atlas
+; (picker +4: three 480 x 272 screens and the 24 x 40 down hand, no other hand), placed at the cursor x, y plus
+; the hand object's bob (picker +0x34: +0x1C x, +0x20 y). The shared hand sheet is the resident system texture
+; 6 (0x088054A8(6), as the shop's hand uses at 0x0888D62C), whose sprite 2 points right (asm/choice.asm).
+; qx_hand_init builds our own atlas object over it at each picker start (the ctor 0x088F1E68 only fills the
+; struct: no allocation, nothing to free); qx_hand_bind draws sprite 2 from it, or the picker's own sprite 3
+; when texture 6 was not loaded (the atlas's +8 stays 0). The two bob loads are swapped so it bobs towards the
+; text, by the same amount.
+QX_RES        equ 0x088054A8     ; v0 = resident system texture a0, or 0
+QX_ATLAS_NEW  equ 0x088F1E68     ; atlas ctor (a0 = atlas, a1 = texture)
+QX_ATLAS_RST  equ 0x088F1C78     ; atlas reset (+8..+0x40 to 0)
+QX_SPRITE     equ 0x088F1F50     ; v0 = sprite record (a0 = atlas, a1 = index)
+QX_BIND       equ 0x088F5330     ; set the sprite record (a0 = atlas, a1 = record)
+QX_TEXBIND    equ 0x088F61E8     ; bind the atlas's texture (a0 = atlas)
+QX_HINIT_FN   equ 0x088F9020     ; the hand object init (equ names are case-blind: not QX_HAND_INIT)
+
+.align 4
+qx_atlas:
+    .fill 0x44
+
+qx_hand_init:                    ; replaces the jal to the hand object's init (0x0885D454); its arguments live
+    addiu   sp, sp, -0x30
+    sw      ra, 0(sp)
+    sw      a0, 4(sp)
+    sw      a2, 8(sp)
+    sw      a3, 0xC(sp)
+    sw      t0, 0x10(sp)
+    sw      t1, 0x14(sp)
+    sw      t2, 0x18(sp)
+    sw      t3, 0x1C(sp)
+    swc1    f12, 0x20(sp)
+    swc1    f13, 0x24(sp)
+    sw      a1, 0x28(sp)
+    jal     QX_RES
+    addiu   a0, zero, 6
+    la      a0, qx_atlas
+    beqz    v0, @@none
+    nop
+    jal     QX_ATLAS_NEW
+    move    a1, v0
+    b       @@args
+    nop
+@@none:
+    jal     QX_ATLAS_RST
+    nop
+@@args:
+    lw      ra, 0(sp)
+    lw      a0, 4(sp)
+    lw      a1, 0x28(sp)            ; the hand object keeps the picker's atlas (it only draws through us)
+    lw      a2, 8(sp)
+    lw      a3, 0xC(sp)
+    lw      t0, 0x10(sp)
+    lw      t1, 0x14(sp)
+    lw      t2, 0x18(sp)
+    lw      t3, 0x1C(sp)
+    lwc1    f12, 0x20(sp)
+    lwc1    f13, 0x24(sp)
+    j       QX_HINIT_FN
+    addiu   sp, sp, 0x30
+
+qx_hand_bind:                    ; s3 = picker; does the old D100-D118: s2 = the sprite record, bound
+    addiu   sp, sp, -0x10
+    sw      ra, 0(sp)
+    la      a0, qx_atlas
+    lw      v0, 8(a0)
+    bnez    v0, @@ours
+    addiu   a1, zero, 2
+    lw      a0, 4(s3)               ; texture 6 missing: the picker's own down hand
+    addiu   a1, zero, 3
+@@ours:
+    sw      a0, 4(sp)
+    jal     QX_TEXBIND              ; the picker bound its own atlas's texture at 0x0885D0E4: ours instead
+    sw      a1, 8(sp)
+    lw      a0, 4(sp)
+    jal     QX_SPRITE
+    lw      a1, 8(sp)
+    move    s2, v0
+    lw      a0, 4(sp)
+    jal     QX_BIND
+    move    a1, v0
+    lw      ra, 0(sp)
+    jr      ra
+    addiu   sp, sp, 0x10
 
 ; (x word, y word, vertical-flag word) of one 0x088E6904 call: addiu t0 / addiu t1 / sw rX, 0x20(sp)
 .macro qx_line, xa, ya, fa, x, y
@@ -65,6 +149,19 @@ qx_cursor 0x0885D23C, 0x0885D244, 2
 qx_cursor 0x0885D230, 0x0885D238, 3
 qx_cursor 0x0885D224, 0x0885D22C, 4
 qx_cursor 0x0885D218, 0x0885D220, 5
+
+; the right-pointing hand (see qx_hand_init above)
+.org 0x0885D454 :: jal qx_hand_init     ; was jal 0x088F9020; its delay slot (move t3, zero) stays
+.org 0x0885D0BC :: lw s1, 0x1C(v0)      ; y + the horizontal bob (was +0x20)
+.org 0x0885D0C0 :: lw s0, 0x20(v0)      ; x + the vertical bob (was +0x1C)
+.org 0x0885D100
+    jal     qx_hand_bind            ; was: the picker's atlas, sprite 3, bound; s2 = the record
+    nop
+    nop
+    nop
+    nop
+    nop
+    nop
 
 ; keys (a1 = buttons pressed this frame): the left test (+1) now reads down, right (-1) up,
 ; up (-3) left, down (+3) right

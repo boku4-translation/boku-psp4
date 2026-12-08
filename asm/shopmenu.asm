@@ -12,7 +12,7 @@
 ; English: the prompt row, then the three option rows under it, all indented for the hand, which
 ; sits left of its row (as in asm/choice.asm); down or left = next, up or right = previous.
 
-SH_X1         equ 156            ; box
+SH_X1         equ 148            ; box (the right-pointing hand starts at x 152)
 SH_X2         equ 330
 SH_Y1         equ 64
 SH_Y2         equ 166
@@ -21,8 +21,8 @@ SH_OPT_Y      equ 100
 SH_PROMPT_X   equ SH_OPT_X
 SH_PROMPT_Y   equ 74
 SH_ROW        equ 18
-SH_CUR_DX     equ 23             ; hand sprite 24 x 37, tip near the bottom: just left of the row
-SH_CUR_DY     equ 34             ; measured in PPSSPP: the tip at the row's lower half
+SH_CUR_DX     equ HAND_R_DX      ; the right-pointing hand (hand_right in asm/choice.asm), tip just left of the row
+SH_CUR_DY     equ 3
 SH_HWRAP      equ 0x089024D0     ; the horizontal line wrapper
 
 .macro sh_line, xa, ya, ja, x, y
@@ -54,8 +54,19 @@ sh_line 0x0888C424, 0x0888C42C, 0x0888C428, SH_OPT_X, SH_OPT_Y + 2 * SH_ROW   ; 
     sll     t0, v1, 4
     sll     v1, v1, 1
     addu    t0, t0, v1
-.org 0x0888C460
+.org 0x0888C45C
+    jal     hand_right          ; was jal 0x088F9064
     addiu   t0, t0, SH_OPT_Y - SH_CUR_DY   ; delay slot of the hand's jal
+
+; buy screen (S17, the owner saw "yen" run past the frames): the money box and the price rows draw the digits
+; through 0x0888C480 (a2 = x 0x10C) and SHOP:001:004 " yen" (list item 4) at x 0x117. The English is about 25 px
+; against the one 16 px cell of the Japanese, so both move 9 px left. The bottle screen's yen (x 0x10F / 0x17E,
+; 0x10E) is unseen and unchanged.
+SH_YEN_DX     equ 9
+.org 0x0888D208 :: addiu a3, zero, 0x117 - SH_YEN_DX   ; money box: " yen"
+.org 0x0888D288 :: addiu a2, zero, 0x10C - SH_YEN_DX   ; money box: the digits
+.org 0x0888D3AC :: addiu a3, zero, 0x117 - SH_YEN_DX   ; price rows: " yen"
+.org 0x0888D3D4 :: addiu a2, zero, 0x10C - SH_YEN_DX   ; price rows: the digits
 
 ; keys (a0 = buttons pressed this frame)
 .org 0x0888D930

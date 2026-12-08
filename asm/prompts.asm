@@ -9,8 +9,8 @@
 
 PR_HWRAP    equ 0x089024D0
 PR_ROW      equ 18
-PR_CUR_DX   equ 23
-PR_CUR_DY   equ 34
+PR_CUR_DX   equ HAND_R_DX   ; the right-pointing hand (hand_right in asm/choice.asm), tip just left of the row
+PR_CUR_DY   equ 3
 
 .macro pr_line, xa, ya, ja, x, y
     .org xa
@@ -52,6 +52,7 @@ pr_line 0x0888AE1C, 0x0888AE20, 0x0888AE2C, 134, 92
 pr_line 0x0888AE40, 0x0888AE44, 0x0888AE50, 160, 118
 pr_line 0x0888AE70, 0x0888AE78, 0x0888AE74, 160, 118 + PR_ROW
 pr_hand 0x0888AE80, 0x0888AE88, 0x0888AE8C, 0x0888AE90, 0x0888AEA8, 160, 118
+.org 0x0888AEA4 :: jal hand_right      ; was jal 0x088F9064
 pr_box  0x0888AECC, 112, 104, 368, 146
 pr_line 0x0888AF08, 0x0888AF0C, 0x0888AF18, 134, 114
 .org 0x0888B778 :: andi v0, v1, 0xC0
@@ -59,11 +60,12 @@ pr_line 0x0888AF08, 0x0888AF0C, 0x0888AF18, 134, 114
 .org 0x0888B840 :: andi v0, v1, 0x30
 
 ; drum dance: start and stop (the second one shares the "no" row and the hand)
-pr_box  0x0889A7A4, 156, 64, 330, 152
+pr_box  0x0889A7A4, 148, 64, 330, 152    ; 148: room for the right-pointing hand (x 152)
 pr_line 0x0889A7E0, 0x0889A7E4, 0x0889A7F0, 196, 74
 pr_line 0x0889A804, 0x0889A808, 0x0889A814, 196, 100
 pr_line 0x0889A834, 0x0889A83C, 0x0889A838, 196, 100 + PR_ROW
 pr_hand 0x0889A844, 0x0889A84C, 0x0889A850, 0x0889A854, 0x0889A870, 196, 100
+.org 0x0889A86C :: jal hand_right      ; was jal 0x088F9064
 pr_box  0x0889A908, 156, 64, 330, 152
 pr_line 0x0889A944, 0x0889A948, 0x0889A954, 196, 74
 pr_line 0x0889A968, 0x0889A96C, 0x0889A978, 196, 100
@@ -79,12 +81,13 @@ pr_line 0x08827690, 0x08827694, 0x088276A4, 152, 114 + PR_ROW
 .org 0x08827680 :: jal PR_HWRAP
 
 ; password choice: prompt and three answers
-pr_box  0x088956E8, 72, 56, 408, 170
+pr_box  0x088956E8, 64, 56, 408, 170     ; 64: room for the right-pointing hand (x 68)
 pr_line 0x0889573C, 0x08895740, 0x0889574C, 112, 66
 pr_line 0x088957B4, 0x088957B8, 0x088957C0, 112, 94
 pr_line 0x088957D8, 0x088957DC, 0x088957E4, 112, 94 + PR_ROW
 pr_line 0x088957FC, 0x08895800, 0x08895808, 112, 94 + 2 * PR_ROW
 pr_hand 0x08895814, 0x0889581C, 0x08895820, 0x0889582C, 0x08895838, 112, 94
+.org 0x08895848 :: j hand_right        ; was j 0x088F9064 (a tail call)
 .org 0x0889599C :: andi v0, v1, 0xC0
 .org 0x088959A4 :: andi v0, v1, 0x30
 
