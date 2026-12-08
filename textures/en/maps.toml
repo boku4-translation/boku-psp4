@@ -430,3 +430,65 @@ maps = ["C08001", "C08002", "C08003", "C08004", "C08005", "C08100", "C08101", "C
 sprite = 102
 at = [268, 182]
 size = [64, 64]
+
+# The clothes screen's title frame (KIGA child 3, sized records: 100 + sprite of texture 0; 102/103/104/105 the
+# corners, 107 a level edge, 109 an upright, 106 the joint where the line to the panel starts). The Japanese title
+# fitted x 56-134; "Change clothes" ends near 176 (owner-spotted, S17), so the frame's right side moves 56 px right,
+# the level edges grow by 56 and the line to the panel shrinks to the gap left. The dark fill behind the title is
+# code: asm/prompts.asm.
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 107
+at = [64, 15]
+size = [118, 8]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 107
+at = [64, 44]
+size = [118, 8]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 103
+at = [126, 15]
+to = [182, 15]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 105
+at = [126, 41]
+to = [182, 41]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 109
+at = [129, 23]
+to = [185, 23]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 106
+at = [134, 30]
+to = [190, 30]
+
+[[layout]]
+file = "map_gz/M_A16000.bin.gz"
+child = [10, 3]
+maps = "KIGA"
+sprite = 107
+at = [142, 30]
+to = [198, 30]
+size = [8, 8]

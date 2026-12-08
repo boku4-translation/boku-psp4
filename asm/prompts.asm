@@ -55,6 +55,10 @@ pr_hand 0x0888AE80, 0x0888AE88, 0x0888AE8C, 0x0888AE90, 0x0888AEA8, 160, 118
 .org 0x0888AEA4 :: jal hand_right      ; was jal 0x088F9064
 pr_box  0x0888AECC, 112, 104, 368, 146
 pr_line 0x0888AF08, 0x0888AF0C, 0x0888AF18, 134, 114
+; the clothes screen's title box (0x08901CC8 at 0x0888B330: x1 58, y1 17, x2, y2 45; the title KIGA:002:005 at
+; x 70): 131 held the Japanese title, "Change clothes" ends near 176 (owner-spotted, S17), so the frame
+; (textures/en/maps.toml, KIGA child 3) and this fill (x2 = 187) are 56 px wider
+.org 0x0888B318 :: addiu a2, zero, 187
 .org 0x0888B778 :: andi v0, v1, 0xC0
 .org 0x0888B834 :: andi v0, v1, 0xC0
 .org 0x0888B840 :: andi v0, v1, 0x30

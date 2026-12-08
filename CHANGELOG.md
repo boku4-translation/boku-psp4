@@ -14,6 +14,7 @@ The first public release. Everything below is new since the release candidate.
 - Review fixes from the final read of the whole script (three lines and one note).
 - The shop's buy screen keeps "yen" inside its frame.
 - The in-game save and load lists show the player's name as typed (it came out as digits), and the file's row ("AAAA's Memories August 1") no longer has gaps or runs under the diary cover.
+- The change of clothes screen's title, "Change clothes", fits inside its box.
 
 ## [0.9.0-rc1] - 2026-12-07
 The release candidate, tested by the project owner with the Windows patcher.
