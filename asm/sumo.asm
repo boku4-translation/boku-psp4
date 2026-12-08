@@ -24,9 +24,11 @@ ks_digit:                       ; s5 = bout number - 1: its cell is 54 px wide (
     j       0x089A6680
     addiu   a0, s0, 54          ; the cell's right edge
 
-; cage_namew (S17): a1 = u16 name list (items split by 0x8001/0x8002, 0x8000 ends), a2 = item index ->
-; v0 = the item's width in px: our cells by the width table (asm/vwf.asm), other cells 16. Called where the cage
-; view's header took the name's cell count x 16 to place the number after the name (0x0898E0F8).
+; cage_namew (S17): a1 = u16 name list, a2 = item index -> v0 = the item's width in px: our cells by the width
+; table (asm/vwf.asm), other cells 16. Called where the cage view's header took the name's cell count x 16 to place
+; the number after the name (0x0898E0F8). Walks the list like the game's counter 0x088E4E3C: 0x8000 / 0x8001 /
+; 0x8002 end an item (no list terminator: the index stops it), 0x8003-0x8006 and 0x8008-0x800B take no room, any
+; other control word counts as one cell.
 cage_namew:
     andi    a2, a2, 0xFFFF
     move    v0, zero
@@ -35,21 +37,25 @@ cage_namew:
 @@loop:
     lhu     t1, 0(a1)
     addiu   a1, a1, 2
-    ori     t2, zero, 0x8000
-    beq     t1, t2, @@done
+    srl     t2, t1, 15
+    beqz    t2, @@cell              ; a cell (sltiu can't test < 0x8000: its immediate sign-extends)
+    xori    t2, t1, 0x8000
+    sltiu   t2, t2, 3
+    beqz    t2, @@ctl
     nop
-    sltiu   t2, t1, 0x8000
-    bnez    t2, @@cell
-    nop
-    ori     t2, zero, 0x8001        ; 0x8001 / 0x8002: the next item; other control words take no room
-    subu    t2, t1, t2
-    sltiu   t2, t2, 2
-    beqz    t2, @@loop
-    nop
-    beq     t0, a2, @@done
+    beq     t0, a2, @@done          ; 0x8000-0x8002: the end of item t0
     nop
     b       @@loop
     addiu   t0, t0, 1
+@@ctl:
+    andi    t4, t1, 0x7FFF          ; the control word's number
+    addiu   t2, t4, -3
+    sltiu   t2, t2, 4
+    bnez    t2, @@loop              ; 0x8003-0x8006
+    addiu   t2, t4, -8
+    sltiu   t2, t2, 4
+    bnez    t2, @@loop              ; 0x8008-0x800B
+    nop
 @@cell:
     bne     t0, a2, @@loop
     nop
