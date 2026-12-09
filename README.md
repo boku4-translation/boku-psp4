@@ -16,7 +16,7 @@ It's August 1985. Boku, a fourth-grader, spends the summer at his uncle's house 
 </p>
 <p>
 <img src="docs/screenshots/06-movie.png" width="400" alt="A subtitled movie frame on the train: All by yourself?">
-<img src="docs/screenshots/05-sign.png" width="400" alt="A tool board sign in English: Screwdriver, Hammer, Always put them back after use!">
+<img src="docs/screenshots/05-sumo-choice.png" width="400" alt="At the secret base: Which will you do? Bug sumo, Rubber-Monster sumo">
 </p>
 
 ## What's translated
@@ -43,14 +43,25 @@ The full guide, the command-line patcher and troubleshooting are in [docs/README
 **macOS and Linux:** there is no tested build yet. Both can run the patcher from this source code with [uv](https://docs.astral.sh/uv/): `uv run boku4 gui`.
 
 ## No game data included
-This repository and the patcher contain only our own work: code, the English translation, our font and our drawings. Everything Sony made comes from your own ISO and stays on your computer. An audit checks every commit and every release against the original disc to keep it that way. The only exception is the screenshots on this page.
+This repository and the patcher contain only our own work: code, the English translation, our font and our drawings. Everything Sony made comes from your own ISO and stays on your computer. An audit checks every commit and every release against the original disc to keep it that way.
 
 ## Help improve the translation
 Spotted a typo, a clunky line or a joke that fell flat? You can change any line and play your version without programming: see [docs/contributing-translation.md](docs/contributing-translation.md) and `boku4 reader --edit`, which opens the script with the Japanese and English side by side. Bug reports and suggestions are welcome as [issues](https://github.com/boku4-translation/boku-psp4/issues). For code, see [CONTRIBUTING.md](CONTRIBUTING.md) and [TECHNICAL.md](TECHNICAL.md).
 
+## How we made this
+This patch was made by one person who doesn't read Japanese, working with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant. Claude did the reverse engineering, the programming and the translation; the project owner set the direction, played and checked the builds, and made every call on style, scope and anything public. Each of those rulings is written down in [DECISIONS.md](DECISIONS.md).
+
+The work ran in short sprints, each with a written brief and a handoff note for the next session, roughly in this order:
+1. **Taking the game apart:** unpacking the disc's archives, finding the text, font, texture and movie formats, and mapping the program's text drawing in a PSP debugger.
+2. **Rebuilding it byte for byte,** so every later change could be checked against an unmodified copy.
+3. **The script:** extracting all of it, writing a story bible and glossary, then drafting the English with a separate review pass, keeping names, effects and jokes.
+4. **Making English fit:** a new Latin font with variable-width text, horizontal dialogue, and assembly patches for menus, lists and prompts.
+5. **Pictures and sound:** redrawn signs and menus, and subtitles for the voices and movies (voices transcribed with Whisper).
+6. **Testing in the emulator:** save states for every day, automated sweeps and screenshots in PPSSPP, and play-testing by the owner.
+7. **The patcher:** it carries only our own work and builds the English game from your copy, behind a legal audit on every commit.
+
 ## Credits
 - **Translation, review and tools:** the boku4-translation project, with Claude (Anthropic) drafting and reviewing under the project's style guide and the owner's rulings.
-- **Hand-drawn sign layers:** the project owner.
 - **Fonts on textures:** Dosis, Knewave, Nunito and Patrick Hand, under the SIL Open Font License 1.1.
 - **Staff name readings** in the credit captions were checked against MobyGames.
 - **Tools that made this possible:** PPSSPP and its debugger, armips, pspdecrypt by John-K, vgmstream, faster-whisper, capstone and 7-Zip.

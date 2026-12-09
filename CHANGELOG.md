@@ -32,7 +32,6 @@ The release candidate, tested by the project owner with the Windows patcher.
 
 ## Credits
 - **Translation, review and tools:** the boku4-tl project, with Claude (Anthropic) drafting and reviewing under the project's style guide and the owner's rulings.
-- **Hand-drawn sign layers:** the project owner.
 - **Fonts on textures:** Dosis, Knewave, Nunito and Patrick Hand, under the SIL Open Font License 1.1 (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
 - **Staff name readings** in the credit captions were checked against MobyGames.
 - **Tools that made this possible:** PPSSPP and its debugger, armips, pspdecrypt by John-K, vgmstream, faster-whisper, capstone and 7-Zip.

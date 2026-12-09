@@ -13,6 +13,6 @@ docs/screenshots/01-title.png
 docs/screenshots/02-dialogue.png
 docs/screenshots/03-shop-menu.png
 docs/screenshots/04-diary-cover.png
-docs/screenshots/05-sign.png
+docs/screenshots/05-sumo-choice.png
 docs/screenshots/06-movie.png
 docs/screenshots/07-bug-cage.png
