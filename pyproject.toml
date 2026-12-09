@@ -4,8 +4,14 @@ version = "1.0.0"
 description = "Fan translation toolkit and patcher for Boku no Natsuyasumi 4 (PSP)"
 readme = "README.md"
 license = "MIT"
+authors = [{ name = "boku4-translation" }]
 requires-python = ">=3.12"
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/boku4-translation/boku-psp4"
+Issues = "https://github.com/boku4-translation/boku-psp4/issues"
+Releases = "https://github.com/boku4-translation/boku-psp4/releases"
 
 [project.scripts]
 boku4 = "boku4.cli:main"

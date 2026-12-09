@@ -7,7 +7,7 @@ Owner rulings, recorded as **locks**. A lock is changed only by a new entry from
 | # | Topic | Ruling |
 |---|---|---|
 | D-001.1 | Scope | Full PS1-level scope, staged: (1) text and menus, (2) textures, (3) voice and movie subtitles. |
-| D-001.2 | Version control | Local git only, with no remote. Nothing public until the owner's written sign-off (S17). No outside contact until release. |
+| D-001.2 | Version control | ~~Local git only, with no remote. Nothing public until the owner's written sign-off (S17). No outside contact until release.~~ **Superseded by D-047.1** (signed off in D-045). |
 | D-001.3 | Style | Natural, light-touch English. Keep names, drop most honorifics, use short in-line glosses for cultural items, keep Boku's childlike voice. |
 | D-001.4 | Fit rule | Engineer first (proportional font, extra pages, bigger boxes). Light condensing only, with a logged entry for owner review. |
 | D-001.5 | Title screen | Keep the Japanese logo and add a small English subtitle line. |
@@ -394,3 +394,13 @@ The items S17 left unruled, decided at the start of S18.
 | D-046.3 | CI | `release.yml` becomes dispatch-only and builds the program without the payload. Release zips are built locally. |
 | D-046.4 | Credit polish | Done before publishing (S15 handoff 3): baseline-aligned credit lines, mv01 captions moved off the burned-in corner names, the `movie-sheets` credit kind. The build changes, so v1.0.0 is rebuilt and released again. |
 | D-046.5 | Audit hardening | Done before publishing (S15 handoff 6): an exact check of short EBOOT data runs against the base ELF, and a recorded sign-off per payload PNG. |
+
+## D-047: Publishing on GitHub (owner, 2026-12-07 to 2026-12-09)
+Rulings for S18, the publishing sprint. D-001.2 is superseded.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-047.1 | Where and who | The repo is `github.com/boku4-translation/boku-psp4`, under a free GitHub organization the owner created (2026-12-09), not a personal account. Claude does the work; every push, release, visibility or settings change needs the owner's yes in chat (CLAUDE.md section 2). The pre-push hook is removed. |
+| D-047.2 | README screenshots | The front-page README may show screenshots of the English build, as the PS1 project does (owner, 2026-12-07). **The only game pixels in git:** the PNGs in `docs/screenshots/`, small at native 480x272 with metadata stripped, each listed in `audit-allow.txt` and `audit-disc-allow.txt` with a comment pointing here. They never go into the payload, and `audit payload` stays strict. |
+| D-047.3 | Charity note | The project takes no donations (no Sponsors, FUNDING.yml or buttons). The README (a Support section after the credits), the release notes and the announcement drafts carry the owner's wording, inviting a donation to Animal Refuge Kansai (ARK) or Animal Rights Center Japan (ARCJ) instead, with links to their own donation pages only, no logos, no comment on the game's content (owner, 2026-12-08). |
+| D-047.4 | Outside contact | Messages to the PS1 project, obskyr and Hilltop, and an announcement post, are drafted by Claude and sent only by the owner, if at all. |

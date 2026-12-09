@@ -18,15 +18,6 @@
       "PowerShell(git commit *)",
       "PowerShell(git tag*)"
     ],
-    "deny": [
-      "Bash(git push*)",
-      "Bash(git remote*)",
-      "Bash(gh *)",
-      "Bash(gh)",
-      "PowerShell(git push*)",
-      "PowerShell(git remote*)",
-      "PowerShell(gh *)",
-      "PowerShell(gh)"
-    ]
+    "deny": []
   }
 }

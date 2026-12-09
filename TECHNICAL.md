@@ -33,7 +33,7 @@ boku-psp4/
   docs/           contributor docs (translation-format.md, adding-a-language.md, contributing-translation.md,
                     payload-format.md, texture-format.md, testing-learnings.md) and README-player.md (the release README)
   packaging/      PyInstaller spec for the patcher (S16); .github/workflows/release.yml (after publishing)
-  .githooks/      pre-commit (audit --staged), pre-push (publishing ban)
+  .githooks/      pre-commit (audit --staged)
   local.example.toml   template for the gitignored local.toml (tool and ISO paths)
   audit-allow.txt      binary allowlist for the audit
   audit-disc-allow.txt exact files (path and SHA-256) the disc-match check skips (D-019)

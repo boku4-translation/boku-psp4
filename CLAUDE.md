@@ -11,8 +11,12 @@ Ask: **"Does this file contain the original game's bytes, pixels or text?"** If 
 - GPL and unlicensed repos and tools may be **read** for understanding, but never copied, translated line by line or vendored. GPL tools (for example pspdecrypt, GPLv3) run only as **separate programs** through subprocess. Check each tool's license before depending on it, and record it in TECHNICAL.md.
 - The pre-commit hook runs `uv run boku4 audit --staged`. Never bypass it with `--no-verify`. If it rejects something, fix the file or ask the owner.
 
-### 2. Publishing ban
-No remote, no `git push`, no `gh`, and no contact with anyone outside the project (issues, forums, emails, uploads) until the owner signs off in S17. `.claude/settings.json` denies these commands, and `.githooks/pre-push` blocks pushes. Do not work around either one.
+### 2. Publishing rules (D-047)
+The repo is published at `github.com/boku4-translation/boku-psp4`.
+- **Every push, release, visibility or settings change needs the owner's yes in chat**, given for that action.
+- **No contact with anyone outside the project** (issues, pull requests, comments, forums, emails) without the owner's OK for each message. Claude drafts; the owner decides and usually sends.
+- Commits use the neutral identity `boku4-tl` (`boku4-tl@users.noreply.github.com`), never the owner's name.
+- Nothing from `disc/`, `work/`, `build/` or `release/` goes to GitHub, except the release zips attached to a GitHub release.
 
 ### 3. Owner decisions
 If something is the owner's call (scope, style, legal grey areas, anything public), stop and ask. Record the answer in DECISIONS.md.
