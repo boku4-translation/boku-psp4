@@ -37,11 +37,12 @@ class Cue:
     end: float
     kind: str           # speech | lyric (D-037.1: lyrics are styled apart) | sign (D-040.1: a burned-in sign)
                         # | credit (D-041: a burned-in staff credit, one smaller line at the very bottom)
+    side: str = ""      # credit only: "left" or "right" keeps it clear of the card's burned-in names (D-046.4)
 
 
 def cues() -> list[Cue]:
     with CUES.open(encoding="utf-8", newline="") as f:
-        return [Cue(r["id"], float(r["start"]), float(r["end"]), r["kind"])
+        return [Cue(r["id"], float(r["start"]), float(r["end"]), r["kind"], r.get("side") or "")
                 for r in csv.DictReader(f, delimiter="\t")]
 
 
@@ -129,6 +130,7 @@ CREDIT_BOTTOM = 4               # px under the lowest credit line
 CREDIT_GAP = 2                  # px between stacked credit lines, and above them to a lifted speech cue
 CREDIT_SLOTS = 4                # at most this many credit lines at once (D-041.4)
 CREDIT_MAX_PX = 550             # a credit line wraps here in font px: 440 px on screen after CREDIT_SCALE
+CREDIT_SIDE = 8                 # px from the screen edge for a credit cue with side left/right (D-046.4)
 
 
 def _shift(a, dx: int, dy: int):
@@ -180,8 +182,24 @@ def render(text: str, layout, glyphs, credit: bool = False) -> "tuple[np.ndarray
     alpha = np.maximum(ring, _shift(ring, 1, 1) * 0.6)
     fill = np.divide(bold, alpha, out=np.zeros_like(bold), where=alpha > 0).clip(0, 1)
     ys, xs = np.nonzero(alpha > 0.01)
-    sl = (slice(ys.min(), ys.max() + 1), slice(xs.min(), xs.max() + 1))
+    y0, y1 = ys.min(), ys.max() + 1
+    if credit:
+        # Baseline-aligned (D-046.4): every credit line keeps the band of the whole font's ink (plus the
+        # 1 px outline and the shadow), not its own ink, so lines stacked from the bottom share a baseline.
+        top, bottom = font_band(glyphs)
+        y0, y1 = min(y0, 2 + top - 1), max(y1, 2 + (len(rows) - 1) * pitch + bottom + 3)
+    sl = (slice(y0, y1), slice(xs.min(), xs.max() + 1))
     return alpha[sl], fill[sl]
+
+
+def font_band(glyphs) -> tuple[int, int]:
+    """(first, last) ink row over the font's ASCII glyphs, in the 16 px cell. A line with a taller accent
+    keeps all its ink (render widens the band for it)."""
+    import numpy as np
+
+    rows = [np.nonzero(g[0].any(axis=1))[0] for c, g in glyphs.items() if " " <= c <= "~"]
+    rows = [r for r in rows if len(r)]
+    return min(int(r[0]) for r in rows), max(int(r[-1]) for r in rows)
 
 
 def shrink(alpha, fill, scale: float):
@@ -215,8 +233,9 @@ def credit_slots(cues: list["Cue"]) -> dict[int, int]:
 
 
 def slot_problems(cues: list["Cue"]) -> list[str]:
-    """`lint`: every movie's credit cues fit the CREDIT_SLOTS lines."""
-    out = []
+    """`lint`: every movie's credit cues fit the CREDIT_SLOTS lines, and a side is only on a credit."""
+    out = [f"{c.id}: side {c.side!r} (left or right, on a credit cue only)" for c in cues
+           if c.side and (c.side not in ("left", "right") or c.kind != "credit")]
     for movie in sorted({c.id.split(":")[1] for c in cues}):
         try:
             credit_slots([c for c in cues if c.id.split(":")[1] == movie])
@@ -313,7 +332,7 @@ def pack(lang: str, log=print) -> bytes | None:
         ys = placements([(c, a.shape[1], a.shape[0]) for c, a, _ in items])
         for (cue, alpha, fill), y in zip(items, ys):
             h, w = alpha.shape
-            x = (SCREEN_W - w) // 2
+            x = {"left": CREDIT_SIDE, "right": SCREEN_W - CREDIT_SIDE - w}.get(cue.side, (SCREEN_W - w) // 2)
             blob = rle(alpha, fill)
             recs += struct.pack("<IIHHHHII", round(cue.start * PTS), round(cue.end * PTS), x, y, w, h,
                                 data_at + len(blobs), pal_at["lyric" if cue.kind == "lyric" else "speech"])

@@ -147,8 +147,9 @@ def check(out: Path, shots: list[tuple[int, float]], cues: list) -> list[str]:
             continue
         got_ink = ink(out / f"{sec:03d}.png")
         kinds = {c.kind for c in cues if c.start <= at < c.end}
-        # a credit caption is drawn in the speech band with the speech colours (D-041): its ink is not "extra"
-        drawn = kinds | ({"speech"} if "credit" in kinds else set())
+        # a credit caption is drawn in the speech band with the speech colours (D-041): its ink is not "extra";
+        # while a credit card is up, the card's own burned-in white text can fill the top band (D-046.4)
+        drawn = kinds | ({"speech", "sign"} if "credit" in kinds else set())
         for kind, got in got_ink.items():
             if kind in kinds and got < NONE:
                 bad.append(f"{at:.2f}s {kind} missing (ink {got})")
@@ -181,6 +182,6 @@ def run(iso: Path, movies: list[str], lang: str, log=print, watch: bool = False)
         log(f"movie-sheets: {m}: {len(cues)} cues, {covered} caught in a shot -> {path}")
         bad = check(out, shots, cues)
         for b in bad:
-            log(f"movie-sheets: {m}: look at {b}")   # burned-in credits can trip "extra"
+            log(f"movie-sheets: {m}: look at {b}")
         fails += bool(bad)
     return 1 if fails else 0

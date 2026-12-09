@@ -113,3 +113,15 @@ def test_credit_lines_stack_at_the_bottom_and_lift_only_the_speech_they_overlap(
     assert credit_slots(roll) == {0: 0, 1: 1, 2: 2, 3: 3, 4: 0}       # r4 takes the line r0 left, r1-r3 stay put
     with pytest.raises(ValueError, match="more than 4"):
         credit_slots(roll[:4] + [Cue("r4", 3.4, 7, "credit")])
+
+
+def test_credit_lines_share_a_baseline_with_or_without_descenders():
+    # Catches (D-046.4): credit captions cropped to their own ink, so a line with "g" or "y" sits higher
+    # than one without when both are stacked from the bottom edge.
+    from boku4 import latinfont, translation
+    from boku4.subtitles import render
+
+    layout, glyphs = translation.Layout.load("en"), latinfont.load_glyphs()
+    plain, low = (render(t, layout, glyphs, credit=True)[0] for t in ("Art: Kazuo", "Sound: Noburo Masuda gy"))
+    assert plain.shape[0] == low.shape[0]
+    assert render("Art: Kazuo", layout, glyphs)[0].shape[0] < plain.shape[0]     # speech still crops to ink

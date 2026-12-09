@@ -121,6 +121,34 @@ def content_match(data: bytes, index) -> tuple[int | None, int]:
     return None, flat
 
 
+SHORT_OP_MIN = 8          # shorter ops are one or two instructions: too short to carry the game's content
+SIGNOFF = "textures/signoff.txt"
+
+
+def short_op_match(data: bytes, elfs: list[bytes]) -> bool:
+    """An op of SHORT_OP_MIN to 31 bytes (below the 32-byte window) found verbatim in the original ELF:
+    it should be a copy-from-original op (D-046.5). Ops whose bytes are all under 0x20 (a table of small
+    numbers: not text, which starts at 0x20 in ASCII and Shift-JIS, and not real code) are not content."""
+    if not SHORT_OP_MIN <= len(data) < 32:
+        return False
+    if max(data) < 0x20:
+        return False
+    return any(data in e for e in elfs)
+
+
+def load_signoff(path: Path) -> set[tuple[str, str]]:
+    """textures/signoff.txt: `<sha256> <payload path> <who> <date>`, one line per PNG a human has looked at
+    and signed as our own drawing (D-046.5). Re-encoded game art would not match the disc index, so the
+    disc check alone cannot clear a PNG."""
+    out = set()
+    if path.is_file():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip() and not line.startswith("#"):
+                digest, name = line.split()[:2]
+                out.add((name, digest))
+    return out
+
+
 def check(out: Path = OUT) -> list[audit.Finding]:
     """The payload audit: manifest hashes, no file outside it, the usual blob rules (binary allowlist,
     no CJK outside the allowlist), and no 64-byte run matching the disc in any decoded blob."""
@@ -144,7 +172,11 @@ def check(out: Path = OUT) -> list[audit.Finding]:
         if rel in on_disk:
             found += [f for f in audit.check_blob(rel, (out / rel).read_bytes(), bin_allow, cjk_allow)
                       if "1 MB" not in f.msg]       # the payload has no per-file size cap
-    fp = config.DISC / "fingerprints.npy"
+    signed = load_signoff(config.REPO / SIGNOFF)
+    for rel in manifest["files"]:
+        if rel.endswith(".png") and rel in on_disk and (rel, _sha((out / rel).read_bytes())) not in signed:
+            found.append(audit.Finding(rel, "REJECT", f"PNG not signed off in {SIGNOFF} (or changed since)"))
+    fp =config.DISC / "fingerprints.npy"
     if not fp.is_file():
         found.append(audit.Finding("disc/", "REJECT", "no disc-match index: run `boku4 import` first"))
         return found
@@ -157,7 +189,12 @@ def check(out: Path = OUT) -> list[audit.Finding]:
     if not all(p.is_file() for p in elfs):
         found.append(audit.Finding("work/eboot/", "REJECT", "no decrypted EBOOT: run `boku4 payload` (or a build)"))
         return found
-    eboot_index = np.unique(np.concatenate([audit.block_fingerprints(p.read_bytes()) for p in elfs]))
+    elf_bytes = [p.read_bytes() for p in elfs]
+    eboot_index = np.unique(np.concatenate([audit.block_fingerprints(b) for b in elf_bytes]))
+    for op in json.loads((out / RECORD).read_bytes())["ops"] if RECORD in on_disk else []:
+        if "data" in op and short_op_match(bytes.fromhex(op["data"]), elf_bytes):
+            found.append(audit.Finding(f"{RECORD} op at {op['at']}", "REJECT",
+                                       "short op matches the original EBOOT: make it a copy op"))
     flat = 0
     for name, data in blobs(out, manifest):
         rel = name.split(" ")[0]

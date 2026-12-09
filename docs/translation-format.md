@@ -7,7 +7,7 @@ How the files in `translation/<lang>/` work. Code: `src/boku4/translation.py`. T
 |---|---|
 | `dayNN.tsv`, `any.tsv` | the lines, one file per day (`any` = not placed yet). The split follows `work/text/scenes.tsv` and may change when the day variable is decoded; ids never change, so moving rows between files is safe |
 | `voice.tsv` | subtitles for voice clips that no text carries (D-038: the sumo games, the ending's untexted lines). Id `VOX:<clip>` |
-| `movies.tsv` | subtitles for the movies' speech and song lyrics (D-037). Id `MOV:<movie>:<nn>`; the cue's timing and kind (`speech`, `lyric`, `sign`: a caption for burned-in sign text, D-040.1, drawn white at the top, or `credit`: a burned-in staff credit, D-041, one smaller white line at the very bottom, stacked when several roles are up at once, with any speech cue lifted above it) are in `translation/movie-cues.tsv`, shared by every language |
+| `movies.tsv` | subtitles for the movies' speech and song lyrics (D-037). Id `MOV:<movie>:<nn>`; the cue's timing and kind (`speech`, `lyric`, `sign`: a caption for burned-in sign text, D-040.1, drawn white at the top, or `credit`: a burned-in staff credit, D-041, one smaller white line at the very bottom, stacked when several roles are up at once, with any speech cue lifted above it; an optional `side`, `left` or `right`, moves a credit line off the card's burned-in names, D-046.4) are in `translation/movie-cues.tsv`, shared by every language |
 | `status.tsv` | `id<TAB>status` for every row |
 | `locked.tsv` | `id<TAB>digest<TAB>ruling`: wording the owner locked. The digest is the first 12 hex digits of SHA-1 over `speaker<TAB>text`; `lint` fails if a locked row changes. Change one only with a new owner ruling |
 

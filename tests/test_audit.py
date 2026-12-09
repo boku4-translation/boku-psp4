@@ -52,3 +52,15 @@ def test_payload_match_ignores_flat_runs_but_catches_copied_content():
     assert payload.content_match(flat, index) == (None, 1)
     copied = b"ours" * 5 + game[:64] + b"ours"
     assert payload.content_match(copied, index)[0] is not None
+
+
+def test_short_eboot_op_copied_from_the_original_is_caught_but_number_tables_pass():
+    # Catches: record ops under the 32-byte window carrying original EBOOT bytes unchecked (S15 Opus-REV
+    # blind spot, D-046.5), or a gate that also rejects an op of small integers that happens to match.
+    from boku4 import payload
+
+    elf = b"\x00" * 16 + bytes(range(0x40, 0x60)) + (6).to_bytes(4, "little") + (8).to_bytes(4, "little")
+    assert payload.short_op_match(bytes(range(0x44, 0x50)), [elf])  # 12 copied bytes
+    assert not payload.short_op_match(elf[-8:], [elf])  # small numbers: a table
+    assert not payload.short_op_match(bytes(range(0x44, 0x48)), [elf])  # one instruction
+    assert not payload.short_op_match(b"ours" * 3, [elf])

@@ -1,0 +1,8 @@
+# Human sign-off of every PNG the payload ships (D-046.5). `boku4 audit payload` rejects a payload PNG
+# whose exact bytes are not listed here: re-encoded game art would never match the disc index, so a person
+# looks at each picture and signs that it is our own drawing with no game pixels. Any change to a PNG
+# needs a new line.
+# <sha256> <payload path> <who> <date>
+d103eaefdeb3ab65237d132549360e9b4e0e304c5bccf02f6831627af1302ff0 textures/en/layers/post-office.png owner 2026-12-09
+9814ad9b5dc70e657993474bf3e288e268ecca9897e3861e6f5804d171ceca7b textures/en/layers/stairs-note.png owner 2026-12-09
+dc5efa7a2c0a40eb7e1aea3cf77a1d187306e2c80798d537aed3b283f2ee1135 textures/en/layers/toothbrush-calendar.png owner 2026-12-09
