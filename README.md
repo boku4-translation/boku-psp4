@@ -67,7 +67,7 @@ This translation is free. If you'd like to show support, please consider a donat
 We are not affiliated with these charities, or with Sony or the game's developers, and we accept no donations ourselves.
 
 ## Licences
-- **Code and assembly:** MIT ([LICENSE](LICENSE)).
+- **Code and assembly** (`src/`, `asm/`, `tools/`, `tests/` and the build configuration): MIT ([LICENSE](LICENSE)).
 - **Translation, font, drawings and documentation:** CC BY-SA 4.0 ([LICENSE-CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)).
 - **Third-party software and fonts:** [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 

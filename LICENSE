@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 boku4-tl and contributors
 
-This license covers the source code and assembly in this repository
-(src/, asm/, tools/, tests/ and build configuration). Translation text,
-textures and documentation are licensed separately under CC BY-SA 4.0;
-see LICENSE-CC-BY-SA-4.0.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
