@@ -2,7 +2,7 @@
 
 All notable changes to the English patch. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [1.0.0] - unreleased
+## [1.0.0] - 2026-12-09
 The first public release. Everything below is new since the release candidate.
 
 ### Added
