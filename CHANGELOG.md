@@ -11,12 +11,14 @@ The first public release. Everything below is new since the release candidate.
 - The diary cover's name strip (name entry and the save screens) has small "Grade 4" and "Class" captions.
 - The tool board in the hallway by the storeroom ("Screwdriver / Hammer") is in English.
 - The beetle cage view shows "mm" in English, and its header (size, date, "Caught") fits on screen.
+- CHD output, tested in PPSSPP.
 
 ### Fixed
 - Review fixes from the final read of the whole script (three lines and one note).
 - The shop's buy screen keeps "yen" inside its frame.
 - The in-game save and load lists show the player's name as typed (it came out as digits), and the file's row ("AAAA's Memories August 1") no longer has gaps or runs under the diary cover.
 - The change of clothes screen's title, "Change clothes", fits inside its box.
+- The staff-credit captions in the opening movie stay clear of the Japanese names on screen, and stacked credit lines sit evenly.
 
 ## [0.9.0-rc1] - 2026-12-07
 The release candidate, tested by the project owner with the Windows patcher.

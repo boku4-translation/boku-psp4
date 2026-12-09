@@ -13,7 +13,7 @@ The output is a new file. Your original ISO is never changed.
 ## Output formats
 - **ISO**: the full-size disc image (about 640 MB).
 - **CSO**: a compressed image (about 460 MB) that PPSSPP and PSP custom firmware read directly.
-- **CHD**: only offered if `chdman` (from the MAME tools) is installed and on your PATH.
+- **CHD**: a compressed image (about 390 MB) for emulators that read CHD, such as PPSSPP. Only offered if `chdman` (from the MAME tools) is installed and on your PATH.
 
 ## Command line
 `boku4-patch.exe` in the same folder is the command-line patcher:

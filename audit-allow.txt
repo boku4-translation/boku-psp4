@@ -6,3 +6,13 @@ font/overlay/*.ttf
 # Hand-drawn English layers (owner rework files; S13 brief 2026-11-30, owner approval 2026-12-03): only the
 # English, transparent elsewhere; the PSD with the game picture stays in work/
 textures/en/layers/*.png
+
+# D-047.2: README screenshots of the English build, the only game pixels in git. Exactly these files,
+# never in the payload (`audit payload` stays strict).
+docs/screenshots/01-title.png
+docs/screenshots/02-dialogue.png
+docs/screenshots/03-shop-menu.png
+docs/screenshots/04-diary-cover.png
+docs/screenshots/05-sign.png
+docs/screenshots/06-movie.png
+docs/screenshots/07-bug-cage.png
