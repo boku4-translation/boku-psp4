@@ -28,7 +28,7 @@ Everything you read or hear:
 
 Japanese names are kept, cultural items get a short explanation in the line itself, and the jokes and puns are rewritten to work in English.
 
-**Signs** are typeset in a seamless style, like a good fansub: wherever we reasonably could, the original Japanese signage stays visible, and the English sits next to it in a matching style (the sign's own paint, marker or lettering, in the scene's light). The English goes over the Japanese only where there's no room, as on the tiny signs out at sea. Signs in the movies, which can't be redrawn, get a caption at the top of the screen.
+**Signs** are typeset in a seamless style: wherever we reasonably could, the original Japanese signage stays visible, and the English sits next to it in a matching style. The English goes over the Japanese only where there's no room, as on the tiny signs out at sea. Signs in the movies, which can't be redrawn, get a caption at the top of the screen.
 
 ## What you need
 - **Your own copy of the game** as an ISO: *Boku no Natsuyasumi 4*, UCJS-10095, **disc version 1.02**. The patcher checks it before doing anything.
