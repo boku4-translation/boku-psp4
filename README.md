@@ -51,7 +51,7 @@ This repository and the patcher contain only our own work: code, the English tra
 Spotted a typo, a clunky line or a joke that fell flat? You can change any line and play your version without programming: see [docs/contributing-translation.md](docs/contributing-translation.md) and `boku4 reader --edit`, which opens the script with the Japanese and English side by side. Bug reports and suggestions are welcome as [issues](https://github.com/boku4-translation/boku-psp4/issues). For code, see [CONTRIBUTING.md](CONTRIBUTING.md) and [TECHNICAL.md](TECHNICAL.md).
 
 ## How we made this
-This patch was made by one person who doesn't read Japanese, working with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant. Claude did the reverse engineering, the programming and the translation; the project owner set the direction, played and checked the builds, and made every call on style, scope and anything public. Each of those rulings is written down in [DECISIONS.md](DECISIONS.md).
+This patch was made by one person who doesn't read Japanese, working with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant. Claude did the reverse engineering, the programming and the translation; the project owner set the direction, played and checked the builds, and made every call on style, scope and anything public.
 
 The work ran in short sprints, each with a written brief and a handoff note for the next session, roughly in this order:
 1. **Taking the game apart:** unpacking the disc's archives, finding the text, font, texture and movie formats, and mapping the program's text drawing in a PSP debugger.
