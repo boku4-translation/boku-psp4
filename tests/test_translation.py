@@ -332,8 +332,11 @@ def test_lint_fails_a_joke_name_row_that_lost_the_term_and_a_range_with_no_rows(
 def test_subtitle_rows_fit_two_rows_and_take_no_pages():
     # Catches: a subtitle (S14) checked as dialogue (box width, page counts) instead of as one
     # on-screen cue: at most two 440 px rows, no ` // ` pages, the speaker never drawn.
-    from boku4 import lint
+    import pytest
+    from boku4 import config, lint
 
+    if not (config.BUILD / "font" / "widths.bin").is_file():
+        pytest.skip("needs build/font/widths.bin from `boku4 font` (reads the disc)")
     layout = translation.Layout.load("en")
     ok = translation.Row("MOV:mv01:01", "Narrator", "When I was a kid, I loved the view from the train window.",
                          "movies.tsv", 2)

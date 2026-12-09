@@ -121,6 +121,8 @@ def test_credit_lines_share_a_baseline_with_or_without_descenders():
     from boku4 import latinfont, translation
     from boku4.subtitles import render
 
+    if not (config.BUILD / "font" / "widths.bin").is_file():
+        pytest.skip("needs build/font/widths.bin from `boku4 font` (reads the disc)")
     layout, glyphs = translation.Layout.load("en"), latinfont.load_glyphs()
     plain, low = (render(t, layout, glyphs, credit=True)[0] for t in ("Art: Kazuo", "Sound: Noburo Masuda gy"))
     assert plain.shape[0] == low.shape[0]
