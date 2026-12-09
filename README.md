@@ -11,7 +11,7 @@ It's August 1985. Boku, a fourth-grader, spends the summer at his uncle's house 
 <img src="docs/screenshots/02-dialogue.png" width="400" alt="Aunt in the kitchen: Oh, Boku. I'm working hard on a yummy dinner.">
 </p>
 <p>
-<img src="docs/screenshots/03-shop-menu.png" width="400" alt="The shop menu: Buy something, Return bottles, Goodbye!">
+<img src="docs/screenshots/03-grandma.png" width="400" alt="Grandma on the veranda: When I sit here, I can see every single ship going by on the sea.">
 <img src="docs/screenshots/04-diary-cover.png" width="400" alt="The picture diary cover during name entry">
 </p>
 <p>
@@ -27,6 +27,8 @@ Everything you read or hear:
 - **Subtitles** for the voiced lines and the movies, with English captions for the staff credits.
 
 Japanese names are kept, cultural items get a short explanation in the line itself, and the jokes and puns are rewritten to work in English.
+
+**Signs** are typeset in a seamless style, like a good fansub: wherever we reasonably could, the original Japanese signage stays visible, and the English sits next to it in a matching style (the sign's own paint, marker or lettering, in the scene's light). The English goes over the Japanese only where there's no room, as on the tiny signs out at sea. Signs in the movies, which can't be redrawn, get a caption at the top of the screen.
 
 ## What you need
 - **Your own copy of the game** as an ISO: *Boku no Natsuyasumi 4*, UCJS-10095, **disc version 1.02**. The patcher checks it before doing anything.
