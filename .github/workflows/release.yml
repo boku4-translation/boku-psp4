@@ -1,11 +1,10 @@
-# Builds the frozen patcher on macOS and Linux. It never runs until the owner publishes the repo (S17).
-# macOS is BETA: untested by the owner. Windows is built locally with `uv run boku4 release`.
-# pspdecrypt is NOT bundled (D-042.1); the player supplies it.
+# Builds the frozen patcher program on macOS and Linux, by hand only (D-046.3).
+# CI has no game disc, so this build has NO payload: it is a test of the program, not a release.
+# Release zips (with the payload) are built locally with `uv run boku4 release`.
+# macOS is BETA: untested by the owner. pspdecrypt is NOT bundled (D-042.1); the player supplies it.
 name: release
 on:
   workflow_dispatch:
-  push:
-    tags: ["v*"]
 
 jobs:
   build:
@@ -20,13 +19,11 @@ jobs:
       - name: Tk for the GUI (Linux)
         if: runner.os == 'Linux'
         run: sudo apt-get update && sudo apt-get install -y python3-tk tk-dev
-      - name: Payload (needs the owner's disc import; CI uses a committed payload artifact instead)
-        run: echo "TODO(S17): fetch the payload zip; the payload is built on the owner's machine from the disc"
-      - name: Freeze
+      - name: Freeze (program only, no payload)
         run: >
           uv run --with pyinstaller --with numpy --with pillow pyinstaller packaging/boku4-patcher.spec
           --distpath build/dist --workpath build/pyi --noconfirm
       - uses: actions/upload-artifact@v4
         with:
-          name: boku4-patcher-${{ matrix.os }}
+          name: boku4-patcher-${{ matrix.os }}-no-payload
           path: build/dist/boku4-patcher

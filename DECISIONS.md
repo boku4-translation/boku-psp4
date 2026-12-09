@@ -383,3 +383,14 @@ The owner read the S17 sign-off report (local, `work/s17/gallery/SIGNOFF.md`) an
 | D-045.2 | F1: the diary cover's class label | The name strip on the cover (name entry and the save/load screens) keeps its printed label; a small "Grade 4" and "Class" caption is added in the hand-drawn font, as on the cutscene stills (D-032). |
 | D-045.3 | F2: the A11000 sign | The "Screwdriver / Hammer" board gets an English overlay in the style of the C08 banners (English on the board, the arrow kept), in every lighting variant of the map. |
 | D-045.4 | Version | The release is v1.0.0. |
+
+## D-046: S18 carried items (owner, 2026-12-09)
+The items S17 left unruled, decided at the start of S18.
+
+| # | Topic | Ruling |
+|---|---|---|
+| D-046.1 | Romaji in docs | The romaji quotes in `translation/en/glossary.md` and `bible.md` are rewritten by hand as English descriptions, as D-042.2 did for the TSV comments. The lint check is not extended. |
+| D-046.2 | CHD | CHD output is tested before release with the owner's `chdman.exe`, in PPSSPP. It ships only if it boots and plays. |
+| D-046.3 | CI | `release.yml` becomes dispatch-only and builds the program without the payload. Release zips are built locally. |
+| D-046.4 | Credit polish | Done before publishing (S15 handoff 3): baseline-aligned credit lines, mv01 captions moved off the burned-in corner names, the `movie-sheets` credit kind. The build changes, so v1.0.0 is rebuilt and released again. |
+| D-046.5 | Audit hardening | Done before publishing (S15 handoff 6): an exact check of short EBOOT data runs against the base ELF, and a recorded sign-off per payload PNG. |

@@ -152,7 +152,7 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 | rea mon-keshi | item | rare Rubber-Monsters | C08000:165:02 | one per prefecture |
 | Suteeshon 21 | mon-keshi | Station 21 | C08000:133:00 | the legendary space station; uchuu kichi hikikaeken = Space Base voucher (H06000:001:01) |
 | mon-keshi names | items | keep the English-ish names, spelled in English: The Kaisoku, Small Carrier, Bus the Local, Space Express, Super Wanwan Nine, Cessna the Oldie, Miss Propeller, Bull the Daughter, Autobai Joe, Fire Fighter, Brightman, Mokumoku-jii, Cable Master, High Speed Linear, Patrol Kid, Tall Girl, Super Great, Man of the Food Stall, Killer Shovel, Busy Worker, Tug Boy, Fat Boy XL, Sea Worker, Screw Submarine, Big Haul Fisher, Adventure Antarctica, Ocean Holiday, The Sunflower, Mister Swan, Jumbo Flighter, Station 21 | B10000:032:00 | puns: "Bull the Daughter" = bulldozer, "Autobai Joe" = motorbike. The four half-Japanese names are translated for meaning (yatai = food stall, tairyou = big haul, nankyoku = Antarctic, himawari = sunflower; MONK:031, S08); confirmed by the owner (D-011.1). Order and numbers: MONK:031:000-030; "Rubber-Monster Collection (Rare) NN" in the diary |
-| bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Deadly Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; hissatsu no shitomeya = "the deadly finisher" (a nod to the Hissatsu hitman TV dramas), kept as the name with "Deadly" (BASE:022:037, DIAC:199); UNSURE settled in the S08 review |
+| bug names | items | King Ookuwa X, Hiratan, Myomyomyon, Deadly Shitomeya, Super Kabuton | C08000:116:00 | the kids' pet beetles; the original name means "the deadly finisher" (a nod to the Hissatsu hitman TV dramas), kept as the name with "Deadly" (BASE:022:037, DIAC:199); UNSURE settled in the S08 review |
 | hanmyou | insect | tiger beetle | A03000:023:08 | |
 | water bugs | insects, joke | water strider, giant water strider, diving beetle (gengorou), striped diving beetle, water scavenger beetle, whirligig beetle, backswimmer, water scorpion, water mantis, giant water bug | B29000:001:02 | "gengorou" holds the boy's name Gorou: pun at B29000:000:03-06 |
 | ichigo no keesu | item | strawberry case | A03105:006:05 | serves as a water-bug tank |
@@ -340,18 +340,18 @@ Terms as they appear in the Japanese script, with the proposed English. Romaji i
 
 ## Catchphrases and nicknames
 
-| term (romaji) | kind | proposed English | first id | note |
+| term | kind | proposed English | first id | note |
 |---|---|---|---|---|
-| uso dappyon | catchphrase | "Just kidding! Nyah-nyah!" (D-009.8, lock) | C05000:001:03 | Boku's dumb-joke taunt |
-| hara no tatsu gaki da na | catchphrase | "What an infuriating brat!" | C05000:001:06 | the skipper, every visit; variants with "my guts are boiling" (C05000:023:02) |
-| Mame wa nan demo shitteru n da | catchphrase | "Mame knows everything!" | B03000:018:02 | |
+| Boku's taunt (made-up teasing word) | catchphrase | "Just kidding! Nyah-nyah!" (D-009.8, lock) | C05000:001:03 | Boku's dumb-joke taunt |
+| the skipper's "infuriating brat" line | catchphrase | "What an infuriating brat!" | C05000:001:06 | the skipper, every visit; variants with "my guts are boiling" (C05000:023:02) |
+| Mame's "knows everything" boast | catchphrase | "Mame knows everything!" | B03000:018:02 | |
 | yogen (vs uranai) | catchphrase | "It's a prophecy, not fortune-telling" | C08005:001:17 | |
-| kakuji mochiba ni tsuke | catchphrase | "Everyone, to your posts!" | C08000:114:08 | Taiyou's base order; Boku's at the end |
-| maa maa, saigo made kikinasai | catchphrase | "Now, now, listen to the end!" | A03200:018:09 | Grandma |
-| maru de mukashibanashi | catchphrase | "That's just like a folk tale!" | A03200:018:08 | Boy |
-| Boku wa Boku | catchphrase | "I'm Boku!" | B05200:056:03 | |
-| ...mitai ja nai ka | pattern | "That sounds like you'd be in trouble if..." | B08000:009:13 | Boku sees through Taiyou |
-| hai, maido ari | stock | "Thanks, come again!" | B05000:032:13 | shop sign-off |
+| Taiyou's "to your posts" order | catchphrase | "Everyone, to your posts!" | C08000:114:08 | Taiyou's base order; Boku's at the end |
+| Grandma's "listen to the end" | catchphrase | "Now, now, listen to the end!" | A03200:018:09 | Grandma |
+| the boy's "like a folk tale" | catchphrase | "That's just like a folk tale!" | A03200:018:08 | Boy |
+| Boku's "I'm Boku" | catchphrase | "I'm Boku!" | B05200:056:03 | |
+| Boku's "sounds like..." retort | pattern | "That sounds like you'd be in trouble if..." | B08000:009:13 | Boku sees through Taiyou |
+| the shopkeeper's thank-you | stock | "Thanks, come again!" | B05000:032:13 | shop sign-off |
 | shuppatsu (ferry) | stock | "Right then! Kazenoura Shipping's No. 75 Ogo Maru, departing Shiomachi Pier!" | C05000:001:11 | identical each time; "...departing Acchi Island Port!" from Acchi (D01000:001:07); Ogo reading UNSURE |
 | kyou no yogen / ashita no yogen | stock | "Today's prophecy:{n}<place>" / "Tomorrow's prophecy:{n}<place>" | B03000:018:23 | Mame's prophecy cards (B03000:018:23-160); place names follow this glossary and DIAL:004 |
 | nanmaida (Grandma's version) | chant | "Namu Amida... namu Amida... Namu a-thousand-yen-da... namu a-hundred-yen-da... Gimme-more-da... you-get-none-da..." | A03200:015:00 | money-counting pun on -mai (bills); the obon version (A03013:014:07) starts the same |

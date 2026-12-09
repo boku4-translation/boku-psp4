@@ -17,7 +17,7 @@ Speaker label = the Japanese speaker cell, romanized. English labels follow the 
 
 | Character | Speaker label (romaji) | EN label | Relationship to Boku | Personality | Speech style |
 |---|---|---|---|---|---|
-| **Boku** | Boku | Boku | the player | curious, cheeky, quick with a comeback, secretly kind (escorts Kimiko in the dark, B29200:000:12) | plain boy's speech, *boku*; calls the skipper *ossan* ("old man") to his face, catchphrase *uso dappyon* "just kidding!"; introduces himself as "I'm Boku" (B05200:056:03, B10001:001:14); funny literal misreadings of words (B17000:020:03, B21200:016:09, A10000:006:01) |
+| **Boku** | Boku | Boku | the player | curious, cheeky, quick with a comeback, secretly kind (escorts Kimiko in the dark, B29200:000:12) | plain boy's speech, *boku*; calls the skipper *ossan* ("old man") to his face, catchphrase "just kidding!" (a made-up taunt); introduces himself as "I'm Boku" (B05200:056:03, B10001:001:14); funny literal misreadings of words (B17000:020:03, B21200:016:09, A10000:006:01) |
 | **Taiyou** (Shimanami Taiyou) | Taiyou | Taiyo | cousin, 5th grade, roommate | loud, competitive, sporty, bad at writing kanji, cries at the end (A16200:001:14) | rough boy's speech: *ore*, *~ze*, *~nee yo*, *ke!*; calls his parents *chichiue/hahaue* ("honoured father/mother", a jokey stiff form, A03106:006:07); calls Boku *Boku-chan*; base leader catchphrase "everyone to your posts!" |
 | **Noa** (Manga-neechan) | Manga-ane (first appears as onna no ko, B10001:001) | Manga Big Sis | cousin, the elder daughter, art student in Osaka | sleeps all day, eats alone, eccentric, a big kid at heart, kind; plays the monster in a friend's film | Kansai-tinged *~yan* (Osaka influence), calls everyone *otaku* ("you", a habit picked up in Osaka that she tries to spread, B29000:000:10-15), calls her parents *chichiue/hahaue*, calls herself *oneechan* |
 | **Uncle** (Shimanami Yukio) | oji | Uncle | father's eldest brother, works at the Acchi-jima shipyard | jokey, boyish, loves suigun lore ("not pirates, suigun!", A03200:046:09), was a treasure-hunter as a boy, softie | casual male Tokyo-ish speech with dropped vowels (*nee*, *~tte koto*, *yaru kara*); calls Boku *Boku-chan* |
@@ -38,7 +38,7 @@ Speaker label = the Japanese speaker cell, romanized. English labels follow the 
 | **Sayuri** (Hashimoto Sayuri) | Sayuri | Sayuri | grown woman, book editor from the city, staying with the Shiroyas | elegant, playful, a little lonely; grew up on Acchi-jima, moved away in junior high | gentle teacher-like speech ("Bzzt! Wrong!", D06000:000:04); "my bearded grandpa said so" |
 | **Mayumi** (Shiroya Mayumi, born Aoike) | Mayumi (first wasou no josei, D08000:015) | Mayumi | Tomoko's mother, Sayuri's friend | proud of her lord's-family lineage, warm, gossipy | delighted to be called *oneesan* (big sister) instead of *obachan* (auntie): a running joke |
 | **Postal Beard** (Tomoko's father) | Yuubin Hige (first Yuubinkyoku no ojisan, B17000:020) | Postal Beard | postmaster, Mayumi's husband | worrier (practises diving in the bath to rescue Tomoko, B03000:009), forgetful with proverbs | polite and warm; Boku secretly nicknames him (B17000:020:06), and the label changes at that moment |
-| **Nanajuugo** (No. 75) | Nanajuugo (first nazo no ossan, H06000:000) | Seventy-Five | ferry skipper of the No. 75 boat, lives alone behind the house | grumpy-funny sparring partner; lost family in the war's last August; blows the ship's whistle at the lantern floating | calls Boku *kusogaki* ("brat"), catchphrase *hara no tatsu gaki da na* ("what an infuriating brat"); "sailors get up early" |
+| **Nanajuugo** (No. 75) | Nanajuugo (first nazo no ossan, H06000:000) | Seventy-Five | ferry skipper of the No. 75 boat, lives alone behind the house | grumpy-funny sparring partner; lost family in the war's last August; blows the ship's whistle at the lantern floating | calls Boku *kusogaki* ("brat"), catchphrase "what an infuriating brat"; "sailors get up early" |
 | **Ultra** | Ultra (also inu) | Ultra | the uncle's black dog | reminds Boku of Tora-chan; fathers Vivian's puppies | barks |
 | **Vivian** | shiroi inu | Vivian (white dog) | Shiroya family's white dog, named by Postal Beard (D08000:011:00) | "clever" dog who fails arithmetic (D08000:016-018) | barks |
 | **The unseen voice** | (blank) | (blank) | answers Boku on the last morning (A03000:014:03, :05) | the zashiki-warashi, or the house itself (UNSURE) | short, kind questions |
@@ -294,7 +294,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | C05000:023:06 | C05000:023:03 | rod promised / "it's out, take it" |
 | A06000:002:01 | A03013:014:02 | no cooking on the 14th, grave visit day |
 | A06000:003:07 | A06000:003:08 | "24 hours is about five days?" / "one day" |
-| C05000:001:09 | C05000:001:03 | "uso dappyon" in the boarding menu |
+| C05000:001:09 | C05000:001:03 | Boku's "just kidding!" taunt in the boarding menu |
 | C05000:001:02 | C05000:023:02 | infuriating-brat catchphrase: keep one stock form, vary only where the Japanese varies |
 | C05000:001:00 | B05200:000:02 | "yo, brat" / last day "what an infuriating brat" |
 | C05000:001:13 | D01000:001:05 | could a dog swim back? / "how did you get here?" (swimming over) |
@@ -399,7 +399,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | B08000:010:19 | DIAC:423:000 | "Everybody just does whatever they want!": same words |
 | B17000:004:22 | DIAC:121:000 | "I was given a letter to deliver" |
 | E01201:000:02 | B16200:000:09 | Tomoko's night "errand" is the lost ruler set |
-| E01201:000:27 | C08001:016:27 | the ei ei oo cheer: one English cheer everywhere (glossary) |
+| E01201:000:27 | C08001:016:27 | the rallying cheer: one English cheer everywhere (glossary) |
 | E06200:000:13 | DIAC:433:000 | cold hand / "Girls have cold hands" |
 | E01201:000:34 | B29200:000:01 | "you'll get scared alone" / Kimiko scared alone (DIAC:122, 432) |
 | A03003:009:02 | D08001:016:01 | the parents' generation hunted the maps / Mayumi: "they're at it again" (also C08000:012:09) |
@@ -407,7 +407,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | D13000:000:06 | D15000:000:00 | "boys aren't interested in flowers" / "I'm a boy, so I'm not very interested" (also D17000:000:00) |
 | A03000:029:04 | A01200:001:00 | the Strait Bridge finished this month / the paper: the ferry route closes when it opens |
 | C08005:001:12 | C08000:061:00 | "Pettan the pettan-pettan" / Pettan "tired pettan-pettan" for hetoheto (pooped): his own name as a malaprop |
-| B17000:002:13 | C05000:001:06 | Taiyo's hara tatsu "infuriating" / the skipper's stock "infuriating brat" (also C05000:002:02) |
+| B17000:002:13 | C05000:001:06 | Taiyo's "infuriating" / the skipper's stock "infuriating brat" (also C05000:002:02) |
 | A03000:025:08 | A07200:014:00 | zashiki-warashi glossed short at its first mention; Grandma explains it in full later |
 | B13203:000:03 | B13203:001:07 | Uncle's "whenever you want to go home, just go on home. I told Taiyo the same": tail word-identical; Taiyo relays it (B13203:002:01) |
 | A03200:044:02 | A03200:042:02 | the two night-fishing invitations (Day 11, Day 28): Taiyo "of course", Kimiko "may I pass?", "so, Boku, are you coming": keep the same shape |
@@ -452,7 +452,7 @@ Lines that must be worded to match. "Same" means the payoff should reuse the set
 | A03000:016:15 | DIAC:479:000 | "one more puppy" / "The baby turned out to be puppies" |
 | B05100:094:00 | B05100:096:00 | Kimiko's three futures end "...that's what Mame says" (B05100:095:00 opens "Mame says") |
 | C08000:038:00 | C08000:062:00 | Junior and Pettan both catch "pardner" and both deny it |
-| C08000:111:15 | C08000:110:07 | "And so, ... we're all fired up! // Everyone, to your posts!" (to iu wake de ... bacchiri; also C08004:000:22); C08000:112:05 differs ("plenty of spirit", tte tokoro de ... juubun) |
+| C08000:111:15 | C08000:110:07 | "And so, ... we're all fired up! // Everyone, to your posts!" (also C08004:000:22); C08000:112:05 differs ("plenty of spirit") |
 | C08000:110:07 | C08004:000:22 | "And so, we took (we've taken) the photo, and we're all fired up! // Everyone, to your posts!" (Boku, then Taiyo) |
 | C08004:000:06 | C08004:000:16 | the skipper's "For the memory of everyone's youth!" / the chorus "For everyone's summer vacation memories!" |
 | A03200:042:09 | A03200:044:09 | Day 28: "this time we won't meet up on the way" / Day 11: "first, wait for me in front of the post office" |
@@ -510,29 +510,29 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 ### Map script, Day 1 (S09 B1), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
 |---|---|---|---|
-| A03200:015:00 | Grandma's nembutsu (nanmaida) slides into counting money: sen-mai-da, hyaku-mai-da (a thousand, a hundred bills), "give me more, I won't give" | Namu a-thousand-yen-da... Gimme-more-da... you-get-none-da | adapted |
+| A03200:015:00 | Grandma's nembutsu (nanmaida) slides into counting money: a thousand bills, a hundred bills, then "give me more, I won't give" | Namu a-thousand-yen-da... Gimme-more-da... you-get-none-da | adapted |
 | A03200:015:05 | the Spirit Tree's call "this island is this way (kocchi)" names Kocchi Island | "This island is over here, kocchi!" | kept |
 | H06000:000:10, H06000:000:12 | "it's that island over there, so it's That (Acchi) Island" / "this side, so Kocchi Island" (D-009.10) | "It's the island over there, acchi, so it's Acchi Island" | kept |
 | H06000:000:05 | Boku throws the skipper's "who are you, kid?" back word for word, calling the old man "kid" | "Old man, who're YOU, kid?" | kept |
 | A04200:020:02 | Uncle "builds space battleships" (Space Battleship Yamato) | literal | kept |
 | B10000:023:00 | the bullet trains Kodama ("echo") and Hikari ("light"): Grandma claims the Light runs at light speed | "The Echo goes like sound, and the Light goes like light" | kept |
 | C05000:025:00 | biyori (fair weather) is written "sun" + "calm"; the skipper reads it as proof | "They don't call it smooth sailing for nothing" | adapted |
-| B03000:018:206 | "the secret Secret Base" (himitsu no himitsu kichi) | "the secret Secret Base" | kept |
+| B03000:018:206 | "the secret Secret Base" (the term Secret Base doubled) | "the secret Secret Base" | kept |
 | A06000:002:37 | horse-face filefish simmered horse-face style (locked, D-010) | as DIAC:046 | kept (locked) |
 
 ### Map script, Days 2 to 5 (S09 B2), from the `# JOKE` notes
 | Id | The joke in the Japanese | English | Status |
 |---|---|---|---|
 | A03102:011:11, D09002:001:13-14 | Boku hears shuppansha (publisher) as pan-ya (bakery); only goats eat what Sayuri makes (paper) | "publishing" heard as "pudding", as the diary | adapted |
-| B17000:002:18 | daikoukai jidai, the Age of Great Voyages, with koukai (voyage) swapped for koukai (regret) | "you'll be sailing into the Age of Great Regrets!" | adapted |
-| B17000:002:19-20 | yowamushi kemushi (rhyming taunt) and the proverb nakittsura ni hachi (a bee on a crying face); choice nana / hachi / Ukkari Hachibei | "scaredy-cat, scaredy-caterpillar", "A crybaby stung by a..."; choice A! / Bee! / Bee Gees! | adapted |
+| B17000:002:18 | the Age of Great Voyages, with the word for voyage swapped for its sound-alike for regret | "you'll be sailing into the Age of Great Regrets!" | adapted |
+| B17000:002:19-20 | a rhyming taunt (coward, caterpillar) and the proverb about a bee on a crying face; choice nana / hachi / a careless-Hachibei joke | "scaredy-cat, scaredy-caterpillar", "A crybaby stung by a..."; choice A! / Bee! / Bee Gees! | adapted |
 | B17000:016:00 | Postal Beard wants "so busy I'd borrow a cat's paws" and says "gold coins to a cat", "pearls before swine" | wrong animal sayings ("raining cats and dogs", "pearls before swine") | adapted |
 | B17000:020:02-04 | komimi ni hasamu (overhear, "pinch in your ear"): Boku calls him dexterous; he is short of hands | "pick up with my ears" / "really handy" / "short-handed" | adapted |
 | D02000:000:00 | the sign says Aoike Island, everyone says Acchi Island | both names kept | kept |
 | D02000:000:01 | Boku reads the kanji of anzen daiichi one by one and can't say it | Boku spells S, A, F, E, T, Y... | adapted |
 | A03200:060:06 | ki ga nagai (patient, "long-spirited") / his free time is long | long on patience / long on free time | adapted |
 | B05100:006:05 | Mars or "Tako-boshi" (Octopus Star), after the octopus boats | The Octopus Star | kept |
-| B24000:000:06 | Noa garbles the stock pun atarimae da no kurakkaa (obvious + Maeda's Crackers) into "biscuit" | "Well, duh. Elementary, my dear biscuit." (J1, D-017) | adapted |
+| B24000:000:06 | Noa garbles the stock pun on "obvious" and Maeda's Crackers into "biscuit" | "Well, duh. Elementary, my dear biscuit." (J1, D-017) | adapted |
 | B29000:000:03-06 | gengorou (diving beetle) ends in the boy's name Gorou | "Something-Goro" / "Goro, like a guy named Goro?" | kept |
 | C08000:026:00 | temochi-buta-san (Mr. Pig in hand) for temochi-busata (nothing to do) | "a little boar-ed" | adapted |
 | A03200:045:15 | un, konnichiwa runs together as unko (poop) | "hell... hello. Ah! I said hell!" (D-015.6) | kept |
@@ -551,7 +551,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | C05000:023:12 | kuso-oyaji, Boku's pair to kusogaki | "you old fart" (ties to the fart poem) | adapted |
 | B11000:021:00 | Aunt signs off her laundry like a TV serial (jikai) | "Next episode: tomorrow." | kept |
 | A03106:014:00 | Boku's tangled "the island past the sea past the hill" | kept tangled | kept |
-| D08001:014:01-02 | kaze o ireru (let air in) / dorobou mo hairu (burglars get in too) | "letting some air in" / "Burglars will get in too" | kept |
+| D08001:014:01-02 | a line about letting air in, then a remark that burglars get in too | "letting some air in" / "Burglars will get in too" | kept |
 | E11200:000:09 | tonari no Tonari-jima, "the next-door Next-door Island" | "Tonari Island, the next-door island, is right next door" | adapted |
 | E06200:000:10 | Kimiko half-remembers the English name of the Milky Way, "like a sweet candy" | "That river of stars... they call it Milky something. // It's a name like a sweet candy..." (Milky Way is a candy in English too) | adapted |
 
@@ -596,10 +596,10 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | F08000:000:08-09 | "awesome treasure, but is it awesome?"; Junior's "mysterious, but mysterious" | literal | kept |
 | F24000:000:14-15 | asekusai ("sweaty") for mizukusai ("standoffish"), corrected | "shellfish" / "Selfish." | adapted |
 | F24000:000:19 | Boku says he'll hog the treasure; Kimiko only hears "going alone is dangerous" | literal | kept |
-| F24000:000:22 | sounan shitara sou nan da yo (stranded / that's how it is) | "If you got lost, we'd be at a loss!" | adapted |
-| A03000:035:05-07 | kizou (donation) taken for an animal; kapibara; kapibara yori hara hetta | "donation" / "a donkey?" / "never mind donkeys, I could eat a horse" | adapted |
+| F24000:000:22 | a pun on "stranded" and "that's how it is" | "If you got lost, we'd be at a loss!" | adapted |
+| A03000:035:05-07 | kizou (donation) taken for an animal; Pettan puns on "capybara" and being hungry | "donation" / "a donkey?" / "never mind donkeys, I could eat a horse" | adapted |
 | A03106:011:06 | Taiyo: there was no friendship before today | literal | kept |
-| A03106:011:07-08 | sutete mono ja nee (not to be thrown away) taken literally by Aunt | "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" | adapted |
+| A03106:011:07-08 | a phrase meaning "not to be thrown away" taken literally by Aunt | "not ready for the scrap heap" / "Nobody's throwing you on any scrap heap" | adapted |
 | A03106:011:10 | Aunt's "precious" husband is a mosquito decoy and a heater | literal | kept |
 | D06000:001:15 | Mayumi's delight at "big sister" | "Oh my!" | kept |
 | G07000:000:31 | the drain key did exactly what its name says | "It does exactly what its name says!" | kept |
@@ -617,7 +617,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | A10000:006:01-02 | doma (earthen-floor room) backwards is mado (window): "the opposite of a window?" | "Doma? ...Is that like a doormat?" (a sound-alike from the entrance; J1, D-017) | adapted |
 | A03000:016:17 | hanbun-zutsu, sharing the litter "half each", sounds like halving puppies | "splitting them half and half seems so cruel" | kept |
 | C08000:061:00-02 | Pettan says his own name pettan-pettan for hetoheto (worn out), calls it originality | "pettan-pettaned out" / "Don't you mean tuckered out?" | adapted |
-| A03200:042:08 | Uncle "lands" Boku like a fish: hai, iccho tsureta | "There we go, one hooked!" | kept |
+| A03200:042:08 | Uncle "lands" Boku like a fish and announces the catch | "There we go, one hooked!" | kept |
 | C08000:006:00 | naisu (nice) / nasu (eggplant) | "Nice, not rice. Nice." | adapted |
 | C08000:030:00 | rokkaa is both rocker and locker | "like a rocker. And I don't mean a rocking chair." | adapted |
 | C08004:000:01-02 | sankyaku ("three legs") = tripod; "then what's the old man?" | "Three legs, so it's a tripod." / "Then what about you, old man?" (cheek unspoken) | kept |
@@ -651,7 +651,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | BASE:015:019 | kirikiri shidan; kirikiri is the squeak of a longhorn beetle (kamikiri) and "working flat out". | Squeaky Division | adapted |
 | DIAC:046:000 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Aunt made me horse-face filefish, simmered horse-face style. | adapted |
 | DIAC:089:000 | Boku hears shuppansha (publisher) as pan-ya (bakery), and Sayuri says only goats eat what she makes, i.e. paper (D09002:001:11-14). English: Boku hears 'publishing' as 'pudding'; the map scene must use the same pun (bible, Callbacks) | I met Sayuri, who makes pudding for goats. | adapted |
-| DIAC:091:000 | Boku garbles fushiguro sennou (the flower Sayuri names, D13000:000:08) as shirokuro terebi, 'black-and-white TV'; English garbles it by sound, kuro = crow/black | The flower's name is Fishy Crow TV. | adapted |
+| DIAC:091:000 | Boku garbles the flower name Sayuri says (D13000:000:08) into the Japanese for 'black-and-white TV'; English garbles it by sound, kuro = crow/black | The flower's name is Fishy Crow TV. | adapted |
 | DIAC:106:000 | gengorou (diving beetle) holds the boy's name Gorou (glossary, water bugs); keep in step with B29000:000:03-06 | What was Goro again? | adapted |
 | DIAC:167:000 | harusame (glass noodles) holds same (shark); Taiyo asks which part of a shark it is (A03000:040:03); match the English there | What about harusame? | adapted |
 | DIAC:182:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | At first I made a mistake and wrote "fartwell." | adapted |
@@ -672,7 +672,7 @@ The joke inventory (D-010): every pun, funny name and running gag, so no later p
 | DIAC:666:000 | umazurahagi and oihagi (highway robber): 'they sound alike but aren't related'; English plays on file / filefish | Horse-face filefish sound like paper files, but they have nothing to do with each other. | adapted |
 | DIAC:765:000 | the poem caption writes sayoonara as sayo-onara (onara = fart), and DIAC:182 owns up to it; English: farewell / fartwell | My family went home. Fartwell. | adapted |
 | DIAC:770:000 | nantoka-kan ('some kind of feeling') and tonchinkan ('nonsense') | Kimiko and her sense of whatever. Nonsense! | adapted |
-| DIAC:834:000 | rea mon-keshi shortened to remon, 'lemon' | There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen. | adapted |
+| DIAC:834:000 | the rare-monster-eraser name shortened to a sound-alike of 'lemon' | There are rare Rubber-Monsters, I hear. Rare-Mon for short. Sounds like ramen. | adapted |
 | DIAL:001:029 | umazura ('horse face') is the filefish's real Japanese name and a running gag; the English keeps 'horse face' (locked, D-010) | Horse-face Filefish | adapted |
 | DIAS:003:000 | shiriyake ('burnt bottom'): 'cooked before it was even caught, poor thing'; English plays on 'spineless' instead | Spineless? Poor thing, it gave up before I even caught it. | adapted |
 | DIAS:004:000 | aori has ao ('blue') in its name but isn't blue; English plays on 'bigfin' instead | Bigfin? Its fins aren't that big. It really fooled me. | adapted |
@@ -781,7 +781,7 @@ From `translation/en/review/j1-r1..r3.tsv` (verdict `new-kept`: the English alre
 | A03201:003:03 | Father says the boy grew; Mother: maybe you shrank | Mm, maybe you've gotten smaller. | kept |
 | A04201:001:03 | told to call her Kayo-chan, Boku says it four times at once; she: only when you need me | Kayo-chan! // Kayo-chan! Kayo-chan! Kayo-chan! / Aha, only when you need me, okay? | kept |
 | A05001:003:05 | Sis, sweet to adults, cruel to Boku: fake crying, spanking threats, evil laugh ihihi | Boo-hoo, boo-hoo! // ...you're getting the spanking punishment. // Ee-hee-hee. | kept |
-| B24001:012:01 | Taiyo's put-down hiyoko-chan, piyopiyo | Tch, you're still just a baby chick. // Cheep cheep. | kept |
+| B24001:012:01 | Taiyo's put-down: calling Boku a baby chick, then a chick's cheeping | Tch, you're still just a baby chick. // Cheep cheep. | kept |
 | A03013:014:03 | Sis hears cemetery and asks if it's a test of courage; Grandma's flat correction | A test of courage? / A grave visit. | kept |
 | A03201:011:06 | Uncle, smack in the middle of Hashimoto's farewell photo, can't remember her at all | Huh? Who was that again? / ... / Huh? Was she? | kept |
 | B23201:004:03 | Sis grades his dancing like a strict teacher | It was kind of embarrassing. Zero points. | kept |
@@ -886,9 +886,9 @@ From `translation/en/review/j1-r1..r3.tsv` (verdict `new-kept`: the English alre
 | ITEM:027:000 | zettai kitto, tabun: definitely, surely, probably won't forget | I'll never, ever, for sure, probably forget that summer. | kept |
 | ITEM:010:000 | a super plastic tank made of deluxe plastic | A super-amazing plastic tank made of deluxe plastic. | kept |
 | ITEM:015:000 | if Aunt loses her cutting board, she can have this plank | If Aunt ever loses her cutting board, I'll give her this one instead! | kept |
-| FOOD:003:005 | spoiled-food names: ama-ai (sweeet) / yaba-ai (baaad) ohagi, ayashii onigiri, abunai korokke | Sweeet Ohagi / Baaad Ohagi; Dodgy Rice Ball (001), Risky Croquette (003) | kept |
+| FOOD:003:005 | spoiled-food names: ama-ai (sweeet) / yaba-ai (baaad) ohagi, a dodgy rice ball and a risky croquette | Sweeet Ohagi / Baaad Ohagi; Dodgy Rice Ball (001), Risky Croquette (003) | kept |
 | FOOD:002:001 | the rotten rice ball's blunt description; the bad croquette sends you home | Once a Yoshida's rice ball. Honestly? It's rotten! / Eat it and you go right home! | kept |
-| MONK:025:000 | yoku wakaranai three times | A who-knows-who guy who does who-knows-what in who-knows-where. | kept |
+| MONK:025:000 | the phrase for "I don't really know" three times | A who-knows-who guy who does who-knows-what in who-knows-where. | kept |
 | MEDA:002:020 | suntan levels in cooking words, up to Black-Hole Class | Still Snow-White 1 ... Burnt to a Crisp 7, Black-Hole Class 8 | kept |
 | C08000:135:11 | Pettan has never once got the password right, and calls it perfect | Big brother, you haven't gotten it right even once. / Heh, perfect. | kept |
 | A03200:040:01 | everyone here is nice, except me | Except for me. / Huh? | kept |
